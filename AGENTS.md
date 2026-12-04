@@ -1,0 +1,41 @@
+# Instrucciones permanentes del proyecto
+
+## Alcance y comunicación
+
+- Este repositorio corresponde al proyecto final del curso Servicios Cloud. La guía principal es `Proyecto_Final_Indicaciones.pdf`.
+- La propuesta académica es un prototipo de matrículas y análisis de actividad para una plataforma de cursos inspirada en INUDI Perú. No asumir acceso a su plataforma real ni modificar producción.
+- Responder al usuario en español, de forma breve y concreta. Los detalles extensos deben guardarse en los documentos del repositorio.
+- Distinguir siempre requisitos de la guía, propuestas, decisiones confirmadas y elementos pendientes. No presentar una propuesta de arquitectura o proveedor como obligación del docente.
+- No generar sistemas adicionales ni infraestructura de pago sin una tarea que lo autorice. La documentación inicial no implica que la aplicación ya esté implementada.
+
+## Conservar y versionar todo
+
+- El usuario exige que el trabajo completo viaje entre su PC y su laptop mediante Git: código, documentación, PDF, temporales, datos, respaldos, configuraciones locales portables, archivos ocultos de trabajo y binarios.
+- No añadir exclusiones a `.gitignore`, `.git/info/exclude`, atributos de exportación o reglas similares sin una instrucción explícita posterior del usuario.
+- No borrar temporales, datasets, respaldos o archivos derivados por considerarlos prescindibles. Conservarlos y registrarlos. Una petición de análisis no autoriza su limpieza posterior.
+- Conservar el material original y sus nombres. Las copias transformadas o extraídas deben guardarse junto al trabajo, por ejemplo en `tmp/`.
+- Usar `.gitkeep` para conservar las carpetas vacías necesarias; Git no versiona directorios vacíos.
+- Antes de un commit o una subida completa, ejecutar `git add -f -A -- .` desde la raíz y `scripts/verificar-versionado.ps1`. La auditoría debe detectar incluso archivos ocultos o ignorados por configuración global o de subcarpetas.
+- No confundir un commit local con una subida. Comprobar que el commit exista en el remoto cuando la tarea incluya sincronizar.
+- Si un límite del alojamiento bloquea un archivo, resolverlo mediante un mecanismo versionado como Git LFS. No omitirlo silenciosamente.
+- No modificar configuraciones globales de Git ni reemplazar remotos o historial existentes para facilitar una sincronización.
+
+## Datos y configuración entre equipos
+
+- Emplear datos simulados para el prototipo. Preparar configuración de desarrollo portable y documentada, con credenciales de prueba cuando sean necesarias.
+- No dejar la única copia de información necesaria en un volumen Docker, servicio remoto, carpeta externa al repositorio o base de datos local.
+- Antes de dar por terminada una funcionalidad con persistencia, implementar y verificar la exportación a `datos/respaldos/` y la restauración en otro entorno. Integrar después esa exportación en el cierre de sesión y documentar su ejecución.
+- Una base de datos en ejecución no se respalda copiando a ciegas sus archivos físicos. Usar un volcado lógico o una copia consistente según el motor.
+- Cuando exista base de datos, ninguna sincronización completa debe declararse terminada sin incluir un respaldo actualizado o dejar explícito que los datos no cambiaron y qué respaldo se validó.
+- Mantener rutas relativas a la raíz y variables de entorno; evitar dependencias de `D:\` o de una ruta particular de un equipo.
+- Las credenciales reales de nube deben obtenerse del gestor de credenciales o del entorno autorizado del equipo, sin introducirlas como datos de prueba ni publicarlas en el repositorio.
+
+## Registrar las futuras anotaciones
+
+- Actualizar `docs/BITACORA.md` en cada sesión que modifique archivos, configuraciones, infraestructura, datos o resultados del proyecto.
+- Registrar decisiones y su estado en `docs/DECISIONES.md`.
+- Actualizar `docs/ESPECIFICACIONES.md` si cambia el alcance; `docs/ARQUITECTURA.md` si cambian componentes o conexiones; `docs/CONFIGURACION.md` si cambian parámetros, servicios, puertos, dependencias o comandos.
+- Mantener `docs/PLAN_DE_TRABAJO.md`, `docs/REQUISITOS_Y_RUBRICA.md` y `docs/INDICE_INFORME.md` alineados con el avance real.
+- Guardar capturas, mediciones, logs y comandos de prueba en `evidencias/`; enlazarlos desde la bitácora y la matriz de requisitos.
+- No marcar como implementado, probado, respaldado, gratuito o desplegado lo que todavía no se haya comprobado. No fabricar resultados o evidencias.
+- Ejecutar verificaciones proporcionales al cambio. Para documentación, revisar enlaces, coherencia, estado de Git y cobertura de archivos; no crear pruebas que simplemente repitan la documentación.

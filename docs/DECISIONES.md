@@ -1,0 +1,31 @@
+# Registro de decisiones
+
+Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conservar la historia de una decisión cuando cambie; indicar qué nueva entrada la reemplaza.
+
+| ID | Fecha | Decisión | Motivo y origen | Estado |
+| --- | --- | --- | --- | --- |
+| D001 | 2026-12-04 | Usar un solo repositorio en la raíz para documentación, material, sistema y datos. | Petición explícita del usuario para trabajar entre PC y laptop. | Confirmada |
+| D002 | 2026-12-04 | Versionar todo, incluidos PDF, temporales, archivos locales portables y respaldos; sin patrones de exclusión. | Evitar trabajo que quede únicamente en un equipo. Petición explícita del usuario. | Confirmada |
+| D003 | 2026-12-04 | Registrar futuras especificaciones, índice, configuración, decisiones y avances dentro del repositorio. | Petición explícita del usuario de conservar todas las anotaciones. | Confirmada |
+| D004 | 2026-12-04 | Conservar Git, `main`, el historial y `origin` existentes. | La raíz ya tenía el commit `d2dad6f` y remoto configurado; los 25 PDF ya estaban versionados. | Confirmada por inspección |
+| D005 | 2026-12-04 | Planificar un prototipo de matrículas y análisis de actividad inspirado en INUDI Perú. | Caso propuesto en la conversación para una plataforma educativa; el alcance exacto sigue ajustable. | Propuesta base |
+| D006 | 2026-12-04 | Usar datos de prueba y un entorno independiente de producción. | El trabajo es un prototipo académico; no se ha autorizado intervenir la plataforma real. | Base de planificación |
+| D007 | 2026-12-04 | Seguir la ruta Docker, Kubernetes, Spark, Prometheus y Grafana. | Alinea los cinco módulos de la guía con el material del curso. Son elecciones de implementación, no todas marcas obligatorias. | Propuesta |
+| D008 | 2026-12-04 | Elegir nube después de comprobar recursos, créditos y presupuesto. | No hay cuenta ni oferta verificada. AWS, Azure y Google Cloud se discutieron como alternativas. | Pendiente |
+| D009 | 2026-12-04 | Exportar y restaurar la futura base de datos mediante respaldos versionados. | Git no transporta automáticamente datos dentro de un volumen Docker o un servidor de base de datos. | Requisito de implementación pendiente |
+| D010 | 2026-12-04 | No limpiar temporales ni excluir archivos por ser derivados. | El usuario quiere conservar también esos archivos. Los temporales de esta etapa quedan dentro del repositorio. | Confirmada |
+
+## Plantilla de nueva entrada
+
+```text
+ID:
+Fecha y zona:
+Tema:
+Decisión o propuesta:
+Motivo:
+Origen (usuario, guía, evidencia o criterio de implementación):
+Estado:
+Archivos y componentes afectados:
+Verificación o condición pendiente:
+Reemplaza a:
+```

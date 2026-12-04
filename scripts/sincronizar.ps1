@@ -1,0 +1,63 @@
+param(
+    [string]$Mensaje = '',
+    [switch]$SoloPreparar
+)
+
+Set-StrictMode -Version Latest
+$ErrorActionPreference = 'Stop'
+$repositoryRoot = [IO.Path]::GetFullPath((Split-Path -Parent $PSScriptRoot)).TrimEnd('\', '/')
+
+function Invoke-ProjectGit {
+    param([string[]]$GitArguments)
+    & git -C $repositoryRoot @GitArguments
+    if ($LASTEXITCODE -ne 0) {
+        throw ('Fallo Git al ejecutar: ' + ($GitArguments -join ' '))
+    }
+}
+
+if (-not $SoloPreparar -and [string]::IsNullOrWhiteSpace($Mensaje)) {
+    throw 'Indica -Mensaje con el avance realizado o usa -SoloPreparar para revisar sin subir.'
+}
+
+$gitRoot = [IO.Path]::GetFullPath([string](Invoke-ProjectGit -GitArguments @('rev-parse', '--show-toplevel'))).TrimEnd('\', '/')
+if (-not [string]::Equals($repositoryRoot, $gitRoot, [StringComparison]::OrdinalIgnoreCase)) {
+    throw 'El script debe pertenecer a la raiz de este repositorio.'
+}
+$branchName = [string](Invoke-ProjectGit -GitArguments @('symbolic-ref', '--quiet', '--short', 'HEAD'))
+$conflicts = @(Invoke-ProjectGit -GitArguments @('diff', '--name-only', '--diff-filter=U'))
+if ($conflicts.Count -gt 0) {
+    throw 'Hay conflictos sin resolver. Conservar el trabajo y resolverlos antes de sincronizar.'
+}
+if (-not $SoloPreparar) {
+    Invoke-ProjectGit -GitArguments @('remote', 'get-url', 'origin') | Out-Null
+}
+
+Invoke-ProjectGit -GitArguments @('add', '-f', '-A', '--', '.')
+& (Join-Path $PSScriptRoot 'verificar-versionado.ps1')
+Invoke-ProjectGit -GitArguments @('status', '--short')
+
+if ($SoloPreparar) {
+    Write-Host 'Preparacion terminada. No se creo commit ni se subieron cambios.'
+    return
+}
+
+& git -C $repositoryRoot diff --cached --quiet
+$diffExit = $LASTEXITCODE
+if ($diffExit -eq 1) {
+    Invoke-ProjectGit -GitArguments @('commit', '-m', $Mensaje)
+} elseif ($diffExit -ne 0) {
+    throw 'No se pudieron revisar los cambios preparados.'
+}
+
+Invoke-ProjectGit -GitArguments @('push', '-u', 'origin', $branchName)
+$localCommit = [string](Invoke-ProjectGit -GitArguments @('rev-parse', 'HEAD'))
+$remoteLines = @(Invoke-ProjectGit -GitArguments @('ls-remote', '--exit-code', 'origin', ('refs/heads/' + $branchName)))
+if ($remoteLines.Count -ne 1) {
+    throw 'No se pudo comprobar una unica referencia remota para esta rama.'
+}
+$remoteCommit = ($remoteLines[0] -split '\s+')[0]
+if ($localCommit -ne $remoteCommit) {
+    throw 'El remoto no coincide con el commit local. Revisar antes de cambiar de equipo.'
+}
+Write-Host ('Sincronizacion verificada: origin/' + $branchName + ' coincide con ' + $localCommit)
+Write-Host 'Cuando exista base de datos, comprobar ademas que el respaldo de sus datos esta actualizado.'

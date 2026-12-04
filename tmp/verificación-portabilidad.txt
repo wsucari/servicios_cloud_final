@@ -1,0 +1,7 @@
+Verificación de portabilidad de nombres de archivo
+Fecha: 2026-12-04, America/Lima.
+
+Este archivo con tilde en el nombre se conserva como parte de la comprobación
+de que la auditoría lee las rutas de Git como UTF-8 también en Windows PowerShell.
+Las rutas con espacios ya están presentes en el material PDF del curso.
+El archivo temporal se incluye en el repositorio por la política de conservar todo.
