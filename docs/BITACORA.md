@@ -155,6 +155,13 @@ La sincronización de cierre actualiza el respaldo, incluye todos los archivos, 
 
 La API queda disponible en `http://127.0.0.1:8010/docs`. Próximo paso funcional: interfaz web. Autenticación, Spark, Kubernetes, monitoreo, nube, informe y prueba real en laptop siguen pendientes.
 
+## 2026-12-04 - Verificación y sincronización solicitada
+
+- El usuario pidió comprobar y subir los últimos cambios.
+- Se confirmó que el commit funcional `e9127c2` ya coincidía con `origin/main`; no había archivos pendientes al iniciar esta comprobación.
+- Se ejecuta nuevamente el cierre completo: respaldo PostgreSQL actualizado, inclusión de todos los archivos, auditoría y verificación del hash remoto.
+- Esta sesión no modifica funcionalidades ni introduce `.gitignore`; conserva el historial y todos los respaldos anteriores.
+
 ## Plantilla para nuevas sesiones
 
 ```text
