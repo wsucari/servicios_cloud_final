@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-04T20:45:31.773479+00:00", "servicio": "matriculas-api", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 21.572}
+{"timestamp": "2026-12-04T20:45:31.796116+00:00", "servicio": "matriculas-api", "metodo": "GET", "ruta": "/openapi.json", "estado_http": 200, "latencia_ms": 10.174}
+{"timestamp": "2026-12-04T20:45:35.446207+00:00", "servicio": "matriculas-api", "metodo": "GET", "ruta": "/docs", "estado_http": 200, "latencia_ms": 0.621}
+{"timestamp": "2026-12-04T20:49:38.644986+00:00", "servicio": "matriculas-api", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 16.035}

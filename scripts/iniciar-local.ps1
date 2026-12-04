@@ -1,0 +1,29 @@
+param()
+
+Set-StrictMode -Version Latest
+$ErrorActionPreference = 'Stop'
+$repositoryRoot = Split-Path -Parent $PSScriptRoot
+$composeArguments = @('compose', '--env-file', (Join-Path $repositoryRoot 'config/local.env'), '-f', (Join-Path $repositoryRoot 'infraestructura/local/compose.yaml'))
+
+& docker info --format '{{.ServerVersion}}' | Out-Null
+if ($LASTEXITCODE -ne 0) { throw 'Inicia Docker Desktop antes de ejecutar este script.' }
+
+$existingVolumes = @(& docker volume ls --format '{{.Name}}')
+if ($LASTEXITCODE -ne 0) { throw 'No se pudieron consultar los volumenes.' }
+$hasVolume = $existingVolumes -contains 'inudi-local-postgres'
+
+New-Item -ItemType Directory -Force -Path (Join-Path $repositoryRoot 'datos/logs') | Out-Null
+& docker @composeArguments up -d --wait postgres
+if ($LASTEXITCODE -ne 0) { throw 'PostgreSQL no pudo iniciar.' }
+
+if (-not $hasVolume -and (Test-Path -LiteralPath (Join-Path $repositoryRoot 'datos/respaldos/ultimo.json'))) {
+    $databaseName = ((Get-Content -LiteralPath (Join-Path $repositoryRoot 'config/local.env') | Where-Object { $_ -match '^POSTGRES_DB=' }) -split '=', 2)[1]
+    & python (Join-Path $PSScriptRoot 'base_datos.py') restaurar --destino $databaseName --reemplazar
+    if ($LASTEXITCODE -ne 0) { throw 'No se pudo restaurar el respaldo. La API no se inicio.' }
+}
+
+& docker @composeArguments up -d --build --wait api
+if ($LASTEXITCODE -ne 0) { throw 'La API no pudo iniciar. Revisar los logs de Compose.' }
+& python (Join-Path $PSScriptRoot 'base_datos.py') respaldar
+if ($LASTEXITCODE -ne 0) { throw 'La API inicio pero falta completar su respaldo.' }
+Write-Host 'API local preparada. Consultar API_PORT en config/local.env; valor inicial: http://127.0.0.1:8010/docs'

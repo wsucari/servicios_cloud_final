@@ -1,0 +1,70 @@
+api-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+api-1  |     return await self.app(scope, receive, send)
+api-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1229, in __call__
+api-1  |     await self._native_telemetry(
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 332, in __call__
+api-1  |     logger=_logs.get_logger(
+api-1  |            ^^^^^^^^^^^^^^^^^
+api-1  | TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given
+api-1  | ERROR:    Exception in ASGI application
+api-1  | Traceback (most recent call last):
+api-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/h11_impl.py", line 407, in run_asgi
+api-1  |     result = await app(  # type: ignore[func-returns-value]
+api-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+api-1  |     return await self.app(scope, receive, send)
+api-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1229, in __call__
+api-1  |     await self._native_telemetry(
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 332, in __call__
+api-1  |     logger=_logs.get_logger(
+api-1  |            ^^^^^^^^^^^^^^^^^
+api-1  | TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given
+api-1  | INFO:     127.0.0.1:59222 - "GET /ready HTTP/1.1" 500 Internal Server Error
+api-1  | INFO:     127.0.0.1:45702 - "GET /ready HTTP/1.1" 500 Internal Server Error
+api-1  | ERROR:    Exception in ASGI application
+api-1  | Traceback (most recent call last):
+api-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/h11_impl.py", line 407, in run_asgi
+api-1  |     result = await app(  # type: ignore[func-returns-value]
+api-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+api-1  |     return await self.app(scope, receive, send)
+api-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1229, in __call__
+api-1  |     await self._native_telemetry(
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 332, in __call__
+api-1  |     logger=_logs.get_logger(
+api-1  |            ^^^^^^^^^^^^^^^^^
+api-1  | TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given
+api-1  | ERROR:    Exception in ASGI application
+api-1  | Traceback (most recent call last):
+api-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/h11_impl.py", line 407, in run_asgi
+api-1  |     result = await app(  # type: ignore[func-returns-value]
+api-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+api-1  |     return await self.app(scope, receive, send)
+api-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1229, in __call__
+api-1  |     await self._native_telemetry(
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 332, in __call__
+api-1  |     logger=_logs.get_logger(
+api-1  |            ^^^^^^^^^^^^^^^^^
+api-1  | TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given
+api-1  | INFO:     127.0.0.1:37326 - "GET /ready HTTP/1.1" 500 Internal Server Error
+api-1  | ERROR:    Exception in ASGI application
+api-1  | Traceback (most recent call last):
+api-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/protocols/http/h11_impl.py", line 407, in run_asgi
+api-1  |     result = await app(  # type: ignore[func-returns-value]
+api-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+api-1  |     return await self.app(scope, receive, send)
+api-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1229, in __call__
+api-1  |     await self._native_telemetry(
+api-1  |   File "/usr/local/lib/python3.11/site-packages/fastapi/telemetry/_asgi.py", line 332, in __call__
+api-1  |     logger=_logs.get_logger(
+api-1  |            ^^^^^^^^^^^^^^^^^
+api-1  | TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given
+api-1  | INFO:     127.0.0.1:56460 - "GET /ready HTTP/1.1" 500 Internal Server Error

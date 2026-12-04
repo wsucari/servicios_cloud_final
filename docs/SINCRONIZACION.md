@@ -16,7 +16,17 @@ cd servicios_cloud_final
 git status --branch --short
 ```
 
-Instalar Git y disponer de autenticación con permiso de escritura para subir cambios. Los scripts usan PowerShell. Las herramientas de la futura aplicación se documentarán al implementarla; todavía no existe un comando para arrancarla.
+Instalar Git, Docker Desktop con motor Linux y Python 3.11 o posterior para los scripts. Disponer de autenticación con permiso de escritura para subir cambios. La API y PostgreSQL se construyen/ejecutan en contenedores; no se necesita instalar el servidor PostgreSQL ni las dependencias FastAPI en Windows.
+
+Después de clonar e iniciar Docker Desktop:
+
+```powershell
+.\scripts\iniciar-local.ps1
+```
+
+Si no existe el volumen `inudi-local-postgres`, el arranque restaura el último SQL versionado antes de iniciar la API. Si el volumen ya existe, se conservan sus datos. La aplicación queda en `http://127.0.0.1:8010/docs` (documentación de la API; interfaz de usuario pendiente).
+
+Las imágenes y programas son parte del entorno instalado y se reconstruyen/descargan desde referencias y dependencias fijadas. Los datos del proyecto viajan mediante SQL consistentes y logs versionados; no se depende de copiar a ciegas archivos activos del volumen Docker.
 
 ## Antes de comenzar una sesión
 
@@ -32,7 +42,7 @@ Trabajar preferentemente en un equipo por vez y subir el cierre de sesión antes
 ## Al terminar una sesión
 
 1. Actualizar bitácora, decisiones y documentos afectados.
-2. Cuando exista base de datos y cambien sus datos, generar su respaldo consistente en `datos/respaldos/`.
+2. Mantener Docker Desktop iniciado; el script de sincronización generará el respaldo consistente de PostgreSQL en `datos/respaldos/`.
 3. Conservar también temporales y archivos locales necesarios dentro de la raíz.
 4. Ejecutar el script desde la raíz:
 
@@ -40,7 +50,7 @@ Trabajar preferentemente en un equipo por vez y subir el cierre de sesión antes
 .\scripts\sincronizar.ps1 -Mensaje 'Documenta el avance realizado'
 ```
 
-El script incluye todo con `git add -f -A -- .`, comprueba la cobertura, crea un commit si hay cambios, sube la rama actual a `origin` y compara el commit local con el de esa rama en el remoto. Se detiene si encuentra errores; no borra archivos ni resuelve conflictos automáticamente.
+Cuando existe `datos/respaldos/ultimo.json`, el script actualiza primero el respaldo. Si PostgreSQL estaba detenido, lo inicia temporalmente y luego lo vuelve a detener. Después incluye todo con `git add -f -A -- .`, comprueba cobertura, crea commit si hay cambios, sube la rama actual a `origin` y compara hashes. Si el respaldo falla, no sube. No borra archivos ni resuelve conflictos automáticamente.
 
 Para preparar y revisar sin crear commit ni subir:
 
@@ -64,6 +74,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\sincronizar.ps1 -Mensaje 'Doc
 ## Alternativa con comandos Git
 
 ```powershell
+python -B scripts/base_datos.py respaldar
 git add -f -A -- .
 .\scripts\verificar-versionado.ps1
 git diff --cached --stat
@@ -73,18 +84,28 @@ git push origin main
 
 Usar `main` mientras sea la rama elegida. Si no hay cambios nuevos, no hace falta crear otro commit. Una subida rechazada debe resolverse sin descartar el trabajo local.
 
-## Base de datos: condición obligatoria cuando se implemente
+## Base de datos: respaldo y restauración implementados
 
-El respaldo de la futura base de datos es una tarea pendiente de la etapa de aplicación. El script actual sincroniza archivos; **todavía no ejecuta un volcado ni una restauración**.
+`scripts/base_datos.py` usa `pg_dump` para generar una exportación lógica consistente. Guarda todos los SQL con timestamp y registra el último archivo, tamaño, motor y SHA-256 en `datos/respaldos/ultimo.json`. El script de sincronización ejecuta esta exportación antes de preparar el commit.
 
-Cuando exista persistencia:
+```powershell
+python -B scripts/base_datos.py respaldar
+python -B scripts/base_datos.py restaurar --destino inudi_recuperacion
+```
 
-- PostgreSQL: preparar exportación lógica consistente y restauración reproducible.
-- Si se elige SQLite u otro motor: preparar una copia consistente según el motor, no copiar archivos abiertos a ciegas.
-- Guardar respaldos, migraciones, semillas y scripts dentro del repositorio.
-- Registrar qué versión del sistema, esquema y dataset corresponde al respaldo.
-- Verificar que se restaura en otro entorno y que las matrículas y resultados coinciden.
-- Integrar el respaldo en el cierre de sesión antes de declarar completa una sincronización con datos modificados.
+La segunda instrucción crea otra base; no reemplaza los datos actuales de la aplicación. El nombre destino debe comenzar con `inudi_`. Si ya existe, la operación se detiene salvo que se indique `--reemplazar`.
+
+Para sustituir expresamente el contenido de la base local de la aplicación con el último respaldo:
+
+```powershell
+python -B scripts/base_datos.py restaurar --destino inudi_matriculas --reemplazar
+```
+
+Se verifica SHA-256 antes de restaurar y se aplica el SQL en una transacción. No se elimina la base completa; si falla la carga de objetos/datos, la transacción revierte. El arranque utiliza este procedimiento automáticamente solo cuando el equipo todavía no tiene el volumen.
+
+Se probó exportación, restauración en otra base local, igualdad de datos, cierre y reinicio. La verificación en la laptop aún está pendiente. La evidencia está en `evidencias/local/etapa-01.json` y `tmp/prueba-cierre-reinicio-etapa-01.txt`.
+
+Los logs están en `datos/logs/api.jsonl` mediante bind mount y también se versionan. Las sondas operativas periódicas no se registran como actividad académica para el dataset.
 
 Copiar o subir únicamente código, `.env` o YAML no mueve las filas de una base de datos. Un volumen Docker tampoco viaja solo al ejecutar `git push`.
 

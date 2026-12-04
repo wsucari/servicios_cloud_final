@@ -1,0 +1,48 @@
+# Tecnología y lineamientos de implementación
+
+Fecha de decisión: 2026-12-04, America/Lima. Corresponde al inicio local solicitado por el usuario.
+
+## Qué fija la guía
+
+La [guía del proyecto](../Proyecto_Final_Indicaciones.pdf) no obliga a usar Python, PHP, Java, Node.js, React ni un framework web específico. Tampoco exige reconstruir una plataforma educativa completa.
+
+Sí exige integrar contenedores Docker con recursos definidos, orquestación con réplicas y balanceo, procesamiento distribuido, redes segmentadas, monitoreo con TSDB y dashboards, escalabilidad, recuperación automática y el diseño/comparación de infraestructura física frente a nube. La ruta elegida debe permitir demostrar esos requisitos.
+
+## Tecnología elegida para avanzar
+
+| Parte | Elección | Motivo |
+| --- | --- | --- |
+| API | Python 3.11 y FastAPI | Implementación pequeña, validación de datos y documentación OpenAPI. Python permite mantener el mismo lenguaje para el posterior PySpark. |
+| Base de datos | PostgreSQL 16 | Datos relacionales, restricciones y exportación/restauración mediante herramientas del motor. |
+| Interfaz del sistema | HTML, CSS y JavaScript | Propuesta para las siguientes etapas: interfaz ligera y sin compilación inicial. Todavía no implementada. |
+| Entorno local | Docker Compose | Iniciar API y base de datos de forma reproducible en ambos equipos. No sustituye la posterior demostración de Kubernetes. |
+| Etapas cloud posteriores | Kubernetes, Spark/PySpark, Prometheus y Grafana | Ruta alineada con el material del curso y las evidencias de la guía. Todavía pendientes. |
+
+Estas son decisiones de implementación del proyecto, no marcas impuestas por el docente. Se pueden revisar y registrar como nuevas decisiones si el usuario cambia la tecnología.
+
+## Primera etapa local
+
+Crear y comprobar únicamente la API, la conexión a PostgreSQL, el catálogo ficticio de cursos y la portabilidad de sus datos. El registro de alumnos y matrículas será la siguiente etapa.
+
+La PC revisada tiene aproximadamente 7.8 GiB de RAM y 12 procesadores lógicos. Se inicia una pila local pequeña; no se despliegan juntos Kubernetes, Spark y monitoreo en esta primera etapa. La capacidad de la laptop sigue pendiente de revisar.
+
+El puerto 8000 ya estaba ocupado por otro proceso. La API se publica en `127.0.0.1:8010`, sin detener ni modificar ese otro servicio.
+
+## Criterios de implementación
+
+1. Mantener el sistema dentro de `sistema/` y la configuración/infraestructura dentro de este mismo repositorio.
+2. Usar datos académicos ficticios y un entorno independiente de la plataforma real de INUDI.
+3. Fijar dependencias y referencias de imágenes, y documentar sus versiones verificadas.
+4. Registrar avances reales por etapas, sin marcar como terminado todo el proyecto por tener la API encendida.
+5. Exportar la base de datos antes de sincronizar y probar su restauración. Versionar también SQL, configuración de desarrollo y logs.
+6. Mantener el catálogo como primera funcionalidad; después agregar alumnos, matrículas y validación de duplicados.
+7. Conservar todas las anotaciones, evidencias y temporales, sin crear `.gitignore`.
+
+## Referencias técnicas consultadas
+
+- [FastAPI](https://fastapi.tiangolo.com/).
+- [FastAPI en contenedores](https://fastapi.tiangolo.com/deployment/docker/).
+- [Docker Compose: dependencias y healthchecks](https://docs.docker.com/compose/how-tos/startup-order/).
+- [Imagen oficial de PostgreSQL](https://hub.docker.com/_/postgres).
+
+Los enlaces técnicos explican las herramientas. Los requisitos académicos se obtienen de la guía local.

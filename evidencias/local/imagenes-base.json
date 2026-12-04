@@ -1,0 +1,18 @@
+{
+  "postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d": {
+    "id": "sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+    "repo_digests": [
+      "postgres@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d"
+    ]
+  },
+  "inudi-matriculas-api:0.1.0": {
+    "id": "sha256:af2f4443ed4f57c0276247d193770e77f046ea740ada511ffed4b58bcf866620",
+    "repo_digests": [
+      "inudi-matriculas-api@sha256:af2f4443ed4f57c0276247d193770e77f046ea740ada511ffed4b58bcf866620"
+    ]
+  },
+  "base_python": {
+    "referencia": "python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1",
+    "version_ejecutada": "3.11.18"
+  }
+}

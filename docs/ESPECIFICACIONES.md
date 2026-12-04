@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Estado: propuesta base de planificación. Fecha de registro: 2026-12-04, America/Lima.
+Estado: primera etapa local iniciada; catálogo y persistencia implementados. Matrículas, interfaz y módulos cloud pendientes. Fecha de registro: 2026-12-04, America/Lima.
 
 ## Caso empresarial
 
@@ -41,7 +41,14 @@ La aplicación es el soporte para demostrar estas capacidades. Un formulario fun
 - Actividad: `timestamp`, `servicio`, `operacion`, `curso_id`, `estado_http`, `latencia_ms`.
 - Resultados analíticos: periodo analizado, métricas agregadas por curso y horario, y resumen de errores.
 
-El esquema definitivo, el tamaño del dataset y la semilla de generación se fijarán al implementar. Deben registrarse en [Configuración](CONFIGURACION.md).
+El catálogo ya usa los campos `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos en `infraestructura/local/postgres/001_catalogo.sql`. Las demás entidades, el tamaño del dataset distribuido y su semilla siguen pendientes. Registrar las versiones en [Configuración](CONFIGURACION.md).
+
+## Avance funcional actual
+
+- F01 implementado: `GET /api/v1/cursos`, con tres cursos ficticios persistidos en PostgreSQL.
+- F08 iniciado: logs de solicitudes con timestamp UTC, ruta, método, estado HTTP y latencia. Las sondas periódicas se separan de la actividad académica.
+- F02 a F07 siguen pendientes. El siguiente paso será alumnos y matrículas, con validación de duplicados.
+- Todavía no hay interfaz web del sistema; `/docs` documenta la API.
 
 ## Límites del prototipo
 
@@ -53,8 +60,8 @@ El esquema definitivo, el tamaño del dataset y la semilla de generación se fij
 
 ## Pendientes de definición
 
-1. Validar y cerrar el proceso académico exacto que se demostrará.
-2. Revisar capacidad disponible en PC y laptop.
+1. Completar los detalles del proceso de matrícula de la siguiente etapa.
+2. Revisar capacidad de la laptop; PC revisada: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
 3. Elegir proveedor y comprobar créditos o presupuesto.
 4. Fijar dataset, métricas de éxito y alcance del fallo controlado.
 5. Definir integrantes y fecha calendario de entrega según la programación del curso.

@@ -12,9 +12,14 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 | D006 | 2026-12-04 | Usar datos de prueba y un entorno independiente de producción. | El trabajo es un prototipo académico; no se ha autorizado intervenir la plataforma real. | Base de planificación |
 | D007 | 2026-12-04 | Seguir la ruta Docker, Kubernetes, Spark, Prometheus y Grafana. | Alinea los cinco módulos de la guía con el material del curso. Son elecciones de implementación, no todas marcas obligatorias. | Propuesta |
 | D008 | 2026-12-04 | Elegir nube después de comprobar recursos, créditos y presupuesto. | No hay cuenta ni oferta verificada. AWS, Azure y Google Cloud se discutieron como alternativas. | Pendiente |
-| D009 | 2026-12-04 | Exportar y restaurar la futura base de datos mediante respaldos versionados. | Git no transporta automáticamente datos dentro de un volumen Docker o un servidor de base de datos. | Requisito de implementación pendiente |
+| D009 | 2026-12-04 | Exportar y restaurar la base de datos mediante respaldos versionados. | Git no transporta automáticamente datos dentro de un volumen Docker o un servidor de base de datos. | Implementada en etapa 1; detalle en D015 |
 | D010 | 2026-12-04 | No limpiar temporales ni excluir archivos por ser derivados. | El usuario quiere conservar también esos archivos. Los temporales de esta etapa quedan dentro del repositorio. | Confirmada |
 | D011 | 2026-12-04 | No crear ni conservar un `.gitignore` del proyecto, aunque esté vacío o solo contenga comentarios. | Aclaración del usuario: quiere incluir todo y no quiere ese archivo. Se eliminó y se amplió la regla permanente de D002. | Confirmada |
+| D012 | 2026-12-04 | Usar Python/FastAPI y PostgreSQL para la base local; HTML/CSS/JavaScript para la interfaz posterior. | Decisión de implementación al iniciar el sistema solicitado; la guía no impone lenguaje ni framework web. | API/BD aplicadas; interfaz pendiente |
+| D013 | 2026-12-04 | Empezar con API y catálogo persistente, después alumnos y matrículas. | Trabajo paso a paso y PC de aproximadamente 8 GiB RAM; los demás módulos se incorporarán por etapas. | Aplicada |
+| D014 | 2026-12-04 | Publicar solo la API en 127.0.0.1:8010 y mantener PostgreSQL en red interna. | El puerto 8000 ya estaba ocupado. Se conservó el servicio existente. | Aplicada |
+| D015 | 2026-12-04 | Exportar SQL antes de sincronizar; restaurarlo al iniciar en un equipo sin volumen. | Materializar la portabilidad de datos pedida por el usuario; restauración con SHA-256 y transacción, sin borrar la base completa. | Implementada; ensayo en laptop pendiente |
+| D016 | 2026-12-04 | Desactivar telemetría nativa de FastAPI en esta etapa y conservar logs propios. | Se observó incompatibilidad de FastAPI 0.165.1 con la firma get_logger de OpenTelemetry API 1.46.0. Se conservaron incidencia y solución. | Aplicada |
 
 ## Plantilla de nueva entrada
 

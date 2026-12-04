@@ -32,6 +32,14 @@ if (-not $SoloPreparar) {
     Invoke-ProjectGit -GitArguments @('remote', 'get-url', 'origin') | Out-Null
 }
 
+$backupPointer = Join-Path $repositoryRoot 'datos/respaldos/ultimo.json'
+if (Test-Path -LiteralPath $backupPointer) {
+    & python (Join-Path $PSScriptRoot 'base_datos.py') respaldar
+    if ($LASTEXITCODE -ne 0) {
+        throw 'No se sincronizo: falta completar el respaldo PostgreSQL. Inicia Docker Desktop y revisa el entorno local.'
+    }
+}
+
 Invoke-ProjectGit -GitArguments @('add', '-f', '-A', '--', '.')
 & (Join-Path $PSScriptRoot 'verificar-versionado.ps1')
 Invoke-ProjectGit -GitArguments @('status', '--short')
@@ -60,4 +68,8 @@ if ($localCommit -ne $remoteCommit) {
     throw 'El remoto no coincide con el commit local. Revisar antes de cambiar de equipo.'
 }
 Write-Host ('Sincronizacion verificada: origin/' + $branchName + ' coincide con ' + $localCommit)
-Write-Host 'Cuando exista base de datos, comprobar ademas que el respaldo de sus datos esta actualizado.'
+if (Test-Path -LiteralPath $backupPointer) {
+    Write-Host 'El respaldo PostgreSQL se actualizo y se incluyo antes de crear el commit.'
+} else {
+    Write-Host 'Todavia no hay una base de datos local inicializada con respaldo registrado.'
+}

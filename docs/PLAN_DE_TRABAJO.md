@@ -13,8 +13,9 @@ Las tareas se marcan únicamente con evidencia real. Fecha inicial: 2026-12-04, 
 
 ## Etapa 1: decisiones y recursos
 
-- [ ] Cerrar el alcance del caso de matrículas y actividad de INUDI.
-- [ ] Revisar RAM, CPU y almacenamiento disponibles en ambos equipos.
+- [x] Iniciar el caso de matrículas y actividad de INUDI con primera etapa de catálogo y persistencia.
+- [x] Revisar RAM y CPU de la PC actual: aproximadamente 7.8 GiB y 12 procesadores lógicos.
+- [ ] Revisar capacidad y espacio de la laptop; completar dimensionamiento de ambos equipos.
 - [ ] Comprobar elegibilidad, restricciones y vigencia de créditos cloud.
 - [ ] Elegir proveedor y estimar el consumo antes de crear recursos.
 - [ ] Definir carga de prueba, dataset, criterios de éxito y alcance del fallo.
@@ -22,16 +23,19 @@ Las tareas se marcan únicamente con evidencia real. Fecha inicial: 2026-12-04, 
 
 ## Etapa 2: aplicación local
 
-- [ ] Implementar catálogo, registro y consulta de matrículas.
-- [ ] Implementar persistencia y validación de duplicados.
-- [ ] Generar datos y logs de prueba reproducibles.
-- [ ] Crear exportación y restauración de base de datos dentro del repositorio.
-- [ ] Integrar el respaldo consistente en la sincronización cuando exista la base de datos.
-- [ ] Verificar que otro entorno pueda iniciar y restaurar el trabajo documentado.
+- [x] Implementar API y catálogo persistente de cursos ficticios.
+- [ ] Implementar alumnos, registro/consulta de matrículas y validación de duplicados.
+- [x] Preparar tres cursos iniciales reproducibles y logs locales de la API.
+- [ ] Generar dataset histórico para el procesamiento distribuido.
+- [x] Crear exportación y restauración SQL consistente dentro del repositorio.
+- [x] Integrar el respaldo consistente en la sincronización de Git.
+- [x] Verificar datos restaurados en otra base del servidor local.
+- [ ] Verificar el arranque y restauración reales en la laptop.
 
 ## Etapa 3: contenedores y orquestación
 
-- [ ] Crear Dockerfiles y documentar construcción/ejecución.
+- [x] Crear Dockerfile de la API y Compose local con PostgreSQL; documentar construcción/ejecución.
+- [ ] Contenerizar los demás componentes conforme se implementen.
 - [ ] Configurar y comprobar CPU, RAM, almacenamiento y red.
 - [ ] Preparar manifiestos, réplicas y balanceo.
 - [ ] Documentar la distribución de cargas y los datos persistentes.

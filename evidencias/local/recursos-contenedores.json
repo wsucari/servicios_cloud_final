@@ -1,0 +1,34 @@
+[
+  {
+    "servicio": "api",
+    "estado": "running",
+    "health": "healthy",
+    "cpus": 0.5,
+    "memoria_mib": 256.0,
+    "limite_pids": 100,
+    "puertos_publicados": {
+      "8000/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "8010"
+        }
+      ]
+    },
+    "redes": [
+      "inudi-local_datos",
+      "inudi-local_entrada"
+    ]
+  },
+  {
+    "servicio": "postgres",
+    "estado": "running",
+    "health": "healthy",
+    "cpus": 1.0,
+    "memoria_mib": 512.0,
+    "limite_pids": 100,
+    "puertos_publicados": {},
+    "redes": [
+      "inudi-local_datos"
+    ]
+  }
+]

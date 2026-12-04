@@ -4,13 +4,13 @@ Fuente principal: [Guía y especificaciones del proyecto final](../Proyecto_Fina
 
 ## Matriz de cumplimiento
 
-Estado inicial de implementación: pendiente en todos los requisitos. Una explicación o un diagrama no sustituye la ejecución solicitada.
+Estado: primera etapa local iniciada. Hay avances parciales de contenedores, persistencia y repositorio; los módulos finales cloud/distribuidos siguen pendientes. Una explicación o un diagrama no sustituye la ejecución solicitada.
 
 | ID | Requisito de la guía | Evidencia que debe prepararse | Estado |
 | --- | --- | --- | --- |
 | R01 | Topología cloud con subredes públicas y privadas | Diagrama, configuración y pruebas de comunicación/aislamiento. | Pendiente |
 | R02 | Justificar modelo público/híbrido, servicios IaaS/PaaS/CaaS y almacenamiento | Decisiones técnicas que relacionen cada servicio con el caso y sus datos. | Pendiente |
-| R03 | Contenedores Docker con cuotas explícitas de CPU, RAM, almacenamiento y red | Dockerfiles, configuración de límites/controles y comprobación efectiva. | Pendiente |
+| R03 | Contenedores Docker con cuotas explícitas de CPU, RAM, almacenamiento y red | API y PostgreSQL locales con CPU/RAM declaradas; faltan controles y evidencias completas del módulo. | Parcial |
 | R04 | Orquestación multicontenedor, Deployments, réplicas y balanceo | YAML o equivalente, estado del clúster y solicitudes atendidas por las réplicas. | Pendiente |
 | R05 | Clúster de procesamiento distribuido para transacciones o logs | Dataset, script, ejecución distribuida y resultados. La ruta propuesta es Spark Master + 2 Workers. | Pendiente |
 | R06 | Evidenciar ejecución, DAG y cómputo in-memory | `spark-submit`, interfaz del trabajo, etapas/tareas, plan físico y uso de memoria según la implementación. | Pendiente |
@@ -20,7 +20,7 @@ Estado inicial de implementación: pendiente en todos los requisitos. Una explic
 | R10 | Dimensionar data center: red, energía/UPS, climatización, cómputo y almacenamiento | Cálculos, supuestos, capacidades, equipos y esquema físico. | Pendiente |
 | R11 | Comparación técnica y económica de solución física y nube | Matriz con capacidades comparables, costos, periodo y fuentes de estimación. | Pendiente |
 | R12 | Informe técnico completo | PDF o DOCX con la estructura indicada en [Índice del informe](INDICE_INFORME.md). | Pendiente |
-| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | Archivos necesarios para reproducir el sistema y sus pruebas. | Pendiente |
+| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | Base local, respaldos y configuración versionados; faltan los demás módulos y dataset final. | Parcial |
 | R14 | Presentación ejecutiva y sustentación | Máximo 10 diapositivas de alto contraste, demo en vivo con fallo y preguntas individuales. | Pendiente |
 
 ## Puntajes

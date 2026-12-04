@@ -1,6 +1,10 @@
 # Arquitectura propuesta
 
-Estado: diseño inicial, todavía no desplegado. El proveedor, los tamaños y los controles concretos se fijarán en [Configuración](CONFIGURACION.md).
+Estado: arquitectura objetivo del proyecto; primera base local implementada. El proveedor cloud y su dimensionamiento siguen pendientes. La configuración ejecutada se registra en [Configuración](CONFIGURACION.md).
+
+## Primera etapa ya implementada
+
+Docker Compose inicia la API FastAPI y PostgreSQL en un solo equipo. La API publica `127.0.0.1:8010`, consulta tres cursos ficticios y escribe logs en el repositorio. PostgreSQL usa una red interna y un volumen persistente; sus datos se exportan a SQL versionados. No hay todavía réplicas, Kubernetes, Spark, reportes, dashboards ni despliegue cloud.
 
 ## Componentes
 
@@ -10,7 +14,7 @@ Estado: diseño inicial, todavía no desplegado. El proveedor, los tamaños y lo
 | Interfaz web | Consultar cursos, registrar matrículas y mostrar resultados. | Interfaz pequeña; no reconstruir un LMS completo. |
 | Servicio de matrículas | Validar y registrar operaciones. | Propuesta inicial: 2 réplicas sin estado, con recursos declarados. La cantidad no es una exigencia fija de la guía. |
 | Servicio de reportes | Exponer resultados agregados. | Separar consulta de resultados y ejecución del trabajo distribuido. |
-| PostgreSQL | Persistencia transaccional del prototipo. | Almacenamiento persistente y respaldo lógico portable. Motor propuesto, pendiente de implementación. |
+| PostgreSQL | Persistencia transaccional del prototipo. | Implementado para el catálogo; respaldo lógico y restauración a otra base local comprobados. Matrículas pendientes. |
 | Archivos de datos | Conservar datasets, exportaciones y resultados. | Seleccionar almacenamiento de objetos o mecanismo compartido según despliegue. |
 | Spark Master + 2 Workers | Distribuir el análisis de matrículas y actividad. | Mostrar un trabajo distribuido, sus tareas y su DAG, no solo procesos encendidos. |
 | Prometheus y exportadores | Recolectar y almacenar métricas temporales. | Incluir métricas del host y de solicitudes de la aplicación. |
@@ -57,4 +61,6 @@ La persistencia de un disco no demuestra por sí sola alta disponibilidad de la 
 
 ## Portabilidad de datos
 
-Los archivos y el código viven en este repositorio. Los datos de una base de datos ejecutándose en un volumen o servicio deben exportarse a `datos/respaldos/` antes de cambiar de equipo y restaurarse mediante un procedimiento verificado. Se conservarán también los scripts, las migraciones, los datasets y la configuración necesarios.
+Los archivos y el código viven en este repositorio. `scripts/base_datos.py` exporta PostgreSQL a `datos/respaldos/`, conserva versiones y registra el último SQL con SHA-256. El cierre de sesión de Git actualiza ese respaldo. El arranque en un equipo sin volumen restaura la copia versionada antes de iniciar la API.
+
+Se verificó la restauración en otra base del servidor local, no en la laptop. La prueba real entre ambos equipos sigue pendiente. Los logs se escriben por bind mount en `datos/logs/` para conservarlos también en Git.

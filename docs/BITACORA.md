@@ -51,6 +51,59 @@ Cerrar el alcance del prototipo, revisar capacidad de ambos equipos y comprobar 
 - Se conserva el registro histórico de su creación inicial; la regla vigente es no crearlo.
 - El cierre de esta corrección utiliza la auditoría de todos los archivos y la comparación del commit local con el remoto mediante el script de sincronización.
 
+## 2026-12-04 - Etapa 1 local: tecnología, API y catálogo
+
+### Objetivo y decisiones
+
+El usuario pidió comenzar el sistema local paso a paso, registrar avances y precisar los lineamientos tecnológicos. Se documentó que la guía no fija lenguaje/framework web y se eligió Python/FastAPI con PostgreSQL. La interfaz posterior será HTML/CSS/JavaScript. Ver [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md) y decisiones D012 a D016.
+
+### Entorno comprobado
+
+- PC: aproximadamente 7.8 GiB RAM, Intel Core i5-10400 y 12 procesadores lógicos. Laptop pendiente de revisar.
+- Python host 3.11.9; Docker Engine 29.8.0; Compose 5.5.1. Docker Desktop estaba apagado y se inició.
+- El puerto 8000 ya estaba ocupado; se eligió 8010 sin detener el otro proceso.
+- API en contenedor: Python 3.11.18, FastAPI 0.165.1, Uvicorn 0.55.0 y psycopg 3.3.9. PostgreSQL 16.16. Bases de imagen fijadas por digest y dependencias resueltas conservadas.
+
+### Implementación
+
+- `sistema/api/`: API 0.1.0 con inicio, `/health`, `/ready`, OpenAPI y `GET /api/v1/cursos`.
+- `infraestructura/local/`: Compose de API/PostgreSQL, healthchecks, redes separadas, CPU/RAM y SQL de catálogo ficticio.
+- `config/local.env`: parámetros y credenciales ficticias de desarrollo, versionados.
+- Logs escritos directamente en `datos/logs/api.jsonl`; las sondas periódicas se separan de la actividad académica.
+- `scripts/base_datos.py`: exportación lógica, manifest SHA-256 y restauración transaccional. No se elimina la base completa al reemplazar objetos/datos.
+- `iniciar-local.ps1`: conserva un volumen existente; en un equipo sin volumen restaura el último respaldo antes de iniciar API.
+- `detener-local.ps1`: respalda y detiene sin borrar datos; `sincronizar.ps1`: actualiza respaldo antes de incluir/subir archivos.
+
+### Incidencia y solución
+
+La telemetría nativa de FastAPI 0.165.1 produjo HTTP 500 por una firma incompatible de `get_logger` con OpenTelemetry API 1.46.0. Se conservó la salida y se desactivó esa telemetría mediante el parámetro `telemetry`, manteniendo activos los logs propios. La API quedó saludable después de reconstruir su imagen. No se presenta esto como una implementación de Prometheus/Grafana.
+
+### Verificaciones realizadas
+
+- Sintaxis Python, sintaxis PowerShell y validación de Compose.
+- Enlaces locales de documentación revisados y ausencia de `.gitignore` comprobada.
+- HTTP 200 en salud, conexión con PostgreSQL, catálogo, OpenAPI y documentación `/docs`.
+- Catálogo de tres cursos ficticios, códigos esperados y caracteres UTF-8 correctos.
+- Exportación SQL y restauración en otra base del mismo servidor local; datos originales y restaurados iguales.
+- Restauración transaccional sobre esa copia existente, conservando intacta la base original.
+- Cierre, respaldo con PostgreSQL detenido, reinicio y catálogo conservado.
+- Prueba real de clon/arranque/restauración en la laptop: pendiente.
+
+### Evidencias y datos
+
+- [Pruebas de etapa 1](../evidencias/local/etapa-01.json).
+- [Entorno](../evidencias/local/entorno.json) y [referencias de imágenes](../evidencias/local/imagenes-base.json).
+- [Recursos efectivos de contenedores](../evidencias/local/recursos-contenedores.json).
+- [Incidencia de telemetría](../evidencias/local/incidencia-fastapi-telemetria.txt).
+- [Inicio local](../tmp/inicio-local-etapa-01.txt) y [cierre/reinicio](../tmp/prueba-cierre-reinicio-etapa-01.txt), conservados como temporales.
+- Respaldos SQL consecutivos y manifest en `datos/respaldos/`; datos de negocio actuales: solo tres cursos de prueba.
+
+### Alcance y siguiente paso
+
+Esta etapa implementa la base local, no el sistema completo de matrículas ni los módulos cloud del proyecto final. Siguen pendientes alumnos, registro/consulta de matrículas, duplicados, interfaz, Spark, Kubernetes, monitoreo, escalado, nube e informe final. El próximo paso funcional es alumnos y matrículas.
+
+Al cerrar la sesión se ejecuta sincronización completa: respaldo, inclusión forzada de archivos, auditoría y comparación del commit con `origin/main`. No se crea `.gitignore` y no se limpian temporales.
+
 ## Plantilla para nuevas sesiones
 
 ```text

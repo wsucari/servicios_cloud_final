@@ -1,0 +1,62 @@
+{
+  "etapa": "01 - API y catalogo persistente",
+  "fecha_utc": "2026-12-04T20:45:35.042656+00:00",
+  "url_local": "http://127.0.0.1:8010",
+  "pruebas": {
+    "health_http_200": true,
+    "ready_con_postgresql": true,
+    "catalogo_tres_cursos_ficticios": true,
+    "texto_utf8": true,
+    "openapi_disponible": true,
+    "respaldo_sql_sha256": "abd9e96419502ad85f0e7c1830607abd29da84c7e36c006046287bea32db3c22",
+    "restauracion_otra_base": true,
+    "datos_originales_y_restaurados_iguales": true,
+    "restauracion_transaccional_sobre_copia_existente": true,
+    "cierre_respaldo_detenido_reinicio": true,
+    "catalogo_conservado_tras_reinicio": true
+  },
+  "cursos": [
+    {
+      "id": 1,
+      "codigo": "DEMO-INV",
+      "nombre": "Investigación científica",
+      "descripcion": "Curso ficticio para probar el catálogo.",
+      "activo": true
+    },
+    {
+      "id": 2,
+      "codigo": "DEMO-PRO",
+      "nombre": "Gestión de proyectos",
+      "descripcion": "Curso ficticio para probar el proceso de matrícula.",
+      "activo": true
+    },
+    {
+      "id": 3,
+      "codigo": "DEMO-CLD",
+      "nombre": "Servicios Cloud",
+      "descripcion": "Curso ficticio para el proyecto académico.",
+      "activo": true
+    }
+  ],
+  "respaldo": {
+    "formato": 1,
+    "fecha_utc": "2026-12-04T20:45:32.562598+00:00",
+    "archivo": "datos/respaldos/inudi-20261204T204532562598Z.sql",
+    "sha256": "abd9e96419502ad85f0e7c1830607abd29da84c7e36c006046287bea32db3c22",
+    "bytes": 2351,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "restauracion": {
+    "destino": "inudi_verificacion_20261204_204533136670",
+    "archivo": "datos/respaldos/inudi-20261204T204532562598Z.sql",
+    "sha256": "abd9e96419502ad85f0e7c1830607abd29da84c7e36c006046287bea32db3c22"
+  },
+  "limite": "Restauracion verificada en otra base del servidor local; prueba en laptop pendiente.",
+  "evidencia_cierre": "tmp/prueba-cierre-reinicio-etapa-01.txt",
+  "restauracion_reemplazo": {
+    "destino": "inudi_verificacion_20261204_204533136670",
+    "archivo": "datos/respaldos/inudi-20261204T204716463703Z.sql",
+    "sha256": "117dad089c5fb3308876ab8d6eb144552c53be0505522989fb8bfacfc287b245"
+  }
+}

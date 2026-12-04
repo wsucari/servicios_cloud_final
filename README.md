@@ -15,14 +15,17 @@ La aplicación estará acompañada por los cinco módulos de la guía: redes y a
 - Material del curso revisado: 24 PDF en `material-avanzado-durante-el-curso/`.
 - Guía principal: [Proyecto_Final_Indicaciones.pdf](Proyecto_Final_Indicaciones.pdf).
 - Git y remoto existentes conservados: <https://github.com/wsucari/servicios_cloud_final>.
-- Esta etapa prepara la documentación y la sincronización.
-- **Todavía no hay aplicación, base de datos, clúster ni despliegue implementados.**
+- **Etapa 1 local implementada:** API FastAPI, PostgreSQL y catálogo de tres cursos ficticios mediante Docker Compose.
+- Documentación local de la API: <http://127.0.0.1:8010/docs>. Catálogo: <http://127.0.0.1:8010/api/v1/cursos>.
+- Respaldos SQL, restauración a otra base y logs locales guardados dentro del repositorio.
+- El registro de alumnos/matrículas y la interfaz web del sistema todavía están pendientes. Tampoco hay Kubernetes, Spark, monitoreo ni despliegue cloud implementados.
 - El proveedor de nube, los créditos disponibles, el presupuesto y el dimensionamiento están pendientes de validar.
 
 ## Por dónde empezar
 
 | Documento | Contenido |
 | --- | --- |
+| [Tecnología y lineamientos](docs/TECNOLOGIA_Y_LINEAMIENTOS.md) | Qué impone la guía y qué tecnologías elegimos para empezar. |
 | [Especificaciones](docs/ESPECIFICACIONES.md) | Caso empresarial, alcance, funciones y datos del prototipo. |
 | [Requisitos y rúbrica](docs/REQUISITOS_Y_RUBRICA.md) | Obligaciones de la guía, puntajes y evidencias necesarias. |
 | [Arquitectura](docs/ARQUITECTURA.md) | Componentes propuestos y relaciones entre ellos. |
@@ -34,6 +37,30 @@ La aplicación estará acompañada por los cinco módulos de la guía: redes y a
 | [Sincronización](docs/SINCRONIZACION.md) | Cómo pasar todo el trabajo entre equipos mediante Git. |
 | [Instrucciones del proyecto](AGENTS.md) | Reglas permanentes para asistentes y colaboradores. |
 
+## Iniciar la primera etapa local
+
+Requisitos del equipo: Git, Docker Desktop con motor Linux iniciado y Python 3.11 o posterior para los scripts de respaldo. La API y PostgreSQL se ejecutan en contenedores.
+
+```powershell
+.\scripts\iniciar-local.ps1
+```
+
+En una copia nueva sin el volumen local, el script restaura el último respaldo versionado antes de iniciar la API. Si ya existe el volumen, conserva sus datos.
+
+Para comprobar la etapa:
+
+```powershell
+python -B scripts/verificar_local.py
+```
+
+Para detenerla conservando un respaldo:
+
+```powershell
+.\scripts\detener-local.ps1
+```
+
+Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGURACION.md).
+
 ## Organización
 
 ```text
@@ -41,12 +68,13 @@ proyecto-final/
   Proyecto_Final_Indicaciones.pdf
   material-avanzado-durante-el-curso/  PDF originales
   docs/                              especificaciones y anotaciones
-  sistema/                           futura aplicación
+  sistema/                           API local y futura interfaz
   infraestructura/                   Docker, Kubernetes, Spark y monitoreo
   config/                            configuración portable de desarrollo
   datos/
     datasets/                        datos de prueba y resultados
-    respaldos/                       futuras exportaciones de base de datos
+    respaldos/                       exportaciones SQL y manifest del último respaldo
+    logs/                            actividad JSONL de la API
   evidencias/                        capturas, comandos y mediciones reales
   entregables/
     informe/                         versiones del informe
@@ -59,7 +87,7 @@ proyecto-final/
 
 **Se incluye todo el contenido del proyecto**, también PDF, archivos ocultos de trabajo, temporales, configuraciones locales portables, datasets, respaldos y binarios. **No se utiliza ni se debe crear un archivo `.gitignore`.** La carpeta interna `.git` es la única excepción inherente a Git.
 
-Git no conserva carpetas vacías: se agregan archivos `.gitkeep` donde hagan falta. Instalar programas, ejecutar contenedores o copiar una carpeta no exporta automáticamente una base de datos: su futura implementación deberá incluir respaldo y restauración reproducibles dentro del repositorio.
+Git no conserva carpetas vacías: se agregan archivos `.gitkeep` donde hagan falta. La base de datos se exporta a `datos/respaldos/` mediante `scripts/base_datos.py`; los logs se escriben directamente en `datos/logs/`. Se conservan todas las exportaciones generadas.
 
 No se borrarán temporales ni se excluirán archivos para simplificar una entrega. Si el alojamiento Git impide subir un archivo, se resolverá su almacenamiento, por ejemplo con Git LFS, sin dejarlo únicamente en un equipo.
 
@@ -77,7 +105,7 @@ Al terminar, desde la raíz:
 .\scripts\sincronizar.ps1 -Mensaje 'Describe el avance de esta sesión'
 ```
 
-El script incluye todos los archivos con `git add -f -A`, audita que no quede ningún archivo local fuera del índice, crea el commit cuando corresponde y lo sube a `origin`. No exporta una base de datos: esa integración sigue pendiente porque todavía no existe el sistema.
+Cuando existe el manifest `datos/respaldos/ultimo.json`, el script actualiza primero el respaldo PostgreSQL. Después incluye todos los archivos con `git add -f -A`, audita que no quede ningún archivo local fuera del índice, crea el commit cuando corresponde y lo sube a `origin`. Si no puede respaldar, se detiene antes de subir.
 
 La sincronización de archivos no instala dependencias ni inicia servicios en el otro equipo. Esos pasos deberán quedar documentados cuando se construya la aplicación. Para detalles y recuperación de datos, consultar [Sincronización](docs/SINCRONIZACION.md).
 
