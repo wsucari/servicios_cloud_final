@@ -9,7 +9,7 @@ Las tareas se marcan únicamente con evidencia real. Fecha inicial: 2026-12-04, 
 - [x] Documentar caso propuesto, requisitos, arquitectura y entregables.
 - [x] Establecer la política de versionar todo y registrar futuras anotaciones.
 - [x] Preparar carpetas para sistema, infraestructura, datos, evidencias y entregables.
-- [ ] Verificar las herramientas de auditoría y sincronizar la documentación con el remoto.
+- [x] Verificar las herramientas de auditoría y sincronizar la documentación con el remoto.
 
 ## Etapa 1: decisiones y recursos
 

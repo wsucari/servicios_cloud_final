@@ -33,7 +33,10 @@ Preparar la raíz para conservar y sincronizar todo el proyecto entre la PC y la
 - Se comprobó que `.gitignore` no contiene patrones y que ningún PDF original fue modificado.
 - Se comprobó la sintaxis de los scripts y su preparación mediante Windows PowerShell: la auditoría detectó archivos todavía no incluidos y pasó después de agregarlos.
 - Se reforzó la lectura UTF-8 de nombres en el índice para admitir rutas con tildes entre equipos. El archivo temporal de comprobación se conserva en `tmp/`.
-- La primera subida y su comprobación remota se registrarán después de ejecutarlas.
+- Se ejecutó la sincronización completa desde Windows PowerShell: 60 archivos locales y 60 incluidos en Git, sin archivos omitidos, por aproximadamente 72.03 MiB.
+- Se creó y subió el commit inicial de documentación `5641913` a `origin/main`; el script comprobó que el hash remoto coincidía con el local.
+- Se conserva el temporal de comprobación con tilde y los marcadores de todas las carpetas vacías necesarias. No se limpiaron archivos en esta etapa.
+- El cierre registra estas verificaciones en la bitácora y marca terminada la etapa 0 del plan; la herramienta vuelve a comprobar el remoto al publicar este registro.
 - Todavía no existen aplicación, base de datos, clúster ni despliegue.
 - La exportación y restauración de datos se implementarán junto con la primera funcionalidad persistente; no se presentan como terminadas.
 
