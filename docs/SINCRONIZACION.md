@@ -2,7 +2,7 @@
 
 ## Principio
 
-Todo el trabajo necesario debe estar en este repositorio: PDF, documentación, código, configuración portable, datos, respaldos, evidencias, binarios y temporales. No se usan patrones de exclusión.
+Todo el trabajo necesario debe estar en este repositorio: PDF, documentación, código, configuración portable, datos, respaldos, evidencias, binarios y temporales. No se utiliza ni se debe crear `.gitignore`, tampoco vacío o con solo comentarios. No se usan patrones de exclusión.
 
 Git comparte archivos y su historial. No instala programas ni transporta automáticamente el estado interno de Docker, de un servidor cloud o de una base de datos.
 

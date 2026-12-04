@@ -11,7 +11,8 @@
 ## Conservar y versionar todo
 
 - El usuario exige que el trabajo completo viaje entre su PC y su laptop mediante Git: código, documentación, PDF, temporales, datos, respaldos, configuraciones locales portables, archivos ocultos de trabajo y binarios.
-- No añadir exclusiones a `.gitignore`, `.git/info/exclude`, atributos de exportación o reglas similares sin una instrucción explícita posterior del usuario.
+- No crear archivos `.gitignore`, ni siquiera vacíos o con solo comentarios. No generarlos en la raíz ni en los componentes del proyecto.
+- No añadir exclusiones a `.git/info/exclude`, atributos de exportación o reglas similares sin una instrucción explícita posterior del usuario.
 - No borrar temporales, datasets, respaldos o archivos derivados por considerarlos prescindibles. Conservarlos y registrarlos. Una petición de análisis no autoriza su limpieza posterior.
 - Conservar el material original y sus nombres. Las copias transformadas o extraídas deben guardarse junto al trabajo, por ejemplo en `tmp/`.
 - Usar `.gitkeep` para conservar las carpetas vacías necesarias; Git no versiona directorios vacíos.

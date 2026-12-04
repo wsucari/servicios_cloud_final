@@ -1,3 +1,0 @@
-# Intencionalmente sin patrones de exclusion.
-# El usuario requiere versionar todo: PDF, temporales, datos y configuracion.
-# No agregar exclusiones sin una instruccion explicita posterior.

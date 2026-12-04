@@ -14,6 +14,7 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 | D008 | 2026-12-04 | Elegir nube después de comprobar recursos, créditos y presupuesto. | No hay cuenta ni oferta verificada. AWS, Azure y Google Cloud se discutieron como alternativas. | Pendiente |
 | D009 | 2026-12-04 | Exportar y restaurar la futura base de datos mediante respaldos versionados. | Git no transporta automáticamente datos dentro de un volumen Docker o un servidor de base de datos. | Requisito de implementación pendiente |
 | D010 | 2026-12-04 | No limpiar temporales ni excluir archivos por ser derivados. | El usuario quiere conservar también esos archivos. Los temporales de esta etapa quedan dentro del repositorio. | Confirmada |
+| D011 | 2026-12-04 | No crear ni conservar un `.gitignore` del proyecto, aunque esté vacío o solo contenga comentarios. | Aclaración del usuario: quiere incluir todo y no quiere ese archivo. Se eliminó y se amplió la regla permanente de D002. | Confirmada |
 
 ## Plantilla de nueva entrada
 

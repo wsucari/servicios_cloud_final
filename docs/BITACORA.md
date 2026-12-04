@@ -44,6 +44,13 @@ Preparar la raíz para conservar y sincronizar todo el proyecto entre la PC y la
 
 Cerrar el alcance del prototipo, revisar capacidad de ambos equipos y comprobar la cuenta/créditos de nube antes de dimensionar y construir el sistema.
 
+## 2026-12-04 - Corrección de la política de Git
+
+- El usuario aclaró que no quiere un archivo `.gitignore`, aunque no excluya contenido.
+- Se eliminó el archivo y se actualizaron README, instrucciones permanentes, sincronización y decisión D011.
+- Se conserva el registro histórico de su creación inicial; la regla vigente es no crearlo.
+- El cierre de esta corrección utiliza la auditoría de todos los archivos y la comparación del commit local con el remoto mediante el script de sincronización.
+
 ## Plantilla para nuevas sesiones
 
 ```text

@@ -57,7 +57,7 @@ proyecto-final/
 
 ## Regla de versionado
 
-**Se incluye todo el contenido del proyecto**, también PDF, archivos ocultos de trabajo, temporales, configuraciones locales portables, datasets, respaldos y binarios. `.gitignore` no contiene patrones de exclusión. La carpeta interna `.git` es la única excepción inherente a Git.
+**Se incluye todo el contenido del proyecto**, también PDF, archivos ocultos de trabajo, temporales, configuraciones locales portables, datasets, respaldos y binarios. **No se utiliza ni se debe crear un archivo `.gitignore`.** La carpeta interna `.git` es la única excepción inherente a Git.
 
 Git no conserva carpetas vacías: se agregan archivos `.gitkeep` donde hagan falta. Instalar programas, ejecutar contenedores o copiar una carpeta no exporta automáticamente una base de datos: su futura implementación deberá incluir respaldo y restauración reproducibles dentro del repositorio.
 
