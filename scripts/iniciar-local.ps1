@@ -22,6 +22,9 @@ if (-not $hasVolume -and (Test-Path -LiteralPath (Join-Path $repositoryRoot 'dat
     if ($LASTEXITCODE -ne 0) { throw 'No se pudo restaurar el respaldo. La API no se inicio.' }
 }
 
+& python -B (Join-Path $PSScriptRoot 'migrar_base_datos.py')
+if ($LASTEXITCODE -ne 0) { throw 'No se pudo actualizar el esquema. No se actualizo la API.' }
+
 & docker @composeArguments up -d --build --wait api
 if ($LASTEXITCODE -ne 0) { throw 'La API no pudo iniciar. Revisar los logs de Compose.' }
 & python (Join-Path $PSScriptRoot 'base_datos.py') respaldar

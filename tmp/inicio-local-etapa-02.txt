@@ -1,0 +1,142 @@
+ Container inudi-local-postgres-1 Running 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+{"formato": 1, "fecha_utc": "2026-12-04T21:00:45.018706+00:00", "archivo": "datos/respaldos/inudi-20261204T210045018706Z.sql", "sha256": "1c5ec3eca2185d948059f875e16e82d221f8c527a00a2077a38cd9112c0172c3", "bytes": 2351, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"aplicadas": ["002_alumnos_matriculas.sql"], "verificadas": ["002_alumnos_matriculas.sql"], "respaldo_previo": "datos/respaldos/inudi-20261204T210045018706Z.sql"}
+ Image inudi-matriculas-api:0.2.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 576B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 546B 0.0s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#3 DONE 2.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 13.37kB 0.0s done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#6 resolve docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#6 resolve docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1 0.0s done
+#6 DONE 0.1s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY requirements.txt requirements.lock.txt ./
+#8 DONE 0.1s
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.txt -c requirements.lock.txt     && useradd --create-home --uid 1000 inudi
+#9 2.424 Collecting fastapi==0.165.1 (from -r requirements.txt (line 1))
+#9 2.739   Downloading fastapi-0.165.1-py3-none-any.whl.metadata (27 kB)
+#9 2.894 Collecting uvicorn==0.55.0 (from -r requirements.txt (line 2))
+#9 2.979   Downloading uvicorn-0.55.0-py3-none-any.whl.metadata (6.8 kB)
+#9 3.094 Collecting psycopg==3.3.9 (from psycopg[binary]==3.3.9->-r requirements.txt (line 3))
+#9 3.184   Downloading psycopg-3.3.9-py3-none-any.whl.metadata (4.4 kB)
+#9 3.284 Collecting email-validator==2.4.0 (from -r requirements.txt (line 4))
+#9 3.369   Downloading email_validator-2.4.0-py3-none-any.whl.metadata (26 kB)
+#9 3.545 Collecting starlette>=1.6.0 (from fastapi==0.165.1->-r requirements.txt (line 1))
+#9 3.628   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#9 3.744 Collecting anyio>=4.1.0 (from fastapi==0.165.1->-r requirements.txt (line 1))
+#9 3.827   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 4.189 Collecting pydantic>=2.9.0 (from fastapi==0.165.1->-r requirements.txt (line 1))
+#9 4.275   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#9 4.397      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 144.0/144.0 kB 1.2 MB/s eta 0:00:00
+#9 4.507 Collecting typing-extensions>=4.8.0 (from fastapi==0.165.1->-r requirements.txt (line 1))
+#9 4.592   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 4.693 Collecting typing-inspection>=0.4.2 (from fastapi==0.165.1->-r requirements.txt (line 1))
+#9 4.777   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#9 4.886 Collecting annotated-doc>=0.0.2 (from fastapi==0.165.1->-r requirements.txt (line 1))
+#9 4.972   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#9 5.084 Collecting opentelemetry-api>=1.44.0 (from fastapi==0.165.1->-r requirements.txt (line 1))
+#9 5.169   Downloading opentelemetry_api-1.46.0-py3-none-any.whl.metadata (1.5 kB)
+#9 5.280 Collecting click>=7.0 (from uvicorn==0.55.0->-r requirements.txt (line 2))
+#9 5.364   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 5.457 Collecting h11>=0.8 (from uvicorn==0.55.0->-r requirements.txt (line 2))
+#9 5.540   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 5.662 Collecting dnspython>=2.0.0 (from email-validator==2.4.0->-r requirements.txt (line 4))
+#9 5.746   Downloading dnspython-2.9.2-py3-none-any.whl.metadata (5.8 kB)
+#9 5.846 Collecting idna>=2.0.0 (from email-validator==2.4.0->-r requirements.txt (line 4))
+#9 5.930   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+#9 6.312 Collecting psycopg-binary==3.3.9 (from psycopg[binary]==3.3.9->-r requirements.txt (line 3))
+#9 6.397   Downloading psycopg_binary-3.3.9-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 kB)
+#9 6.562 Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi==0.165.1->-r requirements.txt (line 1))
+#9 6.647   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 7.789 Collecting pydantic-core==2.50.5 (from pydantic>=2.9.0->fastapi==0.165.1->-r requirements.txt (line 1))
+#9 7.888   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#9 8.068 Downloading fastapi-0.165.1-py3-none-any.whl (159 kB)
+#9 8.111    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 159.9/159.9 kB 4.3 MB/s eta 0:00:00
+#9 8.194 Downloading uvicorn-0.55.0-py3-none-any.whl (87 kB)
+#9 8.225    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 87.5/87.5 kB 3.2 MB/s eta 0:00:00
+#9 8.308 Downloading psycopg-3.3.9-py3-none-any.whl (219 kB)
+#9 8.373    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 219.0/219.0 kB 3.5 MB/s eta 0:00:00
+#9 8.465 Downloading email_validator-2.4.0-py3-none-any.whl (36 kB)
+#9 8.559 Downloading psycopg_binary-3.3.9-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.9 MB)
+#9 9.827    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 3.1 MB/s eta 0:00:00
+#9 9.911 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#9 10.00 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 10.02    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 6.2 MB/s eta 0:00:00
+#9 10.11 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 10.13    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 7.7 MB/s eta 0:00:00
+#9 10.21 Downloading dnspython-2.9.2-py3-none-any.whl (360 kB)
+#9 10.27    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 360.5/360.5 kB 6.1 MB/s eta 0:00:00
+#9 10.36 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 10.45 Downloading idna-3.21-py3-none-any.whl (69 kB)
+#9 10.46    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.8/69.8 kB 7.7 MB/s eta 0:00:00
+#9 10.54 Downloading opentelemetry_api-1.46.0-py3-none-any.whl (65 kB)
+#9 10.55    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65.4/65.4 kB 7.3 MB/s eta 0:00:00
+#9 10.63 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#9 10.73    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 494.9/494.9 kB 5.2 MB/s eta 0:00:00
+#9 10.81 Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#9 11.22    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 5.5 MB/s eta 0:00:00
+#9 11.31 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#9 11.32    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.6/80.6 kB 8.8 MB/s eta 0:00:00
+#9 11.40 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 11.41    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 14.3 MB/s eta 0:00:00
+#9 11.49 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#9 11.57 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 11.73 Installing collected packages: typing-extensions, psycopg-binary, idna, h11, dnspython, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, psycopg, opentelemetry-api, email-validator, anyio, starlette, pydantic, fastapi
+#9 13.17 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 dnspython-2.9.2 email-validator-2.4.0 fastapi-0.165.1 h11-0.16.0 idna-3.21 opentelemetry-api-1.46.0 psycopg-3.3.9 psycopg-binary-3.3.9 pydantic-2.14.4 pydantic-core-2.50.5 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.55.0
+#9 13.17 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#9 DONE 13.8s
+
+#10 [5/5] COPY app ./app
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 1.5s done
+#11 exporting manifest sha256:3a55d83844c3aaae56b4ccfdb8447fd758898a45d539fc31a1ba5c0228d4b1fa 0.0s done
+#11 exporting config sha256:0b55b22722fd1ac908bd1b5efaf952078a304267cea6934ba74f86eace2720be 0.0s done
+#11 exporting attestation manifest sha256:66eb10afea4a879bda205f3fb134b807b22dc9bf47b50073e5cb447024d8c8c1 0.0s done
+#11 exporting manifest list sha256:2d0f2ad4e29c5dd5cf86a2cb4de1ece194e70339b040655d17813d6aef345e44 0.0s done
+#11 naming to docker.io/library/inudi-matriculas-api:0.2.0
+#11 naming to docker.io/library/inudi-matriculas-api:0.2.0 done
+#11 unpacking to docker.io/library/inudi-matriculas-api:0.2.0
+#11 unpacking to docker.io/library/inudi-matriculas-api:0.2.0 0.6s done
+#11 DONE 2.2s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.1s
+ Image inudi-matriculas-api:0.2.0 Built 
+ Container inudi-local-postgres-1 Running 
+ Container inudi-local-api-1 Recreate 
+ Container inudi-local-api-1 Recreated 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+ Container inudi-local-api-1 Starting 
+ Container inudi-local-api-1 Started 
+ Container inudi-local-api-1 Waiting 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+ Container inudi-local-api-1 Healthy 
+{"formato": 1, "fecha_utc": "2026-12-04T21:01:20.530796+00:00", "archivo": "datos/respaldos/inudi-20261204T210120530796Z.sql", "sha256": "5afad33498793679b94381738ddd3027af2eab1d75277b3c4c8a875f1f6b0452", "bytes": 7963, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+API local preparada. Consultar API_PORT en config/local.env; valor inicial: http://127.0.0.1:8010/docs

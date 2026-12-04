@@ -20,6 +20,10 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 | D014 | 2026-12-04 | Publicar solo la API en 127.0.0.1:8010 y mantener PostgreSQL en red interna. | El puerto 8000 ya estaba ocupado. Se conservó el servicio existente. | Aplicada |
 | D015 | 2026-12-04 | Exportar SQL antes de sincronizar; restaurarlo al iniciar en un equipo sin volumen. | Materializar la portabilidad de datos pedida por el usuario; restauración con SHA-256 y transacción, sin borrar la base completa. | Implementada; ensayo en laptop pendiente |
 | D016 | 2026-12-04 | Desactivar telemetría nativa de FastAPI en esta etapa y conservar logs propios. | Se observó incompatibilidad de FastAPI 0.165.1 con la firma get_logger de OpenTelemetry API 1.46.0. Se conservaron incidencia y solución. | Aplicada |
+| D017 | 2026-12-04 | Identificar alumnos por correo validado, recortado y en minúsculas, con unicidad en PostgreSQL. | Evitar altas duplicadas incluso con solicitudes simultáneas. Los nombres no son identificadores únicos. | Implementada y probada |
+| D018 | 2026-12-04 | Permitir una matrícula por alumno/curso con restricción UNIQUE y claves foráneas. | Petición del usuario de evitar duplicados. Se comprobó concurrencia de ocho solicitudes y rechazo SQL directo. | Implementada y probada |
+| D019 | 2026-12-04 | Actualizar bases con migraciones numeradas, inmutables después de aplicar, registradas con SHA-256. | Conservar cursos/datos en PC y laptop, sin reinicializar el volumen. Respaldar antes de cambiar y aplicar dentro de transacción. | Implementada y probada |
+| D020 | 2026-12-04 | Mantener por ahora matrícula ACTIVA sin cohortes, reingresos o anulación; fechas de API/filtros en UTC. | Alcance acotado de esta etapa. La interfaz y futuros cambios del proceso se abordarán después. | Aplicada |
 
 ## Plantilla de nueva entrada
 

@@ -24,7 +24,7 @@ Base: sección 4.1 de [la guía](../Proyecto_Final_Indicaciones.pdf). Los cinco 
 
 2.4. Servicios de aplicación, contenedores, clúster, réplicas y balanceo.
 
-2.5. Almacenamiento, persistencia y flujo de datos.
+2.5. Almacenamiento, persistencia y flujo de datos; modelo de cursos, alumnos y matrículas e integridad de duplicados.
 
 2.6. Procesamiento distribuido con Spark y pipeline analítico.
 
@@ -56,7 +56,7 @@ Base: sección 4.1 de [la guía](../Proyecto_Final_Indicaciones.pdf). Los cinco 
 
 4.1. Entorno, versiones y procedimiento reproducible de despliegue.
 
-4.2. Comandos y configuración de contenedores y orquestación.
+4.2. Comandos, migraciones de base de datos y configuración de contenedores y orquestación.
 
 4.3. Dataset y validación del procesamiento distribuido.
 
@@ -68,7 +68,7 @@ Base: sección 4.1 de [la guía](../Proyecto_Final_Indicaciones.pdf). Los cinco 
 
 4.7. Fallo controlado: condiciones, recuperación, mediciones y resultado.
 
-4.8. Portabilidad entre PC y laptop: respaldo, restauración y verificación.
+4.8. Portabilidad entre PC y laptop: respaldo, restauración y verificación de datos/secuencias; distinguir ensayos locales y prueba real en laptop.
 
 4.9. Incidencias, correcciones y limitaciones del prototipo.
 

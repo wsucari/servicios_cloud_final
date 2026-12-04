@@ -104,6 +104,57 @@ Esta etapa implementa la base local, no el sistema completo de matrículas ni lo
 
 Al cerrar la sesión se ejecuta sincronización completa: respaldo, inclusión forzada de archivos, auditoría y comparación del commit con `origin/main`. No se crea `.gitignore` y no se limpian temporales.
 
+## 2026-12-04 - Etapa 2 local: alumnos y matrículas sin duplicados
+
+### Solicitud
+
+Continuar con alumnos y registro de matrículas, evitar duplicados, anotar todo y subir todos los archivos a Git sin `.gitignore`.
+
+### Implementación y decisiones
+
+- API actualizada a `0.2.0`, con módulos de conexión, contratos, alumnos y matrículas separados.
+- Alta de alumnos con nombres/apellidos recortados, espacios normalizados y correo validado con `EmailStr`/email-validator 2.4.0. Correo recortado, en minúsculas y único en PostgreSQL. dnspython 2.9.2 fijado como dependencia; no se envían correos.
+- Consultas de alumnos por ID y búsqueda de nombre/correo, con listas paginadas.
+- Registro transaccional de matrícula: existencia/actividad de alumno y curso, claves foráneas y `UNIQUE(alumno_id, curso_id)`.
+- Consulta de matrícula por ID y filtros por alumno, curso, estado y fechas UTC. Estado actual: `ACTIVA`; anulaciones/cohortes no implementadas.
+- Respuestas: 201 al crear, 409 por duplicados/inactividad, 404 por referencias ausentes, 422 por entrada inválida y 503 ante indisponibilidad de PostgreSQL.
+- Migración `002_alumnos_matriculas.sql` aplicada sobre el volumen existente. Respaldo previo: [SQL antes de migrar](../datos/respaldos/inudi-20261204T210045018706Z.sql).
+- Runner de migraciones con registro SHA-256, bloqueo asesor y transacción; repetición idempotente sin reinicializar datos. Arranque local integrado: restauración si procede, migración y actualización de API.
+- Catálogo anterior conservado sin cambios; imagen actual `inudi-matriculas-api:0.2.0`.
+- Decisiones D017 a D020 y [contrato de API](API_LOCAL.md) actualizados junto con especificaciones, configuración, arquitectura, plan e índice del informe.
+
+### Verificación real
+
+- 34 casos aprobados mediante `python -B scripts/verificar_matriculas.py` contra la API/PostgreSQL locales.
+- Altas y consultas, normalización de nombres/correo y texto UTF-8.
+- Rechazo secuencial de correo duplicado y matrícula duplicada.
+- Ocho altas simultáneas del mismo correo: una respuesta 201 y siete 409; una sola fila persistida.
+- Ocho matrículas simultáneas del mismo alumno/curso: una 201 y siete 409; una sola fila persistida.
+- Rechazo de duplicados por escritura SQL directa con SQLSTATE 23505 en ambas restricciones únicas.
+- Un alumno puede matricularse en otro curso y varios alumnos pueden usar el mismo curso.
+- Rechazos por correo/nombre inválidos, campos extra, referencias ausentes e IDs negativos, booleanos, strings o fuera de bigint.
+- Búsqueda, filtros, paginación, rango de fechas invertido y fecha máxima sin desbordamiento.
+- Alumno ficticio marcado inactivo para probar rechazo de matrícula; ese dato se conserva como fixture.
+- Migración repetida: ninguna reaplicación ni reinicialización.
+- Exportación y restauración a otra base local: cursos, alumnos, matrículas, registro de migraciones y secuencias iguales a la fuente.
+- Las pruebas en la laptop siguen pendientes; esto no se presenta como un ensayo físico en otro equipo.
+- Sintaxis Python/PowerShell, Compose y enlaces locales revisados; las 19 dependencias instaladas coinciden con el lock. Ausencia de `.gitignore` y hash del respaldo comprobados. Los PDF originales permanecen sin cambios.
+
+### Archivos, datos y evidencias
+
+- [Última evidencia de etapa 2](../evidencias/local/etapa-02.json); se conserva además el JSON histórico con identificador de ejecución.
+- Solicitudes ficticias: `datos/datasets/pruebas-matriculas-<ejecucion>.json`.
+- [Versiones de dependencias](../evidencias/local/dependencias-0.2.0.txt) y [referencia de imagen](../evidencias/local/imagenes-api-0.2.0.json).
+- [Primer arranque/migración](../tmp/inicio-local-etapa-02.txt), [arranque de validación](../tmp/inicio-local-etapa-02-validacion.txt) y [salida de pruebas](../tmp/pruebas-matriculas-etapa-02.txt).
+- Se conservan tres alumnos y tres matrículas ficticios creados por esta ejecución, incluidos sus estados e IDs; no se realizó limpieza posterior.
+- Se mantienen logs JSONL y todos los SQL de respaldo, tanto anteriores como posteriores a la migración y las pruebas.
+
+### Cierre y pendientes
+
+La sincronización de cierre actualiza el respaldo, incluye todos los archivos, audita cobertura y comprueba el hash remoto. Se conserva el historial de Git y no se crea `.gitignore`.
+
+La API queda disponible en `http://127.0.0.1:8010/docs`. Próximo paso funcional: interfaz web. Autenticación, Spark, Kubernetes, monitoreo, nube, informe y prueba real en laptop siguen pendientes.
+
 ## Plantilla para nuevas sesiones
 
 ```text

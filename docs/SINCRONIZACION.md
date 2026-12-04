@@ -24,7 +24,7 @@ Después de clonar e iniciar Docker Desktop:
 .\scripts\iniciar-local.ps1
 ```
 
-Si no existe el volumen `inudi-local-postgres`, el arranque restaura el último SQL versionado antes de iniciar la API. Si el volumen ya existe, se conservan sus datos. La aplicación queda en `http://127.0.0.1:8010/docs` (documentación de la API; interfaz de usuario pendiente).
+Si no existe el volumen `inudi-local-postgres`, el arranque restaura el último SQL versionado. Si el volumen ya existe, se conservan sus datos. Luego se aplican migraciones pendientes antes de actualizar la API; esto permite incorporar alumnos/matrículas sin perder cursos anteriores. La aplicación queda en `http://127.0.0.1:8010/docs` (documentación de la API; interfaz de usuario pendiente).
 
 Las imágenes y programas son parte del entorno instalado y se reconstruyen/descargan desde referencias y dependencias fijadas. Los datos del proyecto viajan mediante SQL consistentes y logs versionados; no se depende de copiar a ciegas archivos activos del volumen Docker.
 
@@ -103,7 +103,7 @@ python -B scripts/base_datos.py restaurar --destino inudi_matriculas --reemplaza
 
 Se verifica SHA-256 antes de restaurar y se aplica el SQL en una transacción. No se elimina la base completa; si falla la carga de objetos/datos, la transacción revierte. El arranque utiliza este procedimiento automáticamente solo cuando el equipo todavía no tiene el volumen.
 
-Se probó exportación, restauración en otra base local, igualdad de datos, cierre y reinicio. La verificación en la laptop aún está pendiente. La evidencia está en `evidencias/local/etapa-01.json` y `tmp/prueba-cierre-reinicio-etapa-01.txt`.
+Se probó exportación, restauración en otra base local, igualdad de datos, cierre y reinicio. La etapa 2 añade verificación de cursos, alumnos, matrículas, registro de migraciones y secuencias de IDs. La laptop aún está pendiente. Las evidencias están en `evidencias/local/etapa-01.json`, `evidencias/local/etapa-02.json` y `tmp/prueba-cierre-reinicio-etapa-01.txt`.
 
 Los logs están en `datos/logs/api.jsonl` mediante bind mount y también se versionan. Las sondas operativas periódicas no se registran como actividad académica para el dataset.
 

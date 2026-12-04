@@ -27,6 +27,8 @@
 - No dejar la única copia de información necesaria en un volumen Docker, servicio remoto, carpeta externa al repositorio o base de datos local.
 - Antes de dar por terminada una funcionalidad con persistencia, implementar y verificar la exportación a `datos/respaldos/` y la restauración en otro entorno. Integrar después esa exportación en el cierre de sesión y documentar su ejecución.
 - Una base de datos en ejecución no se respalda copiando a ciegas sus archivos físicos. Usar un volcado lógico o una copia consistente según el motor.
+- Actualizar el esquema mediante `scripts/migrar_base_datos.py` y SQL numerados. No editar un SQL ya aplicado ni reinicializar el volumen para introducir tablas nuevas; conservar datos y respaldar antes de migrar.
+- Mantener las restricciones de negocio en PostgreSQL: correo de alumno normalizado y único, y matrícula única por alumno/curso. Las comprobaciones de la API por sí solas no sustituyen esas restricciones ante concurrencia.
 - Cuando exista base de datos, ninguna sincronización completa debe declararse terminada sin incluir un respaldo actualizado o dejar explícito que los datos no cambiaron y qué respaldo se validó.
 - Mantener rutas relativas a la raíz y variables de entorno; evitar dependencias de `D:\` o de una ruta particular de un equipo.
 - Las credenciales reales de nube deben obtenerse del gestor de credenciales o del entorno autorizado del equipo, sin introducirlas como datos de prueba ni publicarlas en el repositorio.

@@ -20,9 +20,9 @@ Sí exige integrar contenedores Docker con recursos definidos, orquestación con
 
 Estas son decisiones de implementación del proyecto, no marcas impuestas por el docente. Se pueden revisar y registrar como nuevas decisiones si el usuario cambia la tecnología.
 
-## Primera etapa local
+## Etapas locales
 
-Crear y comprobar únicamente la API, la conexión a PostgreSQL, el catálogo ficticio de cursos y la portabilidad de sus datos. El registro de alumnos y matrículas será la siguiente etapa.
+La primera etapa creó la API, conexión, catálogo ficticio y respaldo/restauración. La segunda implementó alumnos, matrículas y protección de duplicados. La interfaz web sigue pendiente. Los contratos y ejemplos actuales están en [API local](API_LOCAL.md).
 
 La PC revisada tiene aproximadamente 7.8 GiB de RAM y 12 procesadores lógicos. Se inicia una pila local pequeña; no se despliegan juntos Kubernetes, Spark y monitoreo en esta primera etapa. La capacidad de la laptop sigue pendiente de revisar.
 
@@ -35,7 +35,7 @@ El puerto 8000 ya estaba ocupado por otro proceso. La API se publica en `127.0.0
 3. Fijar dependencias y referencias de imágenes, y documentar sus versiones verificadas.
 4. Registrar avances reales por etapas, sin marcar como terminado todo el proyecto por tener la API encendida.
 5. Exportar la base de datos antes de sincronizar y probar su restauración. Versionar también SQL, configuración de desarrollo y logs.
-6. Mantener el catálogo como primera funcionalidad; después agregar alumnos, matrículas y validación de duplicados.
+6. Construir por etapas: catálogo; alumnos/matrículas; interfaz; módulos cloud. Catálogo y alumnos/matrículas ya están implementados.
 7. Conservar todas las anotaciones, evidencias y temporales, sin crear `.gitignore`.
 
 ## Referencias técnicas consultadas

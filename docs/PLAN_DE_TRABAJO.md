@@ -24,7 +24,9 @@ Las tareas se marcan únicamente con evidencia real. Fecha inicial: 2026-12-04, 
 ## Etapa 2: aplicación local
 
 - [x] Implementar API y catálogo persistente de cursos ficticios.
-- [ ] Implementar alumnos, registro/consulta de matrículas y validación de duplicados.
+- [x] Implementar alumnos, registro/consulta de matrículas y validación de duplicados, incluida concurrencia.
+- [x] Actualizar bases existentes con migración versionada sin reinicializar cursos.
+- [ ] Implementar la interfaz web sobre los endpoints locales.
 - [x] Preparar tres cursos iniciales reproducibles y logs locales de la API.
 - [ ] Generar dataset histórico para el procesamiento distribuido.
 - [x] Crear exportación y restauración SQL consistente dentro del repositorio.

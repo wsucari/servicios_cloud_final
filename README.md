@@ -15,10 +15,11 @@ La aplicación estará acompañada por los cinco módulos de la guía: redes y a
 - Material del curso revisado: 24 PDF en `material-avanzado-durante-el-curso/`.
 - Guía principal: [Proyecto_Final_Indicaciones.pdf](Proyecto_Final_Indicaciones.pdf).
 - Git y remoto existentes conservados: <https://github.com/wsucari/servicios_cloud_final>.
-- **Etapa 1 local implementada:** API FastAPI, PostgreSQL y catálogo de tres cursos ficticios mediante Docker Compose.
+- **Etapa 2 local implementada:** catálogo de cursos, alumnos y registro/consulta de matrículas mediante FastAPI y PostgreSQL en Docker Compose.
 - Documentación local de la API: <http://127.0.0.1:8010/docs>. Catálogo: <http://127.0.0.1:8010/api/v1/cursos>.
 - Respaldos SQL, restauración a otra base y logs locales guardados dentro del repositorio.
-- El registro de alumnos/matrículas y la interfaz web del sistema todavía están pendientes. Tampoco hay Kubernetes, Spark, monitoreo ni despliegue cloud implementados.
+- Los correos de alumnos son únicos y se normalizan; una matrícula alumno/curso no se duplica, incluso con solicitudes concurrentes.
+- La interfaz web del sistema y la autenticación siguen pendientes. Tampoco hay Kubernetes, Spark, monitoreo ni despliegue cloud implementados.
 - El proveedor de nube, los créditos disponibles, el presupuesto y el dimensionamiento están pendientes de validar.
 
 ## Por dónde empezar
@@ -26,6 +27,7 @@ La aplicación estará acompañada por los cinco módulos de la guía: redes y a
 | Documento | Contenido |
 | --- | --- |
 | [Tecnología y lineamientos](docs/TECNOLOGIA_Y_LINEAMIENTOS.md) | Qué impone la guía y qué tecnologías elegimos para empezar. |
+| [API local](docs/API_LOCAL.md) | Cómo registrar alumnos y matrículas y cómo se evitan los duplicados. |
 | [Especificaciones](docs/ESPECIFICACIONES.md) | Caso empresarial, alcance, funciones y datos del prototipo. |
 | [Requisitos y rúbrica](docs/REQUISITOS_Y_RUBRICA.md) | Obligaciones de la guía, puntajes y evidencias necesarias. |
 | [Arquitectura](docs/ARQUITECTURA.md) | Componentes propuestos y relaciones entre ellos. |
@@ -37,7 +39,7 @@ La aplicación estará acompañada por los cinco módulos de la guía: redes y a
 | [Sincronización](docs/SINCRONIZACION.md) | Cómo pasar todo el trabajo entre equipos mediante Git. |
 | [Instrucciones del proyecto](AGENTS.md) | Reglas permanentes para asistentes y colaboradores. |
 
-## Iniciar la primera etapa local
+## Iniciar el sistema local
 
 Requisitos del equipo: Git, Docker Desktop con motor Linux iniciado y Python 3.11 o posterior para los scripts de respaldo. La API y PostgreSQL se ejecutan en contenedores.
 
@@ -45,13 +47,15 @@ Requisitos del equipo: Git, Docker Desktop con motor Linux iniciado y Python 3.1
 .\scripts\iniciar-local.ps1
 ```
 
-En una copia nueva sin el volumen local, el script restaura el último respaldo versionado antes de iniciar la API. Si ya existe el volumen, conserva sus datos.
+En una copia nueva sin el volumen local, el script restaura el último respaldo versionado. Si ya existe el volumen, conserva sus datos. Después aplica migraciones pendientes sin reinicializar el catálogo y actualiza la API.
 
 Para comprobar la etapa:
 
 ```powershell
-python -B scripts/verificar_local.py
+python -B scripts/verificar_matriculas.py
 ```
+
+El verificador crea y conserva alumnos y matrículas ficticios de prueba; genera evidencia de concurrencia y respaldo/restauración. El verificador de etapa 1 se conserva como comprobación histórica del catálogo.
 
 Para detenerla conservando un respaldo:
 

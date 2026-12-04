@@ -1,6 +1,6 @@
 # Registro de configuración
 
-Estado: etapa 1 local implementada con API y catálogo persistente. No hay infraestructura cloud creada. La elección tecnológica se explica en [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md).
+Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin duplicados. No hay infraestructura cloud creada. La elección tecnológica se explica en [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md).
 
 ## Configuración conocida
 
@@ -23,8 +23,9 @@ Estado: etapa 1 local implementada con API y catálogo persistente. No hay infra
 | Capa | Propuesta | Falta definir |
 | --- | --- | --- |
 | Interfaz | HTML/CSS/JavaScript, propuesta para la siguiente etapa | Todavía no implementada. |
-| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | Implementados salud, disponibilidad y catálogo; faltan alumnos, matrículas y reportes. |
-| Base de datos | PostgreSQL 16.16, cliente psycopg 3.3.9 | Catálogo implementado, respaldo y restauración verificados; faltan entidades de alumnos/matrículas. |
+| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | API 0.2.0: salud, catálogo, alumnos y matrículas implementados; reportes pendientes. |
+| Base de datos | PostgreSQL 16.16, cliente psycopg 3.3.9 | Cursos, alumnos y matrículas; respaldo/restauración y secuencias verificados. |
+| Validación de correo | email-validator 2.4.0 y dnspython 2.9.2 | Utilizados por EmailStr; no hay envío de correos ni integración con cuentas reales. |
 | Contenedores | Docker Engine 29.8.0 y Compose 5.5.1 en esta PC | API y PostgreSQL locales; posteriores servicios todavía pendientes. |
 | Orquestación | Kubernetes | Distribución, nodos, manifiestos y almacenamiento. |
 | Procesamiento | Spark y PySpark, ruta Master + 2 Workers | Versión, cuotas, particiones, entrada/salida y modo de ejecución. |
@@ -38,13 +39,13 @@ Estado: etapa 1 local implementada con API y catálogo persistente. No hay infra
 - Archivo: `config/local.env`, con credenciales ficticias de desarrollo versionadas.
 - Proyecto Compose: `inudi-local`.
 - Entrada: `http://127.0.0.1:8010`; el puerto 8000 estaba ocupado por otro proceso y se conservó.
-- Documentación: `/docs`; salud: `/health`; conexión PostgreSQL: `/ready`; catálogo: `/api/v1/cursos`.
+- Documentación: `/docs`; salud: `/health`; disponibilidad del esquema: `/ready`; rutas de negocio: `/api/v1/cursos`, `/api/v1/alumnos`, `/api/v1/matriculas`. Ver [API local](API_LOCAL.md).
 - Base: `inudi_matriculas`; usuario local de prueba: `inudi_local`. La contraseña ficticia está en `config/local.env`.
 - PostgreSQL escucha solo en la red interna Docker, sin publicar 5432 al host.
 - Redes Compose: `entrada` y `datos`; `datos` tiene `internal: true`. Esto no sustituye todavía la VPC/subredes del despliegue cloud.
 - Cuotas locales: API 0.5 CPU y 256 MiB; PostgreSQL 1 CPU y 512 MiB. Cuotas de almacenamiento/red y escalado se desarrollarán en etapas posteriores.
-- Volumen: `inudi-local-postgres`; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`.
-- Imagen API: `inudi-matriculas-api:0.1.0`. Bases Python y PostgreSQL fijadas por digest en Dockerfile/Compose; referencias registradas en `evidencias/local/imagenes-base.json`.
+- Volumen: `inudi-local-postgres`; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`. Actualización sin reiniciar datos: `infraestructura/local/postgres/migraciones/002_alumnos_matriculas.sql`.
+- Imagen API: `inudi-matriculas-api:0.2.0`. Bases Python y PostgreSQL fijadas por digest en Dockerfile/Compose. Se conservan referencias históricas y las de la API actual en `evidencias/local/`.
 - Dependencias directas: `sistema/api/requirements.txt`; dependencias resueltas: `requirements.lock.txt`, aplicado como restricciones durante la construcción.
 - Python en el host de esta PC: 3.11.9, utilizado solo para los scripts. Los scripts requieren Python 3.11 o posterior.
 
@@ -52,12 +53,26 @@ Desde la raíz:
 
 ```powershell
 .\scripts\iniciar-local.ps1
-python -B scripts/verificar_local.py
+python -B scripts/verificar_matriculas.py
 python -B scripts/base_datos.py respaldar
 .\scripts\detener-local.ps1
 ```
 
-`iniciar-local.ps1` espera healthchecks, conserva un volumen existente y restaura el respaldo versionado cuando el volumen aún no existe. La restauración aplica el SQL en una transacción y comprueba su SHA-256. La prueba automatizada utiliza otra base local; el ensayo en la laptop sigue pendiente.
+`iniciar-local.ps1` espera healthchecks, conserva el volumen existente y restaura el respaldo cuando no hay volumen. Después ejecuta las migraciones y actualiza la API. La restauración aplica SQL en una transacción y verifica SHA-256. La prueba automatizada utiliza otra base local; el ensayo en laptop sigue pendiente.
+
+## Esquema, integridad y migraciones
+
+- Tablas de negocio: `cursos`, `alumnos` y `matriculas`.
+- `alumnos_email_unico`: unicidad del correo normalizado. Check adicional exige minúsculas y ausencia de espacios exteriores.
+- `matriculas_alumno_curso_unico`: unicidad del par alumno/curso. Claves foráneas impiden referencias huérfanas.
+- Fechas de registro/matrícula: `timestamptz`; JSON y filtros diarios en UTC. Estado de matrícula: `ACTIVA`.
+- Las consultas de alumnos/matrículas tienen límite de 50 por defecto y máximo 100.
+- `scripts/migrar_base_datos.py` registra archivo y SHA-256 en `esquema_migraciones`. Hace respaldo antes de cambios y aplica SQL bajo transacción y bloqueo asesor.
+- Una migración aplicada no se edita: los cambios se escriben como un nuevo SQL numerado. La repetición con el mismo checksum no vuelve a crear tablas ni reinicia datos.
+- Verificación manual con PostgreSQL iniciado: `python -B scripts/migrar_base_datos.py`.
+- `/ready` comprueba que las tablas de alumnos y matrículas estén disponibles, además de conectar.
+
+El verificador de etapa 2 crea/conserva datos ficticios y guarda cada ejecución en JSON. Se probaron duplicados con ocho solicitudes simultáneas, rechazos SQL directos, idempotencia de la migración y restauración de datos/secuencias. No se ejecuta una limpieza posterior.
 
 ## Incidencia registrada
 

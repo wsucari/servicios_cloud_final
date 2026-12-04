@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Estado: primera etapa local iniciada; catálogo y persistencia implementados. Matrículas, interfaz y módulos cloud pendientes. Fecha de registro: 2026-12-04, America/Lima.
+Estado: segunda etapa local implementada; catálogo, alumnos, matrículas y prevención de duplicados. Interfaz y módulos cloud pendientes. Fecha de registro: 2026-12-04, America/Lima.
 
 ## Caso empresarial
 
@@ -36,19 +36,31 @@ La aplicación es el soporte para demostrar estas capacidades. Un formulario fun
 ## Datos propuestos
 
 - Cursos: `curso_id`, `nombre`, `estado`.
-- Alumnos ficticios: `alumno_id`, `nombre_prueba`.
+- Alumnos ficticios: `id`, `nombres`, `apellidos`, `email`, `fecha_registro`, `activo`.
 - Matrículas: `matricula_id`, `alumno_id`, `curso_id`, `fecha`, `estado`.
 - Actividad: `timestamp`, `servicio`, `operacion`, `curso_id`, `estado_http`, `latencia_ms`.
 - Resultados analíticos: periodo analizado, métricas agregadas por curso y horario, y resumen de errores.
 
-El catálogo ya usa los campos `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos en `infraestructura/local/postgres/001_catalogo.sql`. Las demás entidades, el tamaño del dataset distribuido y su semilla siguen pendientes. Registrar las versiones en [Configuración](CONFIGURACION.md).
+El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos en `infraestructura/local/postgres/001_catalogo.sql`. La migración 002 añade alumnos y matrículas sin cambiar esos cursos. La matrícula guarda `id`, `alumno_id`, `curso_id`, `fecha` y `estado`. El dataset distribuido y su semilla siguen pendientes. Registrar versiones en [Configuración](CONFIGURACION.md).
 
 ## Avance funcional actual
 
 - F01 implementado: `GET /api/v1/cursos`, con tres cursos ficticios persistidos en PostgreSQL.
 - F08 iniciado: logs de solicitudes con timestamp UTC, ruta, método, estado HTTP y latencia. Las sondas periódicas se separan de la actividad académica.
-- F02 a F07 siguen pendientes. El siguiente paso será alumnos y matrículas, con validación de duplicados.
+- F02 implementado: registro de alumnos y matrícula en un curso existente y activo.
+- F03 implementado: consultas por ID y filtros de alumno, curso, estado y fechas UTC; listas paginadas.
+- F04 implementado: correo único normalizado y una matrícula por alumno/curso, protegidos también ante concurrencia por PostgreSQL.
+- F05 tiene entradas de pruebas funcionales conservadas, pero el dataset masivo sigue pendiente. F06 y F07 siguen pendientes.
 - Todavía no hay interfaz web del sistema; `/docs` documenta la API.
+
+## Reglas de la segunda etapa
+
+- Un alumno se identifica por correo recortado y en minúsculas, validado antes de persistir. Nombres/apellidos se recortan y unifican espacios.
+- El mismo nombre puede corresponder a personas diferentes; no se usa como clave única.
+- Cada alumno puede tener una matrícula por curso. Repetir ese par devuelve 409; otro curso sí está permitido.
+- Alumno y curso deben existir y estar activos. Referencias inexistentes devuelven 404 e inactivos devuelven 409.
+- El estado implementado es `ACTIVA`. Cohortes, reingresos, anulación, edición y autenticación siguen fuera de esta etapa.
+- Contrato y ejemplos: [API local](API_LOCAL.md).
 
 ## Límites del prototipo
 
@@ -60,7 +72,7 @@ El catálogo ya usa los campos `id`, `codigo`, `nombre`, `descripcion` y `activo
 
 ## Pendientes de definición
 
-1. Completar los detalles del proceso de matrícula de la siguiente etapa.
+1. Diseñar la interfaz de usuario para las operaciones ya disponibles en la API.
 2. Revisar capacidad de la laptop; PC revisada: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
 3. Elegir proveedor y comprobar créditos o presupuesto.
 4. Fijar dataset, métricas de éxito y alcance del fallo controlado.

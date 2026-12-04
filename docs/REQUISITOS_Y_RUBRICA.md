@@ -4,7 +4,7 @@ Fuente principal: [Guía y especificaciones del proyecto final](../Proyecto_Fina
 
 ## Matriz de cumplimiento
 
-Estado: primera etapa local iniciada. Hay avances parciales de contenedores, persistencia y repositorio; los módulos finales cloud/distribuidos siguen pendientes. Una explicación o un diagrama no sustituye la ejecución solicitada.
+Estado: segunda etapa local implementada: catálogo, alumnos, matrículas e integridad. Hay avances parciales de contenedores, persistencia y repositorio; los módulos finales cloud/distribuidos siguen pendientes. Una explicación o un diagrama no sustituye la ejecución solicitada.
 
 | ID | Requisito de la guía | Evidencia que debe prepararse | Estado |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Estado: primera etapa local iniciada. Hay avances parciales de contenedores, per
 | R10 | Dimensionar data center: red, energía/UPS, climatización, cómputo y almacenamiento | Cálculos, supuestos, capacidades, equipos y esquema físico. | Pendiente |
 | R11 | Comparación técnica y económica de solución física y nube | Matriz con capacidades comparables, costos, periodo y fuentes de estimación. | Pendiente |
 | R12 | Informe técnico completo | PDF o DOCX con la estructura indicada en [Índice del informe](INDICE_INFORME.md). | Pendiente |
-| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | Base local, respaldos y configuración versionados; faltan los demás módulos y dataset final. | Parcial |
+| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | API de cursos/alumnos/matrículas, migración, pruebas, respaldos y configuración versionados; faltan los demás módulos y dataset final. | Parcial |
 | R14 | Presentación ejecutiva y sustentación | Máximo 10 diapositivas de alto contraste, demo en vivo con fallo y preguntas individuales. | Pendiente |
 
 ## Puntajes
