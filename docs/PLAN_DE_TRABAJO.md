@@ -10,14 +10,14 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 
 ## En qué paso vamos
 
-**Pasos 0, 1 y 2 terminados; siguiente: paso 3, interfaz web.** Las evidencias funcionales disponibles son del 2026-12-04: [34 casos aprobados](../evidencias/local/etapa-02.json), incluidas concurrencia y restauración. Revisar evidencia guardada no equivale a ejecutar nuevamente esas pruebas.
+**Pasos 0 a 3 terminados; siguiente: paso 4, recursos y recuperación local.** El 2026-12-07 se ejecutaron [34 casos de regresión HTTP/SQL](../evidencias/local/etapa-02-20261207151209426840.json), [24 comprobaciones del navegador](../evidencias/local/etapa-03-navegador.json) y [verificación de recursos HTTP/restauración](../evidencias/local/etapa-03-http-restauracion.json). La interrupción manual de PostgreSQL usada para comprobar los avisos de pantalla no completa la recuperación automática del paso 8.
 
 | Paso | Trabajo | Estado | Resultado de salida |
 | --- | --- | --- | --- |
 | 0 | Documentación, Git y alcance | Hecho | Material, decisiones, bitácora y política de conservar todo. |
 | 1 | Base local y catálogo | Hecho | FastAPI/PostgreSQL en Docker, cursos y salud de servicios. |
 | 2 | Alumnos y matrículas | Hecho | Registro/consultas, filtros y duplicados protegidos por PostgreSQL. |
-| 3 | Interfaz web | Siguiente | Registrar y consultar desde pantallas del sistema. |
+| 3 | Interfaz web | Hecho | Cursos, alumnos y matrículas desde pantallas; flujo y duplicados comprobados. |
 | 4 | Recursos, red y recuperación local | Parcial | Consumo medido y entorno reproducible en esta misma PC. |
 | 5 | Kubernetes local | Pendiente | Réplicas, balanceo, persistencia y aislamiento comprobados. |
 | 6 | Dataset, Spark y reportes | Pendiente | Master + 2 Workers, procesamiento y resultados en el sistema. |
@@ -51,18 +51,18 @@ Los pasos 0 a 2 completados no significan que la mayor parte de la rúbrica est�
 - [x] Actualizar el esquema con migración versionada sin reinicializar cursos.
 - [x] Probar solicitudes simultáneas, rechazo SQL directo, respaldo/restauración y secuencias.
 
-## Paso 3. Interfaz web - próximo trabajo
+## Paso 3. Interfaz web - hecho
 
-Tecnología propuesta vigente: HTML, CSS y JavaScript sobre la API actual.
+Tecnología implementada: HTML, CSS y JavaScript servidos por FastAPI en el mismo puerto local. Uso y capturas en [Pantallas locales](INTERFAZ_LOCAL.md).
 
-- [ ] Diseñar navegación y pantallas de cursos, alumnos y matrículas.
-- [ ] Mostrar el catálogo desde datos reales de la API.
-- [ ] Crear formulario/listado de alumnos con búsqueda y validaciones visibles.
-- [ ] Crear matrícula seleccionando alumno y curso; presentar el resultado y explicar un conflicto 409.
-- [ ] Listar y filtrar matrículas desde la API.
-- [ ] Manejar carga, listas vacías, errores de validación y servicio no disponible.
-- [ ] Presentar fechas en America/Lima, conservando el contrato UTC de la API.
-- [ ] Verificar el flujo completo en navegador y conservar capturas reales.
+- [x] Diseñar navegación y pantallas de cursos, alumnos y matrículas.
+- [x] Mostrar el catálogo desde datos reales de la API.
+- [x] Crear formulario/listado de alumnos con búsqueda y validaciones visibles.
+- [x] Crear matrícula seleccionando alumno y curso; presentar el resultado y explicar un conflicto 409.
+- [x] Listar y filtrar matrículas desde la API.
+- [x] Manejar carga, listas vacías, errores de validación y servicio no disponible.
+- [x] Presentar fechas en America/Lima, conservando el contrato UTC de la API.
+- [x] Verificar el flujo completo en navegador y conservar capturas reales.
 
 Criterio de salida: completar una matrícula desde las pantallas y comprobar que repetirla no crea otro registro. La documentación `/docs` no sustituye estas pantallas. Los reportes analíticos se añadirán en el paso 6, cuando existan resultados de Spark.
 

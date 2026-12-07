@@ -1,0 +1,11 @@
+2026-12-07 America/Lima: 104 enlaces locales Markdown validos.
+Sintaxis Python (4 archivos) y JavaScript correctas; sin ejecutar de nuevo las pruebas con datos.
+24 comprobaciones de navegador aprobadas; evidencia de 6 rutas HTTP y restauracion completa verificada.
+Ausencia de .gitignore verificada en todo el proyecto, incluidos subdirectorios.
+Respaldo existente coincide con su SHA-256; el cierre de sincronizacion generara otra exportacion consistente.
+No se modificaron SQL aplicados, dependencias, puertos ni cuotas.
+Las incidencias HTTP 409/503 del navegador corresponden a duplicados y pausa manual deliberados.
+Comandos: git add -f -A -- .; scripts/verificar-versionado.ps1; git diff --cached --check; scripts/sincronizar.ps1; git ls-remote origin refs/heads/main.
+Auditoria: 151 archivos fisicos y 151 incluidos en Git, 73.22 MiB; ninguno omitido.
+Respaldo de cierre: datos/respaldos/inudi-20261207T152109587453Z.sql; SHA-256 908c56a43f3dbf9c6d0057152044ed84f95af5343c7cfaa902ba8bdced1be055; 12250 bytes, verificados.
+git diff --cached --check encontro lineas finales en pg_dump y espacios de las salidas brutas de Docker. Se conservan intactos para no alterar respaldos ni registros. Comprobacion de formato de codigo/documentacion aprobada; todos los artefactos siguen incluidos en Git.

@@ -1,0 +1,69 @@
+ Container inudi-local-postgres-1 Running 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+{"aplicadas": [], "verificadas": ["002_alumnos_matriculas.sql"], "respaldo_previo": null}
+ Image inudi-matriculas-api:0.3.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 576B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 546B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 48.00kB 0.0s done
+#5 DONE 0.1s
+
+#6 [1/5] FROM docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#6 resolve docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#6 resolve docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1 0.1s done
+#6 DONE 0.1s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY requirements.txt requirements.lock.txt ./
+#8 CACHED
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.txt -c requirements.lock.txt     && useradd --create-home --uid 1000 inudi
+#9 CACHED
+
+#10 [5/5] COPY app ./app
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.2s done
+#11 exporting manifest sha256:9021f777d35f2747338eb6a1ce7f5fa189a6dda4a2a07fa56ea5bac77ea2684a 0.0s done
+#11 exporting config sha256:a38450dec4273ecca97fbf603c4be36a8b0e81bf44d01d88a67d682e6b92d848 0.0s done
+#11 exporting attestation manifest sha256:56b130abc7ccc1b97b063435d002a5f67631bc24549085cadc7792b7ffa18335
+#11 exporting attestation manifest sha256:56b130abc7ccc1b97b063435d002a5f67631bc24549085cadc7792b7ffa18335 0.1s done
+#11 exporting manifest list sha256:5723421f3d38710f793f2f50ffe99a4ff5f6227f33625acdfb7b12d34e5d8459 0.1s done
+#11 naming to docker.io/library/inudi-matriculas-api:0.3.0
+#11 naming to docker.io/library/inudi-matriculas-api:0.3.0 0.0s done
+#11 unpacking to docker.io/library/inudi-matriculas-api:0.3.0 0.1s done
+#11 DONE 0.5s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.1s
+ Image inudi-matriculas-api:0.3.0 Built 
+ Container inudi-local-postgres-1 Running 
+ Container inudi-local-api-1 Recreate 
+ Container inudi-local-api-1 Recreated 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+ Container inudi-local-api-1 Starting 
+ Container inudi-local-api-1 Started 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-api-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+ Container inudi-local-api-1 Healthy 
+{"formato": 1, "fecha_utc": "2026-12-07T15:12:08.725470+00:00", "archivo": "datos/respaldos/inudi-20261207T151208725470Z.sql", "sha256": "0e2fdcc3e43c4260ba5bd0653ace1524a86768fe9640a0d95158d8fe6b531b08", "bytes": 8522, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}

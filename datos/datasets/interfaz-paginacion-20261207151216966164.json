@@ -1,0 +1,407 @@
+{
+  "ejecucion": "20261207151216966164",
+  "datos": "Ficticios; se conservan sin limpieza",
+  "alumnos": [
+    {
+      "id": 27,
+      "nombres": "Alumno UI 01",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.01@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.019443Z",
+      "activo": true
+    },
+    {
+      "id": 28,
+      "nombres": "Alumno UI 02",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.02@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.086211Z",
+      "activo": true
+    },
+    {
+      "id": 29,
+      "nombres": "Alumno UI 03",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.03@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.129715Z",
+      "activo": true
+    },
+    {
+      "id": 30,
+      "nombres": "Alumno UI 04",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.04@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.198266Z",
+      "activo": true
+    },
+    {
+      "id": 31,
+      "nombres": "Alumno UI 05",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.05@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.266395Z",
+      "activo": true
+    },
+    {
+      "id": 32,
+      "nombres": "Alumno UI 06",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.06@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.337352Z",
+      "activo": true
+    },
+    {
+      "id": 33,
+      "nombres": "Alumno UI 07",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.07@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.406819Z",
+      "activo": true
+    },
+    {
+      "id": 34,
+      "nombres": "Alumno UI 08",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.08@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.480404Z",
+      "activo": true
+    },
+    {
+      "id": 35,
+      "nombres": "Alumno UI 09",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.09@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.550271Z",
+      "activo": true
+    },
+    {
+      "id": 36,
+      "nombres": "Alumno UI 10",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.10@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.742752Z",
+      "activo": true
+    },
+    {
+      "id": 37,
+      "nombres": "Alumno UI 11",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.11@example.com",
+      "fecha_registro": "2026-12-07T15:12:17.852829Z",
+      "activo": true
+    },
+    {
+      "id": 38,
+      "nombres": "Alumno UI 12",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.12@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.042628Z",
+      "activo": true
+    },
+    {
+      "id": 39,
+      "nombres": "Alumno UI 13",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.13@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.156475Z",
+      "activo": true
+    },
+    {
+      "id": 40,
+      "nombres": "Alumno UI 14",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.14@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.342534Z",
+      "activo": true
+    },
+    {
+      "id": 41,
+      "nombres": "Alumno UI 15",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.15@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.426810Z",
+      "activo": true
+    },
+    {
+      "id": 42,
+      "nombres": "Alumno UI 16",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.16@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.514879Z",
+      "activo": true
+    },
+    {
+      "id": 43,
+      "nombres": "Alumno UI 17",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.17@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.574636Z",
+      "activo": true
+    },
+    {
+      "id": 44,
+      "nombres": "Alumno UI 18",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.18@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.662421Z",
+      "activo": true
+    },
+    {
+      "id": 45,
+      "nombres": "Alumno UI 19",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.19@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.723614Z",
+      "activo": true
+    },
+    {
+      "id": 46,
+      "nombres": "Alumno UI 20",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.20@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.781349Z",
+      "activo": true
+    },
+    {
+      "id": 47,
+      "nombres": "Alumno UI 21",
+      "apellidos": "Paginación Demo",
+      "email": "paginacion.20261207151216966164.21@example.com",
+      "fecha_registro": "2026-12-07T15:12:18.834802Z",
+      "activo": true
+    }
+  ],
+  "matriculas": [
+    {
+      "id": 27,
+      "alumno_id": 27,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.048327Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 01 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.01@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 28,
+      "alumno_id": 28,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.106730Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 02 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.02@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 29,
+      "alumno_id": 29,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.148318Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 03 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.03@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 30,
+      "alumno_id": 30,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.226982Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 04 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.04@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 31,
+      "alumno_id": 31,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.312196Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 05 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.05@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 32,
+      "alumno_id": 32,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.380641Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 06 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.06@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 33,
+      "alumno_id": 33,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.444884Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 07 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.07@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 34,
+      "alumno_id": 34,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.500466Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 08 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.08@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 35,
+      "alumno_id": 35,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.652612Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 09 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.09@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 36,
+      "alumno_id": 36,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.767995Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 10 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.10@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 37,
+      "alumno_id": 37,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:17.948869Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 11 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.11@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 38,
+      "alumno_id": 38,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.065289Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 12 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.12@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 39,
+      "alumno_id": 39,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.252182Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 13 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.13@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 40,
+      "alumno_id": 40,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.369713Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 14 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.14@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 41,
+      "alumno_id": 41,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.463517Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 15 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.15@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 42,
+      "alumno_id": 42,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.546695Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 16 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.16@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 43,
+      "alumno_id": 43,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.613668Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 17 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.17@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 44,
+      "alumno_id": 44,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.681333Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 18 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.18@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 45,
+      "alumno_id": 45,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.741666Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 19 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.19@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 46,
+      "alumno_id": 46,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.813193Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 20 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.20@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    },
+    {
+      "id": 47,
+      "alumno_id": 47,
+      "curso_id": 1,
+      "fecha": "2026-12-07T15:12:18.851893Z",
+      "estado": "ACTIVA",
+      "alumno_nombre": "Alumno UI 21 Paginación Demo",
+      "alumno_email": "paginacion.20261207151216966164.21@example.com",
+      "curso_codigo": "DEMO-INV",
+      "curso_nombre": "Investigación científica"
+    }
+  ]
+}

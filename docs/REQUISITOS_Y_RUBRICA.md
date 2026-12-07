@@ -4,7 +4,7 @@ Fuente principal: [Guía y especificaciones del proyecto final](../Proyecto_Fina
 
 ## Matriz de cumplimiento
 
-Estado: segunda etapa local implementada: catálogo, alumnos, matrículas e integridad. Hay avances parciales de contenedores, persistencia y repositorio; los módulos finales cloud/distribuidos siguen pendientes. Una explicación o un diagrama no sustituye la ejecución solicitada.
+Estado: tercera etapa local implementada: pantallas de cursos, alumnos y matrículas con integridad. Hay avances parciales de contenedores, persistencia y repositorio; los módulos finales de infraestructura/procesamiento siguen pendientes. Una explicación o un diagrama no sustituye la ejecución solicitada. Ver [pruebas de pantallas](../evidencias/local/etapa-03-navegador.json) y [HTTP/restauración](../evidencias/local/etapa-03-http-restauracion.json). La pausa/reanudación manual de PostgreSQL comprueba avisos y reintento; no completa R09 de recuperación automática.
 
 ## Adaptación acordada el 2026-12-07
 
@@ -38,7 +38,7 @@ La matriz siguiente mantiene los requisitos originales y diferencia las brechas 
 | R10 | Dimensionar data center: red, energía/UPS, climatización, cómputo y almacenamiento | Cálculos, supuestos, capacidades, equipos y esquema físico. | Pendiente |
 | R11 | Comparación técnica y económica de solución física y nube | Matriz teórica con capacidades comparables, costos, periodo y fuentes; sin despliegue externo. | Pendiente |
 | R12 | Informe técnico completo | PDF o DOCX con la estructura indicada en [Índice del informe](INDICE_INFORME.md). | Pendiente |
-| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | API de cursos/alumnos/matrículas, migración, pruebas, respaldos y configuración versionados; faltan los demás módulos y dataset final. | Parcial |
+| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | API e interfaz de cursos/alumnos/matrículas, migración, pruebas, datos ficticios, respaldos y configuración versionados; faltan los demás módulos y dataset final de Spark. | Parcial |
 | R14 | Presentación ejecutiva y sustentación | Máximo 10 diapositivas de alto contraste, demo en vivo con fallo y preguntas individuales. | Pendiente |
 
 ## Puntajes

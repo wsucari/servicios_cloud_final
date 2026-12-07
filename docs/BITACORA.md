@@ -209,6 +209,35 @@ La API queda disponible en `http://127.0.0.1:8010/docs`. Próximo paso funcional
 - Verificados enlaces locales de Markdown, ausencia de `.gitignore` y sintaxis del verificador sin ejecutarlo. Resultado conservado en [revisión de PC única](../evidencias/local/revision-pc-unica-2026-12-07.txt).
 - Cierre: inclusión forzada de todos los archivos, auditoría `scripts/verificar-versionado.ps1`, revisión del diff, commit y subida a `origin/main`; la coincidencia de hashes local/remoto se comprueba después de subir.
 
+## 2026-12-07 - Etapa 3: pantallas locales de cursos, alumnos y matrículas
+
+### Implementación
+
+- Solicitud del usuario: continuar con las pantallas en esta PC, registrar el avance y subir todos los archivos sin `.gitignore`.
+- Se inició Docker Desktop y se conservó el volumen PostgreSQL existente. No se reinicializó el catálogo ni se modificaron migraciones aplicadas.
+- Interfaz HTML/CSS/JavaScript creada dentro de `sistema/api/app/static/`, con diseño adaptable y recursos locales. FastAPI sirve `/` y `/assets/` en el puerto 8010; no se añaden servicios ni dependencias. API/imagen actualizada a 0.3.0; resumen JSON anterior de `/` disponible en `/api/v1`.
+- Cursos: catálogo real, búsqueda y acción para matricular con curso preseleccionado. Alumnos: formulario, búsqueda, paginación, estado y acciones de matrícula/consulta. Matrículas: búsqueda/selección paginada de alumno, curso, alta, listado y filtros por curso, alumno y fechas.
+- Se muestran errores de validación, conflictos de correo/matrícula, carga, listas vacías e indisponibilidad. Envíos bloqueados mientras esperan respuesta, sin reintentos automáticos de escritura. La unicidad sigue protegida en PostgreSQL.
+- Fechas visibles en America/Lima y filtros diarios UTC expresamente etiquetados. Páginas de 20, sin inventar totales. Decisiones D025 y D026 registradas.
+
+### Verificación real y datos conservados
+
+- [24 comprobaciones de navegador](../evidencias/local/etapa-03-navegador.json): flujo completo de alumno/matrícula, correo repetido en mayúsculas, matrícula repetida, búsqueda, filtros, vacío, recarga, paginación, selector, teclado y ancho 390 × 844. Capturas y procedimiento en [Pantallas locales](INTERFAZ_LOCAL.md).
+- [34 casos HTTP/SQL aprobados](../evidencias/local/etapa-02-20261207151209426840.json), ejecutados nuevamente contra API 0.3.0: concurrencia, restricciones SQL, filtros, migración idempotente y restauración. Se conserva la evidencia anterior fechada; `etapa-02.json` señala la última ejecución.
+- Se conservaron 25 alumnos y 25 matrículas nuevos: uno de cada uno desde navegador, tres de cada uno de la regresión y 21 de cada uno para paginación. El total verificado quedó en 3 cursos, 28 alumnos, 28 matrículas y un registro de migración. No se borraron datos de prueba.
+- `scripts/preparar_datos_interfaz.py` conserva los 21 alumnos/matrículas de paginación y exporta SQL; dataset en `datos/datasets/interfaz-paginacion-20261207151216966164.json`.
+- [HTTP y restauración](../evidencias/local/etapa-03-http-restauracion.json): seis rutas/recursos con HTTP 200; restauración en `inudi_interfaz_20261207151256190543`, igualdad de las cuatro tablas y secuencias de cursos, alumnos y matrículas. Se validó el SQL `inudi-20261207T151255985857Z.sql`, SHA-256 `f0d50c5adca79aed13a0439db5f86a991aba6389b26fda62b3c8a05d60b9a3dc`. Los respaldos adicionales de inicio/pruebas/cierre también se conservan; `ultimo.json` identifica el más reciente.
+- PostgreSQL se detuvo y reinició manualmente para comprobar aviso y `Reintentar`; quedó iniciado. Esto no es recuperación automática ni completa R09/paso 8. Las restauraciones son en bases independientes del mismo servidor en esta PC, sin sobrescribir la base de trabajo; no demuestran reconstrucción completa ni tolerancia al fallo físico.
+- Incidencias corregidas y verificadas: adorno del banner solapado en ancho estrecho e indicador de conexión desactualizado tras reintentar. Se conserva la captura inicial. No se observaron errores JavaScript; los errores HTTP 409/503 registrados corresponden a pruebas deliberadas.
+
+### Documentación y cierre
+
+- Actualizados README, plan, decisiones, configuración, arquitectura, especificaciones, matriz, índice, lineamientos y notas de recuperación. Nuevo manual `docs/INTERFAZ_LOCAL.md` con uso, capturas, límites y comandos.
+- Pasos 0 a 3 terminados. Siguiente: paso 4, recursos/red/recuperación local, antes de integrar Kubernetes, Spark y monitoreo. Reportes, escalado y pruebas automáticas de resiliencia siguen pendientes.
+- Comandos principales: `scripts/iniciar-local.ps1`, `python -B scripts/verificar_matriculas.py`, `python -B scripts/preparar_datos_interfaz.py`, `python -B scripts/verificar_interfaz.py`, `node --check sistema/api/app/static/app.js`; salidas conservadas en `evidencias/local/` y `tmp/`.
+- [Revisión final](../evidencias/local/etapa-03-revision-final.txt): 104 enlaces locales válidos, sintaxis Python/JavaScript, resultados de pruebas y ausencia de `.gitignore` comprobados.
+- Cierre mediante respaldo consistente actualizado, `git add -f -A -- .`, auditoría `scripts/verificar-versionado.ps1`, revisión de enlaces/diff, commit, push y comprobación de hash remoto. Se incluyen código, datos, SQL, logs, capturas y temporales; no se crea `.gitignore` ni se limpia contenido.
+
 ## Plantilla para nuevas sesiones
 
 ```text

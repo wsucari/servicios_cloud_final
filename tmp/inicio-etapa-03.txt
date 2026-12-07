@@ -1,0 +1,66 @@
+ Container inudi-local-postgres-1 Running 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+{"aplicadas": [], "verificadas": ["002_alumnos_matriculas.sql"], "respaldo_previo": null}
+ Image inudi-matriculas-api:0.3.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 576B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 546B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#3 DONE 2.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 51.82kB 0.0s done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#6 resolve docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1 0.0s done
+#6 DONE 0.0s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY requirements.txt requirements.lock.txt ./
+#8 CACHED
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.txt -c requirements.lock.txt     && useradd --create-home --uid 1000 inudi
+#9 CACHED
+
+#10 [5/5] COPY app ./app
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers 0.1s done
+#11 exporting manifest sha256:c1cd5743e5dafe91235e98591d390a1e209d3dce7cc24f904879760971b01f94 0.0s done
+#11 exporting config sha256:00465660217c5b04580afb471827b6ca5b7f7f7fed9bc5ba95e3c574431c8749 0.0s done
+#11 exporting attestation manifest sha256:acacda5ced22bf11058f58615e4a9684d62476bb355b83b0482b13a5ee4b365f 0.0s done
+#11 exporting manifest list sha256:891acbd66ff0a8d04248c4f9d865e1316cc7283ce530a86ff1a67b958fda6f2b
+#11 exporting manifest list sha256:891acbd66ff0a8d04248c4f9d865e1316cc7283ce530a86ff1a67b958fda6f2b 0.0s done
+#11 naming to docker.io/library/inudi-matriculas-api:0.3.0 done
+#11 unpacking to docker.io/library/inudi-matriculas-api:0.3.0 0.0s done
+#11 DONE 0.3s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image inudi-matriculas-api:0.3.0 Built 
+ Container inudi-local-postgres-1 Running 
+ Container inudi-local-api-1 Recreate 
+ Container inudi-local-api-1 Recreated 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+ Container inudi-local-api-1 Starting 
+ Container inudi-local-api-1 Started 
+ Container inudi-local-api-1 Waiting 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+ Container inudi-local-api-1 Healthy 
+{"formato": 1, "fecha_utc": "2026-12-07T15:08:12.754613+00:00", "archivo": "datos/respaldos/inudi-20261207T150812754613Z.sql", "sha256": "b210fa6817ea92ea9c22acec91f6b4ed72dbc910a0d4018a92f6fabdf47a2690", "bytes": 8387, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}

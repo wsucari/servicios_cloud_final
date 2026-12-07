@@ -10,6 +10,8 @@
 | `verificar_local.py` | Comprueba salud, catálogo, UTF-8, OpenAPI y datos restaurados en otra base local; conserva evidencia JSON. |
 | `migrar_base_datos.py` | Aplica SQL numerados con registro SHA-256, respaldo previo y transacción; no reinicializa datos. |
 | `verificar_matriculas.py` | Prueba alumnos/matrículas, duplicados concurrentes y por SQL, filtros y restauración de datos/secuencias; conserva datos y evidencias de cada ejecución. |
+| `verificar_interfaz.py` | Comprueba seis recursos/rutas HTTP de la interfaz y restaura todas las tablas/secuencias en otra base de esta PC; no sustituye las pruebas visuales. |
+| `preparar_datos_interfaz.py` | Añade y conserva 21 alumnos y 21 matrículas ficticios para comprobar paginación; registra dataset y genera respaldo. No hace falta ejecutarlo para usar el sistema. |
 
 Usar desde la raíz según [Sincronización](../docs/SINCRONIZACION.md). Los scripts conservan rutas relativas al repositorio para permitir recuperación local sin depender de una unidad o nombre de carpeta particular.
 

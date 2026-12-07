@@ -1,0 +1,120 @@
+{
+  "etapa": "03 - Pantallas locales",
+  "fecha_utc": "2026-12-07T15:16:32.157Z",
+  "ejecucion": "1796656140993",
+  "datos_ficticios": {
+    "nombres": "Lucía",
+    "apellidos": "Quispe Demo",
+    "email": "pantallas.1796656140993@example.com"
+  },
+  "casos": [
+    {
+      "nombre": "Catálogo real y búsqueda de cursos",
+      "aprobado": true
+    },
+    {
+      "nombre": "Búsqueda de cursos sin resultados",
+      "aprobado": true
+    },
+    {
+      "nombre": "Validación de nombres vacíos",
+      "aprobado": true
+    },
+    {
+      "nombre": "Alta de alumno y fecha en Lima",
+      "aprobado": true
+    },
+    {
+      "nombre": "Correo repetido con mayúsculas rechazado",
+      "aprobado": true,
+      "mensaje": "Ya existe un alumno con ese correo electrónico"
+    },
+    {
+      "nombre": "Búsqueda de alumno por correo",
+      "aprobado": true
+    },
+    {
+      "nombre": "Matrícula creada desde formulario y visible en listado",
+      "aprobado": true,
+      "mensaje": "Matrícula #13 registrada: Lucía Quispe Demo en Servicios Cloud."
+    },
+    {
+      "nombre": "Formulario exige seleccionar alumno",
+      "aprobado": true
+    },
+    {
+      "nombre": "Matrícula repetida rechazada sin cerrar formulario",
+      "aprobado": true,
+      "mensaje": "El alumno ya está matriculado en este curso"
+    },
+    {
+      "nombre": "Filtro de matrículas por curso",
+      "aprobado": true
+    },
+    {
+      "nombre": "Consulta de matrículas sin resultados",
+      "aprobado": true
+    },
+    {
+      "nombre": "Rango de fechas invertido rechazado",
+      "aprobado": true
+    },
+    {
+      "nombre": "Matrícula persiste tras recargar navegador",
+      "aprobado": true
+    },
+    {
+      "nombre": "Consulta de matrículas desde un alumno",
+      "aprobado": true
+    },
+    {
+      "nombre": "Error visible con PostgreSQL detenido y opción Reintentar",
+      "aprobado": true,
+      "mensaje": "No se pudo consultar a los alumnosReintentar"
+    },
+    {
+      "nombre": "Reintentar recupera consulta tras reiniciar PostgreSQL manualmente",
+      "aprobado": true
+    },
+    {
+      "nombre": "Paginación de alumnos: 20 y 8 registros",
+      "aprobado": true
+    },
+    {
+      "nombre": "Paginación de matrículas: 20 y 8 registros",
+      "aprobado": true
+    },
+    {
+      "nombre": "Selector paginado conserva alumno de segunda página",
+      "aprobado": true
+    },
+    {
+      "nombre": "Diseño estrecho 390x844 sin desbordamiento de página",
+      "aprobado": true
+    },
+    {
+      "nombre": "Foco inicial en Nombres y cierre con Escape",
+      "aprobado": true
+    },
+    {
+      "nombre": "Indicador de conexión se actualiza al recuperar consulta con Reintentar",
+      "aprobado": true
+    },
+    {
+      "nombre": "Acceso por teclado al contenido conserva pantalla",
+      "aprobado": true
+    },
+    {
+      "nombre": "Acción del catálogo preselecciona el curso",
+      "aprobado": true
+    }
+  ],
+  "observaciones": [
+    "Banner estrecho e indicador de conexión corregidos y comprobados.",
+    "PostgreSQL se detuvo y reinició manualmente para probar el aviso y Reintentar. No es prueba de recuperación automática del módulo de resiliencia.",
+    "Se conservaron todos los datos y las capturas de revisión."
+  ],
+  "limite": "Una sola PC; las pruebas del navegador no demuestran alta disponibilidad física.",
+  "aprobado": true,
+  "consola_final": []
+}

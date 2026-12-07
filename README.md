@@ -8,7 +8,7 @@ La propuesta de trabajo es un **prototipo de matrículas y análisis de activida
 
 El escenario académico simula alta demanda y fallos de servicios. No se afirma que la plataforma real de INUDI tenga esos problemas. Se utilizarán datos de prueba y un entorno independiente de producción.
 
-**Decisión vigente del 2026-12-07: toda la ejecución será local en esta única PC.** API, base de datos, futura interfaz, Kubernetes, Spark y monitoreo se desarrollarán aquí, sin hosting ni servicios cloud contratados. GitHub se mantiene para versionar y conservar todos los archivos.
+**Decisión vigente del 2026-12-07: toda la ejecución será local en esta única PC.** Interfaz, API, base de datos, Kubernetes, Spark y monitoreo se desarrollarán aquí, sin hosting ni servicios cloud contratados. GitHub se mantiene para versionar y conservar todos los archivos.
 
 Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento distribuido, monitoreo y resiliencia en un laboratorio local. El diseño físico y la comparación económica frente a nube serán documentales. La guía original pide despliegue híbrido/cloud: esta diferencia queda registrada, sin suponer aceptación del docente.
 
@@ -17,11 +17,12 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 - Material del curso revisado: 24 PDF en `material-avanzado-durante-el-curso/`.
 - Guía principal: [Proyecto_Final_Indicaciones.pdf](Proyecto_Final_Indicaciones.pdf).
 - Git y remoto existentes conservados: <https://github.com/wsucari/servicios_cloud_final>.
-- **Etapa 2 local implementada:** catálogo de cursos, alumnos y registro/consulta de matrículas mediante FastAPI y PostgreSQL en Docker Compose.
-- Documentación local de la API: <http://127.0.0.1:8010/docs>. Catálogo: <http://127.0.0.1:8010/api/v1/cursos>.
+- **Etapa 3 local implementada:** pantallas de cursos, alumnos y matrículas sobre FastAPI y PostgreSQL en Docker Compose.
+- **Abrir el sistema:** <http://127.0.0.1:8010/>. Documentación de la API: <http://127.0.0.1:8010/docs>.
 - Respaldos SQL, restauración a otra base y logs locales guardados dentro del repositorio.
 - Los correos de alumnos son únicos y se normalizan; una matrícula alumno/curso no se duplica, incluso con solicitudes concurrentes.
-- **Siguiente paso: interfaz web** para utilizar desde pantallas los cursos, alumnos y matrículas ya disponibles en la API.
+- Pantallas con búsqueda, registro, filtros, paginación, avisos de duplicados y fechas en Lima. Ver [uso y pruebas de la interfaz](docs/INTERFAZ_LOCAL.md).
+- **Siguiente paso: medir recursos y preparar la integración local** de los módulos restantes.
 - Kubernetes local, Spark, monitoreo, escalado, fallo controlado e informe siguen pendientes. La autenticación queda fuera del alcance mínimo actual.
 - Falta medir la capacidad necesaria para integrar los servicios en esta PC. No se planifica un segundo equipo ni despliegue externo.
 
@@ -31,6 +32,7 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 | --- | --- |
 | [Tecnología y lineamientos](docs/TECNOLOGIA_Y_LINEAMIENTOS.md) | Qué impone la guía y qué tecnologías elegimos para empezar. |
 | [API local](docs/API_LOCAL.md) | Cómo registrar alumnos y matrículas y cómo se evitan los duplicados. |
+| [Pantallas locales](docs/INTERFAZ_LOCAL.md) | Uso de cursos, alumnos y matrículas, capturas y pruebas. |
 | [Especificaciones](docs/ESPECIFICACIONES.md) | Caso empresarial, alcance, funciones y datos del prototipo. |
 | [Requisitos y rúbrica](docs/REQUISITOS_Y_RUBRICA.md) | Obligaciones de la guía, puntajes y evidencias necesarias. |
 | [Arquitectura](docs/ARQUITECTURA.md) | Componentes propuestos y relaciones entre ellos. |
@@ -56,6 +58,7 @@ Para comprobar la etapa:
 
 ```powershell
 python -B scripts/verificar_matriculas.py
+python -B scripts/verificar_interfaz.py
 ```
 
 El verificador crea y conserva alumnos y matrículas ficticios de prueba; genera evidencia de concurrencia y respaldo/restauración. El verificador de etapa 1 se conserva como comprobación histórica del catálogo.
@@ -70,7 +73,7 @@ Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGU
 
 ## Ruta de trabajo actual
 
-Pasos 0 a 2 terminados: preparación, API/catálogo y alumnos/matrículas. Continúa el paso 3 (interfaz), luego capacidad/red/recuperación en esta PC, Kubernetes local, Spark/reportes, monitoreo, pruebas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
+Pasos 0 a 3 terminados: preparación, API/catálogo, alumnos/matrículas e interfaz. Continúa el paso 4 (capacidad/red/recuperación en esta PC), luego Kubernetes local, Spark/reportes, monitoreo, pruebas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
 
 ## Organización
 
@@ -79,7 +82,7 @@ proyecto-final/
   Proyecto_Final_Indicaciones.pdf
   material-avanzado-durante-el-curso/  PDF originales
   docs/                              especificaciones y anotaciones
-  sistema/                           API local y futura interfaz
+  sistema/                           API local e interfaz HTML/CSS/JavaScript
   infraestructura/                   Docker, Kubernetes, Spark y monitoreo
   config/                            configuración portable de desarrollo
   datos/

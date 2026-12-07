@@ -29,4 +29,4 @@ if ($LASTEXITCODE -ne 0) { throw 'No se pudo actualizar el esquema. No se actual
 if ($LASTEXITCODE -ne 0) { throw 'La API no pudo iniciar. Revisar los logs de Compose.' }
 & python (Join-Path $PSScriptRoot 'base_datos.py') respaldar
 if ($LASTEXITCODE -ne 0) { throw 'La API inicio pero falta completar su respaldo.' }
-Write-Host 'API local preparada. Consultar API_PORT en config/local.env; valor inicial: http://127.0.0.1:8010/docs'
+Write-Host 'Sistema local preparado. Consultar API_PORT en config/local.env; pantallas: http://127.0.0.1:8010/ y API: /docs'

@@ -21,7 +21,7 @@ services:
     restart: unless-stopped
 
   api:
-    image: inudi-matriculas-api:0.2.0
+    image: inudi-matriculas-api:0.3.0
     build:
       context: ../../sistema/api
     environment:

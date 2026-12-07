@@ -18,7 +18,7 @@ La guía también pide despliegue híbrido/cloud. La elección actual de laborat
 | --- | --- | --- |
 | API | Python 3.11 y FastAPI | Implementación pequeña, validación de datos y documentación OpenAPI. Python permite mantener el mismo lenguaje para el posterior PySpark. |
 | Base de datos | PostgreSQL 16 | Datos relacionales, restricciones y exportación/restauración mediante herramientas del motor. |
-| Interfaz del sistema | HTML, CSS y JavaScript | Propuesta para las siguientes etapas: interfaz ligera y sin compilación inicial. Todavía no implementada. |
+| Interfaz del sistema | HTML, CSS y JavaScript | Implementada en etapa 3; recursos locales servidos por FastAPI, sin compilación ni nuevas dependencias. |
 | Entorno local | Docker Compose | Iniciar API y base de datos de forma reproducible en esta PC. No sustituye la posterior demostración de Kubernetes. |
 | Infraestructura local posterior | Kubernetes, Spark/PySpark, Prometheus y Grafana locales | Tecnologías alineadas con el curso; ejecución dentro de esta misma PC, todavía pendiente. |
 
@@ -26,7 +26,7 @@ Estas son decisiones de implementación del proyecto, no marcas impuestas por el
 
 ## Etapas locales
 
-La primera etapa creó la API, conexión, catálogo ficticio y respaldo/restauración. La segunda implementó alumnos, matrículas y protección de duplicados. La interfaz web sigue pendiente. Los contratos y ejemplos actuales están en [API local](API_LOCAL.md).
+La primera etapa creó la API, conexión, catálogo ficticio y respaldo/restauración. La segunda implementó alumnos, matrículas y protección de duplicados. La tercera añadió las [pantallas locales](INTERFAZ_LOCAL.md), probadas desde navegador. Los contratos y ejemplos actuales están en [API local](API_LOCAL.md).
 
 La PC revisada tiene aproximadamente 7.8 GiB de RAM y 12 procesadores lógicos. Se inicia una pila local pequeña; no se despliegan juntos Kubernetes, Spark y monitoreo en esta primera etapa. Falta medir cuotas y perfiles para verificar la viabilidad de la pila integrada en esta máquina.
 
@@ -39,7 +39,7 @@ El puerto 8000 ya estaba ocupado por otro proceso. La API se publica en `127.0.0
 3. Fijar dependencias y referencias de imágenes, y documentar sus versiones verificadas.
 4. Registrar avances reales por etapas, sin marcar como terminado todo el proyecto por tener la API encendida.
 5. Exportar la base de datos antes de sincronizar y probar su restauración. Versionar también SQL, configuración de desarrollo y logs.
-6. Construir por etapas: catálogo; alumnos/matrículas; interfaz; orquestación/procesamiento/monitoreo locales. Catálogo y alumnos/matrículas ya están implementados.
+6. Construir por etapas: catálogo; alumnos/matrículas; interfaz; orquestación/procesamiento/monitoreo locales. Catálogo, alumnos/matrículas e interfaz ya están implementados.
 7. Conservar todas las anotaciones, evidencias y temporales, sin crear `.gitignore`.
 
 ## Referencias técnicas consultadas

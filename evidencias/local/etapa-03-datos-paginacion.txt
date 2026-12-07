@@ -1,0 +1,2 @@
+{"formato": 1, "fecha_utc": "2026-12-07T15:12:19.442468+00:00", "archivo": "datos/respaldos/inudi-20261207T151219442468Z.sql", "sha256": "ade154346b3a23f5cd777384f1404a90558ef8ccce5519e95a59608507292304", "bytes": 12250, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"dataset": "datos/datasets/interfaz-paginacion-20261207151216966164.json", "alumnos": 21, "matriculas": 21}

@@ -1,0 +1,61 @@
+ Image inudi-matriculas-api:0.3.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 576B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 546B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 36.96kB 0.0s done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+#6 resolve docker.io/library/python:3.11-slim-bookworm@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1 0.0s done
+#6 DONE 0.1s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY requirements.txt requirements.lock.txt ./
+#8 CACHED
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.txt -c requirements.lock.txt     && useradd --create-home --uid 1000 inudi
+#9 CACHED
+
+#10 [5/5] COPY app ./app
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers 0.1s done
+#11 exporting manifest sha256:a8a18c1f80b9ea7110820e0455fa397fec68238c1a2b4b2f444c3b19f43ec519 0.0s done
+#11 exporting config sha256:bc97ed6c599bdcd5de97609c358c4f8cc57d95ad10e46c39818d01beebc9a356 0.0s done
+#11 exporting attestation manifest sha256:59d4e854fdd5dd1901f6f23cba089a7db62b3a293e138cc287011ff21e6d4ed7 0.0s done
+#11 exporting manifest list sha256:ca5e24bd4aedab8f7aa8b682460516ecdc5004a4fc894205b0cfac055450d117
+#11 exporting manifest list sha256:ca5e24bd4aedab8f7aa8b682460516ecdc5004a4fc894205b0cfac055450d117 0.0s done
+#11 naming to docker.io/library/inudi-matriculas-api:0.3.0 done
+#11 unpacking to docker.io/library/inudi-matriculas-api:0.3.0 0.1s done
+#11 DONE 0.4s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.1s
+ Image inudi-matriculas-api:0.3.0 Built 
+ Container inudi-local-postgres-1 Running 
+ Container inudi-local-api-1 Recreate 
+ Container inudi-local-api-1 Recreated 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+ Container inudi-local-api-1 Starting 
+ Container inudi-local-api-1 Started 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-api-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 
+ Container inudi-local-api-1 Healthy 

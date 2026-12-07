@@ -1,6 +1,6 @@
 # Registro de configuración
 
-Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin duplicados. Decisión del 2026-12-07: todos los servicios se ejecutarán en esta única PC, sin aprovisionamiento cloud. Ver [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md).
+Estado: etapa 3 local implementada con pantallas de cursos, alumnos y matrículas sin duplicados. Decisión del 2026-12-07: todos los servicios se ejecutarán en esta única PC, sin aprovisionamiento cloud. Ver [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md).
 
 ## Configuración conocida
 
@@ -22,8 +22,8 @@ Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin dupl
 
 | Capa | Propuesta | Falta definir |
 | --- | --- | --- |
-| Interfaz | HTML/CSS/JavaScript, propuesta para la siguiente etapa | Todavía no implementada. |
-| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | API 0.2.0: salud, catálogo, alumnos y matrículas implementados; reportes pendientes. |
+| Interfaz | HTML/CSS/JavaScript en `sistema/api/app/static/` | Implementada; servida por FastAPI, sin nuevas dependencias ni recursos externos. Reportes pendientes. |
+| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | API 0.3.0: pantallas, salud, catálogo, alumnos y matrículas implementados; reportes pendientes. |
 | Base de datos | PostgreSQL 16.16, cliente psycopg 3.3.9 | Cursos, alumnos y matrículas; respaldo/restauración y secuencias verificados. |
 | Validación de correo | email-validator 2.4.0 y dnspython 2.9.2 | Utilizados por EmailStr; no hay envío de correos ni integración con cuentas reales. |
 | Contenedores | Docker Engine 29.8.0 y Compose 5.5.1 en esta PC | API y PostgreSQL locales; posteriores servicios todavía pendientes. |
@@ -39,13 +39,14 @@ Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin dupl
 - Archivo: `config/local.env`, con credenciales ficticias de desarrollo versionadas.
 - Proyecto Compose: `inudi-local`.
 - Entrada: `http://127.0.0.1:8010`; el puerto 8000 estaba ocupado por otro proceso y se conservó.
-- Documentación: `/docs`; salud: `/health`; disponibilidad del esquema: `/ready`; rutas de negocio: `/api/v1/cursos`, `/api/v1/alumnos`, `/api/v1/matriculas`. Ver [API local](API_LOCAL.md).
+- Pantallas: `/` con vistas `#cursos`, `#alumnos`, `#matriculas`; recursos locales: `/assets/`; resumen JSON: `/api/v1`. Documentación: `/docs`; salud: `/health`; disponibilidad del esquema: `/ready`; rutas de negocio: `/api/v1/cursos`, `/api/v1/alumnos`, `/api/v1/matriculas`. Ver [API local](API_LOCAL.md) y [Pantallas locales](INTERFAZ_LOCAL.md).
 - Base: `inudi_matriculas`; usuario local de prueba: `inudi_local`. La contraseña ficticia está en `config/local.env`.
 - PostgreSQL escucha solo en la red interna Docker, sin publicar 5432 al host.
 - Redes Compose: `entrada` y `datos`; `datos` tiene `internal: true`. Es aislamiento local, no una VPC de proveedor. La diferencia con la guía se registra en la matriz de requisitos.
 - Cuotas locales: API 0.5 CPU y 256 MiB; PostgreSQL 1 CPU y 512 MiB. Cuotas de almacenamiento/red y escalado se desarrollarán en etapas posteriores.
 - Volumen: `inudi-local-postgres`; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`. Actualización sin reiniciar datos: `infraestructura/local/postgres/migraciones/002_alumnos_matriculas.sql`.
-- Imagen API: `inudi-matriculas-api:0.2.0`. Bases Python y PostgreSQL fijadas por digest en Dockerfile/Compose. Se conservan referencias históricas y las de la API actual en `evidencias/local/`.
+- Imagen API: `inudi-matriculas-api:0.3.0`. Bases Python y PostgreSQL fijadas por digest en Dockerfile/Compose. Se conservan referencias históricas y las de la API actual en `evidencias/local/`.
+- Interfaz: 20 filas por página; consulta 21 para detectar página siguiente. Timeout HTTP de 15 segundos; sin reintento automático de escrituras. Fechas mostradas en America/Lima y filtros diarios UTC, etiquetados expresamente.
 - Dependencias directas: `sistema/api/requirements.txt`; dependencias resueltas: `requirements.lock.txt`, aplicado como restricciones durante la construcción.
 - Python en el host de esta PC: 3.11.9, utilizado solo para los scripts. Los scripts requieren Python 3.11 o posterior.
 
@@ -54,6 +55,7 @@ Desde la raíz:
 ```powershell
 .\scripts\iniciar-local.ps1
 python -B scripts/verificar_matriculas.py
+python -B scripts/verificar_interfaz.py
 python -B scripts/base_datos.py respaldar
 .\scripts\detener-local.ps1
 ```

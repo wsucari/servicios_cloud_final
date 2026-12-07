@@ -70,8 +70,8 @@ def main():
             raise AssertionError("La base permitio un duplicado: " + name)
 
     try:
-        health = check("API version 0.2.0", "GET", "/health", 200)
-        assert health["version"] == "0.2.0"
+        health = check("API version 0.3.0", "GET", "/health", 200)
+        assert health["version"] == "0.3.0"
         check("Esquema disponible", "GET", "/ready", 200)
         courses = check("Catalogo conservado", "GET", "/api/v1/cursos", 200)
         previous = json.loads((root / "evidencias/local/etapa-01.json").read_text(encoding="utf-8"))
@@ -167,7 +167,7 @@ def main():
             "restauracion": restored,
             "filas_restauradas_iguales": counts,
             "secuencias_restauradas_iguales": True,
-            "limite": "Pruebas locales; restauracion en otra base del mismo servidor. Laptop pendiente.",
+            "limite": "Pruebas en esta unica PC; restauracion en otra base del mismo servidor, sin demostrar continuidad ante fallo fisico del equipo.",
         })
     except Exception as error:
         evidence["error"] = repr(error)

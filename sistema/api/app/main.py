@@ -8,6 +8,8 @@ from pathlib import Path
 from time import perf_counter
 
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 import psycopg
 from pydantic import BaseModel
 
@@ -18,12 +20,14 @@ from .matriculas import router as matriculas_router
 
 app = FastAPI(
     title="INUDI - Matrículas (prototipo local)",
-    description="Etapa 2: cursos, alumnos y matrículas. Prototipo con datos ficticios.",
-    version="0.2.0",
+    description="Etapa 3: interfaz local, cursos, alumnos y matrículas. Datos ficticios.",
+    version="0.3.0",
     telemetry={"tracing": False, "metrics": False, "logs": False},
 )
 app.include_router(alumnos_router)
 app.include_router(matriculas_router)
+STATIC = Path(__file__).resolve().parent / "static"
+app.mount("/assets", StaticFiles(directory=STATIC), name="assets")
 
 logger = logging.getLogger("inudi.actividad")
 logger.setLevel(logging.INFO)
@@ -65,12 +69,18 @@ async def registrar_actividad(request: Request, call_next):
         }, ensure_ascii=False))
 
 
-@app.get("/", tags=["Inicio"])
+@app.get("/", include_in_schema=False)
+def interfaz():
+    return FileResponse(STATIC / "index.html", headers={"Cache-Control": "no-cache"})
+
+
+@app.get("/api/v1", tags=["Inicio"])
 def inicio():
     return {
         "sistema": "INUDI - Matrículas",
         "entorno": "prototipo local con datos ficticios",
-        "etapa": "2 - Alumnos y matrículas sin duplicados",
+        "etapa": "3 - Pantallas de cursos, alumnos y matrículas",
+        "interfaz": "/",
         "documentacion": "/docs",
         "cursos": "/api/v1/cursos",
         "alumnos": "/api/v1/alumnos",
@@ -80,7 +90,7 @@ def inicio():
 
 @app.get("/health", tags=["Estado"])
 def salud():
-    return {"status": "ok", "servicio": "matriculas-api", "version": "0.2.0"}
+    return {"status": "ok", "servicio": "matriculas-api", "version": "0.3.0"}
 
 
 @app.get("/ready", tags=["Estado"])

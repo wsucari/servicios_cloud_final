@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b36">
+  <title>INUDI · Gestión académica</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css?v=0.3.0">
+  <script src="/assets/app.js?v=0.3.0" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1m0-14c3-2 6-2 9-1v14c-3-1-6-1-9 1V6Z"/></symbol>
+    <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m2-16a3 3 0 0 1 0 6m2 4a5 5 0 0 1 2 4v2"/></symbol>
+    <symbol id="enroll" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="3"/><path d="M9 4V2m6 2V2M8 13l3 3 5-6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5m-4-4a8 8 0 0 1 13-3l2 3M4 16l2 3a8 8 0 0 0 13-3"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <aside class="sidebar">
+    <a class="brand" href="#cursos" aria-label="INUDI, inicio"><span class="brand-mark">i</span><span>INUDI<span class="brand-sub">GESTIÓN ACADÉMICA</span></span></a>
+    <p class="nav-label">ESPACIO DE TRABAJO</p>
+    <nav aria-label="Navegación principal">
+      <a href="#cursos" data-nav="cursos"><svg><use href="#book"/></svg>Cursos<span class="nav-arrow">↗</span></a>
+      <a href="#alumnos" data-nav="alumnos"><svg><use href="#users"/></svg>Alumnos<span class="nav-arrow">↗</span></a>
+      <a href="#matriculas" data-nav="matriculas"><svg><use href="#enroll"/></svg>Matrículas<span class="nav-arrow">↗</span></a>
+    </nav>
+    <div class="sidebar-foot"><span class="local-dot"></span>Laboratorio local<p>Prototipo académico<br>INUDI Perú · Servicios Cloud</p></div>
+  </aside>
+
+  <div class="workspace">
+    <header class="topbar"><span>Administración <span class="crumb">/</span> <strong id="breadcrumb">Cursos</strong></span><span class="environment">Datos de prueba</span></header>
+    <main id="contenido" tabindex="-1">
+      <div class="page-heading">
+        <div><p class="eyebrow">PLATAFORMA ACADÉMICA</p><h1 id="page-title">Cursos</h1><p id="page-description" class="muted">Explora la oferta académica y registra nuevas matrículas.</p></div>
+        <div class="heading-actions"><button id="refresh" class="button secondary icon-button" aria-label="Actualizar datos" title="Actualizar datos"><svg><use href="#refresh"/></svg></button><button id="primary-action" class="button primary"><svg><use href="#plus"/></svg><span>Nueva matrícula</span></button></div>
+      </div>
+      <div id="notice" class="notice" role="status" hidden><span></span><button class="plain-button" aria-label="Cerrar aviso"><svg><use href="#close"/></svg></button></div>
+      <noscript><p class="error-box">Activa JavaScript en el navegador para consultar y registrar datos.</p></noscript>
+
+      <section id="view-cursos" aria-label="Catálogo de cursos">
+        <div class="catalog-banner"><div><span class="banner-label">APRENDER. CRECER. AVANZAR.</span><h2>El siguiente paso<br>empieza con un curso.</h2><p>Consulta los cursos disponibles y acompaña<br class="desktop-break"> el recorrido de cada alumno.</p></div><div class="banner-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><svg><use href="#book"/></svg><span class="art-caption">FORMACIÓN CONTINUA</span></div></div>
+        <div class="section-toolbar"><div><h2>Oferta académica <span id="course-count" class="count">—</span></h2><p class="muted small">Cursos del catálogo de prueba</p></div><label class="search-box"><svg><use href="#search"/></svg><input id="course-search" type="search" placeholder="Buscar un curso…" aria-label="Buscar un curso" maxlength="100"></label></div>
+        <div id="course-status" class="list-status" role="status"></div>
+        <div id="course-list" class="course-grid"></div>
+      </section>
+
+      <section id="view-alumnos" aria-label="Gestión de alumnos" hidden>
+        <div class="panel">
+          <div class="panel-header"><div><h2>Directorio de alumnos</h2><p class="muted small">Registra alumnos y consulta sus matrículas.</p></div><span class="tag">Correo único</span></div>
+          <form id="student-search-form" class="filter-bar" role="search"><label class="search-box grow"><svg><use href="#search"/></svg><input id="student-search" type="search" placeholder="Buscar por nombre o correo…" aria-label="Buscar alumnos por nombre o correo" maxlength="100"></label><button class="button secondary" type="submit">Buscar</button></form>
+          <div id="student-status" class="list-status" role="status"></div>
+          <div class="table-scroll"><table id="student-table"><caption class="sr-only">Alumnos registrados</caption><thead><tr><th>Alumno</th><th>Correo electrónico</th><th>Registrado en Lima</th><th>Estado</th><th><span class="sr-only">Acciones</span></th></tr></thead><tbody id="student-rows"></tbody></table></div>
+          <div class="pagination"><span id="student-page" class="muted small"></span><div><button id="student-prev" class="button secondary compact">Anterior</button><button id="student-next" class="button secondary compact">Siguiente</button></div></div>
+        </div>
+      </section>
+
+      <section id="view-matriculas" aria-label="Gestión de matrículas" hidden>
+        <div class="panel">
+          <div class="panel-header"><div><h2>Registro de matrículas</h2><p class="muted small">Cada alumno puede tener una matrícula por curso.</p></div><span class="tag">Sin duplicados</span></div>
+          <form id="enrollment-filters" class="filter-bar enrollment-filters">
+            <label class="field">Curso<select id="filter-course"><option value="">Todos los cursos</option></select></label>
+            <label class="field">Desde (UTC)<input id="filter-from" type="date" max="9998-12-31"></label>
+            <label class="field">Hasta (UTC)<input id="filter-to" type="date" max="9998-12-31"></label>
+            <button class="button secondary" type="submit">Filtrar</button><button id="clear-filters" class="plain-button text-button" type="button">Limpiar</button>
+          </form>
+          <div id="student-filter" class="filter-chip" hidden><span></span><button class="plain-button" aria-label="Quitar filtro de alumno"><svg><use href="#close"/></svg></button></div>
+          <div id="enrollment-status" class="list-status" role="status"></div>
+          <div class="table-scroll"><table id="enrollment-table"><caption class="sr-only">Matrículas registradas</caption><thead><tr><th>Matrícula</th><th>Alumno</th><th>Curso</th><th>Fecha en Lima</th><th>Estado</th></tr></thead><tbody id="enrollment-rows"></tbody></table></div>
+          <div class="pagination"><span id="enrollment-page" class="muted small"></span><div><button id="enrollment-prev" class="button secondary compact">Anterior</button><button id="enrollment-next" class="button secondary compact">Siguiente</button></div></div>
+        </div>
+        <p class="footnote">Las fechas se muestran en hora de Lima. Los filtros por día corresponden a UTC.</p>
+      </section>
+      <footer class="page-footer"><span>INUDI Perú <span class="separator">·</span> Prototipo con datos ficticios</span><span id="connection" role="status">Comprobando conexión…</span></footer>
+    </main>
+  </div>
+
+  <dialog id="student-dialog" aria-labelledby="student-dialog-title">
+    <form id="student-form">
+      <div class="dialog-header"><div><p class="eyebrow">DIRECTORIO ACADÉMICO</p><h2 id="student-dialog-title">Nuevo alumno</h2></div><button type="button" class="plain-button" data-close="student-dialog" aria-label="Cerrar formulario de alumno"><svg><use href="#close"/></svg></button></div>
+      <p class="muted small">Completa sus datos. El correo identifica a cada alumno.</p>
+      <div class="form-grid"><label class="field">Nombres<input name="nombres" autocomplete="given-name" required maxlength="100" placeholder="Ej. Lucía" autofocus></label><label class="field">Apellidos<input name="apellidos" autocomplete="family-name" required maxlength="100" placeholder="Ej. Quispe Ramos"></label></div>
+      <label class="field">Correo electrónico<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="lucia.demo@example.com"></label>
+      <p class="hint">Utiliza datos ficticios. No se enviarán correos.</p>
+      <div id="student-error" class="error-box" role="alert" hidden></div>
+      <div class="dialog-actions"><button type="button" class="button secondary" data-close="student-dialog">Cancelar</button><button id="student-submit" type="submit" class="button primary">Guardar alumno</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="enrollment-dialog" aria-labelledby="enrollment-dialog-title">
+    <div class="dialog-header"><div><p class="eyebrow">GESTIÓN DE MATRÍCULAS</p><h2 id="enrollment-dialog-title">Nueva matrícula</h2></div><button type="button" class="plain-button" data-close="enrollment-dialog" aria-label="Cerrar formulario de matrícula"><svg><use href="#close"/></svg></button></div>
+    <p class="muted small">Selecciona un alumno y el curso en el que se matriculará.</p>
+    <form id="picker-form" class="picker-search"><label class="field">1. Buscar alumno<div class="search-box"><svg><use href="#search"/></svg><input id="picker-search" type="search" maxlength="100" placeholder="Nombre o correo del alumno"></div></label><button class="button secondary" type="submit">Buscar</button></form>
+    <div id="picker-status" class="small" role="status"></div>
+    <div id="picker-results" class="picker-results" role="group" aria-label="Seleccionar alumno"></div>
+    <div class="picker-pagination"><button id="picker-prev" type="button" class="plain-button text-button">← Anteriores</button><button id="picker-next" type="button" class="plain-button text-button">Más alumnos →</button></div>
+    <div id="selected-student" class="selected-student" hidden></div>
+    <form id="enrollment-form">
+      <label class="field">2. Seleccionar curso<select id="enrollment-course" name="curso_id" required><option value="">Selecciona un curso</option></select></label>
+      <p class="hint">Solo se pueden matricular alumnos y cursos activos.</p>
+      <div id="enrollment-error" class="error-box" role="alert" hidden></div>
+      <div class="dialog-actions"><button type="button" class="button secondary" data-close="enrollment-dialog">Cancelar</button><button id="enrollment-submit" type="submit" class="button primary">Registrar matrícula</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

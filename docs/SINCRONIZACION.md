@@ -26,7 +26,7 @@ Después de clonar e iniciar Docker Desktop:
 .\scripts\iniciar-local.ps1
 ```
 
-Si no existe el volumen `inudi-local-postgres`, el arranque restaura el último SQL versionado. Si el volumen ya existe, se conservan sus datos. Luego se aplican migraciones pendientes antes de actualizar la API; esto permite incorporar alumnos/matrículas sin perder cursos anteriores. La aplicación queda en `http://127.0.0.1:8010/docs` (documentación de la API; interfaz de usuario pendiente).
+Si no existe el volumen `inudi-local-postgres`, el arranque restaura el último SQL versionado. Si el volumen ya existe, se conservan sus datos. Luego se aplican migraciones pendientes antes de actualizar la API; esto permite incorporar alumnos/matrículas sin perder cursos anteriores. Las pantallas quedan en `http://127.0.0.1:8010/` y la documentación de la API en `/docs`.
 
 Las imágenes y programas son parte del entorno instalado y se reconstruyen/descargan desde referencias y dependencias fijadas. Los datos del proyecto se conservan mediante SQL consistentes y logs versionados; no se depende de copiar a ciegas archivos activos del volumen Docker. Otra carpeta de trabajo en esta PC puede compartir el mismo volumen Compose: clonar por sí solo no crea un entorno aislado. Las pruebas de recreación deberán preparar un entorno independiente y conservar intacto el volumen actual.
 

@@ -1,10 +1,10 @@
 # Arquitectura propuesta
 
-Estado: arquitectura objetivo local en esta única PC, por decisión del usuario del 2026-12-07; segunda etapa de la API implementada. El dimensionamiento de la pila local sigue pendiente. Ver [Configuración](CONFIGURACION.md) y [Plan completo](PLAN_DE_TRABAJO.md).
+Estado: arquitectura objetivo local en esta única PC, por decisión del usuario del 2026-12-07; tercera etapa implementada con interfaz web y API. El dimensionamiento de la pila local sigue pendiente. Ver [Configuración](CONFIGURACION.md) y [Plan completo](PLAN_DE_TRABAJO.md).
 
 ## Base local implementada
 
-Docker Compose inicia FastAPI y PostgreSQL en un solo equipo. La API publica `127.0.0.1:8010`, consulta cursos, registra/consulta alumnos y matrículas y escribe logs en el repositorio. PostgreSQL usa red interna y volumen persistente; sus datos se exportan a SQL versionados. No hay todavía interfaz, réplicas, Kubernetes, Spark, reportes, dashboards ni nube.
+Docker Compose inicia FastAPI y PostgreSQL en un solo equipo. FastAPI publica `127.0.0.1:8010`, sirve las pantallas HTML/CSS/JavaScript en `/`, recursos en `/assets/`, consulta cursos, registra/consulta alumnos y matrículas y escribe logs en el repositorio. La interfaz consulta la API del mismo origen; no añade un servidor o puerto. PostgreSQL usa red interna y volumen persistente; sus datos se exportan a SQL versionados. No hay todavía réplicas, Kubernetes, Spark, reportes, dashboards ni nube.
 
 Relaciones implementadas: `alumnos (1) -> (N) matriculas (N) <- (1) cursos`. El correo normalizado de alumno y el par alumno/curso tienen restricciones únicas. Se valida actividad de ambas referencias dentro de la transacción de matrícula. Una migración versionada añade estas entidades a los volúmenes existentes sin reinicializar el catálogo.
 
@@ -13,7 +13,7 @@ Relaciones implementadas: `alumnos (1) -> (N) matriculas (N) <- (1) cursos`. El 
 | Componente | Responsabilidad | Consideraciones |
 | --- | --- | --- |
 | Entrada localhost y balanceo | Recibir tráfico del usuario y distribuirlo. | Publicar solo la entrada necesaria en esta PC y aislar procesamiento/datos dentro del laboratorio. |
-| Interfaz web | Consultar cursos, registrar matrículas y mostrar resultados. | Interfaz pequeña; no reconstruir un LMS completo. |
+| Interfaz web | Consultar cursos, registrar alumnos/matrículas y mostrar registros. | Implementada con HTML/CSS/JavaScript locales. Resultados de Spark pendientes; no reconstruir un LMS completo. |
 | Servicio de matrículas | Validar y registrar operaciones. | Propuesta inicial: 2 réplicas sin estado, con recursos declarados. La cantidad no es una exigencia fija de la guía. |
 | Servicio de reportes | Exponer resultados agregados. | Separar consulta de resultados y ejecución del trabajo distribuido. |
 | PostgreSQL | Persistencia transaccional del prototipo. | Cursos, alumnos y matrículas implementados; integridad, respaldo y restauración a otra base local comprobados. |

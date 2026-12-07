@@ -1,6 +1,6 @@
 # API local de alumnos y matrículas
 
-Versión `0.2.0`. Base: `http://127.0.0.1:8010`. Documentación interactiva: `/docs`. Es un prototipo local con datos ficticios; todavía no tiene interfaz de usuario ni autenticación.
+Versión `0.3.0`. Base: `http://127.0.0.1:8010`. Documentación interactiva: `/docs`. La interfaz de usuario está en `/`; ver [Pantallas locales](INTERFAZ_LOCAL.md). Es un prototipo local con datos ficticios y sin autenticación. El resumen JSON antes disponible en `/` se consulta ahora en `/api/v1`; los contratos de alumnos, cursos y matrículas no cambian.
 
 ## Operaciones
 

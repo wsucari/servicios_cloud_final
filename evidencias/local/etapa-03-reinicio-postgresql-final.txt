@@ -1,0 +1,4 @@
+ Container inudi-local-postgres-1 Starting 
+ Container inudi-local-postgres-1 Started 
+ Container inudi-local-postgres-1 Waiting 
+ Container inudi-local-postgres-1 Healthy 

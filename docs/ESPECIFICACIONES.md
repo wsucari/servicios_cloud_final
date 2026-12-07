@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Estado: segunda etapa local implementada; catálogo, alumnos, matrículas y prevención de duplicados. Siguiente: interfaz web. Actualización de alcance: 2026-12-07, America/Lima; todos los componentes se ejecutarán en esta única PC.
+Estado: tercera etapa local implementada; pantallas de cursos, alumnos y matrículas con prevención de duplicados. Siguiente: recursos y recuperación local. Actualización de alcance: 2026-12-07, America/Lima; todos los componentes se ejecutarán en esta única PC.
 
 ## Caso empresarial
 
@@ -25,7 +25,7 @@ Implementar un módulo acotado de matrículas y análisis de actividad sobre un 
 | F07 | Consultar resultados | Mostrar los resultados analíticos o hacerlos accesibles mediante un servicio. |
 | F08 | Registrar actividad técnica | Producir logs de solicitudes, estados y tiempos para pruebas y análisis. |
 
-Las pantallas iniciales propuestas son catálogo, registro/consulta de matrículas y reportes. La carga de datos históricos puede ser un script en lugar de una pantalla adicional.
+Las pantallas implementadas son catálogo de cursos, alumnos y registro/consulta de matrículas. Los reportes siguen pendientes de Spark. La carga de datos históricos puede ser un script en lugar de una pantalla adicional.
 
 ## Requisitos originales y adaptación acordada
 
@@ -53,7 +53,7 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos e
 - F03 implementado: consultas por ID y filtros de alumno, curso, estado y fechas UTC; listas paginadas.
 - F04 implementado: correo único normalizado y una matrícula por alumno/curso, protegidos también ante concurrencia por PostgreSQL.
 - F05 tiene entradas de pruebas funcionales conservadas, pero el dataset masivo sigue pendiente. F06 y F07 siguen pendientes.
-- Todavía no hay interfaz web del sistema; `/docs` documenta la API.
+- Interfaz web implementada en `/`: catálogo con búsqueda, alta/consulta de alumnos, selección y registro de matrículas, filtros, paginación y mensajes de conflicto/disponibilidad. Fechas mostradas en Lima; filtros diarios UTC. Ver [Pantallas locales](INTERFAZ_LOCAL.md). `/docs` conserva la documentación técnica de la API.
 
 ## Reglas de la segunda etapa
 
@@ -74,7 +74,7 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos e
 
 ## Pendientes de definición
 
-1. Diseñar la interfaz de usuario para las operaciones ya disponibles en la API.
+1. Medir consumo de la aplicación con interfaz y preparar su integración local con los módulos pendientes.
 2. Actualizar la medición de capacidad de esta PC y medir consumo por servicio; referencia anterior: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
 3. Elegir distribución Kubernetes local y perfiles de ejecución después de medir recursos.
 4. Fijar dataset, métricas de éxito y alcance del fallo controlado.

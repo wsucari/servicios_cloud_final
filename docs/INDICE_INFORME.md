@@ -76,6 +76,8 @@ Actualización 2026-12-07: la ejecución será completamente local. El capítulo
 
 4.9. Incidencias, correcciones y limitaciones del prototipo.
 
+4.10. Interfaz local: flujo de cursos, alumnos y matrículas; validaciones, duplicados, paginación y evidencias de navegador. Ver [Pantallas locales](INTERFAZ_LOCAL.md).
+
 ## 5. Conclusiones y recomendaciones técnicas
 
 5.1. Cumplimiento comprobado de objetivos/requisitos, adaptaciones y brechas de alcance.
