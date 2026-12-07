@@ -4,7 +4,7 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 
 | ID | Fecha | Decisión | Motivo y origen | Estado |
 | --- | --- | --- | --- | --- |
-| D001 | 2026-12-04 | Usar un solo repositorio en la raíz para documentación, material, sistema y datos. | Petición explícita del usuario para trabajar entre PC y laptop. | Confirmada |
+| D001 | 2026-12-04 | Usar un solo repositorio en la raíz para documentación, material, sistema y datos. | Petición inicial de conservar todo; entonces se anotó trabajo entre PC y laptop. | Repositorio confirmado; alcance corregido a una PC por D024 |
 | D002 | 2026-12-04 | Versionar todo, incluidos PDF, temporales, archivos locales portables y respaldos; sin patrones de exclusión. | Evitar trabajo que quede únicamente en un equipo. Petición explícita del usuario. | Confirmada |
 | D003 | 2026-12-04 | Registrar futuras especificaciones, índice, configuración, decisiones y avances dentro del repositorio. | Petición explícita del usuario de conservar todas las anotaciones. | Confirmada |
 | D004 | 2026-12-04 | Conservar Git, `main`, el historial y `origin` existentes. | La raíz ya tenía el commit `d2dad6f` y remoto configurado; los 25 PDF ya estaban versionados. | Confirmada por inspección |
@@ -18,15 +18,16 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 | D012 | 2026-12-04 | Usar Python/FastAPI y PostgreSQL para la base local; HTML/CSS/JavaScript para la interfaz posterior. | Decisión de implementación al iniciar el sistema solicitado; la guía no impone lenguaje ni framework web. | API/BD aplicadas; interfaz pendiente |
 | D013 | 2026-12-04 | Empezar con API y catálogo persistente, después alumnos y matrículas. | Trabajo paso a paso y PC de aproximadamente 8 GiB RAM; los demás módulos se incorporarán por etapas. | Aplicada |
 | D014 | 2026-12-04 | Publicar solo la API en 127.0.0.1:8010 y mantener PostgreSQL en red interna. | El puerto 8000 ya estaba ocupado. Se conservó el servicio existente. | Aplicada |
-| D015 | 2026-12-04 | Exportar SQL antes de sincronizar; restaurarlo al iniciar en un equipo sin volumen. | Materializar la portabilidad de datos pedida por el usuario; restauración con SHA-256 y transacción, sin borrar la base completa. | Implementada; ensayo en laptop pendiente |
+| D015 | 2026-12-04 | Exportar SQL antes de sincronizar; restaurarlo al iniciar en un entorno sin volumen. | Conservar datos recuperables; restauración con SHA-256 y transacción, sin borrar la base completa. | Implementada; restauración en otra base local probada; alcance de una PC según D024 |
 | D016 | 2026-12-04 | Desactivar telemetría nativa de FastAPI en esta etapa y conservar logs propios. | Se observó incompatibilidad de FastAPI 0.165.1 con la firma get_logger de OpenTelemetry API 1.46.0. Se conservaron incidencia y solución. | Aplicada |
 | D017 | 2026-12-04 | Identificar alumnos por correo validado, recortado y en minúsculas, con unicidad en PostgreSQL. | Evitar altas duplicadas incluso con solicitudes simultáneas. Los nombres no son identificadores únicos. | Implementada y probada |
 | D018 | 2026-12-04 | Permitir una matrícula por alumno/curso con restricción UNIQUE y claves foráneas. | Petición del usuario de evitar duplicados. Se comprobó concurrencia de ocho solicitudes y rechazo SQL directo. | Implementada y probada |
-| D019 | 2026-12-04 | Actualizar bases con migraciones numeradas, inmutables después de aplicar, registradas con SHA-256. | Conservar cursos/datos en PC y laptop, sin reinicializar el volumen. Respaldar antes de cambiar y aplicar dentro de transacción. | Implementada y probada |
+| D019 | 2026-12-04 | Actualizar bases con migraciones numeradas, inmutables después de aplicar, registradas con SHA-256. | Conservar cursos/datos sin reinicializar el volumen. Respaldar antes de cambiar y aplicar dentro de transacción. | Implementada y probada; ejecución en una PC según D024 |
 | D020 | 2026-12-04 | Mantener por ahora matrícula ACTIVA sin cohortes, reingresos o anulación; fechas de API/filtros en UTC. | Alcance acotado de esta etapa. La interfaz y futuros cambios del proceso se abordarán después. | Aplicada |
 | D021 | 2026-12-07 | Ejecutar todo el sistema y sus componentes en local, sin desplegar en nube ni contratar hosting. | Instrucción explícita del usuario. Se mantiene GitHub para sincronizar archivos, según el acuerdo previo. Reemplaza D008. | Confirmada |
 | D022 | 2026-12-07 | Conservar la comparación física/cloud como análisis teórico y registrar la diferencia entre despliegue local y guía híbrida/cloud. | Mantener trazabilidad académica sin desplegar servicios externos ni afirmar aceptación docente no comprobada. | Planificada; aceptación académica no verificada |
-| D023 | 2026-12-07 | Dimensionar la pila local antes de integrar todos los servicios; evaluar uno o dos equipos en LAN según mediciones. | La PC tiene aproximadamente 7.8 GiB RAM; la laptop no está medida. No se garantiza que toda la pila quepa en un solo host. | Evaluación pendiente |
+| D023 | 2026-12-07 | Dimensionar la pila local antes de integrar todos los servicios; evaluar uno o dos equipos en LAN según mediciones. | Se había supuesto una laptop adicional; el usuario corrigió esa suposición. | Reemplazada por D024; no se evaluarán otros equipos |
+| D024 | 2026-12-07 | Desarrollar y ejecutar todos los componentes únicamente en esta PC; conservar GitHub para versionar todos los archivos. | Aclaración explícita del usuario: solo dispone de esta PC. Elimina tareas de laptop y reparto entre máquinas. Medir recursos y ajustar cuotas/perfiles aquí; viabilidad integrada todavía pendiente. | Confirmada; reemplaza D023 y las referencias anteriores a trabajo entre equipos |
 
 ## Plantilla de nueva entrada
 

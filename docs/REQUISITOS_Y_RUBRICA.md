@@ -8,13 +8,15 @@ Estado: segunda etapa local implementada: catálogo, alumnos, matrículas e inte
 
 ## Adaptación acordada el 2026-12-07
 
-El usuario decidió ejecutar todo el sistema en local. No habrá despliegue ni contratación cloud. Se mantiene GitHub como medio de sincronización de archivos y se conserva la guía original sin modificaciones.
+El usuario decidió ejecutar todo el sistema en esta única PC. No habrá despliegue ni contratación cloud. Se mantiene GitHub para versionar todos los archivos y se conserva la guía original sin modificaciones.
+
+La aclaración de una sola PC queda registrada en D024; ver [revisión documental y del respaldo existente](../evidencias/local/revision-pc-unica-2026-12-07.txt). Esta revisión no ejecuta nuevamente pruebas funcionales ni completa módulos pendientes.
 
 La guía pide un prototipo híbrido/cloud; la aceptación académica de reemplazarlo por un laboratorio local no está comprobada. Esa diferencia debe declararse en informe y sustentación. El plan local continúa por instrucción del usuario, sin presentar esa adaptación como conformidad docente.
 
 | Exigencia original | Trabajo adoptado | Límite que se debe declarar |
 | --- | --- | --- |
-| Despliegue híbrido/cloud | Laboratorio ejecutado en los equipos locales disponibles. | No se demuestra despliegue en un proveedor ni una nube híbrida real. |
+| Despliegue híbrido/cloud | Laboratorio ejecutado únicamente en esta PC. | No se demuestra despliegue en un proveedor ni una nube híbrida real. |
 | Subredes públicas/privadas | Redes del laboratorio, entrada controlada y aislamiento de servicios/datos. | Una red Docker o una política Kubernetes no es una VPC de proveedor. |
 | Modelos de despliegue/servicio | Explicación conceptual y justificación del laboratorio local. | No se presentan IaaS/PaaS contratados como servicios ejecutados. |
 | Comparativa física frente a nube | Dimensionamiento y comparación técnica/económica teóricos. | No requiere activar cuentas ni desplegar recursos externos. |

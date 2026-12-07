@@ -4,7 +4,7 @@ Actualizado: 2026-12-07, America/Lima. Plan anterior conservado en [Histórico 2
 
 ## Decisión vigente
 
-Todo el sistema y sus servicios se ejecutarán en local. No se contratarán ni desplegarán servicios en AWS, Azure, Google Cloud u otro hosting. Se mantiene GitHub para sincronizar archivos entre PC y laptop.
+Todo el sistema y sus servicios se ejecutarán en esta única PC. No se planifica un segundo equipo. No se contratarán ni desplegarán servicios en AWS, Azure, Google Cloud u otro hosting. Se mantiene GitHub para versionar y conservar todos los archivos. La aclaración del usuario queda registrada en D024 y reemplaza la alternativa de varios equipos de D023.
 
 Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido/cloud. La diferencia está registrada en [Requisitos y rúbrica](REQUISITOS_Y_RUBRICA.md); no se presupone aceptación del docente. La comparación física frente a nube se conserva como análisis documental, sin desplegar servicios externos.
 
@@ -18,7 +18,7 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 | 1 | Base local y catálogo | Hecho | FastAPI/PostgreSQL en Docker, cursos y salud de servicios. |
 | 2 | Alumnos y matrículas | Hecho | Registro/consultas, filtros y duplicados protegidos por PostgreSQL. |
 | 3 | Interfaz web | Siguiente | Registrar y consultar desde pantallas del sistema. |
-| 4 | Recursos, red y portabilidad local | Parcial | Entorno reproducible y restauración real en laptop. |
+| 4 | Recursos, red y recuperación local | Parcial | Consumo medido y entorno reproducible en esta misma PC. |
 | 5 | Kubernetes local | Pendiente | Réplicas, balanceo, persistencia y aislamiento comprobados. |
 | 6 | Dataset, Spark y reportes | Pendiente | Master + 2 Workers, procesamiento y resultados en el sistema. |
 | 7 | Prometheus y Grafana locales | Pendiente | CPU, RAM, latencia y disponibilidad visibles. |
@@ -66,19 +66,19 @@ Tecnología propuesta vigente: HTML, CSS y JavaScript sobre la API actual.
 
 Criterio de salida: completar una matrícula desde las pantallas y comprobar que repetirla no crea otro registro. La documentación `/docs` no sustituye estas pantallas. Los reportes analíticos se añadirán en el paso 6, cuando existan resultados de Spark.
 
-## Paso 4. Capacidad, red y portabilidad - parcial
+## Paso 4. Capacidad, red y recuperación local - parcial
 
 - [x] PC revisada: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
 - [x] Scripts de inicio, migración, respaldo, restauración y sincronización.
 - [x] Restauración verificada en otra base del servidor local.
-- [ ] Revisar RAM, CPU y espacio disponible en la laptop y actualizar medición de la PC.
+- [ ] Actualizar medición de RAM, CPU y espacio disponible de esta PC.
 - [ ] Medir consumo de los servicios y reservar capacidad para recuperación y pruebas.
-- [ ] Probar clon, inicio y restauración reales en la laptop; comparar filas y secuencias.
+- [ ] Verificar recreación del entorno y restauración en una base o entorno local independiente de esta PC; comparar filas y secuencias sin sobrescribir el volumen de trabajo.
 - [ ] Definir puertos, DNS y conectividad permitida entre servicios; verificar aislamiento de datos.
 - [ ] Documentar límites efectivos de CPU, RAM, almacenamiento y red según el runtime; señalar los que no se puedan aplicar.
 - [ ] Definir perfiles de ejecución y comandos de inicio/cierre que conserven todos los datos.
 
-No está comprobado que la pila completa de Kubernetes, Spark y monitoreo quepa simultáneamente en esta PC. Si la medición muestra recursos insuficientes, evaluar repartir servicios entre PC y laptop por una LAN local, manteniendo una sola fuente de datos de negocio. Git transporta respaldos, no replica una base activa en tiempo real.
+No está comprobado que la pila completa de Kubernetes, Spark y monitoreo quepa simultáneamente en esta PC. Se medirán cuotas y perfiles de ejecución, desarrollando por etapas dentro de esta máquina. La viabilidad de la demostración integrada debe verificarse; si faltan recursos, se documentará el límite y se ajustará el tamaño del laboratorio, sin incorporar otra máquina ni servicios externos por iniciativa propia. Git conserva respaldos; no replica una base activa en tiempo real.
 
 ## Paso 5. Orquestación local
 
@@ -124,7 +124,7 @@ Criterio de salida: métricas almacenadas en TSDB y dashboards con actividad rea
 - [ ] Medir el tiempo de recuperación y verificar integridad de matrículas/resultados.
 - [ ] Guardar evidencia antes/durante/después y documentar fallos, correcciones y límites.
 
-La primera prueba propuesta es sobre una réplica de aplicación. La caída de Worker o de un equipo completo es una extensión que se ensayará solo si la arquitectura preparada permite demostrarla. No se requiere afirmar recuperación de fallos que no se probaron.
+La primera prueba propuesta es sobre una réplica de aplicación; la caída de un Worker también puede ensayarse dentro de esta PC. Todos comparten el mismo equipo físico: no se demostrará continuidad ante el apagado de la PC ni se atribuirá ese resultado a las pruebas de procesos o contenedores.
 
 ## Paso 9. Data center y comparación documental
 
@@ -154,7 +154,7 @@ Este paso produce documentos y cálculos: no compra hardware, no crea cuentas cl
 - Conservar código, SQL, datasets, salidas, logs, capturas y temporales; sin `.gitignore`.
 - Respaldar datos modificados y comprobar que los archivos estén incluidos en Git y en el remoto al sincronizar.
 - No marcar tareas terminadas por tener archivos de configuración sin haberlas ejecutado y probado.
-- Documentar límites de un laboratorio sobre uno o dos equipos sin atribuirle disponibilidad de producción.
+- Documentar límites del laboratorio sobre esta única PC sin atribuirle disponibilidad de producción.
 
 No se fijan fechas ni horas de trabajo por paso: falta confirmar la fecha de entrega y la disponibilidad del equipo. Las tareas de diseño físico e informe pueden avanzar en paralelo, pero las conclusiones de rendimiento deben basarse en pruebas reales.
 

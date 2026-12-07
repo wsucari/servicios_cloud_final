@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Estado: segunda etapa local implementada; catálogo, alumnos, matrículas y prevención de duplicados. Siguiente: interfaz web. Actualización de alcance: 2026-12-07, America/Lima; todos los componentes se ejecutarán en local.
+Estado: segunda etapa local implementada; catálogo, alumnos, matrículas y prevención de duplicados. Siguiente: interfaz web. Actualización de alcance: 2026-12-07, America/Lima; todos los componentes se ejecutarán en esta única PC.
 
 ## Caso empresarial
 
@@ -31,7 +31,7 @@ Las pantallas iniciales propuestas son catálogo, registro/consulta de matrícul
 
 La guía pide un prototipo híbrido/cloud con red pública/privada, almacenamiento justificado, Docker, orquestación con réplicas, procesamiento distribuido, TSDB/dashboards, escalabilidad y recuperación automática. La matriz original se conserva en [Requisitos y rúbrica](REQUISITOS_Y_RUBRICA.md).
 
-Por instrucción del usuario del 2026-12-07, se implementarán los componentes en local. Las redes se describirán como redes del laboratorio, sin presentarlas como una VPC de proveedor. La aceptación académica de esta adaptación no está documentada. El cuadro físico/cloud se elaborará teóricamente, sin aprovisionamiento externo.
+Por instrucción del usuario del 2026-12-07, se implementarán los componentes en esta única PC. Los nodos y Workers serán procesos o contenedores locales. Las redes se describirán como redes del laboratorio, sin presentarlas como una VPC de proveedor. La aceptación académica de esta adaptación no está documentada. El cuadro físico/cloud se elaborará teóricamente, sin aprovisionamiento externo.
 
 La aplicación es el soporte para demostrar estas capacidades. Un formulario funcionando por sí solo no completa el proyecto.
 
@@ -75,7 +75,7 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos e
 ## Pendientes de definición
 
 1. Diseñar la interfaz de usuario para las operaciones ya disponibles en la API.
-2. Revisar capacidad de la laptop; PC revisada: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
+2. Actualizar la medición de capacidad de esta PC y medir consumo por servicio; referencia anterior: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
 3. Elegir distribución Kubernetes local y perfiles de ejecución después de medir recursos.
 4. Fijar dataset, métricas de éxito y alcance del fallo controlado.
 5. Definir integrantes y fecha calendario de entrega según la programación del curso.

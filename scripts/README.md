@@ -11,6 +11,6 @@
 | `migrar_base_datos.py` | Aplica SQL numerados con registro SHA-256, respaldo previo y transacción; no reinicializa datos. |
 | `verificar_matriculas.py` | Prueba alumnos/matrículas, duplicados concurrentes y por SQL, filtros y restauración de datos/secuencias; conserva datos y evidencias de cada ejecución. |
 
-Usar desde la raíz según [Sincronización](../docs/SINCRONIZACION.md). Los scripts conservan rutas relativas al repositorio y no requieren la misma unidad o nombre de carpeta en la laptop.
+Usar desde la raíz según [Sincronización](../docs/SINCRONIZACION.md). Los scripts conservan rutas relativas al repositorio para permitir recuperación local sin depender de una unidad o nombre de carpeta particular.
 
 `sincronizar.ps1` actualiza el respaldo antes de incluir los archivos cuando existe `datos/respaldos/ultimo.json`. Requiere Docker Desktop iniciado y Python 3.11 o posterior. Si PostgreSQL estaba detenido, se inicia solo para respaldar y se vuelve a detener; no se inicia la API en ese caso. Si el respaldo falla, no se continúa con la subida.

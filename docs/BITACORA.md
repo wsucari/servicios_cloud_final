@@ -195,6 +195,20 @@ La API queda disponible en `http://127.0.0.1:8010/docs`. Próximo paso funcional
 - Las verificaciones de cierre de esta documentación son enlaces/coherencia, ausencia de `.gitignore`, cobertura de archivos y comparación del commit local con el remoto al sincronizar. No se añaden pruebas que repitan la documentación.
 - Se conservan PDF, temporales, datos, respaldos e historial previos; no se realiza limpieza.
 
+## 2026-12-07 - Aclaración: todo en esta única PC
+
+- El usuario aclaró que solo dispone de esta PC y que todo se realizará aquí. Se registra D024; reemplaza la alternativa de varios equipos de D023 y las referencias anteriores a trabajo entre PC y laptop.
+- Corregidos AGENTS, README, plan, arquitectura, especificaciones, configuración, matriz de requisitos, índice, lineamientos y documentación de versionado/recuperación. Las tareas vigentes ya no dependen de otra máquina.
+- GitHub se conserva para versionar todos los archivos. El sistema y sus servicios se ejecutarán en esta misma PC; no se autoriza despliegue externo.
+- Se medirá el consumo y se ajustarán cuotas/perfiles dentro de esta máquina. La referencia anterior es de aproximadamente 7.8 GiB RAM; la viabilidad de toda la pila simultánea sigue pendiente de comprobación.
+- Las pruebas de fallo previstas serán de procesos, réplicas o Workers locales; no se presentarán como continuidad ante la pérdida física de la PC.
+- El avance no cambia: pasos 0 a 2 terminados; siguiente paso 3, interfaz web. No se implementó otra funcionalidad en esta sesión.
+- Se corrigió únicamente el texto informativo `limite` de `scripts/verificar_local.py`, para que las futuras evidencias describan el alcance real de una sola PC. No cambió la lógica ni se ejecutaron pruebas funcionales.
+- Se conservan la bitácora, decisiones y evidencias anteriores como historial; sus menciones a otro equipo no representan el plan vigente.
+- No se inició Docker ni se accedió o modificó PostgreSQL, esquemas o datasets. Se validó el respaldo existente `datos/respaldos/inudi-20261204T215700103764Z.sql`, de 2026-12-04 UTC: SHA-256 `46b1bc802de87b9f479b0f9b0f23d0d01d53044bcaa007ce129bcc68b869ac1b`, 8387 bytes, ambos coinciden con `ultimo.json`. No es una nueva exportación ni una inspección del volumen actual.
+- Verificados enlaces locales de Markdown, ausencia de `.gitignore` y sintaxis del verificador sin ejecutarlo. Resultado conservado en [revisión de PC única](../evidencias/local/revision-pc-unica-2026-12-07.txt).
+- Cierre: inclusión forzada de todos los archivos, auditoría `scripts/verificar-versionado.ps1`, revisión del diff, commit y subida a `origin/main`; la coincidencia de hashes local/remoto se comprueba después de subir.
+
 ## Plantilla para nuevas sesiones
 
 ```text

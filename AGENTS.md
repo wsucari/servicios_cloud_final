@@ -4,8 +4,8 @@
 
 - Este repositorio corresponde al proyecto final del curso Servicios Cloud. La guía principal es `Proyecto_Final_Indicaciones.pdf`.
 - La propuesta académica es un prototipo de matrículas y análisis de actividad para una plataforma de cursos inspirada en INUDI Perú. No asumir acceso a su plataforma real ni modificar producción.
-- Decisión vigente del usuario, 2026-12-07: ejecutar todo el sistema y sus servicios en local. No desplegar en proveedores cloud ni hosting externo, ni crear cuentas, créditos o recursos de nube para este proyecto salvo nueva instrucción explícita.
-- Se mantiene GitHub para sincronizar los archivos entre PC y laptop; esto no constituye un despliegue del sistema. Docker, Kubernetes, Spark y monitoreo se planifican como laboratorio local.
+- Decisión vigente del usuario, 2026-12-07: ejecutar todo el sistema y sus servicios en esta única PC. No planificar una laptop, un segundo equipo ni distribución entre máquinas. No desplegar en proveedores cloud ni hosting externo, ni crear cuentas, créditos o recursos de nube para este proyecto salvo nueva instrucción explícita.
+- Se mantiene GitHub para versionar y conservar todos los archivos del proyecto; esto no constituye un despliegue del sistema. Docker, Kubernetes, Spark y monitoreo se planifican como laboratorio local en esta PC, sujeto a medición de recursos.
 - La guía original pide un prototipo híbrido/cloud. Conservar esa exigencia y documentar la adaptación local; no afirmar que redes locales equivalen a una VPC ni que el docente ya aceptó el cambio.
 - Responder al usuario en español, de forma breve y concreta. Los detalles extensos deben guardarse en los documentos del repositorio.
 - Distinguir siempre requisitos de la guía, propuestas, decisiones confirmadas y elementos pendientes. No presentar una propuesta de arquitectura o proveedor como obligación del docente.
@@ -13,7 +13,7 @@
 
 ## Conservar y versionar todo
 
-- El usuario exige que el trabajo completo viaje entre su PC y su laptop mediante Git: código, documentación, PDF, temporales, datos, respaldos, configuraciones locales portables, archivos ocultos de trabajo y binarios.
+- El usuario exige versionar el trabajo completo mediante Git: código, documentación, PDF, temporales, datos, respaldos, configuraciones locales portables, archivos ocultos de trabajo y binarios. La ejecución se realiza en una sola PC.
 - No crear archivos `.gitignore`, ni siquiera vacíos o con solo comentarios. No generarlos en la raíz ni en los componentes del proyecto.
 - No añadir exclusiones a `.git/info/exclude`, atributos de exportación o reglas similares sin una instrucción explícita posterior del usuario.
 - No borrar temporales, datasets, respaldos o archivos derivados por considerarlos prescindibles. Conservarlos y registrarlos. Una petición de análisis no autoriza su limpieza posterior.
@@ -24,11 +24,11 @@
 - Si un límite del alojamiento bloquea un archivo, resolverlo mediante un mecanismo versionado como Git LFS. No omitirlo silenciosamente.
 - No modificar configuraciones globales de Git ni reemplazar remotos o historial existentes para facilitar una sincronización.
 
-## Datos y configuración entre equipos
+## Datos, configuración y recuperación local
 
 - Emplear datos simulados para el prototipo. Preparar configuración de desarrollo portable y documentada, con credenciales de prueba cuando sean necesarias.
 - No dejar la única copia de información necesaria en un volumen Docker, servicio remoto, carpeta externa al repositorio o base de datos local.
-- Antes de dar por terminada una funcionalidad con persistencia, implementar y verificar la exportación a `datos/respaldos/` y la restauración en otro entorno. Integrar después esa exportación en el cierre de sesión y documentar su ejecución.
+- Antes de dar por terminada una funcionalidad con persistencia, implementar y verificar la exportación a `datos/respaldos/` y la restauración en una base o entorno local independiente dentro de esta PC, sin sobrescribir los datos de trabajo. Integrar después esa exportación en el cierre de sesión y documentar su ejecución.
 - Una base de datos en ejecución no se respalda copiando a ciegas sus archivos físicos. Usar un volcado lógico o una copia consistente según el motor.
 - Actualizar el esquema mediante `scripts/migrar_base_datos.py` y SQL numerados. No editar un SQL ya aplicado ni reinicializar el volumen para introducir tablas nuevas; conservar datos y respaldar antes de migrar.
 - Mantener las restricciones de negocio en PostgreSQL: correo de alumno normalizado y único, y matrícula única por alumno/curso. Las comprobaciones de la API por sí solas no sustituyen esas restricciones ante concurrencia.

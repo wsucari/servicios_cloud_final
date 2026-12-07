@@ -2,7 +2,7 @@
 
 El prototipo de [Especificaciones](../docs/ESPECIFICACIONES.md) se construye por etapas. La base actual es Python/FastAPI y PostgreSQL en Docker Compose; la interfaz propuesta será HTML/CSS/JavaScript. La guía no obliga a usar un framework web particular: ver [Tecnología y lineamientos](../docs/TECNOLOGIA_Y_LINEAMIENTOS.md).
 
-Decisión del 2026-12-07: el sistema y sus componentes se ejecutarán completamente en local; no se publicarán en hosting ni proveedores cloud. Se mantiene GitHub para sincronizar archivos. El siguiente paso es la interfaz web; ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
+Decisión del 2026-12-07: el sistema y sus componentes se ejecutarán completamente en esta única PC; no se publicarán en hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. El siguiente paso es la interfaz web; ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
 
 ## Qué funciona ahora
 
@@ -29,7 +29,7 @@ python -B scripts/verificar_matriculas.py
 .\scripts\sincronizar.ps1 -Mensaje 'Avance del sistema local'
 ```
 
-El verificador conserva datos ficticios y prueba duplicados secuenciales/concurrentes, restricciones SQL, filtros y restauración completa en otra base del mismo servidor. Aún falta probar el arranque real en la laptop. Ver [Configuración](../docs/CONFIGURACION.md) y [Sincronización](../docs/SINCRONIZACION.md).
+El verificador conserva datos ficticios y prueba duplicados secuenciales/concurrentes, restricciones SQL, filtros y restauración completa en otra base del mismo servidor en esta PC. Queda pendiente verificar la recreación completa en un entorno local independiente sin alterar el volumen actual. Ver [Configuración](../docs/CONFIGURACION.md) y [Sincronización](../docs/SINCRONIZACION.md).
 
 ## Siguiente etapa
 

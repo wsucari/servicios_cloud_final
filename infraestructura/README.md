@@ -6,6 +6,6 @@ Implementado: `local/compose.yaml`, con API FastAPI y PostgreSQL, healthchecks, 
 
 Las migraciones se ejecutan con `scripts/migrar_base_datos.py`, automáticamente desde el inicio local: respaldo previo a cambios, transacción, bloqueo asesor y SHA-256. No editar una migración ya aplicada; los cambios posteriores requieren otro archivo numerado.
 
-Kubernetes, Spark, Prometheus, Grafana y la topología completa del laboratorio local siguen pendientes. Se medirán los recursos de PC/laptop antes de integrarlos. Compose actual no demuestra alta disponibilidad física del equipo.
+Kubernetes, Spark, Prometheus, Grafana y la topología completa del laboratorio local siguen pendientes. Se medirán los recursos de esta única PC antes de integrarlos. Compose actual no demuestra alta disponibilidad física del equipo.
 
 La [Arquitectura](../docs/ARQUITECTURA.md) describe el objetivo completo. Cada configuración nueva debe acompañarse de comandos reproducibles, recursos usados y actualización del [Registro de configuración](../docs/CONFIGURACION.md).

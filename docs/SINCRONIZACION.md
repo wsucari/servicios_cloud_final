@@ -1,4 +1,4 @@
-# Sincronización entre PC y laptop
+# Versionado completo y recuperación en esta PC
 
 ## Principio
 
@@ -6,11 +6,11 @@ Todo el trabajo necesario debe estar en este repositorio: PDF, documentación, c
 
 Git comparte archivos y su historial. No instala programas ni transporta automáticamente el estado interno de Docker, de un servidor cloud o de una base de datos.
 
-El alcance vigente del 2026-12-07 establece ejecución totalmente local. Se mantiene GitHub para sincronizar los archivos de ambos equipos; subir el repositorio no despliega el sistema ni sus servicios en la nube.
+El alcance vigente del 2026-12-07 establece ejecución totalmente local en esta única PC. Se mantiene GitHub para conservar archivos e historial; subir el repositorio no despliega el sistema ni sus servicios en la nube.
 
-## Primera vez en otro equipo
+## Recrear una copia local cuando sea necesario
 
-Elegir una carpeta de trabajo y clonar:
+El repositorio actual ya está preparado. Si se necesita recuperar una copia, elegir otra carpeta de esta misma PC y clonar; no hace falta hacerlo para cada sesión:
 
 ```powershell
 git clone https://github.com/wsucari/servicios_cloud_final.git
@@ -28,7 +28,7 @@ Después de clonar e iniciar Docker Desktop:
 
 Si no existe el volumen `inudi-local-postgres`, el arranque restaura el último SQL versionado. Si el volumen ya existe, se conservan sus datos. Luego se aplican migraciones pendientes antes de actualizar la API; esto permite incorporar alumnos/matrículas sin perder cursos anteriores. La aplicación queda en `http://127.0.0.1:8010/docs` (documentación de la API; interfaz de usuario pendiente).
 
-Las imágenes y programas son parte del entorno instalado y se reconstruyen/descargan desde referencias y dependencias fijadas. Los datos del proyecto viajan mediante SQL consistentes y logs versionados; no se depende de copiar a ciegas archivos activos del volumen Docker.
+Las imágenes y programas son parte del entorno instalado y se reconstruyen/descargan desde referencias y dependencias fijadas. Los datos del proyecto se conservan mediante SQL consistentes y logs versionados; no se depende de copiar a ciegas archivos activos del volumen Docker. Otra carpeta de trabajo en esta PC puede compartir el mismo volumen Compose: clonar por sí solo no crea un entorno aislado. Las pruebas de recreación deberán preparar un entorno independiente y conservar intacto el volumen actual.
 
 ## Antes de comenzar una sesión
 
@@ -37,9 +37,7 @@ git status --short
 git pull --ff-only
 ```
 
-Si hay trabajo local sin guardar o historias divergentes, conservarlo y resolver la situación antes de continuar. No usar `reset --hard`, `clean`, sobrescrituras ni subidas forzadas para hacer coincidir los equipos.
-
-Trabajar preferentemente en un equipo por vez y subir el cierre de sesión antes de pasar al otro.
+Si hay trabajo local sin guardar o historias divergentes, conservarlo y resolver la situación antes de continuar. No usar `reset --hard`, `clean`, sobrescrituras ni subidas forzadas para hacer coincidir el repositorio local con el remoto.
 
 ## Al terminar una sesión
 
@@ -109,9 +107,9 @@ Para sustituir expresamente el contenido de la base local de la aplicación con 
 python -B scripts/base_datos.py restaurar --destino inudi_matriculas --reemplazar
 ```
 
-Se verifica SHA-256 antes de restaurar y se aplica el SQL en una transacción. No se elimina la base completa; si falla la carga de objetos/datos, la transacción revierte. El arranque utiliza este procedimiento automáticamente solo cuando el equipo todavía no tiene el volumen.
+Se verifica SHA-256 antes de restaurar y se aplica el SQL en una transacción. No se elimina la base completa; si falla la carga de objetos/datos, la transacción revierte. El arranque utiliza este procedimiento automáticamente solo cuando no existe el volumen local.
 
-Se probó exportación, restauración en otra base local, igualdad de datos, cierre y reinicio. La etapa 2 añade verificación de cursos, alumnos, matrículas, registro de migraciones y secuencias de IDs. La laptop aún está pendiente. Las evidencias están en `evidencias/local/etapa-01.json`, `evidencias/local/etapa-02.json` y `tmp/prueba-cierre-reinicio-etapa-01.txt`.
+Se probó exportación, restauración en otra base de esta PC, igualdad de datos, cierre y reinicio. La etapa 2 añade verificación de cursos, alumnos, matrículas, registro de migraciones y secuencias de IDs. Las evidencias están en `evidencias/local/etapa-01.json`, `evidencias/local/etapa-02.json` y `tmp/prueba-cierre-reinicio-etapa-01.txt`. No se planifica un ensayo en otro equipo; queda pendiente verificar la recreación completa en un entorno local independiente, además de las restauraciones ya comprobadas.
 
 Los logs están en `datos/logs/api.jsonl` mediante bind mount y también se versionan. Las sondas operativas periódicas no se registran como actividad académica para el dataset.
 

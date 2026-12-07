@@ -34,7 +34,7 @@ Actualización 2026-12-07: la ejecución será completamente local. El capítulo
 
 2.8. Justificación de decisiones y puntos únicos de fallo identificados.
 
-2.9. Capacidad de los equipos, distribución de servicios y límites del laboratorio.
+2.9. Capacidad de esta única PC, distribución de servicios en contenedores y límites del laboratorio.
 
 ## 3. Diseño de data center empresarial
 
@@ -72,7 +72,7 @@ Actualización 2026-12-07: la ejecución será completamente local. El capítulo
 
 4.7. Fallo controlado: condiciones, recuperación, mediciones y resultado.
 
-4.8. Portabilidad entre PC y laptop: respaldo, restauración y verificación de datos/secuencias; distinguir ensayos locales y prueba real en laptop.
+4.8. Recuperación local: respaldo, restauración en otra base de esta PC y verificación de datos/secuencias; documentar los límites ante un fallo físico del equipo.
 
 4.9. Incidencias, correcciones y limitaciones del prototipo.
 

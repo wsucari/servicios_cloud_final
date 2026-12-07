@@ -53,7 +53,7 @@ def main():
         "cursos": courses,
         "respaldo": backup,
         "restauracion": restored,
-        "limite": "Restauracion verificada en otra base del servidor local; prueba en laptop pendiente.",
+        "limite": "Restauracion verificada en otra base del servidor local de esta PC; no demuestra continuidad ante un fallo fisico del equipo.",
     }
     evidence_path = base_datos.ROOT / "evidencias" / "local" / "etapa-01.json"
     evidence_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,6 +1,6 @@
 # Registro de configuración
 
-Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin duplicados. Decisión del 2026-12-07: todos los servicios se ejecutarán en local, sin aprovisionamiento cloud. Ver [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md).
+Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin duplicados. Decisión del 2026-12-07: todos los servicios se ejecutarán en esta única PC, sin aprovisionamiento cloud. Ver [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md).
 
 ## Configuración conocida
 
@@ -58,7 +58,7 @@ python -B scripts/base_datos.py respaldar
 .\scripts\detener-local.ps1
 ```
 
-`iniciar-local.ps1` espera healthchecks, conserva el volumen existente y restaura el respaldo cuando no hay volumen. Después ejecuta las migraciones y actualiza la API. La restauración aplica SQL en una transacción y verifica SHA-256. La prueba automatizada utiliza otra base local; el ensayo en laptop sigue pendiente.
+`iniciar-local.ps1` espera healthchecks, conserva el volumen existente y restaura el respaldo cuando no hay volumen. Después ejecuta las migraciones y actualiza la API. La restauración aplica SQL en una transacción y verifica SHA-256. La prueba automatizada utiliza otra base local de esta PC; queda pendiente comprobar la recreación completa en un entorno local independiente sin alterar el volumen de trabajo.
 
 ## Esquema, integridad y migraciones
 
@@ -82,7 +82,7 @@ FastAPI 0.165.1 con OpenTelemetry API 1.46.0 produjo inicialmente HTTP 500 en su
 
 - Versiones exactas de runtimes, dependencias, imágenes y herramientas.
 - Comandos para instalar, construir, iniciar, detener y verificar cada componente.
-- Puertos internos, entradas localhost/LAN, rutas, DNS y reglas de acceso del laboratorio.
+- Puertos internos, entradas localhost, rutas, DNS y reglas de acceso entre contenedores de esta PC.
 - Cuotas y reservas de CPU, RAM, almacenamiento y red; mecanismo usado para aplicarlas.
 - Ubicación lógica de los datos, volúmenes, objetos y resultados.
 - Cadena de conexión de desarrollo portable, con credenciales de prueba cuando corresponda.
@@ -90,8 +90,8 @@ FastAPI 0.165.1 con OpenTelemetry API 1.46.0 produjo inicialmente HTTP 500 en su
 - Réplicas mínimas/máximas, métricas, umbrales y tiempos de escalado.
 - Frecuencia y retención de métricas y procedimiento de acceso a interfaces de monitoreo.
 - Fallo ensayado, objetivo de recuperación y recursos necesarios.
-- Capacidad y consumo efectivos de PC/laptop, perfiles de ejecución y costos estimados del laboratorio. Los precios cloud solo se consultarán para el cuadro comparativo teórico, sin contratar servicios.
-- Cómo exportar, identificar, restaurar y validar la base de datos antes de cambiar de equipo.
+- Capacidad y consumo efectivos de esta PC, perfiles de ejecución y costos estimados del laboratorio. Los precios cloud solo se consultarán para el cuadro comparativo teórico, sin contratar servicios.
+- Cómo exportar, identificar, restaurar y validar la base de datos en un entorno independiente dentro de esta PC.
 
 ## Reglas de portabilidad
 

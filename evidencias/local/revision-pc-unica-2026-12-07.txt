@@ -1,0 +1,13 @@
+2026-12-07 - America/Lima - Correccion: una unica PC
+Alcance: documentacion y texto informativo del verificador de etapa 1; sin cambios de logica.
+Enlaces locales Markdown comprobados: 74; rotos: 0.
+Sintaxis Python: ast.parse scripts/verificar_local.py; correcta, sin ejecutar el verificador.
+Archivos .gitignore fuera de la metadata Git: 0.
+Respaldo existente validado: datos/respaldos/inudi-20261204T215700103764Z.sql
+Fecha UTC del respaldo: 2026-12-04T21:57:00.103764+00:00
+SHA-256: 46b1bc802de87b9f479b0f9b0f23d0d01d53044bcaa007ce129bcc68b869ac1b
+Tamano: 8387 bytes; coincide con ultimo.json.
+No se inicio Docker ni se accedio o modifico PostgreSQL; no se exporto un nuevo respaldo.
+Las evidencias historicas se conservan sin reescribir resultados ni repetir pruebas funcionales.
+Comprobaciones Git de cierre: git add -f -A -- .; scripts/verificar-versionado.ps1; git diff --cached --check; commit; push; comparacion HEAD y ls-remote origin refs/heads/main.
+Auditoria de versionado ejecutada: 112 archivos locales y 112 incluidos en Git; cobertura completa, 72.27 MiB. Diff revisado sin errores de espacios.

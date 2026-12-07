@@ -1,6 +1,6 @@
 # Proyecto final de Servicios Cloud: INUDI Perú
 
-Repositorio único para trabajar en la PC y la laptop. Aquí se conservarán el material del curso, las indicaciones, la documentación, el futuro sistema, la infraestructura, los datos, los respaldos, las evidencias y los temporales.
+Repositorio único para desarrollar y ejecutar todo el proyecto en esta PC. Aquí se conservarán el material del curso, las indicaciones, la documentación, el sistema, la infraestructura, los datos, los respaldos, las evidencias y los temporales.
 
 ## Qué vamos a desarrollar
 
@@ -8,7 +8,7 @@ La propuesta de trabajo es un **prototipo de matrículas y análisis de activida
 
 El escenario académico simula alta demanda y fallos de servicios. No se afirma que la plataforma real de INUDI tenga esos problemas. Se utilizarán datos de prueba y un entorno independiente de producción.
 
-**Decisión vigente del 2026-12-07: toda la ejecución será local.** API, base de datos, futura interfaz, Kubernetes, Spark y monitoreo se desarrollarán en los equipos disponibles, sin hosting ni servicios cloud contratados. GitHub se mantiene para sincronizar archivos entre PC y laptop.
+**Decisión vigente del 2026-12-07: toda la ejecución será local en esta única PC.** API, base de datos, futura interfaz, Kubernetes, Spark y monitoreo se desarrollarán aquí, sin hosting ni servicios cloud contratados. GitHub se mantiene para versionar y conservar todos los archivos.
 
 Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento distribuido, monitoreo y resiliencia en un laboratorio local. El diseño físico y la comparación económica frente a nube serán documentales. La guía original pide despliegue híbrido/cloud: esta diferencia queda registrada, sin suponer aceptación del docente.
 
@@ -23,7 +23,7 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 - Los correos de alumnos son únicos y se normalizan; una matrícula alumno/curso no se duplica, incluso con solicitudes concurrentes.
 - **Siguiente paso: interfaz web** para utilizar desde pantallas los cursos, alumnos y matrículas ya disponibles en la API.
 - Kubernetes local, Spark, monitoreo, escalado, fallo controlado e informe siguen pendientes. La autenticación queda fuera del alcance mínimo actual.
-- El dimensionamiento y la prueba real en laptop siguen pendientes. Elegir proveedor, créditos y desplegar en nube dejaron de formar parte del plan.
+- Falta medir la capacidad necesaria para integrar los servicios en esta PC. No se planifica un segundo equipo ni despliegue externo.
 
 ## Por dónde empezar
 
@@ -39,7 +39,7 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 | [Configuración](docs/CONFIGURACION.md) | Tecnologías, parámetros y decisiones todavía pendientes. |
 | [Decisiones](docs/DECISIONES.md) | Qué se decidió, por qué y con qué estado. |
 | [Bitácora](docs/BITACORA.md) | Registro cronológico de avances y verificaciones. |
-| [Sincronización](docs/SINCRONIZACION.md) | Cómo pasar todo el trabajo entre equipos mediante Git. |
+| [Sincronización](docs/SINCRONIZACION.md) | Versionado completo, subida a GitHub y recuperación local de datos. |
 | [Instrucciones del proyecto](AGENTS.md) | Reglas permanentes para asistentes y colaboradores. |
 
 ## Iniciar el sistema local
@@ -70,7 +70,7 @@ Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGU
 
 ## Ruta de trabajo actual
 
-Pasos 0 a 2 terminados: preparación, API/catálogo y alumnos/matrículas. Continúa el paso 3 (interfaz), luego capacidad/red/portabilidad, Kubernetes local, Spark/reportes, monitoreo, pruebas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
+Pasos 0 a 2 terminados: preparación, API/catálogo y alumnos/matrículas. Continúa el paso 3 (interfaz), luego capacidad/red/recuperación en esta PC, Kubernetes local, Spark/reportes, monitoreo, pruebas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
 
 ## Organización
 
@@ -102,7 +102,7 @@ Git no conserva carpetas vacías: se agregan archivos `.gitkeep` donde hagan fal
 
 No se borrarán temporales ni se excluirán archivos para simplificar una entrega. Si el alojamiento Git impide subir un archivo, se resolverá su almacenamiento, por ejemplo con Git LFS, sin dejarlo únicamente en un equipo.
 
-## Trabajo entre equipos
+## Versionado y cierre de sesión
 
 Antes de comenzar una sesión:
 
@@ -118,7 +118,7 @@ Al terminar, desde la raíz:
 
 Cuando existe el manifest `datos/respaldos/ultimo.json`, el script actualiza primero el respaldo PostgreSQL. Después incluye todos los archivos con `git add -f -A`, audita que no quede ningún archivo local fuera del índice, crea el commit cuando corresponde y lo sube a `origin`. Si no puede respaldar, se detiene antes de subir.
 
-La sincronización de archivos no instala dependencias ni inicia servicios en el otro equipo. Esos pasos deberán quedar documentados cuando se construya la aplicación. Para detalles y recuperación de datos, consultar [Sincronización](docs/SINCRONIZACION.md).
+La subida a GitHub conserva archivos e historial; los servicios se inician en esta PC con los scripts locales. Para detalles y recuperación de datos, consultar [Sincronización](docs/SINCRONIZACION.md).
 
 ## Entregables académicos
 
