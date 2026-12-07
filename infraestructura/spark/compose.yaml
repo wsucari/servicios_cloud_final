@@ -1,0 +1,97 @@
+x-spark: &spark
+  image: ${SPARK_IMAGE:?}
+  user: "185:185"
+  networks: [analitica]
+  pids_limit: 320
+  restart: "no"
+  volumes:
+    - ../../datos/analitica:/datos
+    - ../../sistema/analitica:/opt/inudi:ro
+    - ../../tmp/spark:/tmp/spark
+
+services:
+  master:
+    <<: *spark
+    hostname: master
+    entrypoint: ["/opt/spark/bin/spark-class"]
+    command: ["org.apache.spark.deploy.master.Master", "--host", "master", "--port", "7077", "--webui-port", "8080"]
+    environment:
+      JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+      SPARK_DAEMON_MEMORY: 128m
+      SPARK_LOCAL_DIRS: /tmp/spark/${SPARK_RUN}/master
+    cpus: 0.25
+    mem_limit: 256m
+  worker-1:
+    <<: *spark
+    hostname: worker-1
+    entrypoint: ["/opt/spark/bin/spark-class"]
+    command: ["org.apache.spark.deploy.worker.Worker", "--host", "worker-1", "--cores", "1", "--memory", "512m", "--webui-port", "8081", "spark://master:7077"]
+    environment:
+      JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+      SPARK_DAEMON_MEMORY: 128m
+      SPARK_WORKER_DIR: /tmp/spark/${SPARK_RUN}/worker-1
+      SPARK_LOCAL_DIRS: /tmp/spark/${SPARK_RUN}/worker-1-cache
+    cpus: 0.75
+    mem_limit: 896m
+    depends_on: [master]
+  worker-2:
+    <<: *spark
+    hostname: worker-2
+    entrypoint: ["/opt/spark/bin/spark-class"]
+    command: ["org.apache.spark.deploy.worker.Worker", "--host", "worker-2", "--cores", "1", "--memory", "512m", "--webui-port", "8081", "spark://master:7077"]
+    environment:
+      JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+      SPARK_DAEMON_MEMORY: 128m
+      SPARK_WORKER_DIR: /tmp/spark/${SPARK_RUN}/worker-2
+      SPARK_LOCAL_DIRS: /tmp/spark/${SPARK_RUN}/worker-2-cache
+    cpus: 0.75
+    mem_limit: 896m
+    depends_on: [master]
+  driver:
+    <<: *spark
+    hostname: driver
+    entrypoint: ["/opt/spark/bin/spark-submit"]
+    command:
+      - --master
+      - spark://master:7077
+      - --deploy-mode
+      - client
+      - --driver-memory
+      - 512m
+      - --executor-memory
+      - 512m
+      - --conf
+      - spark.driver.host=driver
+      - --conf
+      - spark.driver.bindAddress=0.0.0.0
+      - --conf
+      - spark.cores.max=2
+      - --conf
+      - spark.executor.cores=1
+      - --conf
+      - spark.sql.shuffle.partitions=8
+      - --conf
+      - spark.default.parallelism=8
+      - --conf
+      - spark.sql.adaptive.enabled=false
+      - --conf
+      - spark.eventLog.enabled=true
+      - --conf
+      - spark.eventLog.compress=false
+      - --conf
+      - spark.eventLog.dir=file:/datos/${SPARK_RUN}/eventos
+      - --conf
+      - spark.local.dir=/tmp/spark/${SPARK_RUN}/driver
+      - /opt/inudi/procesar.py
+      - ${SPARK_RUN}
+    environment:
+      JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+      PYSPARK_PYTHON: python3
+      PYTHONUNBUFFERED: "1"
+    cpus: 0.75
+    mem_limit: 768m
+    depends_on: [worker-1, worker-2]
+
+networks:
+  analitica:
+    internal: true

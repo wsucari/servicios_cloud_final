@@ -7,7 +7,8 @@ Etapa 3 implementada y comprobada el 2026-12-07, America/Lima. Abrir <http://127
 1. **Cursos:** consultar el catálogo, buscar por nombre/código y pulsar `Matricular alumno` para abrir el formulario con ese curso seleccionado. El catálogo se consulta; todavía no hay creación o edición de cursos.
 2. **Alumnos:** pulsar `Nuevo alumno`, completar nombres, apellidos y correo ficticios y guardar. Buscar por nombre/correo. Desde una fila se puede matricular al alumno o consultar sus matrículas.
 3. **Matrículas:** pulsar `Nueva matrícula`, buscar y seleccionar un alumno, escoger curso y registrar. Si ya existe el par alumno/curso, se muestra el aviso y el formulario permanece abierto. El correo repetido también se rechaza.
-4. Filtrar matrículas por curso y días UTC. `Ver matrículas` desde un alumno añade un filtro identificable que puede quitarse. `Limpiar` restablece todos los filtros.
+4. **Reportes:** consultar el corte, totales, distribución por curso, hora e incidencias. Actualizar consulta el resultado ya publicado; para recalcular se utiliza el script analítico, con aplicación pausada.
+5. Filtrar matrículas por curso y días UTC. `Ver matrículas` desde un alumno añade un filtro identificable que puede quitarse. `Limpiar` restablece todos los filtros.
 
 Las fechas de registro y matrícula se presentan en America/Lima. Los filtros diarios conservan el contrato UTC de la API y lo indican en sus etiquetas. Los listados muestran 20 registros por página; se solicita uno adicional para habilitar `Siguiente`, sin inventar un total global. El selector de alumnos también tiene búsqueda y paginación: permite seleccionar alumnos fuera de la primera página.
 
@@ -19,10 +20,10 @@ Los diálogos permiten navegación por teclado, foco inicial y cierre con Escape
 
 - HTML, CSS, JavaScript y favicon locales en `sistema/api/app/static/`; sin compilación, fuentes externas, CDN ni nuevas dependencias de ejecución.
 - FastAPI sirve el documento en `/` y los recursos en `/assets/`; interfaz y API comparten origen/puerto. Se usa `StaticFiles` según la [documentación oficial](https://fastapi.tiangolo.com/tutorial/static-files/).
-- El antiguo resumen JSON de `/` queda disponible en `/api/v1`; `/docs` conserva la documentación técnica. La interfaz se incorporó con API 0.3.0; la versión actual es 0.4.0 y sus dos réplicas se describen en [Kubernetes local](KUBERNETES_LOCAL.md).
-- Las vistas usan `#cursos`, `#alumnos` y `#matriculas`. Una recarga conserva la vista; filtros y selección son estado temporal de pantalla. Los datos persistentes se consultan nuevamente en PostgreSQL.
+- El resumen JSON está en `/api/v1`; se deshabilitan `/docs`, `/redoc` y `/openapi.json`. La configuración interna conserva referencias técnicas; no aparecen etiquetas del trabajo ni versiones en el producto. Ver [Normas de presentación](NORMAS_PRESENTACION.md).
+- Las vistas usan `#cursos`, `#alumnos`, `#matriculas` y `#reportes`. Una recarga conserva la vista; filtros y selección son estado temporal de pantalla. Los datos persistentes se consultan nuevamente en PostgreSQL.
 - El contenido de alumnos/cursos se inserta como texto mediante DOM; los mensajes de validación se muestran en español. Las respuestas antiguas de búsqueda no reemplazan resultados de una solicitud más reciente.
-- No cambian tablas, migraciones, puerto 8010, cuotas ni aislamiento de PostgreSQL.
+- Se conserva puerto 8010, aislamiento y cuotas de API; migración 003 normaliza el catálogo y etiquetas de alumnos generados, y 004 añade resultados persistentes.
 
 ## Evidencias y reproducción
 
@@ -43,4 +44,8 @@ Para preparar más de una página de datos: `python -B scripts/preparar_datos_in
 
 Incidencias corregidas: el adorno del banner se ocultó en anchos menores a 450 px para evitar solapamientos; el indicador de conexión se actualiza tras una consulta satisfactoria al reintentar. La captura inicial estrecha se conserva para trazabilidad.
 
-La pausa/reanudación manual del paso 3 verifica mensajes y reintento. Después, el paso 5 incorporó Kubernetes y comprobó sustitución de un pod. Spark, reportes, monitoreo, escalado y las pruebas integradas del paso 8 siguen pendientes; ninguna de estas pruebas demuestra disponibilidad ante el fallo físico de la PC.
+La pausa/reanudación manual del paso 3 verifica mensajes y reintento. Después, el paso 5 incorporó Kubernetes y comprobó sustitución de un pod. El paso 6 añadió [Spark y reportes comprobados](ANALITICA_Y_REPORTES.md). Monitoreo, escalado y las pruebas integradas del paso 8 siguen pendientes; ninguna de estas pruebas demuestra disponibilidad ante el fallo físico de la PC.
+
+## Presentación y reportes comprobados en el paso 6
+
+[Revisión de navegador](../evidencias/presentacion/revision-navegador.json): cuatro vistas, formularios sin guardar registros y actualización del reporte, sin notas internas ni desborde en el ancho observado de 1868 px; sin errores de consola observados. No se repitió la prueba estrecha histórica. Nuevas capturas de [cursos](../evidencias/presentacion/cursos-completo.jpg), [alumnos](../evidencias/presentacion/alumnos.jpg), [matrículas](../evidencias/presentacion/matriculas.jpg) y [reportes](../evidencias/presentacion/reportes.jpg). Las capturas del paso 3 se conservan como histórico interno, no para insertarlas como pantallas actuales en entregables.

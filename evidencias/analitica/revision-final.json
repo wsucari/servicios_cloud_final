@@ -1,0 +1,39 @@
+{
+  "fecha_utc": "2026-12-07T16:35:43.765686+00:00",
+  "sintaxis_python_javascript": true,
+  "enlaces_locales_validos": 205,
+  "migraciones_aplicadas_sha256": true,
+  "filas_actuales_y_copia_iguales": {
+    "cursos": 3,
+    "alumnos": 35,
+    "matriculas": 35,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "secuencias_iguales": 4,
+  "dos_pods_listos": true,
+  "principal_conservado_spark_y_api_compose_detenidos": true,
+  "kubeconfig_global_sin_cambios": true,
+  "respaldo_actual_sha256": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T16:36:10.555470+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T163610555470Z.sql",
+    "sha256": "4b55732ba7bdce2ef00c3c78f9f0d734692739f610184fd60c3aa74ab6929f2a",
+    "bytes": 15612,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "navegador_sin_notas_desborde_errores": true,
+  "etapas_rest_por_estado": {
+    "COMPLETE": 68,
+    "SKIPPED": 40
+  },
+  "sin_gitignore": true,
+  "archivos_mayores_100_mib": [],
+  "aprobado": true,
+  "archivos_locales": 416,
+  "archivos_incluidos_git": 416,
+  "archivos_binarios_sql_csv_crc_identicos_indice": 113,
+  "formato_codigo_documentacion": true,
+  "nota_cierre": "No hubo cambios de filas/secuencias despues de la restauracion comprobada; el sincronizador exporto un SQL actualizado. Contenido bruto SQL/CSV/binarios/CRC coincide byte a byte con el indice. Los textos pueden normalizar sus finales de linea por la configuracion Git existente."
+}

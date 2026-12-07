@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Estado: pasos 0 a 5 comprobados; pantallas/API con dos réplicas Kubernetes y la base principal conservada. Siguiente: dataset, Spark y reportes. Actualización: 2026-12-07, America/Lima; todo en esta única PC.
+Documento interno de alcance. Pasos 0 a 6: pantallas/API con dos réplicas Kubernetes, base principal conservada y analítica por lotes con reportes. El estado probado se detalla en [Analítica y reportes](ANALITICA_Y_REPORTES.md). Actualización: 2026-12-07, America/Lima; todo en esta única PC.
 
 ## Caso empresarial
 
@@ -25,7 +25,7 @@ Implementar un módulo acotado de matrículas y análisis de actividad sobre un 
 | F07 | Consultar resultados | Mostrar los resultados analíticos o hacerlos accesibles mediante un servicio. |
 | F08 | Registrar actividad técnica | Producir logs de solicitudes, estados y tiempos para pruebas y análisis. |
 
-Las pantallas implementadas son catálogo de cursos, alumnos y registro/consulta de matrículas. Los reportes siguen pendientes de Spark. La carga de datos históricos puede ser un script en lugar de una pantalla adicional.
+Las pantallas son catálogo de cursos, alumnos, registro/consulta de matrículas y reportes. El cálculo analítico se ejecuta mediante un script; la pantalla consulta el último corte, sin lanzar trabajos ni mezclar el escenario generado con operaciones registradas.
 
 ## Requisitos originales y adaptación acordada
 
@@ -43,7 +43,7 @@ La aplicación es el soporte para demostrar estas capacidades. Un formulario fun
 - Actividad: `timestamp`, `servicio`, `operacion`, `curso_id`, `estado_http`, `latencia_ms`.
 - Resultados analíticos: periodo analizado, métricas agregadas por curso y horario, y resumen de errores.
 
-El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos en `infraestructura/local/postgres/001_catalogo.sql`. La migración 002 añade alumnos y matrículas sin cambiar esos cursos. La matrícula guarda `id`, `alumno_id`, `curso_id`, `fecha` y `estado`. El dataset distribuido y su semilla siguen pendientes. Registrar versiones en [Configuración](CONFIGURACION.md).
+El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`. La matrícula guarda `id`, `alumno_id`, `curso_id`, `fecha` y `estado`. La migración 003 sustituye etiquetas de preparación por nombres/códigos de dominio sin cambiar IDs; la 004 añade `analisis_ejecuciones` con corte y resultados JSONB. El dataset de carga tiene semilla 20261207, 100 000 matrículas y 200 000 solicitudes; se conserva separado del corte operativo en `datos/analitica/<ejecucion>/`. Configuración técnica en [Configuración](CONFIGURACION.md).
 
 ## Avance funcional actual
 
@@ -52,8 +52,10 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos e
 - F02 implementado: registro de alumnos y matrícula en un curso existente y activo.
 - F03 implementado: consultas por ID y filtros de alumno, curso, estado y fechas UTC; listas paginadas.
 - F04 implementado: correo único normalizado y una matrícula por alumno/curso, protegidos también ante concurrencia por PostgreSQL.
-- F05 tiene entradas de pruebas funcionales conservadas, pero el dataset masivo sigue pendiente. F06 y F07 siguen pendientes.
-- Interfaz web implementada en `/`: catálogo con búsqueda, alta/consulta de alumnos, selección y registro de matrículas, filtros, paginación y mensajes de conflicto/disponibilidad. Fechas mostradas en Lima; filtros diarios UTC. Ver [Pantallas locales](INTERFAZ_LOCAL.md). `/docs` conserva la documentación técnica de la API.
+- F05: exportación de matrículas y logs registrados; escenario generado separado con manifiesto SHA-256 y referencia independiente Python.
+- F06: PySpark con Master y dos Workers, ocho particiones y caché en memoria; agrupación por curso, hora Lima y errores HTTP, contrastada con la referencia.
+- F07: `GET /api/v1/reportes` y vista `#reportes`; corte de información, métricas, distribución por curso, actividad horaria e incidencias.
+- Interfaz web en `/`: búsqueda, alta/consulta, filtros, paginación y mensajes de conflicto/disponibilidad. Fechas Lima y filtros diarios UTC. Ver [Pantallas](INTERFAZ_LOCAL.md). Las notas internas y versiones no se publican: [regla de presentación](NORMAS_PRESENTACION.md).
 
 ## Reglas de la segunda etapa
 
@@ -74,8 +76,8 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos e
 
 ## Pendientes de definición
 
-1. Definir dataset y procesamiento distribuido, midiendo recursos antes de añadir los servicios de Spark.
+1. Integrar monitoreo con capacidad medida; el procesamiento analítico actual pausa temporalmente la aplicación para respetar recursos.
 2. Comprobar capacidad de la pila futura: medición actual 7.83 GiB físicos y 3.74 GiB en Docker, con memoria libre de Windows ajustada; ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 3. Dimensionar la integración futura sobre el piloto K3s/k3d ya probado; modos Kubernetes, Compose, recuperación y reposo documentados en [Kubernetes local](KUBERNETES_LOCAL.md).
-4. Fijar dataset, métricas de éxito y alcance del fallo controlado.
+4. Fijar métricas de éxito y alcance del ensayo integrado de carga, escalado y fallo controlado; el escenario analítico no sustituye esa prueba.
 5. Definir integrantes y fecha calendario de entrega según la programación del curso.

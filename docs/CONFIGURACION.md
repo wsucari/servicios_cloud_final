@@ -1,6 +1,6 @@
 # Registro de configuración
 
-Estado: API 0.4.0 con pantallas, recursos/recuperación y Kubernetes local verificados el 2026-12-07. Todo se ejecuta en esta PC, sin aprovisionamiento cloud. Ver [Kubernetes local](KUBERNETES_LOCAL.md).
+Documento interno de mantenimiento. API 0.5.0 con cuatro pantallas, Kubernetes y procesamiento Spark por turnos. Todo se ejecuta en esta PC, sin aprovisionamiento cloud. Ver [analítica](ANALITICA_Y_REPORTES.md), [Kubernetes](KUBERNETES_LOCAL.md) y [presentación](NORMAS_PRESENTACION.md).
 
 ## Configuración conocida
 
@@ -13,22 +13,22 @@ Estado: API 0.4.0 con pantallas, recursos/recuperación y Kubernetes local verif
 | Datos | Simulados y reproducibles. |
 | Directorio del sistema | `sistema/`; API en `sistema/api/`. |
 | Infraestructura | `infraestructura/`. |
-| Datasets y resultados | `datos/datasets/`. |
+| Datasets y resultados | `datos/datasets/` y cortes analíticos en `datos/analitica/<ejecucion>/`. |
 | Respaldos portables | `datos/respaldos/`. |
 | Logs | `datos/logs/api.jsonl`; no se incluyen las sondas periódicas `/health` y `/ready` como actividad académica. |
 | Temporales | `tmp/`; se conservan y se versionan. |
 
 ## Tecnologías y estado
 
-| Capa | Propuesta | Falta definir |
+| Capa | Tecnología | Estado o pendiente |
 | --- | --- | --- |
-| Interfaz | HTML/CSS/JavaScript en `sistema/api/app/static/` | Implementada; servida por FastAPI, sin nuevas dependencias ni recursos externos. Reportes pendientes. |
-| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | API 0.4.0: mismas funciones, encabezado `X-INUDI-Instancia` y logs por réplica; reportes pendientes. |
+| Interfaz | HTML/CSS/JavaScript en `sistema/api/app/static/` | Cursos, alumnos, matrículas y reportes; sin dependencias externas. Identidad INUDI Perú sin notas internas. |
+| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | API 0.5.0: añade consulta de reportes; encabezado/registro de instancia conservados. No publica Swagger/OpenAPI ni versiones. |
 | Base de datos | PostgreSQL 16.16, cliente psycopg 3.3.9 | Cursos, alumnos y matrículas; respaldo/restauración y secuencias verificados. |
 | Validación de correo | email-validator 2.4.0 y dnspython 2.9.2 | Utilizados por EmailStr; no hay envío de correos ni integración con cuentas reales. |
 | Contenedores | Docker Engine 29.8.0 y Compose 5.5.1 en esta PC | API y PostgreSQL locales; posteriores servicios todavía pendientes. |
 | Orquestación | K3s 1.37.3+k3s1 / k3d 5.9.0 | Un nodo 2 CPU/2.5 GiB, dos API de 192 MiB, proxy 64 MiB; balanceo, aislamiento, sustitución y reinicio comprobados. |
-| Procesamiento | Spark/PySpark locales, Master + 2 Workers | Versión, cuotas, particiones y entradas/salidas compartidas. |
+| Procesamiento | Apache Spark/PySpark 3.5.10, Java 17, Python 3 | Master + 2 Workers y driver; ocho particiones, caché MEMORY_ONLY y entradas/salidas compartidas. Perfil por turnos, detalles abajo. |
 | Métricas | Prometheus y exportadores locales | Versiones, objetivos, consultas y retención. |
 | Dashboards | Grafana local | Versión, fuente de datos, paneles y acceso. |
 | Despliegue externo | Fuera del alcance vigente | No crear cuentas/créditos, hosting ni recursos cloud. |
@@ -39,13 +39,13 @@ Estado: API 0.4.0 con pantallas, recursos/recuperación y Kubernetes local verif
 - Archivo: `config/local.env`, con credenciales ficticias de desarrollo versionadas.
 - Proyecto Compose: `inudi-local`.
 - Entrada: `http://127.0.0.1:8010`; el puerto 8000 estaba ocupado por otro proceso y se conservó.
-- Pantallas: `/` con vistas `#cursos`, `#alumnos`, `#matriculas`; recursos locales: `/assets/`; resumen JSON: `/api/v1`. Documentación: `/docs`; salud: `/health`; disponibilidad del esquema: `/ready`; rutas de negocio: `/api/v1/cursos`, `/api/v1/alumnos`, `/api/v1/matriculas`. Ver [API local](API_LOCAL.md) y [Pantallas locales](INTERFAZ_LOCAL.md).
+- Pantallas: `/` con vistas `#cursos`, `#alumnos`, `#matriculas`, `#reportes`; recursos: `/assets/`; resumen JSON: `/api/v1`. Salud: `/health`; disponibilidad del esquema: `/ready`; rutas de negocio: `/api/v1/cursos`, `/api/v1/alumnos`, `/api/v1/matriculas`, `/api/v1/reportes`. `/docs`, `/redoc` y `/openapi.json` deshabilitados. Ver [API](API_LOCAL.md) y [Pantallas](INTERFAZ_LOCAL.md).
 - Base: `inudi_matriculas`; usuario local de prueba: `inudi_local`. La contraseña ficticia está en `config/local.env`.
 - PostgreSQL escucha solo en la red interna Docker, sin publicar 5432 al host.
 - Redes Compose: `entrada` y `datos`; `datos` tiene `internal: true`. Es aislamiento local, no una VPC de proveedor. La diferencia con la guía se registra en la matriz de requisitos.
 - Cuotas locales: API 0.5 CPU y 256 MiB; PostgreSQL 1 CPU y 512 MiB. Cuotas de almacenamiento/red y escalado se desarrollarán en etapas posteriores.
 - Volumen: `inudi-local-postgres`; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`. Actualización sin reiniciar datos: `infraestructura/local/postgres/migraciones/002_alumnos_matriculas.sql`.
-- Imagen API: `inudi-matriculas-api:0.4.0`. Bases Python/PostgreSQL fijadas por digest; K3s y herramienta en `config/kubernetes/local.json`. Referencias históricas conservadas y estado actual en `evidencias/kubernetes/`.
+- Imagen API: `inudi-matriculas-api:0.5.0`. Bases Python/PostgreSQL fijadas por digest; K3s y herramienta en `config/kubernetes/local.json`. Referencias históricas conservadas y estado actual en `evidencias/kubernetes/`.
 - Interfaz: 20 filas por página; consulta 21 para detectar página siguiente. Timeout HTTP de 15 segundos; sin reintento automático de escrituras. Fechas mostradas en America/Lima y filtros diarios UTC, etiquetados expresamente.
 - Dependencias directas: `sistema/api/requirements.txt`; dependencias resueltas: `requirements.lock.txt`, aplicado como restricciones durante la construcción.
 - Python en el host de esta PC: 3.11.9, utilizado solo para los scripts. Los scripts requieren Python 3.11 o posterior.
@@ -69,7 +69,7 @@ python -B scripts/base_datos.py respaldar
 - Red: API publica solo localhost:8010; PostgreSQL sin puerto host en `datos` interna. DNS/TCP permitido desde API y bloqueado desde una sonda en `entrada` solamente.
 - Copia de recuperación: `infraestructura/recuperacion/compose.yaml`, proyecto/volumen nuevos por ejecución, puerto predeterminado localhost:8011 (alternativo mediante `--puerto`), mismas cuotas que el principal, redes independientes y `restart: "no"`.
 - `scripts/verificar_recuperacion_local.py` genera `datos/recuperacion/<ejecucion>/recuperacion.env`, con credenciales ficticias y rutas relativas; pausa el principal, respalda/restaura la copia, prueba sus operaciones, la exporta y detiene, y reanuda el principal. No borra contenedores/volúmenes.
-- Modos Compose, ensayo y reposo del paso 4 en [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md). Kubernetes ya tiene un perfil probado; Spark/monitoreo y la pila conjunta siguen pendientes de dimensionamiento.
+- Modos Compose, ensayo y reposo del paso 4 en [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md). Spark se ejecuta con Kubernetes/API pausados. Monitoreo y pila conjunta siguen pendientes de dimensionamiento.
 
 ## Kubernetes activo desde el paso 5
 
@@ -95,7 +95,7 @@ python -B scripts/verificar_recuperacion_local.py
 
 ## Esquema, integridad y migraciones
 
-- Tablas de negocio: `cursos`, `alumnos` y `matriculas`.
+- Tablas de negocio: `cursos`, `alumnos`, `matriculas` y `analisis_ejecuciones`; registro técnico `esquema_migraciones`.
 - `alumnos_email_unico`: unicidad del correo normalizado. Check adicional exige minúsculas y ausencia de espacios exteriores.
 - `matriculas_alumno_curso_unico`: unicidad del par alumno/curso. Claves foráneas impiden referencias huérfanas.
 - Fechas de registro/matrícula: `timestamptz`; JSON y filtros diarios en UTC. Estado de matrícula: `ACTIVA`.
@@ -103,7 +103,18 @@ python -B scripts/verificar_recuperacion_local.py
 - `scripts/migrar_base_datos.py` registra archivo y SHA-256 en `esquema_migraciones`. Hace respaldo antes de cambios y aplica SQL bajo transacción y bloqueo asesor.
 - Una migración aplicada no se edita: los cambios se escriben como un nuevo SQL numerado. La repetición con el mismo checksum no vuelve a crear tablas ni reinicia datos.
 - Verificación manual con PostgreSQL iniciado: `python -B scripts/migrar_base_datos.py`.
-- `/ready` comprueba que las tablas de alumnos y matrículas estén disponibles, además de conectar.
+- Migración 003: catálogo con códigos INV-001, GPR-001 y ADT-001; normaliza etiquetas en los alumnos generados anteriores sin cambiar IDs ni relaciones. Migración 004: resultados JSONB con corte, referencia única, origen y fecha de publicación. Ambas se aplican sin reinicializar el volumen ni editar SQL anteriores.
+- `/ready` comprueba también la tabla de resultados, además de las de alumnos/matrículas y la conexión.
+
+## Perfil Spark por turnos
+
+- Configuración: `config/spark.env` e `infraestructura/spark/compose.yaml`. Imagen `apache/spark:3.5.10-java17-python3@sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c`.
+- Master 0.25 CPU/256 MiB, cada Worker 0.75 CPU/896 MiB (ejecutor de 512 MiB/un núcleo), driver 0.75 CPU/768 MiB (heap de 512 MiB). Límite 320 PIDs por contenedor; Java ve dos procesadores, AQE deshabilitado para evitar pools adicionales en esta PC. Son límites, no reservas ni consumo medido.
+- Red `inudi-analitica_analitica` interna sin puertos host. Master 7077/UI 8080, Worker UI 8081 y driver UI 4040 solo dentro de esa red. Las interfaces técnicas no se insertan en la aplicación.
+- Entradas/salidas/eventos en `datos/analitica/`; temporales de ejecución y trabajo de Workers en `tmp/spark/`, montados en los contenedores. Código en `sistema/analitica/`.
+- Ejecutar `python -B scripts/procesar_analitica.py`: respalda, pausa API/Kubernetes, congela el corte, procesa con Master/dos Workers, valida contra referencia Python, publica únicamente el corte operativo en PostgreSQL, respalda/restaura y reanuda el modo de aplicación inicial. Durante el cálculo no se atienden matrículas. No lanzar dos ejecuciones a la vez.
+- Escenario de carga separado: semilla 20261207, 100 000 matrículas y 200 000 solicitudes; no se importa como alumnos/matrículas ni se muestra como actividad operativa.
+- El botón Actualizar de Reportes consulta el último corte publicado; no inicia Spark. Cada nuevo cálculo genera otra carpeta y conserva las anteriores, incluidos intentos fallidos. Evidencias y límites en [Analítica y reportes](ANALITICA_Y_REPORTES.md).
 
 El verificador de etapa 2 crea/conserva datos ficticios y guarda cada ejecución en JSON. Se probaron duplicados con ocho solicitudes simultáneas, rechazos SQL directos, idempotencia de la migración y restauración de datos/secuencias. No se ejecuta una limpieza posterior.
 

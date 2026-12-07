@@ -70,7 +70,7 @@ def main():
         (k.EVIDENCE / (probe_name + ".txt")).write_bytes(probe_logs)
         evidence["aislamiento_sonda"] = True
 
-        student, _ = http("/api/v1/alumnos", {"nombres": "Alumno Kubernetes", "apellidos": "Demo Local", "email": "kubernetes." + run_id + "@example.com"}, 201)
+        student, _ = http("/api/v1/alumnos", {"nombres": "Javier", "apellidos": "Ortega Ruiz", "email": "javier." + run_id + "@example.com"}, 201)
         courses, _ = http("/api/v1/cursos")
         payload = {"alumno_id": student["id"], "curso_id": next(course["id"] for course in courses if course["activo"])}
         enrollment, _ = http("/api/v1/matriculas", payload, 201)

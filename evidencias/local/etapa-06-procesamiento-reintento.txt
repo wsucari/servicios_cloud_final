@@ -1,0 +1,12 @@
+{"formato": 1, "fecha_utc": "2026-12-07T16:25:37.524658+00:00", "archivo": "datos/respaldos/inudi-20261207T162537524658Z.sql", "sha256": "5009f30306db6cad0075dfdc5078d580ead9dec0612ab8bbb5795117df24a75c", "bytes": 14578, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Kubernetes detenido; PostgreSQL, SQL, logs y nodo conservados. Para Compose: scripts/iniciar-local.ps1
+Aplicacion pausada; exportando el corte y preparando datos reproducibles.
+Master y dos Workers registrados; ejecutando spark-submit.
+Resultados contrastados y reporte del corte publicado en PostgreSQL.
+{"formato": 1, "fecha_utc": "2026-12-07T16:27:53.776291+00:00", "archivo": "datos/respaldos/inudi-20261207T162753776291Z.sql", "sha256": "72cd2aa42d84bb49cf2f157508aa891bd1c19ca8bbc26a0da475e933743d833b", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-07T16:28:07.628897+00:00", "archivo": "datos/respaldos/inudi-20261207T162807628897Z.sql", "sha256": "a3dc3a1ea430a3e8014d57766834a37da30eeb1889234b69ff1e61990dd3dcea", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Construyendo API; se conservara PostgreSQL y se pausara la API Compose.
+{"formato": 1, "fecha_utc": "2026-12-07T16:28:11.355559+00:00", "archivo": "datos/respaldos/inudi-20261207T162811355559Z.sql", "sha256": "3223c5f1e093d9f3de35aa2d0ba0907d6b1b21800f0f2926b46e22cb1c114f7c", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Importando la imagen local y aplicando dos replicas con cuotas y aislamiento.
+Kubernetes preparado en http://127.0.0.1:8010/
+{"aprobado": true, "corte": "20261207T162536931468Z", "matriculas_publicadas": 35, "solicitudes_publicadas": 310, "etapas": 68, "aplicacion_reanudada": true}

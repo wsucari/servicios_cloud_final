@@ -1,0 +1,8 @@
+{"timestamp": "2026-12-07T16:29:02.845558+00:00", "servicio": "matriculas-api", "instancia": "matriculas-755ddccbf5-5f6v4", "metodo": "GET", "ruta": "/openapi.json", "estado_http": 404, "latencia_ms": 0.644}
+{"timestamp": "2026-12-07T16:29:18.891684+00:00", "servicio": "matriculas-api", "instancia": "matriculas-755ddccbf5-5f6v4", "metodo": "GET", "ruta": "/assets/app.js", "estado_http": 200, "latencia_ms": 4.757}
+{"timestamp": "2026-12-07T16:29:28.984312+00:00", "servicio": "matriculas-api", "instancia": "matriculas-755ddccbf5-5f6v4", "metodo": "GET", "ruta": "/api/v1/alumnos", "estado_http": 200, "latencia_ms": 33.959}
+{"timestamp": "2026-12-07T16:29:42.020343+00:00", "servicio": "matriculas-api", "instancia": "matriculas-755ddccbf5-5f6v4", "metodo": "GET", "ruta": "/api/v1/matriculas", "estado_http": 200, "latencia_ms": 24.387}
+{"timestamp": "2026-12-07T16:29:46.160899+00:00", "servicio": "matriculas-api", "instancia": "matriculas-755ddccbf5-5f6v4", "metodo": "GET", "ruta": "/api/v1/alumnos", "estado_http": 200, "latencia_ms": 21.628}
+{"timestamp": "2026-12-07T16:29:50.976810+00:00", "servicio": "matriculas-api", "instancia": "matriculas-755ddccbf5-5f6v4", "metodo": "GET", "ruta": "/api/v1/reportes", "estado_http": 200, "latencia_ms": 25.05}
+{"timestamp": "2026-12-07T16:30:10.219775+00:00", "servicio": "matriculas-api", "instancia": "matriculas-755ddccbf5-5f6v4", "metodo": "GET", "ruta": "/api/v1/alumnos", "estado_http": 200, "latencia_ms": 22.256}
+{"timestamp": "2026-12-07T16:30:21.899322+00:00", "servicio": "matriculas-api", "instancia": "matriculas-755ddccbf5-5f6v4", "metodo": "GET", "ruta": "/api/v1/reportes", "estado_http": 200, "latencia_ms": 20.391}

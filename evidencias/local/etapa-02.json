@@ -1,18 +1,16 @@
 {
   "etapa": "02 - Alumnos y matriculas",
-  "ejecucion": "20261207155321449435",
-  "fecha_utc": "2026-12-07T15:53:21.449435+00:00",
+  "ejecucion": "20261207162035678883",
+  "fecha_utc": "2026-12-07T16:20:35.678883+00:00",
   "casos": [
     {
-      "nombre": "API version 0.4.0",
+      "nombre": "Servicio disponible",
       "metodo": "GET",
       "ruta": "/health",
       "esperado": 200,
       "obtenido": 200,
       "respuesta": {
-        "status": "ok",
-        "servicio": "matriculas-api",
-        "version": "0.4.0"
+        "status": "ok"
       }
     },
     {
@@ -35,23 +33,23 @@
       "respuesta": [
         {
           "id": 1,
-          "codigo": "DEMO-INV",
+          "codigo": "INV-001",
           "nombre": "Investigación científica",
-          "descripcion": "Curso ficticio para probar el catálogo.",
+          "descripcion": "Métodos y herramientas para desarrollar proyectos de investigación.",
           "activo": true
         },
         {
           "id": 2,
-          "codigo": "DEMO-PRO",
+          "codigo": "GPR-001",
           "nombre": "Gestión de proyectos",
-          "descripcion": "Curso ficticio para probar el proceso de matrícula.",
+          "descripcion": "Planificación, seguimiento y evaluación de proyectos.",
           "activo": true
         },
         {
           "id": 3,
-          "codigo": "DEMO-CLD",
-          "nombre": "Servicios Cloud",
-          "descripcion": "Curso ficticio para el proyecto académico.",
+          "codigo": "ADT-001",
+          "nombre": "Análisis de datos",
+          "descripcion": "Preparación, análisis e interpretación de información para la toma de decisiones.",
           "activo": true
         }
       ]
@@ -63,11 +61,11 @@
       "esperado": 201,
       "obtenido": 201,
       "respuesta": {
-        "id": 49,
+        "id": 61,
         "nombres": "Ana María",
-        "apellidos": "Pérez Demo",
-        "email": "ana.20261207155321449435@example.com",
-        "fecha_registro": "2026-12-07T15:53:21.574685Z",
+        "apellidos": "Pérez Torres",
+        "email": "ana.20261207162035678883@example.com",
+        "fecha_registro": "2026-12-07T16:20:35.786839Z",
         "activo": true
       }
     },
@@ -84,31 +82,31 @@
     {
       "nombre": "Consultar alumno por ID",
       "metodo": "GET",
-      "ruta": "/api/v1/alumnos/49",
+      "ruta": "/api/v1/alumnos/61",
       "esperado": 200,
       "obtenido": 200,
       "respuesta": {
-        "id": 49,
+        "id": 61,
         "nombres": "Ana María",
-        "apellidos": "Pérez Demo",
-        "email": "ana.20261207155321449435@example.com",
-        "fecha_registro": "2026-12-07T15:53:21.574685Z",
+        "apellidos": "Pérez Torres",
+        "email": "ana.20261207162035678883@example.com",
+        "fecha_registro": "2026-12-07T16:20:35.786839Z",
         "activo": true
       }
     },
     {
       "nombre": "Buscar por correo",
       "metodo": "GET",
-      "ruta": "/api/v1/alumnos?buscar=ana.20261207155321449435%40example.com&limite=1",
+      "ruta": "/api/v1/alumnos?buscar=ana.20261207162035678883%40example.com&limite=1",
       "esperado": 200,
       "obtenido": 200,
       "respuesta": [
         {
-          "id": 49,
+          "id": 61,
           "nombres": "Ana María",
-          "apellidos": "Pérez Demo",
-          "email": "ana.20261207155321449435@example.com",
-          "fecha_registro": "2026-12-07T15:53:21.574685Z",
+          "apellidos": "Pérez Torres",
+          "email": "ana.20261207162035678883@example.com",
+          "fecha_registro": "2026-12-07T16:20:35.786839Z",
           "activo": true
         }
       ]
@@ -233,11 +231,11 @@
           "detail": "Ya existe un alumno con ese correo electrónico"
         },
         {
-          "id": 51,
-          "nombres": "Alumno",
-          "apellidos": "Concurrencia Demo",
-          "email": "concurrente.20261207155321449435@example.com",
-          "fecha_registro": "2026-12-07T15:53:21.759303Z",
+          "id": 63,
+          "nombres": "Valeria",
+          "apellidos": "Luna Flores",
+          "email": "valeria.20261207162035678883@example.com",
+          "fecha_registro": "2026-12-07T16:20:36.011220Z",
           "activo": true
         },
         {
@@ -264,14 +262,14 @@
       "esperado": 201,
       "obtenido": 201,
       "respuesta": {
-        "id": 50,
-        "alumno_id": 49,
+        "id": 62,
+        "alumno_id": 61,
         "curso_id": 1,
-        "fecha": "2026-12-07T15:53:21.873516Z",
+        "fecha": "2026-12-07T16:20:36.208383Z",
         "estado": "ACTIVA",
-        "alumno_nombre": "Ana María Pérez Demo",
-        "alumno_email": "ana.20261207155321449435@example.com",
-        "curso_codigo": "DEMO-INV",
+        "alumno_nombre": "Ana María Pérez Torres",
+        "alumno_email": "ana.20261207162035678883@example.com",
+        "curso_codigo": "INV-001",
         "curso_nombre": "Investigación científica"
       }
     },
@@ -288,18 +286,18 @@
     {
       "nombre": "Consultar matricula por ID",
       "metodo": "GET",
-      "ruta": "/api/v1/matriculas/50",
+      "ruta": "/api/v1/matriculas/62",
       "esperado": 200,
       "obtenido": 200,
       "respuesta": {
-        "id": 50,
-        "alumno_id": 49,
+        "id": 62,
+        "alumno_id": 61,
         "curso_id": 1,
-        "fecha": "2026-12-07T15:53:21.873516Z",
+        "fecha": "2026-12-07T16:20:36.208383Z",
         "estado": "ACTIVA",
-        "alumno_nombre": "Ana María Pérez Demo",
-        "alumno_email": "ana.20261207155321449435@example.com",
-        "curso_codigo": "DEMO-INV",
+        "alumno_nombre": "Ana María Pérez Torres",
+        "alumno_email": "ana.20261207162035678883@example.com",
+        "curso_codigo": "INV-001",
         "curso_nombre": "Investigación científica"
       }
     },
@@ -310,14 +308,14 @@
       "esperado": 201,
       "obtenido": 201,
       "respuesta": {
-        "id": 52,
-        "alumno_id": 49,
+        "id": 64,
+        "alumno_id": 61,
         "curso_id": 2,
-        "fecha": "2026-12-07T15:53:22.008990Z",
+        "fecha": "2026-12-07T16:20:36.282105Z",
         "estado": "ACTIVA",
-        "alumno_nombre": "Ana María Pérez Demo",
-        "alumno_email": "ana.20261207155321449435@example.com",
-        "curso_codigo": "DEMO-PRO",
+        "alumno_nombre": "Ana María Pérez Torres",
+        "alumno_email": "ana.20261207162035678883@example.com",
+        "curso_codigo": "GPR-001",
         "curso_nombre": "Gestión de proyectos"
       }
     },
@@ -399,7 +397,7 @@
               "alumno_id"
             ],
             "msg": "Input should be a valid integer",
-            "input": "49"
+            "input": "61"
           }
         ]
       }
@@ -442,9 +440,9 @@
       "solicitudes_simultaneas": 8,
       "estados": [
         409,
+        409,
+        409,
         201,
-        409,
-        409,
         409,
         409,
         409,
@@ -455,21 +453,21 @@
           "detail": "El alumno ya está matriculado en este curso"
         },
         {
-          "id": 53,
-          "alumno_id": 51,
+          "detail": "El alumno ya está matriculado en este curso"
+        },
+        {
+          "detail": "El alumno ya está matriculado en este curso"
+        },
+        {
+          "id": 65,
+          "alumno_id": 63,
           "curso_id": 1,
-          "fecha": "2026-12-07T15:53:22.135464Z",
+          "fecha": "2026-12-07T16:20:36.438285Z",
           "estado": "ACTIVA",
-          "alumno_nombre": "Alumno Concurrencia Demo",
-          "alumno_email": "concurrente.20261207155321449435@example.com",
-          "curso_codigo": "DEMO-INV",
+          "alumno_nombre": "Valeria Luna Flores",
+          "alumno_email": "valeria.20261207162035678883@example.com",
+          "curso_codigo": "INV-001",
           "curso_nombre": "Investigación científica"
-        },
-        {
-          "detail": "El alumno ya está matriculado en este curso"
-        },
-        {
-          "detail": "El alumno ya está matriculado en este curso"
         },
         {
           "detail": "El alumno ya está matriculado en este curso"
@@ -488,19 +486,19 @@
     {
       "nombre": "Filtros alumno curso estado y fecha UTC",
       "metodo": "GET",
-      "ruta": "/api/v1/matriculas?alumno_id=49&curso_id=1&estado=ACTIVA&desde=2026-12-07&hasta=2026-12-07",
+      "ruta": "/api/v1/matriculas?alumno_id=61&curso_id=1&estado=ACTIVA&desde=2026-12-07&hasta=2026-12-07",
       "esperado": 200,
       "obtenido": 200,
       "respuesta": [
         {
-          "id": 50,
-          "alumno_id": 49,
+          "id": 62,
+          "alumno_id": 61,
           "curso_id": 1,
-          "fecha": "2026-12-07T15:53:21.873516Z",
+          "fecha": "2026-12-07T16:20:36.208383Z",
           "estado": "ACTIVA",
-          "alumno_nombre": "Ana María Pérez Demo",
-          "alumno_email": "ana.20261207155321449435@example.com",
-          "curso_codigo": "DEMO-INV",
+          "alumno_nombre": "Ana María Pérez Torres",
+          "alumno_email": "ana.20261207162035678883@example.com",
+          "curso_codigo": "INV-001",
           "curso_nombre": "Investigación científica"
         }
       ]
@@ -513,14 +511,14 @@
       "obtenido": 200,
       "respuesta": [
         {
-          "id": 53,
-          "alumno_id": 51,
+          "id": 65,
+          "alumno_id": 63,
           "curso_id": 1,
-          "fecha": "2026-12-07T15:53:22.135464Z",
+          "fecha": "2026-12-07T16:20:36.438285Z",
           "estado": "ACTIVA",
-          "alumno_nombre": "Alumno Concurrencia Demo",
-          "alumno_email": "concurrente.20261207155321449435@example.com",
-          "curso_codigo": "DEMO-INV",
+          "alumno_nombre": "Valeria Luna Flores",
+          "alumno_email": "valeria.20261207162035678883@example.com",
+          "curso_codigo": "INV-001",
           "curso_nombre": "Investigación científica"
         }
       ]
@@ -575,11 +573,11 @@
       "esperado": 201,
       "obtenido": 201,
       "respuesta": {
-        "id": 59,
-        "nombres": "Alumno",
-        "apellidos": "Inactivo Demo",
-        "email": "inactivo.20261207155321449435@example.com",
-        "fecha_registro": "2026-12-07T15:53:23.660300Z",
+        "id": 71,
+        "nombres": "Marcos",
+        "apellidos": "Ramos Soto",
+        "email": "marcos.20261207162035678883@example.com",
+        "fecha_registro": "2026-12-07T16:20:37.162630Z",
         "activo": true
       }
     },
@@ -607,91 +605,94 @@
   "aprobado": true,
   "alumnos_creados": [
     {
-      "id": 49,
+      "id": 61,
       "nombres": "Ana María",
-      "apellidos": "Pérez Demo",
-      "email": "ana.20261207155321449435@example.com",
-      "fecha_registro": "2026-12-07T15:53:21.574685Z",
+      "apellidos": "Pérez Torres",
+      "email": "ana.20261207162035678883@example.com",
+      "fecha_registro": "2026-12-07T16:20:35.786839Z",
       "activo": true
     },
     {
-      "id": 51,
-      "nombres": "Alumno",
-      "apellidos": "Concurrencia Demo",
-      "email": "concurrente.20261207155321449435@example.com",
-      "fecha_registro": "2026-12-07T15:53:21.759303Z",
+      "id": 63,
+      "nombres": "Valeria",
+      "apellidos": "Luna Flores",
+      "email": "valeria.20261207162035678883@example.com",
+      "fecha_registro": "2026-12-07T16:20:36.011220Z",
       "activo": true
     },
     {
-      "id": 59,
-      "nombres": "Alumno",
-      "apellidos": "Inactivo Demo",
-      "email": "inactivo.20261207155321449435@example.com",
-      "fecha_registro": "2026-12-07T15:53:23.660300Z",
+      "id": 71,
+      "nombres": "Marcos",
+      "apellidos": "Ramos Soto",
+      "email": "marcos.20261207162035678883@example.com",
+      "fecha_registro": "2026-12-07T16:20:37.162630Z",
       "activo": true
     }
   ],
   "matriculas_creadas": [
     {
-      "id": 50,
-      "alumno_id": 49,
+      "id": 62,
+      "alumno_id": 61,
       "curso_id": 1,
-      "fecha": "2026-12-07T15:53:21.873516Z",
+      "fecha": "2026-12-07T16:20:36.208383Z",
       "estado": "ACTIVA",
-      "alumno_nombre": "Ana María Pérez Demo",
-      "alumno_email": "ana.20261207155321449435@example.com",
-      "curso_codigo": "DEMO-INV",
+      "alumno_nombre": "Ana María Pérez Torres",
+      "alumno_email": "ana.20261207162035678883@example.com",
+      "curso_codigo": "INV-001",
       "curso_nombre": "Investigación científica"
     },
     {
-      "id": 52,
-      "alumno_id": 49,
+      "id": 64,
+      "alumno_id": 61,
       "curso_id": 2,
-      "fecha": "2026-12-07T15:53:22.008990Z",
+      "fecha": "2026-12-07T16:20:36.282105Z",
       "estado": "ACTIVA",
-      "alumno_nombre": "Ana María Pérez Demo",
-      "alumno_email": "ana.20261207155321449435@example.com",
-      "curso_codigo": "DEMO-PRO",
+      "alumno_nombre": "Ana María Pérez Torres",
+      "alumno_email": "ana.20261207162035678883@example.com",
+      "curso_codigo": "GPR-001",
       "curso_nombre": "Gestión de proyectos"
     },
     {
-      "id": 53,
-      "alumno_id": 51,
+      "id": 65,
+      "alumno_id": 63,
       "curso_id": 1,
-      "fecha": "2026-12-07T15:53:22.135464Z",
+      "fecha": "2026-12-07T16:20:36.438285Z",
       "estado": "ACTIVA",
-      "alumno_nombre": "Alumno Concurrencia Demo",
-      "alumno_email": "concurrente.20261207155321449435@example.com",
-      "curso_codigo": "DEMO-INV",
+      "alumno_nombre": "Valeria Luna Flores",
+      "alumno_email": "valeria.20261207162035678883@example.com",
+      "curso_codigo": "INV-001",
       "curso_nombre": "Investigación científica"
     }
   ],
   "migracion_idempotente": {
     "aplicadas": [],
     "verificadas": [
-      "002_alumnos_matriculas.sql"
+      "002_alumnos_matriculas.sql",
+      "003_presentacion_catalogo.sql",
+      "004_reportes_analiticos.sql"
     ],
     "respaldo_previo": null
   },
   "respaldo": {
     "formato": 1,
-    "fecha_utc": "2026-12-07T15:53:25.511178+00:00",
-    "archivo": "datos/respaldos/inudi-20261207T155325511178Z.sql",
-    "sha256": "b60f172688328a62c133a8af7b9b56fa5ed2fa0278054011789e89ee7f1abc57",
-    "bytes": 12833,
+    "fecha_utc": "2026-12-07T16:20:39.608449+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T162039608449Z.sql",
+    "sha256": "4bbbc891ce74cb98beaca926d996e0bc87ce270b2a2c5459ac45742efe8b2cbd",
+    "bytes": 14578,
     "base_origen": "inudi_matriculas",
     "motor": "psql (PostgreSQL) 16.16"
   },
   "restauracion": {
-    "destino": "inudi_verificacion_etapa2_20261207155321449435",
-    "archivo": "datos/respaldos/inudi-20261207T155325511178Z.sql",
-    "sha256": "b60f172688328a62c133a8af7b9b56fa5ed2fa0278054011789e89ee7f1abc57"
+    "destino": "inudi_verificacion_etapa2_20261207162035678883",
+    "archivo": "datos/respaldos/inudi-20261207T162039608449Z.sql",
+    "sha256": "4bbbc891ce74cb98beaca926d996e0bc87ce270b2a2c5459ac45742efe8b2cbd"
   },
   "filas_restauradas_iguales": {
     "cursos": 3,
-    "alumnos": 32,
-    "matriculas": 32,
-    "esquema_migraciones": 1
+    "alumnos": 35,
+    "matriculas": 35,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 0
   },
   "secuencias_restauradas_iguales": true,
   "limite": "Pruebas en esta unica PC; restauracion en otra base del mismo servidor, sin demostrar continuidad ante fallo fisico del equipo."

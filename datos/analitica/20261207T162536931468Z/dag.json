@@ -1,0 +1,538 @@
+[
+  {
+    "id": 0,
+    "padres": [],
+    "tareas": 2,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 1,
+    "padres": [
+      0
+    ],
+    "tareas": 8,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 2,
+    "padres": [
+      1
+    ],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 3,
+    "padres": [],
+    "tareas": 3,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 4,
+    "padres": [
+      3
+    ],
+    "tareas": 8,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 5,
+    "padres": [
+      4
+    ],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 7,
+    "padres": [
+      6
+    ],
+    "tareas": 8,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 8,
+    "padres": [
+      7
+    ],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 10,
+    "padres": [
+      9
+    ],
+    "tareas": 8,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 11,
+    "padres": [
+      10
+    ],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 13,
+    "padres": [
+      12
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 14,
+    "padres": [
+      13
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 17,
+    "padres": [
+      16
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 18,
+    "padres": [
+      17
+    ],
+    "tareas": 3,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 20,
+    "padres": [
+      19
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 21,
+    "padres": [
+      20
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 24,
+    "padres": [
+      23
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 25,
+    "padres": [
+      24
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 27,
+    "padres": [
+      26
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:47"
+  },
+  {
+    "id": 28,
+    "padres": [
+      27
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:47"
+  },
+  {
+    "id": 31,
+    "padres": [
+      30
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:47"
+  },
+  {
+    "id": 32,
+    "padres": [
+      31
+    ],
+    "tareas": 4,
+    "nombre": "collect at /opt/inudi/procesar.py:47"
+  },
+  {
+    "id": 34,
+    "padres": [
+      33
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 35,
+    "padres": [
+      34
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 38,
+    "padres": [
+      37
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 39,
+    "padres": [
+      38
+    ],
+    "tareas": 1,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 41,
+    "padres": [
+      40
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 42,
+    "padres": [
+      41
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 45,
+    "padres": [
+      44
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 46,
+    "padres": [
+      45
+    ],
+    "tareas": 1,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 48,
+    "padres": [
+      47
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 49,
+    "padres": [
+      48
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 52,
+    "padres": [
+      51
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 53,
+    "padres": [
+      52
+    ],
+    "tareas": 1,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 54,
+    "padres": [],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 55,
+    "padres": [
+      54
+    ],
+    "tareas": 8,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 56,
+    "padres": [
+      55
+    ],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 57,
+    "padres": [],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 58,
+    "padres": [
+      57
+    ],
+    "tareas": 8,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 59,
+    "padres": [
+      58
+    ],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 61,
+    "padres": [
+      60
+    ],
+    "tareas": 8,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 62,
+    "padres": [
+      61
+    ],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 64,
+    "padres": [
+      63
+    ],
+    "tareas": 8,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 65,
+    "padres": [
+      64
+    ],
+    "tareas": 1,
+    "nombre": "count at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 67,
+    "padres": [
+      66
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 68,
+    "padres": [
+      67
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 71,
+    "padres": [
+      70
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 72,
+    "padres": [
+      71
+    ],
+    "tareas": 3,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 74,
+    "padres": [
+      73
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 75,
+    "padres": [
+      74
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 78,
+    "padres": [
+      77
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 79,
+    "padres": [
+      78
+    ],
+    "tareas": 4,
+    "nombre": "collect at /opt/inudi/procesar.py:46"
+  },
+  {
+    "id": 81,
+    "padres": [
+      80
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:47"
+  },
+  {
+    "id": 82,
+    "padres": [
+      81
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:47"
+  },
+  {
+    "id": 85,
+    "padres": [
+      84
+    ],
+    "tareas": 8,
+    "nombre": "collect at /opt/inudi/procesar.py:47"
+  },
+  {
+    "id": 86,
+    "padres": [
+      85
+    ],
+    "tareas": 4,
+    "nombre": "collect at /opt/inudi/procesar.py:47"
+  },
+  {
+    "id": 88,
+    "padres": [
+      87
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 89,
+    "padres": [
+      88
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 92,
+    "padres": [
+      91
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 93,
+    "padres": [
+      92
+    ],
+    "tareas": 1,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 95,
+    "padres": [
+      94
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 96,
+    "padres": [
+      95
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 99,
+    "padres": [
+      98
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 100,
+    "padres": [
+      99
+    ],
+    "tareas": 1,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 102,
+    "padres": [
+      101
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 103,
+    "padres": [
+      102
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 106,
+    "padres": [
+      105
+    ],
+    "tareas": 8,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  },
+  {
+    "id": 107,
+    "padres": [
+      106
+    ],
+    "tareas": 1,
+    "nombre": "json at NativeMethodAccessorImpl.java:0"
+  }
+]

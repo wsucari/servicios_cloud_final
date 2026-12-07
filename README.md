@@ -17,14 +17,14 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 - Material del curso revisado: 24 PDF en `material-avanzado-durante-el-curso/`.
 - Guía principal: [Proyecto_Final_Indicaciones.pdf](Proyecto_Final_Indicaciones.pdf).
 - Git y remoto existentes conservados: <https://github.com/wsucari/servicios_cloud_final>.
-- **Etapa 3 local implementada:** pantallas de cursos, alumnos y matrículas sobre FastAPI y PostgreSQL en Docker Compose.
-- **Abrir el sistema:** <http://127.0.0.1:8010/>. Documentación de la API: <http://127.0.0.1:8010/docs>.
+- **Sistema implementado:** cursos, alumnos, matrículas y reportes sobre FastAPI/PostgreSQL; API con dos réplicas Kubernetes.
+- **Abrir el sistema:** <http://127.0.0.1:8010/>. Contrato técnico interno en [API](docs/API_LOCAL.md); no se publican Swagger ni metadatos editoriales.
 - Respaldos SQL, logs y recuperación verificada en contenedores y volumen nuevos de esta PC; archivos del ensayo conservados dentro del repositorio.
 - Los correos de alumnos son únicos y se normalizan; una matrícula alumno/curso no se duplica, incluso con solicitudes concurrentes.
 - Pantallas con búsqueda, registro, filtros, paginación, avisos de duplicados y fechas en Lima. Ver [uso y pruebas de la interfaz](docs/INTERFAZ_LOCAL.md).
 - **Paso 4 completado:** recursos medidos, aislamiento de red comprobado y recuperación local independiente verificada. Ver [recursos y recuperación](docs/RECURSOS_Y_RECUPERACION_LOCAL.md).
 - **Paso 5 completado:** Kubernetes local con dos réplicas, balanceo, políticas de red, sondas y sustitución automática de pod verificados. Ver [Kubernetes local](docs/KUBERNETES_LOCAL.md).
-- **Siguiente paso: dataset, Spark y reportes.** Monitoreo, escalado, pruebas completas de carga/fallo e informe siguen pendientes. La autenticación queda fuera del alcance mínimo actual.
+- **Paso 6 completado:** Spark con Master/dos Workers, referencias contrastadas, DAG/caché y reportes consultables. Ver [analítica y pruebas](docs/ANALITICA_Y_REPORTES.md). **Siguiente: paso 7, monitoreo.** Monitoreo, escalado, pruebas completas de carga/fallo e informe siguen pendientes. La autenticación queda fuera del alcance mínimo actual.
 - Medición: 7.83 GiB RAM física y 3.74 GiB visibles en Docker; memoria libre de Windows ajustada. La pila completa todavía no está integrada ni dimensionada mediante pruebas. No se planifica un segundo equipo ni despliegue externo.
 
 ## Por dónde empezar
@@ -35,6 +35,8 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 | [API local](docs/API_LOCAL.md) | Cómo registrar alumnos y matrículas y cómo se evitan los duplicados. |
 | [Pantallas locales](docs/INTERFAZ_LOCAL.md) | Uso de cursos, alumnos y matrículas, capturas y pruebas. |
 | [Recursos y recuperación](docs/RECURSOS_Y_RECUPERACION_LOCAL.md) | Capacidad medida, red, cuotas y ensayo con volumen independiente. |
+| [Analítica y reportes](docs/ANALITICA_Y_REPORTES.md) | Datos, procesamiento distribuido, resultados, recursos y operación por turnos. |
+| [Presentación](docs/NORMAS_PRESENTACION.md) | Regla interna: textos de dominio en sistema y entregables, sin notas de preparación. |
 | [Kubernetes local](docs/KUBERNETES_LOCAL.md) | Operación del clúster, recursos, réplicas, pruebas y límites. |
 | [Especificaciones](docs/ESPECIFICACIONES.md) | Caso empresarial, alcance, funciones y datos del prototipo. |
 | [Requisitos y rúbrica](docs/REQUISITOS_Y_RUBRICA.md) | Obligaciones de la guía, puntajes y evidencias necesarias. |
@@ -76,7 +78,7 @@ Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGU
 
 ## Ruta de trabajo actual
 
-Pasos 0 a 5 terminados. Continúa el paso 6 (dataset/Spark/reportes), luego monitoreo, pruebas completas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
+Pasos 0 a 6 terminados. Continúa monitoreo, luego pruebas completas de escala/fallo y entregables. Spark se ejecuta por turnos con la aplicación pausada. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
 
 ## Organización
 
@@ -89,7 +91,8 @@ proyecto-final/
   infraestructura/                   Docker, Kubernetes, Spark y monitoreo
   config/                            configuración portable de desarrollo
   datos/
-    datasets/                        datos de prueba y resultados
+    datasets/                        datos de pruebas funcionales
+    analitica/                       cortes CSV, resultados Spark, eventos y DAG
     respaldos/                       exportaciones SQL y manifest del último respaldo
     logs/                            actividad JSONL de la API
   evidencias/                        capturas, comandos y mediciones reales

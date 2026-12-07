@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#172b36">
   <title>INUDI · Gestión académica</title>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/styles.css?v=0.3.0">
-  <script src="/assets/app.js?v=0.3.0" defer></script>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
@@ -21,6 +21,7 @@
     <symbol id="refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5m-4-4a8 8 0 0 1 13-3l2 3M4 16l2 3a8 8 0 0 0 13-3"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
     <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M4 3v17h17M9 15v-4m5 4V7m5 8V4"/></symbol>
   </svg>
 
   <aside class="sidebar">
@@ -30,12 +31,13 @@
       <a href="#cursos" data-nav="cursos"><svg><use href="#book"/></svg>Cursos<span class="nav-arrow">↗</span></a>
       <a href="#alumnos" data-nav="alumnos"><svg><use href="#users"/></svg>Alumnos<span class="nav-arrow">↗</span></a>
       <a href="#matriculas" data-nav="matriculas"><svg><use href="#enroll"/></svg>Matrículas<span class="nav-arrow">↗</span></a>
+      <a href="#reportes" data-nav="reportes"><svg><use href="#chart"/></svg>Reportes<span class="nav-arrow">↗</span></a>
     </nav>
-    <div class="sidebar-foot"><span class="local-dot"></span>Laboratorio local<p>Prototipo académico<br>INUDI Perú · Servicios Cloud</p></div>
+    <div class="sidebar-foot">INUDI Perú<p>Gestión de matrículas</p></div>
   </aside>
 
   <div class="workspace">
-    <header class="topbar"><span>Administración <span class="crumb">/</span> <strong id="breadcrumb">Cursos</strong></span><span class="environment">Datos de prueba</span></header>
+    <header class="topbar"><span>Administración <span class="crumb">/</span> <strong id="breadcrumb">Cursos</strong></span><span class="environment">INUDI Perú</span></header>
     <main id="contenido" tabindex="-1">
       <div class="page-heading">
         <div><p class="eyebrow">PLATAFORMA ACADÉMICA</p><h1 id="page-title">Cursos</h1><p id="page-description" class="muted">Explora la oferta académica y registra nuevas matrículas.</p></div>
@@ -46,7 +48,7 @@
 
       <section id="view-cursos" aria-label="Catálogo de cursos">
         <div class="catalog-banner"><div><span class="banner-label">APRENDER. CRECER. AVANZAR.</span><h2>El siguiente paso<br>empieza con un curso.</h2><p>Consulta los cursos disponibles y acompaña<br class="desktop-break"> el recorrido de cada alumno.</p></div><div class="banner-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><svg><use href="#book"/></svg><span class="art-caption">FORMACIÓN CONTINUA</span></div></div>
-        <div class="section-toolbar"><div><h2>Oferta académica <span id="course-count" class="count">—</span></h2><p class="muted small">Cursos del catálogo de prueba</p></div><label class="search-box"><svg><use href="#search"/></svg><input id="course-search" type="search" placeholder="Buscar un curso…" aria-label="Buscar un curso" maxlength="100"></label></div>
+        <div class="section-toolbar"><div><h2>Oferta académica <span id="course-count" class="count">—</span></h2><p class="muted small">Cursos disponibles</p></div><label class="search-box"><svg><use href="#search"/></svg><input id="course-search" type="search" placeholder="Buscar un curso…" aria-label="Buscar un curso" maxlength="100"></label></div>
         <div id="course-status" class="list-status" role="status"></div>
         <div id="course-list" class="course-grid"></div>
       </section>
@@ -77,7 +79,24 @@
         </div>
         <p class="footnote">Las fechas se muestran en hora de Lima. Los filtros por día corresponden a UTC.</p>
       </section>
-      <footer class="page-footer"><span>INUDI Perú <span class="separator">·</span> Prototipo con datos ficticios</span><span id="connection" role="status">Comprobando conexión…</span></footer>
+      <section id="view-reportes" aria-label="Reportes de matrículas y actividad" hidden>
+        <div id="report-status" class="list-status" role="status"></div>
+        <div id="report-content" hidden>
+          <p id="report-cutoff" class="report-cutoff"></p>
+          <div class="report-metrics">
+            <article class="metric"><span>Matrículas registradas</span><strong id="report-enrollments">—</strong><small>En el corte consultado</small></article>
+            <article class="metric"><span>Solicitudes atendidas</span><strong id="report-requests">—</strong><small>Actividad de la plataforma</small></article>
+            <article class="metric"><span>Errores registrados</span><strong id="report-errors">—</strong><small>Respuestas con incidencias</small></article>
+            <article class="metric"><span>Tasa de error</span><strong id="report-rate">—</strong><small>Sobre solicitudes atendidas</small></article>
+          </div>
+          <div class="report-panels">
+            <article class="panel"><div class="panel-header"><div><h2>Matrículas por curso</h2><p class="muted small">Distribución de las inscripciones</p></div></div><div id="report-courses" class="report-bars"></div></article>
+            <article class="panel"><div class="panel-header"><div><h2>Actividad por hora</h2><p class="muted small">Solicitudes según la hora de Lima</p></div></div><div id="report-hours" class="hour-chart" role="img" aria-label="Solicitudes registradas por hora"></div><div class="hour-labels" aria-hidden="true"><span>00 h</span><span>06 h</span><span>12 h</span><span>18 h</span><span>23 h</span></div></article>
+          </div>
+          <article class="panel"><div class="panel-header"><div><h2>Incidencias registradas</h2><p class="muted small">Resumen de las respuestas de la plataforma</p></div></div><div class="table-scroll"><table><caption class="sr-only">Incidencias por tipo</caption><thead><tr><th>Tipo de incidencia</th><th>Eventos</th></tr></thead><tbody id="report-error-rows"></tbody></table></div></article>
+        </div>
+      </section>
+      <footer class="page-footer"><span>INUDI Perú</span><span id="connection" role="status">Comprobando conexión…</span></footer>
     </main>
   </div>
 
@@ -86,8 +105,8 @@
       <div class="dialog-header"><div><p class="eyebrow">DIRECTORIO ACADÉMICO</p><h2 id="student-dialog-title">Nuevo alumno</h2></div><button type="button" class="plain-button" data-close="student-dialog" aria-label="Cerrar formulario de alumno"><svg><use href="#close"/></svg></button></div>
       <p class="muted small">Completa sus datos. El correo identifica a cada alumno.</p>
       <div class="form-grid"><label class="field">Nombres<input name="nombres" autocomplete="given-name" required maxlength="100" placeholder="Ej. Lucía" autofocus></label><label class="field">Apellidos<input name="apellidos" autocomplete="family-name" required maxlength="100" placeholder="Ej. Quispe Ramos"></label></div>
-      <label class="field">Correo electrónico<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="lucia.demo@example.com"></label>
-      <p class="hint">Utiliza datos ficticios. No se enviarán correos.</p>
+      <label class="field">Correo electrónico<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="lucia.salas@example.com"></label>
+      <p class="hint">Verifica el correo antes de guardar.</p>
       <div id="student-error" class="error-box" role="alert" hidden></div>
       <div class="dialog-actions"><button type="button" class="button secondary" data-close="student-dialog">Cancelar</button><button id="student-submit" type="submit" class="button primary">Guardar alumno</button></div>
     </form>

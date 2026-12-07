@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-07T16:30:21.979Z",
+  "comprobaciones": [
+    {
+      "vista": "alumnos",
+      "ancho": 1868,
+      "desborde": false,
+      "notasInternas": false
+    },
+    {
+      "vista": "matriculas",
+      "ancho": 1868,
+      "desborde": false,
+      "notasInternas": false
+    },
+    {
+      "vista": "formulario-matricula",
+      "ancho": 1868,
+      "desborde": false,
+      "notasInternas": false
+    },
+    {
+      "vista": "reportes",
+      "ancho": 1868,
+      "desborde": false,
+      "notasInternas": false
+    },
+    {
+      "vista": "reportes-actualizado",
+      "ancho": 1868,
+      "desborde": false,
+      "notasInternas": false
+    },
+    {
+      "vista": "formulario-alumno",
+      "ancho": 1868,
+      "desborde": false,
+      "notasInternas": false
+    },
+    {
+      "vista": "cursos-completo",
+      "ancho": 1868,
+      "desborde": false,
+      "notasInternas": false
+    }
+  ],
+  "reportes": {
+    "matriculas": 35,
+    "solicitudes": 310,
+    "incidencias": 135,
+    "actualizarConservaCorte": true
+  },
+  "erroresConsola": []
+}

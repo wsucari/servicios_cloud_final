@@ -1,10 +1,10 @@
 # Arquitectura propuesta
 
-Estado: pasos 0 a 5 implementados en esta única PC; interfaz/API con dos réplicas Kubernetes y PostgreSQL principal conservado. La pila futura completa sigue pendiente de dimensionamiento integrado. Ver [Kubernetes local](KUBERNETES_LOCAL.md) y [Plan completo](PLAN_DE_TRABAJO.md).
+Documento interno. Pasos 0 a 6 implementados en esta única PC: API con dos réplicas Kubernetes, PostgreSQL principal y analítica Spark por turnos. La pila completa con monitoreo sigue pendiente de dimensionamiento integrado. Ver [Analítica](ANALITICA_Y_REPORTES.md), [Kubernetes](KUBERNETES_LOCAL.md) y [Plan](PLAN_DE_TRABAJO.md).
 
 ## Base local implementada
 
-El modo actual mantiene PostgreSQL en Compose y ejecuta dos pods FastAPI/interfaz en K3s/k3d. La entrada loopback:8010 pasa por el proxy k3d y el Service NodePort; se conservan rutas y pantallas. El Service/EndpointSlice `postgres` dirige a la misma base principal por la red Docker interna, sin publicar 5432. La API Compose queda detenida; se puede volver a ella mediante los comandos documentados. Persistencia SQL y logs por pod quedan versionados. Spark, reportes, dashboards y despliegue externo no están implementados.
+El modo normal mantiene PostgreSQL en Compose y dos pods FastAPI/interfaz en K3s/k3d. La entrada loopback:8010 pasa por el proxy y Service NodePort. El Service/EndpointSlice `postgres` dirige a la base principal por red interna, sin publicar 5432. La API Compose queda detenida. En el modo analítico se pausa Kubernetes/API, se exporta el corte y se ejecutan Master, dos Workers y driver en Compose. Se valida y publica el resumen operativo en PostgreSQL, se respaldan/restauran las cinco tablas y cuatro secuencias, se detiene Spark y se reanuda el modo inicial. Persistencia, entradas, salidas, temporales y logs quedan en el repositorio. Dashboards y despliegue externo no están implementados.
 
 Relaciones implementadas: `alumnos (1) -> (N) matriculas (N) <- (1) cursos`. El correo normalizado de alumno y el par alumno/curso tienen restricciones únicas. Se valida actividad de ambas referencias dentro de la transacción de matrícula. Una migración versionada añade estas entidades a los volúmenes existentes sin reinicializar el catálogo.
 
@@ -13,12 +13,12 @@ Relaciones implementadas: `alumnos (1) -> (N) matriculas (N) <- (1) cursos`. El 
 | Componente | Responsabilidad | Consideraciones |
 | --- | --- | --- |
 | Entrada localhost y balanceo | Recibir tráfico del usuario y distribuirlo. | Publicar solo la entrada necesaria en esta PC y aislar procesamiento/datos dentro del laboratorio. |
-| Interfaz web | Consultar cursos, registrar alumnos/matrículas y mostrar registros. | Implementada con HTML/CSS/JavaScript locales. Resultados de Spark pendientes; no reconstruir un LMS completo. |
+| Interfaz web | Consultar cursos, alumnos, matrículas y reportes. | HTML/CSS/JavaScript locales; consulta resultados persistidos sin lanzar Spark. |
 | Servicio de matrículas | Validar y registrar operaciones. | Dos réplicas sin estado probadas, con sondas, cuotas y balanceo. La cantidad es decisión del prototipo. |
-| Servicio de reportes | Exponer resultados agregados. | Separar consulta de resultados y ejecución del trabajo distribuido. |
+| Servicio de reportes | Exponer el último corte agregado. | Router de la misma API, no otro contenedor; lee `analisis_ejecuciones` en PostgreSQL. |
 | PostgreSQL | Persistencia transaccional del prototipo. | Cursos, alumnos y matrículas implementados; integridad, respaldo y restauración a otra base local comprobados. |
 | Archivos de datos | Conservar datasets, exportaciones y resultados. | Carpetas/volúmenes de esta PC compartidos entre contenedores y respaldados en el repositorio. |
-| Spark Master + 2 Workers | Distribuir el análisis de matrículas y actividad. | Mostrar un trabajo distribuido, sus tareas y su DAG, no solo procesos encendidos. |
+| Spark Master + 2 Workers | Distribuir el análisis de matrículas y actividad. | Dos ejecutores en hosts distintos, ocho particiones y caché MEMORY_ONLY; driver separado. Se conserva REST, eventos, DAG y contraste Python. |
 | Prometheus y exportadores | Recolectar y almacenar métricas temporales. | Incluir métricas del host y de solicitudes de la aplicación. |
 | Grafana | Visualizar métricas y comportamiento de pruebas. | CPU, RAM, latencia y disponibilidad como mínimo. |
 | Kubernetes local | Orquestación, réplicas y recuperación. | K3s 1.37.3+k3s1 con k3d 5.9.0, un nodo de 2 CPU/2.5 GiB y proxy 64 MiB; sustitución de pod comprobada. |
@@ -35,7 +35,7 @@ flowchart TD
     Historico[Dataset historico de prueba] --> Archivos[Archivos compartidos locales]
     Exportacion --> Archivos
     Archivos --> Spark[Spark Master y 2 Workers]
-    Spark --> Resultados[Resultados analiticos]
+    Spark --> Resultados[Resumen validado en PostgreSQL]
     Resultados --> Reportes[Servicio de reportes]
     Web --> Reportes
     Matriculas -. metricas .-> Prometheus[Prometheus TSDB]
@@ -43,7 +43,7 @@ flowchart TD
     Prometheus --> Grafana[Dashboards Grafana]
 ```
 
-Los componentes internos se colocarán en redes del laboratorio con aislamiento verificado. Son redes locales; no se presentan como subredes cloud de un proveedor. El diagrama muestra el objetivo lógico, no componentes que ya estén implementados ni una máquina exclusiva para cada servicio.
+Las redes implementadas son internas y no equivalen a una VPC de proveedor. El diagrama muestra el flujo lógico: aplicación y Spark funcionan por turnos; Prometheus/Grafana siguen pendientes. El escenario generado de carga se procesa con Spark pero sus cifras no pasan al reporte operativo. No hay una máquina física por componente.
 
 ## Integración local pendiente
 
@@ -51,7 +51,7 @@ API, interfaz, PostgreSQL, Kubernetes, Spark, Prometheus y Grafana se ejecutará
 
 La medición del paso 4 confirmó 7.83 GiB RAM física y 3.74 GiB visibles en Docker, con aproximadamente 536–551 MiB libres en Windows durante las muestras. Se usarán ensayos secuenciales y se medirá antes de elegir distribución/nodos; no se ha verificado capacidad suficiente para toda la pila simultánea. La topología tendrá un solo host físico y una única fuente de datos de negocio. Ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 
-Los Workers de Spark pueden ser procesos/contenedores sobre los nodos locales. Varios nodos contenedorizados en una PC comparten el fallo físico del host; una prueba de pérdida de réplica no demuestra continuidad ante la pérdida de esa PC.
+Los Workers de Spark son dos contenedores con un ejecutor cada uno sobre esta PC. El procesamiento distribuido entre ellos no demuestra continuidad ante la pérdida física del host. El cálculo pausa la atención de matrículas y debe programarse como mantenimiento; no existe actualización analítica continua ni recuperación automática del trabajo por el script.
 
 La guía original pide un prototipo híbrido/cloud. Este laboratorio es la adaptación elegida por el usuario; la conformidad académica de ese cambio no está confirmada. La comparación económica con nube será documental.
 

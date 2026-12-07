@@ -2,22 +2,23 @@
 
 El prototipo de [Especificaciones](../docs/ESPECIFICACIONES.md) se construye por etapas. La base actual es Python/FastAPI y PostgreSQL en Docker Compose; las pantallas son HTML/CSS/JavaScript locales. La guía no obliga a usar un framework web particular: ver [Tecnología y lineamientos](../docs/TECNOLOGIA_Y_LINEAMIENTOS.md).
 
-Decisión del 2026-12-07: todo en esta PC, sin hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. Pasos 0 a 5 comprobados; sigue dataset/Spark/reportes. Ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
+Decisión del 2026-12-07: todo en esta PC, sin hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. Pasos 0 a 6 comprobados; sigue monitoreo. Ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
 
 ## Qué funciona ahora
 
-- API versión `0.4.0` y documentación OpenAPI; encabezado/log de instancia para comprobar réplicas.
+- API con consulta de reportes; encabezado/log de instancia para comprobar réplicas. Swagger/OpenAPI y metadatos editoriales no se publican.
 - Dos pods en Kubernetes local, Service/balanceo, cuotas, sondas, NetworkPolicy y sustitución automática comprobados; misma base principal de Compose.
-- `/`: pantallas de cursos, alumnos y matrículas; `/assets/`: recursos locales. Ver [uso de la interfaz](../docs/INTERFAZ_LOCAL.md).
+- `/`: pantallas de cursos, alumnos, matrículas y reportes; `/assets/`: recursos locales. Ver [uso de la interfaz](../docs/INTERFAZ_LOCAL.md).
 - `/api/v1`: resumen JSON del sistema, anteriormente disponible en `/`.
 - `/health`: proceso de la API disponible.
 - `/ready`: conexión real y disponibilidad de las tablas de alumnos/matrículas.
 - `/api/v1/cursos`: catálogo persistente de tres cursos ficticios.
 - `/api/v1/alumnos`: alta, búsqueda y consulta, con correo único normalizado.
 - `/api/v1/matriculas`: registro y consultas con filtros, sin repetir alumno/curso.
-- Logs JSONL, respaldo SQL y restauración verificada en otra base local.
+- `/api/v1/reportes`: último corte analítico; Spark con Master/dos Workers por turnos, resultados contrastados.
+- Logs JSONL, respaldo SQL y restauración verificada de cinco tablas/cuatro secuencias en otra base local.
 
-Las pantallas permiten buscar, registrar, filtrar y paginar; muestran avisos de validación y duplicados. **Todavía no hay autenticación ni reportes analíticos.** `/docs` permite probar los endpoints y documenta la API. Ver [contrato y ejemplos](../docs/API_LOCAL.md).
+Las pantallas permiten buscar, registrar, filtrar y paginar; muestran avisos de validación y duplicados. La autenticación sigue fuera del alcance. Los reportes muestran un corte fechado; el botón Actualizar no recalcula Spark. Ver [contrato y ejemplos](../docs/API_LOCAL.md).
 
 ## Ejecutar desde la raíz
 
@@ -25,7 +26,7 @@ Las pantallas permiten buscar, registrar, filtrar y paginar; muestran avisos de 
 python -B scripts/kubernetes_local.py iniciar
 ```
 
-Abrir <http://127.0.0.1:8010/>; documentación técnica en `/docs`. La base de datos no publica el puerto 5432 al equipo; la API accede a ella mediante la red interna de Compose.
+Abrir <http://127.0.0.1:8010/>; contrato técnico interno en [API](../docs/API_LOCAL.md). La base de datos no publica el puerto 5432 al equipo; la API accede a ella mediante la red interna de Compose.
 
 ```powershell
 python -B scripts/verificar_matriculas.py
@@ -37,4 +38,6 @@ El verificador conserva datos ficticios y prueba duplicados secuenciales/concurr
 
 ## Siguiente etapa
 
-Preparar dataset y Spark con mediciones/cuotas antes de integrarlo. La pila simultánea de Kubernetes, Spark y monitoreo todavía no está validada. Operación, comandos para volver a Compose y pruebas en [Kubernetes local](../docs/KUBERNETES_LOCAL.md).
+Continúa el paso 7: monitoreo Prometheus/Grafana. [Spark y reportes](../docs/ANALITICA_Y_REPORTES.md) ya están probados con aplicación pausada durante el cálculo. La pila simultánea de Kubernetes, Spark y monitoreo todavía no está validada. Operación, comandos para volver a Compose y pruebas en [Kubernetes local](../docs/KUBERNETES_LOCAL.md).
+
+Para recalcular reportes: `python -B scripts/procesar_analitica.py`; después `python -B scripts/verificar_analitica.py`. Código de exportación/PySpark en `analitica/`; entradas/salidas/eventos en `datos/analitica/`. Las notas del desarrollo se conservan en documentación interna: [presentación](../docs/NORMAS_PRESENTACION.md).

@@ -1,0 +1,241 @@
+warning: in the working copy of 'datos/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INTERFAZ_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-02.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'infraestructura/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'sistema/README.md', CRLF will be replaced by LF the next time Git touches it
+{"formato": 1, "fecha_utc": "2026-12-07T16:36:09.385552+00:00", "archivo": "datos/respaldos/inudi-20261207T163609385552Z.sql", "sha256": "e4450c385150029477331d67d0eb53aef1cccc70a7b92d1976694032606b6a7f", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-07T16:36:10.555470+00:00", "archivo": "datos/respaldos/inudi-20261207T163610555470Z.sql", "sha256": "4b55732ba7bdce2ef00c3c78f9f0d734692739f610184fd60c3aa74ab6929f2a", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+warning: in the working copy of 'datos/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INTERFAZ_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-02.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'infraestructura/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'sistema/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T162044108323Z/driver-incidencia.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T162044108323Z/master.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T162044108323Z/recursos.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T162044108323Z/spark.env', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T162536931468Z/dag.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T162536931468Z/dag.mmd', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T162536931468Z/master.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T162536931468Z/recursos.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T162536931468Z/spark.env', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/datasets/pruebas-matriculas-20261207162035678883.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/analitica/ejecucion-20261207T162044108323Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/analitica/ejecucion-20261207T162536931468Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/analitica/ejecucion-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/analitica/preparacion-git.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/analitica/revision-final.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/analitica/verificacion-http.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T161923474804Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T162044108323Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T162536927468Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T163543764687Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T163609878257Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261207T161923474804Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261207T162044108323Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261207T162536927468Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T161923474804Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T162044108323Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T162536927468Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T163609878257Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-02-20261207162035678883.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-06-presentacion-inicio.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-06-procesamiento-reintento.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-06-procesamiento.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-06-regresion-api.txt', CRLF will be replaced by LF the next time Git touches it
+Archivos locales del proyecto: 415
+Archivos incluidos en el indice Git: 415
+Tamano local total: 142.55 MiB
+Correcto: todos los archivos locales estan incluidos en Git. Falta commit/push si hay cambios pendientes.
+M  AGENTS.md
+M  README.md
+M  config/kubernetes/local.json
+A  config/spark.env
+M  datos/README.md
+A  datos/analitica/20261207T162044108323Z/carga/actividad.csv
+A  datos/analitica/20261207T162044108323Z/carga/esperado.json
+A  datos/analitica/20261207T162044108323Z/carga/matriculas.csv
+A  datos/analitica/20261207T162044108323Z/contenedores.log
+A  datos/analitica/20261207T162044108323Z/driver-incidencia.log
+A  datos/analitica/20261207T162044108323Z/eventos/app-20261207162134-0000.inprogress
+A  datos/analitica/20261207T162044108323Z/manifest.json
+A  datos/analitica/20261207T162044108323Z/master.json
+A  datos/analitica/20261207T162044108323Z/operacion/actividad.csv
+A  datos/analitica/20261207T162044108323Z/operacion/esperado.json
+A  datos/analitica/20261207T162044108323Z/operacion/matriculas.csv
+A  datos/analitica/20261207T162044108323Z/recursos.json
+A  datos/analitica/20261207T162044108323Z/spark.env
+A  datos/analitica/20261207T162536931468Z/carga/actividad.csv
+A  datos/analitica/20261207T162536931468Z/carga/esperado.json
+A  datos/analitica/20261207T162536931468Z/carga/matriculas.csv
+A  datos/analitica/20261207T162536931468Z/contenedores.log
+A  datos/analitica/20261207T162536931468Z/dag.json
+A  datos/analitica/20261207T162536931468Z/dag.mmd
+A  datos/analitica/20261207T162536931468Z/eventos/app-20261207162627-0000
+A  datos/analitica/20261207T162536931468Z/manifest.json
+A  datos/analitica/20261207T162536931468Z/master.json
+A  datos/analitica/20261207T162536931468Z/operacion/actividad.csv
+A  datos/analitica/20261207T162536931468Z/operacion/esperado.json
+A  datos/analitica/20261207T162536931468Z/operacion/matriculas.csv
+A  datos/analitica/20261207T162536931468Z/recursos.json
+A  datos/analitica/20261207T162536931468Z/salidas/carga/errores/._SUCCESS.crc
+A  datos/analitica/20261207T162536931468Z/salidas/carga/errores/.part-00000-1a2501c7-36a6-47ff-bf8e-adbe5a41ac31-c000.json.crc
+A  datos/analitica/20261207T162536931468Z/salidas/carga/errores/_SUCCESS
+A  datos/analitica/20261207T162536931468Z/salidas/carga/errores/part-00000-1a2501c7-36a6-47ff-bf8e-adbe5a41ac31-c000.json
+A  datos/analitica/20261207T162536931468Z/salidas/carga/linaje.txt
+A  datos/analitica/20261207T162536931468Z/salidas/carga/plan.txt
+A  datos/analitica/20261207T162536931468Z/salidas/carga/por_curso/._SUCCESS.crc
+A  datos/analitica/20261207T162536931468Z/salidas/carga/por_curso/.part-00000-6a3e90d7-e9e5-4147-b7db-c112c4cff071-c000.json.crc
+A  datos/analitica/20261207T162536931468Z/salidas/carga/por_curso/_SUCCESS
+A  datos/analitica/20261207T162536931468Z/salidas/carga/por_curso/part-00000-6a3e90d7-e9e5-4147-b7db-c112c4cff071-c000.json
+A  datos/analitica/20261207T162536931468Z/salidas/carga/por_hora/._SUCCESS.crc
+A  datos/analitica/20261207T162536931468Z/salidas/carga/por_hora/.part-00000-6dd72daf-7ad1-4bd7-a8c0-05bb4d09113d-c000.json.crc
+A  datos/analitica/20261207T162536931468Z/salidas/carga/por_hora/_SUCCESS
+A  datos/analitica/20261207T162536931468Z/salidas/carga/por_hora/part-00000-6dd72daf-7ad1-4bd7-a8c0-05bb4d09113d-c000.json
+A  datos/analitica/20261207T162536931468Z/salidas/carga/resumen.json
+A  datos/analitica/20261207T162536931468Z/salidas/ejecucion.json
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/errores/._SUCCESS.crc
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/errores/.part-00000-6af21594-3c21-442e-acf5-43e79a01ab80-c000.json.crc
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/errores/_SUCCESS
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/errores/part-00000-6af21594-3c21-442e-acf5-43e79a01ab80-c000.json
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/linaje.txt
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/plan.txt
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/por_curso/._SUCCESS.crc
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/por_curso/.part-00000-5c8e2e1a-37be-4109-aedc-a89f4eb29e56-c000.json.crc
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/por_curso/_SUCCESS
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/por_curso/part-00000-5c8e2e1a-37be-4109-aedc-a89f4eb29e56-c000.json
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/por_hora/._SUCCESS.crc
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/por_hora/.part-00000-5608b490-43aa-4beb-92f6-6c4dde974523-c000.json.crc
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/por_hora/_SUCCESS
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/por_hora/part-00000-5608b490-43aa-4beb-92f6-6c4dde974523-c000.json
+A  datos/analitica/20261207T162536931468Z/salidas/operacion/resumen.json
+A  datos/analitica/20261207T162536931468Z/spark.env
+A  datos/datasets/pruebas-matriculas-20261207162035678883.json
+A  datos/logs/kubernetes/matriculas-54bb78779-hq88z.jsonl
+A  datos/logs/kubernetes/matriculas-755ddccbf5-5f6v4.jsonl
+A  datos/logs/kubernetes/matriculas-755ddccbf5-pssvg.jsonl
+A  datos/logs/kubernetes/matriculas-84b9f994c6-8f8lw.jsonl
+A  datos/logs/kubernetes/matriculas-84b9f994c6-c6h8s.jsonl
+A  datos/logs/kubernetes/matriculas-84b9f994c6-d4cfs.jsonl
+A  datos/logs/kubernetes/matriculas-84b9f994c6-nrq94.jsonl
+A  datos/logs/kubernetes/matriculas-f8fcc8c9-mhxwr.jsonl
+A  datos/logs/kubernetes/matriculas-f8fcc8c9-mph2n.jsonl
+A  datos/logs/kubernetes/matriculas-f8fcc8c9-p4qzr.jsonl
+A  datos/logs/kubernetes/matriculas-f8fcc8c9-sdwjg.jsonl
+A  datos/respaldos/inudi-20261207T161928120458Z.sql
+A  datos/respaldos/inudi-20261207T161929444401Z.sql
+A  datos/respaldos/inudi-20261207T161934345944Z.sql
+A  datos/respaldos/inudi-20261207T162039608449Z.sql
+A  datos/respaldos/inudi-20261207T162044658181Z.sql
+A  datos/respaldos/inudi-20261207T162433710044Z.sql
+A  datos/respaldos/inudi-20261207T162437539612Z.sql
+A  datos/respaldos/inudi-20261207T162537524658Z.sql
+A  datos/respaldos/inudi-20261207T162753776291Z.sql
+A  datos/respaldos/inudi-20261207T162807628897Z.sql
+A  datos/respaldos/inudi-20261207T162811355559Z.sql
+A  datos/respaldos/inudi-20261207T163609385552Z.sql
+A  datos/respaldos/inudi-20261207T163610555470Z.sql
+M  datos/respaldos/ultimo.json
+A  docs/ANALITICA_Y_REPORTES.md
+M  docs/API_LOCAL.md
+M  docs/ARQUITECTURA.md
+M  docs/BITACORA.md
+M  docs/CONFIGURACION.md
+M  docs/DECISIONES.md
+M  docs/ESPECIFICACIONES.md
+M  docs/INDICE_INFORME.md
+M  docs/INTERFAZ_LOCAL.md
+M  docs/KUBERNETES_LOCAL.md
+A  docs/NORMAS_PRESENTACION.md
+M  docs/PLAN_DE_TRABAJO.md
+M  docs/REQUISITOS_Y_RUBRICA.md
+M  docs/SINCRONIZACION.md
+M  docs/TECNOLOGIA_Y_LINEAMIENTOS.md
+M  entregables/README.md
+M  evidencias/README.md
+A  evidencias/analitica/ejecucion-20261207T162044108323Z.json
+A  evidencias/analitica/ejecucion-20261207T162536931468Z.json
+A  evidencias/analitica/ejecucion-actual.json
+AM evidencias/analitica/preparacion-git.txt
+A  evidencias/analitica/revision-final.json
+A  evidencias/analitica/verificacion-http.json
+A  evidencias/kubernetes/comandos-20261207T161923474804Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T162044108323Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T162536927468Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T163543764687Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T163609878257Z.jsonl
+A  evidencias/kubernetes/datos-antes-inicio-20261207T161923474804Z.json
+A  evidencias/kubernetes/datos-antes-inicio-20261207T162044108323Z.json
+A  evidencias/kubernetes/datos-antes-inicio-20261207T162536927468Z.json
+A  evidencias/kubernetes/estado-20261207T161923474804Z.json
+A  evidencias/kubernetes/estado-20261207T162044108323Z.json
+A  evidencias/kubernetes/estado-20261207T162536927468Z.json
+A  evidencias/kubernetes/estado-20261207T163609878257Z.json
+M  evidencias/kubernetes/estado-actual.json
+A  evidencias/kubernetes/eventos-20261207T161923474804Z.txt
+A  evidencias/kubernetes/eventos-20261207T162044108323Z.txt
+A  evidencias/kubernetes/eventos-20261207T162536927468Z.txt
+A  evidencias/kubernetes/eventos-20261207T163609878257Z.txt
+M  evidencias/kubernetes/inicio.json
+A  evidencias/local/etapa-02-20261207162035678883.json
+M  evidencias/local/etapa-02.json
+A  evidencias/local/etapa-06-presentacion-inicio.txt
+A  evidencias/local/etapa-06-procesamiento-reintento.txt
+A  evidencias/local/etapa-06-procesamiento.txt
+A  evidencias/local/etapa-06-regresion-api.txt
+A  evidencias/presentacion/alumnos.jpg
+A  evidencias/presentacion/cursos-completo.jpg
+A  evidencias/presentacion/cursos.jpg
+A  evidencias/presentacion/formulario-alumno.jpg
+A  evidencias/presentacion/formulario-matricula.jpg
+A  evidencias/presentacion/matriculas.jpg
+A  evidencias/presentacion/reportes-actualizado.jpg
+A  evidencias/presentacion/reportes.jpg
+A  evidencias/presentacion/revision-navegador.json
+M  infraestructura/README.md
+M  infraestructura/kubernetes/aplicacion.yaml
+M  infraestructura/local/compose.yaml
+A  infraestructura/local/postgres/migraciones/003_presentacion_catalogo.sql
+A  infraestructura/local/postgres/migraciones/004_reportes_analiticos.sql
+M  infraestructura/recuperacion/compose.yaml
+A  infraestructura/spark/compose.yaml
+M  scripts/README.md
+M  scripts/kubernetes_local.py
+M  scripts/preparar_datos_interfaz.py
+A  scripts/procesar_analitica.py
+A  scripts/verificar_analitica.py
+M  scripts/verificar_interfaz.py
+M  scripts/verificar_kubernetes_local.py
+M  scripts/verificar_local.py
+M  scripts/verificar_matriculas.py
+M  scripts/verificar_recuperacion_local.py
+M  sistema/README.md
+A  sistema/analitica/preparar_datos.py
+A  sistema/analitica/procesar.py
+M  sistema/api/app/main.py
+A  sistema/api/app/reportes.py
+M  sistema/api/app/static/app.js
+M  sistema/api/app/static/index.html
+M  sistema/api/app/static/styles.css
+A  tmp/etapa-06/revisar_cierre.py
+A  tmp/spark/20261207T162044108323Z/worker-1/app-20261207162134-0000/1/stderr
+A  tmp/spark/20261207T162044108323Z/worker-1/app-20261207162134-0000/1/stdout
+A  tmp/spark/20261207T162044108323Z/worker-1/app-20261207162134-0000/2/stderr
+A  tmp/spark/20261207T162044108323Z/worker-1/app-20261207162134-0000/2/stdout
+A  tmp/spark/20261207T162044108323Z/worker-2/app-20261207162134-0000/0/stderr
+A  tmp/spark/20261207T162044108323Z/worker-2/app-20261207162134-0000/0/stdout
+A  tmp/spark/20261207T162044108323Z/worker-2/app-20261207162134-0000/3/stderr
+A  tmp/spark/20261207T162044108323Z/worker-2/app-20261207162134-0000/3/stdout
+A  tmp/spark/20261207T162536931468Z/worker-1/app-20261207162627-0000/0/stderr
+A  tmp/spark/20261207T162536931468Z/worker-1/app-20261207162627-0000/0/stdout
+A  tmp/spark/20261207T162536931468Z/worker-2/app-20261207162627-0000/1/stderr
+A  tmp/spark/20261207T162536931468Z/worker-2/app-20261207162627-0000/1/stdout
+Preparacion terminada. No se creo commit ni se subieron cambios.

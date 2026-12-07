@@ -14,14 +14,14 @@ def main():
     config = base_datos.settings()
     base_url = "http://127.0.0.1:" + config["API_PORT"]
     responses = {}
-    for route in ("/health", "/ready", "/api/v1/cursos", "/openapi.json"):
+    for route in ("/health", "/ready", "/api/v1/cursos", "/api/v1"):
         with urllib.request.urlopen(base_url + route, timeout=10) as response:
             assert response.status == 200, route
             responses[route] = json.load(response)
     assert responses["/ready"]["database"] == "connected"
     courses = responses["/api/v1/cursos"]
     assert len(courses) == 3, "El catalogo inicial debe contener tres cursos ficticios."
-    assert {course["codigo"] for course in courses} == {"DEMO-INV", "DEMO-PRO", "DEMO-CLD"}
+    assert {course["codigo"] for course in courses} == {"INV-001", "GPR-001", "ADT-001"}
     assert "Investigación científica" in {course["nombre"] for course in courses}
 
     backup = base_datos.backup()

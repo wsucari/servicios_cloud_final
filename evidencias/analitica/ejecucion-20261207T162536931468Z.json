@@ -1,0 +1,166 @@
+{
+  "ejecucion": "20261207T162536931468Z",
+  "fecha_utc": "2026-12-07T16:25:36.932468+00:00",
+  "aprobado": true,
+  "fuentes": {
+    "operacion": {
+      "matriculas": 35,
+      "actividad": 310,
+      "sha256": {
+        "matriculas.csv": "90550267e7a58e00bc0c7899b79e20b3aca0b3a9cb371c1e1c680c340df22d1d",
+        "actividad.csv": "264d74ffa73fd0a92c28512a476a80ba7506d616cc490f58af7d4be049be8a98"
+      }
+    },
+    "carga": {
+      "matriculas": 100000,
+      "actividad": 200000,
+      "sha256": {
+        "matriculas.csv": "2f114b44f57f8bc2de4386ac162f58ff7aefa653bd76d48e75065b96855849e0",
+        "actividad.csv": "36baf8201acfcd806536542ac7f244c1801e78d89eaba456d3b1735752178ee3"
+      }
+    }
+  },
+  "application_id": "app-20261207162627-0000",
+  "ejecutores": [
+    {
+      "id": "1",
+      "hostPort": "worker-2:42815",
+      "isActive": true,
+      "rddBlocks": 8,
+      "memoryUsed": 4257760,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 159,
+      "totalTasks": 159,
+      "totalDuration": 37212,
+      "totalGCTime": 1172,
+      "totalInputBytes": 16998521,
+      "totalShuffleRead": 3520049,
+      "totalShuffleWrite": 3015334,
+      "isBlacklisted": false,
+      "maxMemory": 122644070,
+      "addTime": "2026-12-07T16:26:33.460GMT",
+      "executorLogs": {
+        "stdout": "http://worker-2:8081/logPage/?appId=app-20261207162627-0000&executorId=1&logType=stdout",
+        "stderr": "http://worker-2:8081/logPage/?appId=app-20261207162627-0000&executorId=1&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 4257760,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 122644070,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "peakMemoryMetrics": {
+        "JVMHeapMemory": 78962816,
+        "JVMOffHeapMemory": 98386296,
+        "OnHeapExecutionMemory": 65536,
+        "OffHeapExecutionMemory": 0,
+        "OnHeapStorageMemory": 3360405,
+        "OffHeapStorageMemory": 0,
+        "OnHeapUnifiedMemory": 3360405,
+        "OffHeapUnifiedMemory": 0,
+        "DirectPoolMemory": 12601646,
+        "MappedPoolMemory": 0,
+        "ProcessTreeJVMVMemory": 0,
+        "ProcessTreeJVMRSSMemory": 0,
+        "ProcessTreePythonVMemory": 0,
+        "ProcessTreePythonRSSMemory": 0,
+        "ProcessTreeOtherVMemory": 0,
+        "ProcessTreeOtherRSSMemory": 0,
+        "MinorGCCount": 60,
+        "MinorGCTime": 1168,
+        "MajorGCCount": 5,
+        "MajorGCTime": 206,
+        "TotalGCTime": 1374
+      },
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "0",
+      "hostPort": "worker-1:43439",
+      "isActive": true,
+      "rddBlocks": 24,
+      "memoryUsed": 5229722,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 240,
+      "totalTasks": 240,
+      "totalDuration": 48073,
+      "totalGCTime": 1375,
+      "totalInputBytes": 19704709,
+      "totalShuffleRead": 3552781,
+      "totalShuffleWrite": 4026554,
+      "isBlacklisted": false,
+      "maxMemory": 122644070,
+      "addTime": "2026-12-07T16:26:33.524GMT",
+      "executorLogs": {
+        "stdout": "http://worker-1:8081/logPage/?appId=app-20261207162627-0000&executorId=0&logType=stdout",
+        "stderr": "http://worker-1:8081/logPage/?appId=app-20261207162627-0000&executorId=0&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 5229722,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 122644070,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "peakMemoryMetrics": {
+        "JVMHeapMemory": 66901192,
+        "JVMOffHeapMemory": 97716616,
+        "OnHeapExecutionMemory": 4194304,
+        "OffHeapExecutionMemory": 0,
+        "OnHeapStorageMemory": 4240458,
+        "OffHeapStorageMemory": 0,
+        "OnHeapUnifiedMemory": 8434762,
+        "OffHeapUnifiedMemory": 0,
+        "DirectPoolMemory": 12601702,
+        "MappedPoolMemory": 0,
+        "ProcessTreeJVMVMemory": 0,
+        "ProcessTreeJVMRSSMemory": 0,
+        "ProcessTreePythonVMemory": 0,
+        "ProcessTreePythonRSSMemory": 0,
+        "ProcessTreeOtherVMemory": 0,
+        "ProcessTreeOtherRSSMemory": 0,
+        "MinorGCCount": 80,
+        "MinorGCTime": 1292,
+        "MajorGCCount": 6,
+        "MajorGCTime": 316,
+        "TotalGCTime": 1608
+      },
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    }
+  ],
+  "etapas": 68,
+  "respaldo": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T16:27:53.776291+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T162753776291Z.sql",
+    "sha256": "72cd2aa42d84bb49cf2f157508aa891bd1c19ca8bbc26a0da475e933743d833b",
+    "bytes": 15612,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "restauracion": {
+    "destino": "inudi_analitica_20261207t162536931468z",
+    "archivo": "datos/respaldos/inudi-20261207T162753776291Z.sql",
+    "sha256": "72cd2aa42d84bb49cf2f157508aa891bd1c19ca8bbc26a0da475e933743d833b"
+  },
+  "tablas_secuencias_restauradas_iguales": true,
+  "errores_cierre": [],
+  "ruta": "datos/analitica/20261207T162536931468Z"
+}

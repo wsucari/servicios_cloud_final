@@ -1,0 +1,58 @@
+== Physical Plan ==
+* Sort (9)
++- Exchange (8)
+   +- * HashAggregate (7)
+      +- Exchange (6)
+         +- * HashAggregate (5)
+            +- InMemoryTableScan (1)
+                  +- InMemoryRelation (2)
+                        +- Exchange (4)
+                           +- Scan csv  (3)
+
+
+(1) InMemoryTableScan
+Output [3]: [curso_id#2, codigo#3, nombre#4]
+Arguments: [curso_id#2, codigo#3, nombre#4]
+
+(2) InMemoryRelation
+Arguments: [id#0L, alumno_id#1L, curso_id#2, codigo#3, nombre#4, fecha#5, estado#6], CachedRDDBuilder(org.apache.spark.sql.execution.columnar.DefaultCachedBatchSerializer@1ac7b8ea,StorageLevel(memory, 1 replicas),Exchange RoundRobinPartitioning(8), REPARTITION_BY_NUM, [plan_id=6]
++- FileScan csv [id#0L,alumno_id#1L,curso_id#2,codigo#3,nombre#4,fecha#5,estado#6] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/datos/20261207T162536931468Z/carga/matriculas.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<id:bigint,alumno_id:bigint,curso_id:int,codigo:string,nombre:string,fecha:timestamp,estado...
+,None)
+
+(3) Scan csv 
+Output [7]: [id#0L, alumno_id#1L, curso_id#2, codigo#3, nombre#4, fecha#5, estado#6]
+Batched: false
+Location: InMemoryFileIndex [file:/datos/20261207T162536931468Z/carga/matriculas.csv]
+ReadSchema: struct<id:bigint,alumno_id:bigint,curso_id:int,codigo:string,nombre:string,fecha:timestamp,estado:string>
+
+(4) Exchange
+Input [7]: [id#0L, alumno_id#1L, curso_id#2, codigo#3, nombre#4, fecha#5, estado#6]
+Arguments: RoundRobinPartitioning(8), REPARTITION_BY_NUM, [plan_id=6]
+
+(5) HashAggregate [codegen id : 1]
+Input [3]: [curso_id#2, codigo#3, nombre#4]
+Keys [3]: [curso_id#2, codigo#3, nombre#4]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#826L]
+Results [4]: [curso_id#2, codigo#3, nombre#4, count#827L]
+
+(6) Exchange
+Input [4]: [curso_id#2, codigo#3, nombre#4, count#827L]
+Arguments: hashpartitioning(curso_id#2, codigo#3, nombre#4, 8), ENSURE_REQUIREMENTS, [plan_id=158]
+
+(7) HashAggregate [codegen id : 2]
+Input [4]: [curso_id#2, codigo#3, nombre#4, count#827L]
+Keys [3]: [curso_id#2, codigo#3, nombre#4]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#689L]
+Results [4]: [curso_id#2, codigo#3, nombre#4, count(1)#689L AS matriculas#690L]
+
+(8) Exchange
+Input [4]: [curso_id#2, codigo#3, nombre#4, matriculas#690L]
+Arguments: rangepartitioning(curso_id#2 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=162]
+
+(9) Sort [codegen id : 3]
+Input [4]: [curso_id#2, codigo#3, nombre#4, matriculas#690L]
+Arguments: [curso_id#2 ASC NULLS FIRST], true, 0
+
+

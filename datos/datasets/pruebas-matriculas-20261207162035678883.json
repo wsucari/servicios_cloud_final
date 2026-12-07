@@ -1,0 +1,35 @@
+{
+  "ejecucion": "20261207162035678883",
+  "datos": "Ficticios; dominios example.com; no se envian correos",
+  "alumnos": [
+    {
+      "nombres": "  Ana   María  ",
+      "apellidos": " Pérez   Torres ",
+      "email": "  ANA.20261207162035678883@EXAMPLE.COM  "
+    },
+    {
+      "nombres": "Valeria",
+      "apellidos": "Luna Flores",
+      "email": "valeria.20261207162035678883@example.com"
+    },
+    {
+      "nombres": "Marcos",
+      "apellidos": "Ramos Soto",
+      "email": "marcos.20261207162035678883@example.com"
+    }
+  ],
+  "matriculas": [
+    {
+      "alumno_id": 61,
+      "curso_id": 1
+    },
+    {
+      "alumno_id": 61,
+      "curso_id": 2
+    },
+    {
+      "alumno_id": 63,
+      "curso_id": 1
+    }
+  ]
+}

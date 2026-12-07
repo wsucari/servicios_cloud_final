@@ -1,0 +1,2499 @@
+[
+  [
+    {
+      "BlockIO": "0B / 32.8kB",
+      "CPUPerc": "74.14%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "10.10%",
+      "MemUsage": "77.59MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "652B / 126B",
+      "PIDs": "14"
+    },
+    {
+      "BlockIO": "50.2MB / 73.7kB",
+      "CPUPerc": "0.11%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "22.17%",
+      "MemUsage": "198.7MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "3.98kB / 4.49kB",
+      "PIDs": "32"
+    },
+    {
+      "BlockIO": "15.1MB / 65.5kB",
+      "CPUPerc": "0.08%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "16.58%",
+      "MemUsage": "148.6MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "3.97kB / 4.43kB",
+      "PIDs": "32"
+    },
+    {
+      "BlockIO": "32MB / 65.5kB",
+      "CPUPerc": "0.08%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.12%",
+      "MemUsage": "171.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "10.7kB / 4.4kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "6.44MB / 8.67MB",
+      "CPUPerc": "0.02%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.12%",
+      "MemUsage": "41.56MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "139kB / 32.8kB",
+      "CPUPerc": "73.04%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "21.92%",
+      "MemUsage": "168.3MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "872B / 126B",
+      "PIDs": "35"
+    },
+    {
+      "BlockIO": "50.2MB / 73.7kB",
+      "CPUPerc": "0.12%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "22.17%",
+      "MemUsage": "198.7MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "4.03kB / 4.49kB",
+      "PIDs": "32"
+    },
+    {
+      "BlockIO": "15.1MB / 65.5kB",
+      "CPUPerc": "0.14%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "16.57%",
+      "MemUsage": "148.5MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "3.97kB / 4.43kB",
+      "PIDs": "32"
+    },
+    {
+      "BlockIO": "32MB / 65.5kB",
+      "CPUPerc": "0.16%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.12%",
+      "MemUsage": "171.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "10.7kB / 4.4kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "6.44MB / 8.67MB",
+      "CPUPerc": "0.00%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.21%",
+      "MemUsage": "42.05MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "201kB / 32.8kB",
+      "CPUPerc": "73.13%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "27.19%",
+      "MemUsage": "208.8MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "6.85kB / 6.05kB",
+      "PIDs": "66"
+    },
+    {
+      "BlockIO": "50.3MB / 73.7kB",
+      "CPUPerc": "74.39%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "27.48%",
+      "MemUsage": "246.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "8.22kB / 6.42kB",
+      "PIDs": "50"
+    },
+    {
+      "BlockIO": "15.1MB / 65.5kB",
+      "CPUPerc": "74.94%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "21.58%",
+      "MemUsage": "193.3MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "8.36kB / 7.54kB",
+      "PIDs": "50"
+    },
+    {
+      "BlockIO": "32MB / 65.5kB",
+      "CPUPerc": "0.07%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "68.60%",
+      "MemUsage": "175.6MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "21.7kB / 18.8kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "6.44MB / 8.67MB",
+      "CPUPerc": "0.00%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.09%",
+      "MemUsage": "41.43MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "4.39MB / 32.8kB",
+      "CPUPerc": "102.47%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "31.09%",
+      "MemUsage": "238.7MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "6.85kB / 6.05kB",
+      "PIDs": "66"
+    },
+    {
+      "BlockIO": "50.3MB / 73.7kB",
+      "CPUPerc": "69.81%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "32.57%",
+      "MemUsage": "291.8MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "8.29kB / 7.67kB",
+      "PIDs": "50"
+    },
+    {
+      "BlockIO": "15.1MB / 65.5kB",
+      "CPUPerc": "52.53%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "25.87%",
+      "MemUsage": "231.8MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "8.36kB / 7.54kB",
+      "PIDs": "50"
+    },
+    {
+      "BlockIO": "32MB / 65.5kB",
+      "CPUPerc": "0.09%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "68.39%",
+      "MemUsage": "175.1MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "23kB / 18.9kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "6.44MB / 8.67MB",
+      "CPUPerc": "0.00%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.25%",
+      "MemUsage": "42.23MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "13.6MB / 131kB",
+      "CPUPerc": "71.72%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "35.58%",
+      "MemUsage": "273.2MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "9.16kB / 16.5kB",
+      "PIDs": "67"
+    },
+    {
+      "BlockIO": "50.4MB / 221kB",
+      "CPUPerc": "53.47%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "35.96%",
+      "MemUsage": "322.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "13.6kB / 8.83kB",
+      "PIDs": "52"
+    },
+    {
+      "BlockIO": "15.1MB / 213kB",
+      "CPUPerc": "56.54%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "30.05%",
+      "MemUsage": "269.3MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "13.7kB / 8.69kB",
+      "PIDs": "52"
+    },
+    {
+      "BlockIO": "32MB / 115kB",
+      "CPUPerc": "0.13%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "68.46%",
+      "MemUsage": "175.2MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "23kB / 18.9kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "6.96MB / 8.67MB",
+      "CPUPerc": "0.00%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.26%",
+      "MemUsage": "42.31MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "14.3MB / 180kB",
+      "CPUPerc": "74.99%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "38.41%",
+      "MemUsage": "295MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "22.9kB / 21.7kB",
+      "PIDs": "67"
+    },
+    {
+      "BlockIO": "50.4MB / 303kB",
+      "CPUPerc": "2.64%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "39.15%",
+      "MemUsage": "350.8MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "16.3kB / 16.1kB",
+      "PIDs": "64"
+    },
+    {
+      "BlockIO": "15.2MB / 270kB",
+      "CPUPerc": "65.63%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "33.43%",
+      "MemUsage": "299.5MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "16.2kB / 15.2kB",
+      "PIDs": "64"
+    },
+    {
+      "BlockIO": "32MB / 139kB",
+      "CPUPerc": "0.08%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "68.10%",
+      "MemUsage": "174.3MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "23kB / 18.9kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "9.18MB / 8.67MB",
+      "CPUPerc": "0.01%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.55%",
+      "MemUsage": "43.77MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "14.9MB / 418kB",
+      "CPUPerc": "0.39%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "39.61%",
+      "MemUsage": "304.2MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "30.1kB / 68kB",
+      "PIDs": "67"
+    },
+    {
+      "BlockIO": "50.8MB / 590kB",
+      "CPUPerc": "78.28%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "41.27%",
+      "MemUsage": "369.8MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "39.5kB / 19.6kB",
+      "PIDs": "66"
+    },
+    {
+      "BlockIO": "15.2MB / 590kB",
+      "CPUPerc": "77.21%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "36.75%",
+      "MemUsage": "329.3MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "39.3kB / 20.1kB",
+      "PIDs": "66"
+    },
+    {
+      "BlockIO": "32MB / 184kB",
+      "CPUPerc": "0.63%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "68.26%",
+      "MemUsage": "174.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "25.5kB / 19kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "12MB / 8.67MB",
+      "CPUPerc": "8.75%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.58%",
+      "MemUsage": "43.95MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "14.9MB / 418kB",
+      "CPUPerc": "0.86%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "39.67%",
+      "MemUsage": "304.7MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "36.3kB / 107kB",
+      "PIDs": "67"
+    },
+    {
+      "BlockIO": "53.8MB / 590kB",
+      "CPUPerc": "77.13%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "45.78%",
+      "MemUsage": "410.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "77.8kB / 58.9kB",
+      "PIDs": "68"
+    },
+    {
+      "BlockIO": "15.2MB / 590kB",
+      "CPUPerc": "73.43%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "38.32%",
+      "MemUsage": "343.4MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "77kB / 21.9kB",
+      "PIDs": "67"
+    },
+    {
+      "BlockIO": "32MB / 184kB",
+      "CPUPerc": "0.08%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.94%",
+      "MemUsage": "173.9MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "25.6kB / 19kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "12MB / 8.67MB",
+      "CPUPerc": "0.00%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.56%",
+      "MemUsage": "43.83MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "18.4MB / 1.42MB",
+      "CPUPerc": "66.43%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "41.49%",
+      "MemUsage": "318.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "110kB / 229kB",
+      "PIDs": "73"
+    },
+    {
+      "BlockIO": "59.3MB / 1.59MB",
+      "CPUPerc": "20.29%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "47.60%",
+      "MemUsage": "426.5MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "694kB / 866kB",
+      "PIDs": "68"
+    },
+    {
+      "BlockIO": "15.7MB / 1.59MB",
+      "CPUPerc": "12.48%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "39.93%",
+      "MemUsage": "357.7MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "906kB / 615kB",
+      "PIDs": "68"
+    },
+    {
+      "BlockIO": "32MB / 184kB",
+      "CPUPerc": "0.07%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.83%",
+      "MemUsage": "173.7MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "25.6kB / 19kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "12.3MB / 8.68MB",
+      "CPUPerc": "0.00%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.54%",
+      "MemUsage": "43.71MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "18.4MB / 1.42MB",
+      "CPUPerc": "17.12%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "43.06%",
+      "MemUsage": "330.7MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "200kB / 499kB",
+      "PIDs": "119"
+    },
+    {
+      "BlockIO": "59.7MB / 1.59MB",
+      "CPUPerc": "73.12%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "48.72%",
+      "MemUsage": "436.5MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "820kB / 908kB",
+      "PIDs": "83"
+    },
+    {
+      "BlockIO": "15.7MB / 1.59MB",
+      "CPUPerc": "73.36%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "41.07%",
+      "MemUsage": "368MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "1.05MB / 666kB",
+      "PIDs": "83"
+    },
+    {
+      "BlockIO": "32MB / 184kB",
+      "CPUPerc": "0.11%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.59%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "26.8kB / 19.1kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "12.6MB / 8.68MB",
+      "CPUPerc": "0.00%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.46%",
+      "MemUsage": "43.32MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "18.4MB / 1.42MB",
+      "CPUPerc": "61.99%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.41%",
+      "MemUsage": "341.1MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "292kB / 682kB",
+      "PIDs": "121"
+    },
+    {
+      "BlockIO": "59.7MB / 1.59MB",
+      "CPUPerc": "18.04%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "49.12%",
+      "MemUsage": "440.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.13MB / 1.9MB",
+      "PIDs": "82"
+    },
+    {
+      "BlockIO": "15.7MB / 1.59MB",
+      "CPUPerc": "39.73%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "41.86%",
+      "MemUsage": "375MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.06MB / 1.9MB",
+      "PIDs": "82"
+    },
+    {
+      "BlockIO": "32MB / 184kB",
+      "CPUPerc": "0.22%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.51%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "28.1kB / 19.2kB",
+      "PIDs": "30"
+    },
+    {
+      "BlockIO": "14.2MB / 8.68MB",
+      "CPUPerc": "6.48%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.82%",
+      "MemUsage": "45.15MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20MB / 1.42MB",
+      "CPUPerc": "70.95%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "47.46%",
+      "MemUsage": "364.5MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "369kB / 838kB",
+      "PIDs": "141"
+    },
+    {
+      "BlockIO": "59.8MB / 1.59MB",
+      "CPUPerc": "43.12%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "49.00%",
+      "MemUsage": "439.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.23MB / 1.95MB",
+      "PIDs": "88"
+    },
+    {
+      "BlockIO": "15.7MB / 1.59MB",
+      "CPUPerc": "45.69%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "42.20%",
+      "MemUsage": "378.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.11MB / 1.93MB",
+      "PIDs": "88"
+    },
+    {
+      "BlockIO": "32MB / 184kB",
+      "CPUPerc": "0.14%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "66.95%",
+      "MemUsage": "171.4MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "28.1kB / 19.2kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.6MB / 8.93MB",
+      "CPUPerc": "13.59%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.83%",
+      "MemUsage": "45.2MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20MB / 1.42MB",
+      "CPUPerc": "73.68%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "49.06%",
+      "MemUsage": "376.8MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "460kB / 1.02MB",
+      "PIDs": "161"
+    },
+    {
+      "BlockIO": "59.8MB / 1.59MB",
+      "CPUPerc": "39.00%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "49.06%",
+      "MemUsage": "439.6MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.37MB / 2.03MB",
+      "PIDs": "97"
+    },
+    {
+      "BlockIO": "15.7MB / 1.59MB",
+      "CPUPerc": "20.83%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "42.65%",
+      "MemUsage": "382.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.23MB / 2MB",
+      "PIDs": "95"
+    },
+    {
+      "BlockIO": "32MB / 184kB",
+      "CPUPerc": "1.52%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "66.94%",
+      "MemUsage": "171.4MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "29.3kB / 19.2kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.6MB / 9.19MB",
+      "CPUPerc": "17.56%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.88%",
+      "MemUsage": "45.48MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.44MB",
+      "CPUPerc": "0.31%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "49.19%",
+      "MemUsage": "377.8MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "523kB / 1.1MB",
+      "PIDs": "172"
+    },
+    {
+      "BlockIO": "63.7MB / 1.61MB",
+      "CPUPerc": "74.24%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "31.72%",
+      "MemUsage": "284.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.38MB / 2.04MB",
+      "PIDs": "48"
+    },
+    {
+      "BlockIO": "16.2MB / 1.61MB",
+      "CPUPerc": "75.02%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "25.03%",
+      "MemUsage": "224.3MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2MB",
+      "PIDs": "48"
+    },
+    {
+      "BlockIO": "32MB / 201kB",
+      "CPUPerc": "0.30%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.32%",
+      "MemUsage": "172.3MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "39.2kB / 36.2kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.6MB / 9.69MB",
+      "CPUPerc": "1.30%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.82%",
+      "MemUsage": "45.16MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.44MB",
+      "CPUPerc": "2.99%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "49.21%",
+      "MemUsage": "377.9MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "528kB / 1.11MB",
+      "PIDs": "172"
+    },
+    {
+      "BlockIO": "64.4MB / 1.61MB",
+      "CPUPerc": "73.71%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "37.90%",
+      "MemUsage": "339.6MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.04MB",
+      "PIDs": "55"
+    },
+    {
+      "BlockIO": "16.2MB / 1.61MB",
+      "CPUPerc": "77.64%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "31.75%",
+      "MemUsage": "284.5MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2MB",
+      "PIDs": "55"
+    },
+    {
+      "BlockIO": "32MB / 201kB",
+      "CPUPerc": "0.07%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.69%",
+      "MemUsage": "173.3MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "39.3kB / 36.3kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.6MB / 9.95MB",
+      "CPUPerc": "0.11%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.80%",
+      "MemUsage": "45.05MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.44MB",
+      "CPUPerc": "0.23%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "49.24%",
+      "MemUsage": "378.1MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "538kB / 1.11MB",
+      "PIDs": "172"
+    },
+    {
+      "BlockIO": "64.4MB / 1.61MB",
+      "CPUPerc": "0.20%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.60%",
+      "MemUsage": "345.8MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.61MB",
+      "CPUPerc": "0.16%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.68%",
+      "MemUsage": "292.8MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 201kB",
+      "CPUPerc": "0.07%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.55%",
+      "MemUsage": "172.9MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "39.3kB / 36.3kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.6MB / 10.2MB",
+      "CPUPerc": "0.30%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.76%",
+      "MemUsage": "44.84MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.44MB",
+      "CPUPerc": "0.18%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "49.16%",
+      "MemUsage": "377.5MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "538kB / 1.11MB",
+      "PIDs": "171"
+    },
+    {
+      "BlockIO": "64.4MB / 1.61MB",
+      "CPUPerc": "0.15%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.59%",
+      "MemUsage": "345.8MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.61MB",
+      "CPUPerc": "0.15%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.66%",
+      "MemUsage": "292.6MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 201kB",
+      "CPUPerc": "0.11%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.55%",
+      "MemUsage": "172.9MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "40.5kB / 36.3kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 10.7MB",
+      "CPUPerc": "0.50%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.95%",
+      "MemUsage": "45.8MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.44MB",
+      "CPUPerc": "0.37%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.58%",
+      "MemUsage": "350MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "538kB / 1.11MB",
+      "PIDs": "171"
+    },
+    {
+      "BlockIO": "64.4MB / 1.61MB",
+      "CPUPerc": "0.22%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.57%",
+      "MemUsage": "345.5MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.61MB",
+      "CPUPerc": "0.15%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.64%",
+      "MemUsage": "292.4MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 201kB",
+      "CPUPerc": "0.06%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.65%",
+      "MemUsage": "173.2MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "41.8kB / 36.4kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 10.7MB",
+      "CPUPerc": "3.52%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.81%",
+      "MemUsage": "45.12MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.44MB",
+      "CPUPerc": "0.14%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.59%",
+      "MemUsage": "350.2MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "539kB / 1.11MB",
+      "PIDs": "171"
+    },
+    {
+      "BlockIO": "64.4MB / 1.61MB",
+      "CPUPerc": "0.21%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.72%",
+      "MemUsage": "346.9MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.61MB",
+      "CPUPerc": "0.15%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.64%",
+      "MemUsage": "292.4MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 201kB",
+      "CPUPerc": "0.09%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.56%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "41.8kB / 36.4kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 11.2MB",
+      "CPUPerc": "2.96%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "9.74%",
+      "MemUsage": "49.87MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "13"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.44MB",
+      "CPUPerc": "0.18%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.59%",
+      "MemUsage": "350.2MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "539kB / 1.11MB",
+      "PIDs": "171"
+    },
+    {
+      "BlockIO": "64.4MB / 1.61MB",
+      "CPUPerc": "0.16%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.72%",
+      "MemUsage": "346.9MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.61MB",
+      "CPUPerc": "0.14%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.64%",
+      "MemUsage": "292.4MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 201kB",
+      "CPUPerc": "0.06%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.56%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "41.8kB / 36.4kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 11.5MB",
+      "CPUPerc": "0.28%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.91%",
+      "MemUsage": "45.61MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.45MB",
+      "CPUPerc": "0.71%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.62%",
+      "MemUsage": "350.4MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "540kB / 1.11MB",
+      "PIDs": "170"
+    },
+    {
+      "BlockIO": "64.4MB / 1.66MB",
+      "CPUPerc": "1.38%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.72%",
+      "MemUsage": "346.9MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.66MB",
+      "CPUPerc": "0.17%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.78%",
+      "MemUsage": "293.7MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 217kB",
+      "CPUPerc": "0.05%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.66%",
+      "MemUsage": "173.2MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "43kB / 36.5kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 12MB",
+      "CPUPerc": "0.56%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.82%",
+      "MemUsage": "45.18MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.45MB",
+      "CPUPerc": "0.17%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.62%",
+      "MemUsage": "350.4MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "540kB / 1.11MB",
+      "PIDs": "170"
+    },
+    {
+      "BlockIO": "64.4MB / 1.66MB",
+      "CPUPerc": "0.20%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.72%",
+      "MemUsage": "346.9MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.66MB",
+      "CPUPerc": "0.13%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.76%",
+      "MemUsage": "293.5MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 217kB",
+      "CPUPerc": "0.06%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.66%",
+      "MemUsage": "173.2MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "44.3kB / 36.5kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 12.2MB",
+      "CPUPerc": "0.40%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.92%",
+      "MemUsage": "45.66MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.45MB",
+      "CPUPerc": "0.28%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.60%",
+      "MemUsage": "350.2MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "541kB / 1.11MB",
+      "PIDs": "168"
+    },
+    {
+      "BlockIO": "64.4MB / 1.66MB",
+      "CPUPerc": "0.16%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.69%",
+      "MemUsage": "346.7MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.66MB",
+      "CPUPerc": "0.20%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.82%",
+      "MemUsage": "294MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 217kB",
+      "CPUPerc": "0.07%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.66%",
+      "MemUsage": "173.2MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "44.3kB / 36.5kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 12.5MB",
+      "CPUPerc": "0.44%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.90%",
+      "MemUsage": "45.59MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.45MB",
+      "CPUPerc": "0.33%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.85%",
+      "MemUsage": "352.2MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "542kB / 1.11MB",
+      "PIDs": "145"
+    },
+    {
+      "BlockIO": "64.4MB / 1.66MB",
+      "CPUPerc": "0.20%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.68%",
+      "MemUsage": "346.6MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.66MB",
+      "CPUPerc": "0.72%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.84%",
+      "MemUsage": "294.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 217kB",
+      "CPUPerc": "0.47%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.67%",
+      "MemUsage": "173.2MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "45.5kB / 36.6kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 12.7MB",
+      "CPUPerc": "0.71%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.89%",
+      "MemUsage": "45.49MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.45MB",
+      "CPUPerc": "0.16%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.55%",
+      "MemUsage": "349.8MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "542kB / 1.11MB",
+      "PIDs": "121"
+    },
+    {
+      "BlockIO": "64.4MB / 1.66MB",
+      "CPUPerc": "0.86%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.73%",
+      "MemUsage": "347MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.66MB",
+      "CPUPerc": "0.19%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.84%",
+      "MemUsage": "294.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 217kB",
+      "CPUPerc": "0.48%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.49%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "46.8kB / 36.7kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 12.9MB",
+      "CPUPerc": "0.24%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.96%",
+      "MemUsage": "45.88MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.45MB",
+      "CPUPerc": "0.81%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.38%",
+      "MemUsage": "348.5MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "543kB / 1.11MB",
+      "PIDs": "109"
+    },
+    {
+      "BlockIO": "64.4MB / 1.66MB",
+      "CPUPerc": "0.93%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.76%",
+      "MemUsage": "347.3MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.66MB",
+      "CPUPerc": "0.22%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.82%",
+      "MemUsage": "294.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 217kB",
+      "CPUPerc": "0.07%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.49%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "46.8kB / 36.7kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 13.1MB",
+      "CPUPerc": "0.35%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.99%",
+      "MemUsage": "46.01MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.45MB",
+      "CPUPerc": "0.19%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "45.26%",
+      "MemUsage": "347.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "543kB / 1.11MB",
+      "PIDs": "99"
+    },
+    {
+      "BlockIO": "64.4MB / 1.66MB",
+      "CPUPerc": "0.20%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.76%",
+      "MemUsage": "347.3MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.66MB",
+      "CPUPerc": "0.20%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.82%",
+      "MemUsage": "294.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.01MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 217kB",
+      "CPUPerc": "0.06%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.49%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "46.8kB / 36.7kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 13.6MB",
+      "CPUPerc": "0.36%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.87%",
+      "MemUsage": "45.42MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.45MB",
+      "CPUPerc": "0.31%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.74%",
+      "MemUsage": "343.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "544kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.66MB",
+      "CPUPerc": "0.14%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.75%",
+      "MemUsage": "347.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.66MB",
+      "CPUPerc": "0.19%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.85%",
+      "MemUsage": "294.3MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.24MB / 2.02MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 217kB",
+      "CPUPerc": "0.07%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.49%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "48.1kB / 36.8kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 13.9MB",
+      "CPUPerc": "0.16%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.84%",
+      "MemUsage": "45.29MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.47MB",
+      "CPUPerc": "0.19%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.72%",
+      "MemUsage": "343.4MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "544kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.69MB",
+      "CPUPerc": "0.17%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.80%",
+      "MemUsage": "347.7MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "16.2MB / 1.69MB",
+      "CPUPerc": "0.21%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.88%",
+      "MemUsage": "294.6MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "32MB / 233kB",
+      "CPUPerc": "0.11%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.59%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "49.4kB / 36.9kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 14.1MB",
+      "CPUPerc": "0.74%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.84%",
+      "MemUsage": "45.26MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.47MB",
+      "CPUPerc": "0.25%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.71%",
+      "MemUsage": "343.3MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "544kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.69MB",
+      "CPUPerc": "0.25%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.73%",
+      "MemUsage": "347MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.05MB",
+      "PIDs": "59"
+    },
+    {
+      "BlockIO": "16.2MB / 1.69MB",
+      "CPUPerc": "0.30%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.87%",
+      "MemUsage": "294.5MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "60"
+    },
+    {
+      "BlockIO": "32MB / 233kB",
+      "CPUPerc": "0.08%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.59%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "49.4kB / 36.9kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 14.6MB",
+      "CPUPerc": "0.27%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.87%",
+      "MemUsage": "45.43MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.47MB",
+      "CPUPerc": "0.51%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.74%",
+      "MemUsage": "343.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "546kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.69MB",
+      "CPUPerc": "1.01%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.73%",
+      "MemUsage": "347MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "59"
+    },
+    {
+      "BlockIO": "16.2MB / 1.69MB",
+      "CPUPerc": "0.20%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.86%",
+      "MemUsage": "294.4MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "59"
+    },
+    {
+      "BlockIO": "32MB / 233kB",
+      "CPUPerc": "0.16%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.59%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "49.4kB / 36.9kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 14.9MB",
+      "CPUPerc": "0.14%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.92%",
+      "MemUsage": "45.68MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.47MB",
+      "CPUPerc": "0.16%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.74%",
+      "MemUsage": "343.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "546kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.69MB",
+      "CPUPerc": "0.20%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.73%",
+      "MemUsage": "347MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "59"
+    },
+    {
+      "BlockIO": "16.2MB / 1.69MB",
+      "CPUPerc": "0.18%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.83%",
+      "MemUsage": "294.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "59"
+    },
+    {
+      "BlockIO": "32MB / 233kB",
+      "CPUPerc": "0.11%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.59%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "50.6kB / 36.9kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 15.1MB",
+      "CPUPerc": "0.15%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.93%",
+      "MemUsage": "45.72MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.47MB",
+      "CPUPerc": "0.23%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.74%",
+      "MemUsage": "343.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "547kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.69MB",
+      "CPUPerc": "0.17%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.76%",
+      "MemUsage": "347.3MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "59"
+    },
+    {
+      "BlockIO": "16.2MB / 1.69MB",
+      "CPUPerc": "0.19%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.81%",
+      "MemUsage": "293.9MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "59"
+    },
+    {
+      "BlockIO": "32MB / 233kB",
+      "CPUPerc": "0.07%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.59%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "51.9kB / 37kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 15.7MB",
+      "CPUPerc": "0.21%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.96%",
+      "MemUsage": "45.89MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.47MB",
+      "CPUPerc": "0.17%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.74%",
+      "MemUsage": "343.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "547kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.69MB",
+      "CPUPerc": "0.17%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.75%",
+      "MemUsage": "347.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.69MB",
+      "CPUPerc": "0.17%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.81%",
+      "MemUsage": "293.9MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "59"
+    },
+    {
+      "BlockIO": "32MB / 233kB",
+      "CPUPerc": "0.09%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.59%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "51.9kB / 37kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 15.9MB",
+      "CPUPerc": "0.34%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.96%",
+      "MemUsage": "45.87MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.47MB",
+      "CPUPerc": "0.14%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.74%",
+      "MemUsage": "343.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "547kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.69MB",
+      "CPUPerc": "0.17%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.75%",
+      "MemUsage": "347.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.69MB",
+      "CPUPerc": "0.16%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.81%",
+      "MemUsage": "293.9MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "59"
+    },
+    {
+      "BlockIO": "32MB / 233kB",
+      "CPUPerc": "0.07%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.50%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "51.9kB / 37kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.2MB",
+      "CPUPerc": "0.22%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "9.08%",
+      "MemUsage": "46.46MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.49MB",
+      "CPUPerc": "0.58%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.74%",
+      "MemUsage": "343.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "549kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.69MB",
+      "CPUPerc": "0.13%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.75%",
+      "MemUsage": "347.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.69MB",
+      "CPUPerc": "0.15%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.83%",
+      "MemUsage": "294.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "32MB / 250kB",
+      "CPUPerc": "0.30%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.49%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "54.4kB / 37.1kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.4MB",
+      "CPUPerc": "0.84%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.98%",
+      "MemUsage": "46MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.49MB",
+      "CPUPerc": "0.16%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.74%",
+      "MemUsage": "343.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "549kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.72MB",
+      "CPUPerc": "0.20%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.72%",
+      "MemUsage": "346.9MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.72MB",
+      "CPUPerc": "0.18%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.83%",
+      "MemUsage": "294.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "32MB / 250kB",
+      "CPUPerc": "0.08%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.49%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "54.4kB / 37.1kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.7MB",
+      "CPUPerc": "0.01%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.97%",
+      "MemUsage": "45.95MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.49MB",
+      "CPUPerc": "0.30%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.74%",
+      "MemUsage": "343.6MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "549kB / 1.11MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.72MB",
+      "CPUPerc": "0.16%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.72%",
+      "MemUsage": "346.9MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.72MB",
+      "CPUPerc": "0.20%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.85%",
+      "MemUsage": "294.4MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "32MB / 250kB",
+      "CPUPerc": "0.08%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.49%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "54.4kB / 37.2kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.7MB",
+      "CPUPerc": "0.01%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.96%",
+      "MemUsage": "45.85MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.49MB",
+      "CPUPerc": "0.22%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.77%",
+      "MemUsage": "343.8MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "550kB / 1.12MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.72MB",
+      "CPUPerc": "0.26%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.75%",
+      "MemUsage": "347.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.72MB",
+      "CPUPerc": "0.39%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.85%",
+      "MemUsage": "294.4MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "32MB / 250kB",
+      "CPUPerc": "0.28%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.49%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "55.7kB / 37.3kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.7MB",
+      "CPUPerc": "0.02%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "9.00%",
+      "MemUsage": "46.06MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.2MB / 1.49MB",
+      "CPUPerc": "0.19%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.77%",
+      "MemUsage": "343.8MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "550kB / 1.12MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.72MB",
+      "CPUPerc": "0.19%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.75%",
+      "MemUsage": "347.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.72MB",
+      "CPUPerc": "0.17%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.83%",
+      "MemUsage": "294.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "32MB / 250kB",
+      "CPUPerc": "0.34%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.49%",
+      "MemUsage": "172.8MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "56.9kB / 37.3kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.7MB",
+      "CPUPerc": "0.01%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.94%",
+      "MemUsage": "45.75MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.4MB / 1.49MB",
+      "CPUPerc": "4.70%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.80%",
+      "MemUsage": "344.1MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "551kB / 1.12MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.72MB",
+      "CPUPerc": "0.88%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.75%",
+      "MemUsage": "347.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.72MB",
+      "CPUPerc": "0.25%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.83%",
+      "MemUsage": "294.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "32MB / 250kB",
+      "CPUPerc": "0.10%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.40%",
+      "MemUsage": "172.5MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "57kB / 37.4kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.7MB",
+      "CPUPerc": "0.07%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.93%",
+      "MemUsage": "45.74MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.4MB / 1.49MB",
+      "CPUPerc": "0.16%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.79%",
+      "MemUsage": "344MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "551kB / 1.12MB",
+      "PIDs": "61"
+    },
+    {
+      "BlockIO": "64.4MB / 1.72MB",
+      "CPUPerc": "0.16%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.75%",
+      "MemUsage": "347.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.72MB",
+      "CPUPerc": "0.17%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.83%",
+      "MemUsage": "294.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.02MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "32MB / 250kB",
+      "CPUPerc": "0.09%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.40%",
+      "MemUsage": "172.5MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "57kB / 37.4kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.7MB",
+      "CPUPerc": "0.00%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.98%",
+      "MemUsage": "45.96MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "20.4MB / 1.49MB",
+      "CPUPerc": "0.16%",
+      "Container": "0484eb7a95e5e1b6ab6a3f3b88bea47bf3dbf559c178309109e6b73e1df0a118",
+      "ID": "0484eb7a95e5",
+      "MemPerc": "44.80%",
+      "MemUsage": "344.1MiB / 768MiB",
+      "Name": "inudi-analitica-driver-1",
+      "NetIO": "552kB / 1.12MB",
+      "PIDs": "62"
+    },
+    {
+      "BlockIO": "64.4MB / 1.72MB",
+      "CPUPerc": "0.13%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "38.75%",
+      "MemUsage": "347.2MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.06MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "16.2MB / 1.72MB",
+      "CPUPerc": "0.18%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "32.83%",
+      "MemUsage": "294.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.03MB",
+      "PIDs": "58"
+    },
+    {
+      "BlockIO": "32MB / 250kB",
+      "CPUPerc": "0.45%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.60%",
+      "MemUsage": "173MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "58.2kB / 37.4kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.7MB",
+      "CPUPerc": "3.62%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.94%",
+      "MemUsage": "45.78MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ],
+  [
+    {
+      "BlockIO": "64.4MB / 1.77MB",
+      "CPUPerc": "14.91%",
+      "Container": "9e605ee6de30c60760f7731ce77c6c81bd88f19ef6c4e248b1a13e8dc96feb9e",
+      "ID": "9e605ee6de30",
+      "MemPerc": "24.01%",
+      "MemUsage": "215.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-2-1",
+      "NetIO": "2.39MB / 2.07MB",
+      "PIDs": "32"
+    },
+    {
+      "BlockIO": "16.2MB / 1.77MB",
+      "CPUPerc": "22.54%",
+      "Container": "81f1739a2f2f108fbb2e5de772a7f48c65eced8af92ba0517aaec7726c3b68d8",
+      "ID": "81f1739a2f2f",
+      "MemPerc": "17.42%",
+      "MemUsage": "156.1MiB / 896MiB",
+      "Name": "inudi-analitica-worker-1-1",
+      "NetIO": "2.25MB / 2.03MB",
+      "PIDs": "32"
+    },
+    {
+      "BlockIO": "32MB / 283kB",
+      "CPUPerc": "7.53%",
+      "Container": "3e6a3a6ece1eb1bb4dda6602b1bc2bbfafed842cad507e4c5f34a9d3c84073ae",
+      "ID": "3e6a3a6ece1e",
+      "MemPerc": "67.81%",
+      "MemUsage": "173.6MiB / 256MiB",
+      "Name": "inudi-analitica-master-1",
+      "NetIO": "63.9kB / 39.4kB",
+      "PIDs": "29"
+    },
+    {
+      "BlockIO": "14.7MB / 16.7MB",
+      "CPUPerc": "0.47%",
+      "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "ID": "fce008d30ee4",
+      "MemPerc": "8.65%",
+      "MemUsage": "44.31MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "768kB / 890kB",
+      "PIDs": "6"
+    }
+  ]
+]

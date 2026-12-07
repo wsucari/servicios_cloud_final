@@ -8,7 +8,8 @@ const state = { view: "cursos", courses: [], coursesLoaded: false, courseRequest
   picker: { offset: 0, query: "", selected: null, request: 0 } };
 const titles = { cursos: ["Cursos", "Explora la oferta académica y registra nuevas matrículas."],
   alumnos: ["Alumnos", "Acompaña a cada alumno desde su primer registro."],
-  matriculas: ["Matrículas", "Organiza las inscripciones y consulta cada registro."] };
+  matriculas: ["Matrículas", "Organiza las inscripciones y consulta cada registro."],
+  reportes: ["Reportes", "Consulta la distribución de matrículas y la actividad de la plataforma."] };
 const dateFormatter = new Intl.DateTimeFormat("es-PE", { timeZone: "America/Lima", dateStyle: "medium", timeStyle: "short" });
 
 function node(tag, text, className) {
@@ -57,7 +58,7 @@ async function api(path, { method = "GET", body } = {}) {
   } catch (error) {
     if (error.name === "AbortError" || error instanceof TypeError || error instanceof SyntaxError) {
       setConnection(false);
-      throw new Error(method === "GET" ? "No se pudo conectar con el servicio local. Comprueba que esté iniciado y vuelve a intentar."
+      throw new Error(method === "GET" ? "No se pudo conectar con el servicio. Vuelve a intentarlo en unos momentos."
         : "No se pudo confirmar el registro. Consulta el listado antes de reintentar; el servicio puede haberlo guardado.");
     }
     throw error;
@@ -241,6 +242,39 @@ $("#enrollment-form").addEventListener("submit", (event) => {
 });
 
 function resetFilters() { $("#enrollment-filters").reset(); state.enrollments.filters = {}; state.enrollments.student = null; state.enrollments.offset = 0; }
+async function loadReports() {
+  $("#report-content").hidden = true;
+  listStatus("#report-status", "Consultando información…");
+  try {
+    const report = await api("/api/v1/reportes");
+    const format = (value) => Number(value).toLocaleString("es-PE");
+    $("#report-cutoff").textContent = `Corte de información: ${date(report.fecha_corte)}`;
+    $("#report-enrollments").textContent = format(report.total_matriculas);
+    $("#report-requests").textContent = format(report.total_solicitudes);
+    $("#report-errors").textContent = format(report.total_errores);
+    $("#report-rate").textContent = `${(report.total_solicitudes ? 100 * report.total_errores / report.total_solicitudes : 0).toLocaleString("es-PE", {maximumFractionDigits: 1})} %`;
+    $("#report-courses").replaceChildren();
+    const maxCourse = Math.max(1, ...report.por_curso.map((course) => course.matriculas));
+    for (const course of report.por_curso) {
+      const row = node("div", undefined, "report-bar-row");
+      const label = node("div", undefined, "report-bar-label"); label.append(node("span", course.nombre), node("strong", format(course.matriculas)));
+      const track = node("div", undefined, "report-bar-track"); const fill = node("div", undefined, "report-bar-fill");
+      fill.style.width = `${100 * course.matriculas / maxCourse}%`; track.append(fill); row.append(label, track); $("#report-courses").append(row);
+    }
+    $("#report-hours").replaceChildren();
+    const maxHour = Math.max(1, ...report.por_hora.map((hour) => hour.solicitudes));
+    for (let hour = 0; hour < 24; hour++) {
+      const value = report.por_hora.find((entry) => entry.hora === hour)?.solicitudes || 0;
+      const column = node("div", undefined, "hour-column"); column.style.height = `${Math.max(1, 100 * value / maxHour)}%`;
+      column.title = `${String(hour).padStart(2, "0")}:00 · ${format(value)} solicitudes`; $("#report-hours").append(column);
+    }
+    $("#report-error-rows").replaceChildren();
+    const labels = {400: "Solicitud no válida", 401: "Acceso no autorizado", 403: "Acceso restringido", 404: "Recurso no encontrado", 409: "Conflicto de registro", 422: "Datos no válidos", 500: "Error de atención", 503: "Servicio no disponible"};
+    for (const error of report.errores) { const row = node("tr"); row.append(node("td", labels[error.estado_http] || "Otras incidencias"), node("td", format(error.cantidad))); $("#report-error-rows").append(row); }
+    if (!report.errores.length) { const cell = node("td", "No se registraron incidencias."); cell.colSpan = 2; const row = node("tr"); row.append(cell); $("#report-error-rows").append(row); }
+    clearStatus("#report-status"); $("#report-content").hidden = false;
+  } catch (error) { listStatus("#report-status", error.message, loadReports, true); }
+}
 function route() {
   const view = location.hash.slice(1); state.view = Object.hasOwn(titles, view) ? view : "cursos";
   const [title, description] = titles[state.view];
@@ -252,13 +286,14 @@ function route() {
     if (key === state.view) nav.setAttribute("aria-current", "page"); else nav.removeAttribute("aria-current");
   }
   $("#primary-action span").textContent = state.view === "alumnos" ? "Nuevo alumno" : "Nueva matrícula";
+  $("#primary-action").hidden = state.view === "reportes";
   if (state.view === "cursos") { if (state.coursesLoaded) renderCourses(); else loadCourses(); }
-  else if (state.view === "alumnos") loadStudents(); else loadEnrollments();
+  else if (state.view === "alumnos") loadStudents(); else if (state.view === "reportes") loadReports(); else loadEnrollments();
 }
 $("#primary-action").addEventListener("click", () => state.view === "alumnos" ? openStudent() : openEnrollment());
 $("#refresh").addEventListener("click", async () => {
   $("#refresh").disabled = true;
-  try { await Promise.all([connection(), loadCourses(), state.view === "alumnos" ? loadStudents() : state.view === "matriculas" ? loadEnrollments() : Promise.resolve()]); }
+  try { await Promise.all([connection(), loadCourses(), state.view === "alumnos" ? loadStudents() : state.view === "matriculas" ? loadEnrollments() : state.view === "reportes" ? loadReports() : Promise.resolve()]); }
   finally { $("#refresh").disabled = false; }
 });
 $("#notice button").addEventListener("click", () => { $("#notice").hidden = true; });

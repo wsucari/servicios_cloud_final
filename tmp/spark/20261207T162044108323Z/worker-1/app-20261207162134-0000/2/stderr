@@ -1,0 +1,46 @@
+Spark Executor Command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx512M" "-Dspark.driver.port=34415" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@driver:34415" "--executor-id" "2" "--hostname" "worker-1" "--cores" "1" "--app-id" "app-20261207162134-0000" "--worker-url" "spark://Worker@worker-1:44817" "--resourceProfileId" "0"
+========================================
+
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/07 16:22:26 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 147@worker-1
+26/12/07 16:22:26 INFO SignalUtils: Registering signal handler for TERM
+26/12/07 16:22:26 INFO SignalUtils: Registering signal handler for HUP
+26/12/07 16:22:26 INFO SignalUtils: Registering signal handler for INT
+26/12/07 16:22:27 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/07 16:22:27 INFO SecurityManager: Changing view acls to: spark
+26/12/07 16:22:27 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 16:22:27 INFO SecurityManager: Changing view acls groups to: 
+26/12/07 16:22:27 INFO SecurityManager: Changing modify acls groups to: 
+26/12/07 16:22:27 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/07 16:22:28 INFO TransportClientFactory: Successfully created connection to driver/172.23.0.5:34415 after 116 ms (0 ms spent in bootstraps)
+26/12/07 16:22:28 INFO SecurityManager: Changing view acls to: spark
+26/12/07 16:22:28 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 16:22:28 INFO SecurityManager: Changing view acls groups to: 
+26/12/07 16:22:28 INFO SecurityManager: Changing modify acls groups to: 
+26/12/07 16:22:28 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/07 16:22:28 INFO TransportClientFactory: Successfully created connection to driver/172.23.0.5:34415 after 2 ms (0 ms spent in bootstraps)
+26/12/07 16:22:29 INFO DiskBlockManager: Created local directory at /tmp/spark/20261207T162044108323Z/worker-1-cache/spark-ab668a18-68e1-4cb3-b917-31560921afcf/executor-75264430-07c7-42fd-b92b-bec8a272cb20/blockmgr-c87b7861-7098-456c-be6b-ed31a259f4f1
+26/12/07 16:22:29 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+26/12/07 16:22:29 INFO CoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@driver:34415
+26/12/07 16:22:29 INFO WorkerWatcher: Connecting to worker spark://Worker@worker-1:44817
+26/12/07 16:22:29 INFO TransportClientFactory: Successfully created connection to worker-1/172.23.0.4:44817 after 1 ms (0 ms spent in bootstraps)
+26/12/07 16:22:29 INFO ResourceUtils: ==============================================================
+26/12/07 16:22:29 INFO ResourceUtils: No custom resources configured for spark.executor.
+26/12/07 16:22:29 INFO WorkerWatcher: Successfully connected to spark://Worker@worker-1:44817
+26/12/07 16:22:29 INFO ResourceUtils: ==============================================================
+26/12/07 16:22:29 INFO CoarseGrainedExecutorBackend: Successfully registered with driver
+26/12/07 16:22:29 INFO Executor: Starting executor ID 2 on host worker-1
+26/12/07 16:22:29 INFO Executor: OS info Linux, 6.18.40.1-microsoft-standard-WSL2, amd64
+26/12/07 16:22:29 INFO Executor: Java version 17.0.21.1
+26/12/07 16:22:30 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34087.
+26/12/07 16:22:30 INFO NettyBlockTransferService: Server created on worker-1:34087
+26/12/07 16:22:30 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/07 16:22:30 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(2, worker-1, 34087, None)
+26/12/07 16:22:30 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(2, worker-1, 34087, None)
+26/12/07 16:22:30 INFO BlockManager: Initialized BlockManager: BlockManagerId(2, worker-1, 34087, None)
+26/12/07 16:22:30 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/07 16:22:30 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@684db0cc for default.
+26/12/07 16:24:24 ERROR CoarseGrainedExecutorBackend: Executor self-exiting due to : Driver driver:34415 disassociated! Shutting down.
+26/12/07 16:24:24 INFO MemoryStore: MemoryStore cleared
+26/12/07 16:24:24 INFO BlockManager: BlockManager stopped
+26/12/07 16:24:24 INFO ShutdownHookManager: Shutdown hook called

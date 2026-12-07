@@ -1,26 +1,22 @@
 # Índice del informe técnico
 
-Base: sección 4.1 de [la guía](../Proyecto_Final_Indicaciones.pdf). Los cinco capítulos principales corresponden a su estructura; las subsecciones organizan el desarrollo propuesto para INUDI.
-
-Actualización 2026-12-07: la ejecución será completamente local. El capítulo 2 adapta el apartado de arquitectura cloud de la guía a un laboratorio local y explica esa diferencia; no se afirma despliegue externo ni aceptación académica no documentada.
-
 ## 1. Carátula y resumen ejecutivo
 
-1.1. Curso, docente, integrantes y fecha.
+1.1. Título, autores y fecha.
 
 1.2. Caso empresarial: plataforma de cursos y proceso de matrículas.
 
 1.3. Problema simulado, necesidades y objetivos.
 
-1.4. Alcance local, diferencia frente al sistema real y adaptación del despliegue pedido en la guía.
+1.4. Alcance de la solución, entorno de ejecución y limitaciones.
 
 1.5. Resumen de la solución y resultados obtenidos.
 
-## 2. Arquitectura de la solución: laboratorio local
+## 2. Arquitectura de la solución
 
 2.1. Requerimientos funcionales y técnicos.
 
-2.2. Modelo de ejecución local y correspondencia conceptual con modelos de servicio.
+2.2. Modelo de ejecución y justificación de los servicios.
 
 2.3. Topología, direccionamiento, accesos y aislamiento de redes locales; diferencias frente a subredes cloud.
 
@@ -34,7 +30,7 @@ Actualización 2026-12-07: la ejecución será completamente local. El capítulo
 
 2.8. Justificación de decisiones y puntos únicos de fallo identificados.
 
-2.9. Capacidad de esta única PC, distribución de servicios en contenedores y límites del laboratorio.
+2.9. Capacidad del equipo, distribución de servicios y límites de la configuración.
 
 ## 3. Diseño de data center empresarial
 
@@ -56,9 +52,9 @@ Actualización 2026-12-07: la ejecución será completamente local. El capítulo
 
 3.9. Fuentes, periodo de comparación y límites de la estimación.
 
-## 4. Bitácora de implementación y pruebas de resiliencia
+## 4. Implementación y pruebas de resiliencia
 
-4.1. Entorno, versiones y procedimiento reproducible de despliegue local.
+4.1. Entorno y procedimiento reproducible de ejecución.
 
 4.2. Comandos, migraciones de base de datos y configuración de contenedores y orquestación.
 
@@ -74,13 +70,15 @@ Actualización 2026-12-07: la ejecución será completamente local. El capítulo
 
 4.8. Recuperación local: respaldo, restauración en otra base y después en contenedores/volumen nuevos, igualdad de datos/secuencias, tiempo medido y reanudación intacta del principal; distinguir recuperación manual y fallo físico.
 
-4.9. Incidencias, correcciones y limitaciones del prototipo.
+4.9. Incidencias, correcciones y limitaciones de la solución.
 
-4.10. Interfaz local: flujo de cursos, alumnos y matrículas; validaciones, duplicados, paginación y evidencias de navegador. Ver [Pantallas locales](INTERFAZ_LOCAL.md).
+4.10. Interfaz: cursos, alumnos, matrículas y reportes; validaciones, duplicados, paginación y evidencias de uso.
 
-4.11. Inventario de CPU/RAM/discos, muestras de consumo, cuotas cgroup, conectividad y modos secuenciales de operación. Ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
+4.11. Inventario de CPU/RAM/discos, muestras de consumo, cuotas, conectividad y modos secuenciales de operación.
 
-4.12. Kubernetes local: nodo, Deployment/Service, dos réplicas, sondas, cuotas/políticas, balanceo observado, sustitución del pod, logs persistidos y conservación/restauración SQL. Ver [Kubernetes local](KUBERNETES_LOCAL.md).
+4.12. Kubernetes: nodo, Deployment/Service, dos réplicas, sondas, cuotas/políticas, balanceo observado, sustitución del pod y conservación de datos.
+
+4.13. Análisis de matrículas y actividad: procedencia de las entradas, escenario generado separado, referencia independiente, tareas distribuidas, caché en memoria y resultados consultables.
 
 ## 5. Conclusiones y recomendaciones técnicas
 
@@ -97,9 +95,7 @@ Actualización 2026-12-07: la ejecución será completamente local. El capítulo
 ## Referencias y anexos de apoyo
 
 - Bibliografía y documentación técnica utilizadas.
-- Enlace al repositorio y versión/commit de la entrega.
+- Enlace al repositorio y referencia del código fuente.
 - Inventario de configuraciones y scripts.
 - Datos de prueba y explicación de su generación.
 - Evidencias complementarias y resultados detallados.
-
-Las referencias y los anexos son elementos de apoyo recomendados. No se ha fijado una extensión del informe porque la guía no impone un número de páginas.

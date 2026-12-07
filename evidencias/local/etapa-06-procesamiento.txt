@@ -1,0 +1,16 @@
+{"formato": 1, "fecha_utc": "2026-12-07T16:20:44.658181+00:00", "archivo": "datos/respaldos/inudi-20261207T162044658181Z.sql", "sha256": "263a500bad096415c4327c3a131ab548f5cfa69e27d083faccfc7c93ea515654", "bytes": 14578, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Kubernetes detenido; PostgreSQL, SQL, logs y nodo conservados. Para Compose: scripts/iniciar-local.ps1
+Aplicacion pausada; exportando el corte y preparando datos reproducibles.
+Master y dos Workers registrados; ejecutando spark-submit.
+{"formato": 1, "fecha_utc": "2026-12-07T16:24:33.710044+00:00", "archivo": "datos/respaldos/inudi-20261207T162433710044Z.sql", "sha256": "c42bd61a9fc257d1d4f3bbe9229a96afade478ca096ad66e79abdda01157dc9a", "bytes": 14578, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Construyendo API; se conservara PostgreSQL y se pausara la API Compose.
+{"formato": 1, "fecha_utc": "2026-12-07T16:24:37.539612+00:00", "archivo": "datos/respaldos/inudi-20261207T162437539612Z.sql", "sha256": "29b4d98c72caa1a754090b82c96d83a38c8e3620dbdfa1565cd105d97048dc60", "bytes": 14578, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Importando la imagen local y aplicando dos replicas con cuotas y aislamiento.
+Kubernetes preparado en http://127.0.0.1:8010/
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\procesar_analitica.py", line 117, in <module>
+    main()
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\procesar_analitica.py", line 111, in main
+    if not evidence["aprobado"]: raise RuntimeError("Procesamiento no completado; revisar la evidencia conservada: " + repr(error) + " " + repr(close_errors))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Procesamiento no completado; revisar la evidencia conservada: AssertionError({'Status': 'exited', 'Running': False, 'Paused': False, 'Restarting': False, 'OOMKilled': False, 'Dead': False, 'Pid': 0, 'ExitCode': 143, 'Error': '', 'StartedAt': '2026-12-07T16:21:25.864981025Z', 'FinishedAt': '2026-12-07T16:24:24.864346331Z'}) []

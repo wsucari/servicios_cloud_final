@@ -1,0 +1,24 @@
+{
+  "ejecucion": "20261207T162044108323Z",
+  "fecha_corte": "2026-12-07T16:20:53.095825+00:00",
+  "semilla_escenario": 20261207,
+  "fuentes": {
+    "operacion": {
+      "matriculas": 35,
+      "actividad": 310,
+      "sha256": {
+        "matriculas.csv": "90550267e7a58e00bc0c7899b79e20b3aca0b3a9cb371c1e1c680c340df22d1d",
+        "actividad.csv": "264d74ffa73fd0a92c28512a476a80ba7506d616cc490f58af7d4be049be8a98"
+      }
+    },
+    "carga": {
+      "matriculas": 100000,
+      "actividad": 200000,
+      "sha256": {
+        "matriculas.csv": "2f114b44f57f8bc2de4386ac162f58ff7aefa653bd76d48e75065b96855849e0",
+        "actividad.csv": "36baf8201acfcd806536542ac7f244c1801e78d89eaba456d3b1735752178ee3"
+      }
+    }
+  },
+  "limite": "operacion contiene el corte registrado en este entorno; carga son registros generados y no se publican como operaciones."
+}

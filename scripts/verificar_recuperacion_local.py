@@ -79,11 +79,11 @@ def main():
 
     def snapshot(compose):
         tables = {}
-        for name in ("cursos", "alumnos", "matriculas", "esquema_migraciones"):
+        for name in ("cursos", "alumnos", "matriculas", "esquema_migraciones", "analisis_ejecuciones"):
             order = "archivo" if name == "esquema_migraciones" else "id"
             tables[name] = json.loads(sql(compose, f"SELECT COALESCE(json_agg(t ORDER BY {order}), '[]'::json)::text FROM {name} t"))
         sequences = {name: sql(compose, f"SELECT last_value, is_called FROM {name}")
-            for name in ("cursos_id_seq", "alumnos_id_seq", "matriculas_id_seq")}
+            for name in ("cursos_id_seq", "alumnos_id_seq", "matriculas_id_seq", "analisis_ejecuciones_id_seq")}
         return {"tablas": tables, "secuencias": sequences}
 
     def http(port, path, payload=None, expected=200):
@@ -181,8 +181,8 @@ assert all(result.values()), result
         assert http(args.puerto, "/api/v1/cursos") == original_snapshot["tablas"]["cursos"]
         evidence["filas_restauradas"] = {name: len(rows) for name, rows in original_snapshot["tablas"].items()}
         evidence["tablas_secuencias_migraciones_iguales"] = True
-        student = http(args.puerto, "/api/v1/alumnos", {"nombres": "Recuperación", "apellidos": "Demo Local",
-            "email": "recuperacion." + run_id + "@example.com"}, expected=201)
+        student = http(args.puerto, "/api/v1/alumnos", {"nombres": "Sofía", "apellidos": "Quispe Rojas",
+            "email": "sofia." + run_id + "@example.com"}, expected=201)
         course = next(row for row in original_snapshot["tablas"]["cursos"] if row["activo"])
         payload = {"alumno_id": student["id"], "curso_id": course["id"]}
         enrollment = http(args.puerto, "/api/v1/matriculas", payload, expected=201)

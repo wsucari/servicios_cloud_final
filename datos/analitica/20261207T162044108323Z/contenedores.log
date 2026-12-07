@@ -1,0 +1,676 @@
+worker-1-1  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+worker-1-1  | 26/12/07 16:21:05 INFO Worker: Started daemon with process name: 1@worker-1
+worker-1-1  | 26/12/07 16:21:05 INFO SignalUtils: Registering signal handler for TERM
+driver-1    | 26/12/07 16:21:30 INFO SparkContext: Running Spark version 3.5.10
+worker-2-1  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+worker-1-1  | 26/12/07 16:21:05 INFO SignalUtils: Registering signal handler for HUP
+master-1    | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+driver-1    | 26/12/07 16:21:30 INFO SparkContext: OS info Linux, 6.18.40.1-microsoft-standard-WSL2, amd64
+worker-1-1  | 26/12/07 16:21:05 INFO SignalUtils: Registering signal handler for INT
+driver-1    | 26/12/07 16:21:30 INFO SparkContext: Java version 17.0.21.1
+worker-2-1  | 26/12/07 16:21:05 INFO Worker: Started daemon with process name: 1@worker-2
+worker-2-1  | 26/12/07 16:21:05 INFO SignalUtils: Registering signal handler for TERM
+worker-2-1  | 26/12/07 16:21:05 INFO SignalUtils: Registering signal handler for HUP
+worker-2-1  | 26/12/07 16:21:05 INFO SignalUtils: Registering signal handler for INT
+worker-2-1  | 26/12/07 16:21:06 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+driver-1    | 26/12/07 16:21:30 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+driver-1    | 26/12/07 16:21:30 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+driver-1    | 26/12/07 16:21:30 INFO ResourceUtils: ==============================================================
+driver-1    | 26/12/07 16:21:30 INFO ResourceUtils: No custom resources configured for spark.driver.
+driver-1    | 26/12/07 16:21:30 INFO ResourceUtils: ==============================================================
+driver-1    | 26/12/07 16:21:30 INFO SparkContext: Submitted application: INUDI-Analisis
+driver-1    | 26/12/07 16:21:30 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+driver-1    | 26/12/07 16:21:30 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+driver-1    | 26/12/07 16:21:30 INFO ResourceProfileManager: Added ResourceProfile id: 0
+worker-2-1  | 26/12/07 16:21:06 INFO SecurityManager: Changing view acls to: spark
+worker-2-1  | 26/12/07 16:21:06 INFO SecurityManager: Changing modify acls to: spark
+worker-2-1  | 26/12/07 16:21:06 INFO SecurityManager: Changing view acls groups to: 
+worker-2-1  | 26/12/07 16:21:06 INFO SecurityManager: Changing modify acls groups to: 
+worker-1-1  | 26/12/07 16:21:06 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+worker-2-1  | 26/12/07 16:21:06 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-1-1  | 26/12/07 16:21:06 INFO SecurityManager: Changing view acls to: spark
+worker-1-1  | 26/12/07 16:21:06 INFO SecurityManager: Changing modify acls to: spark
+worker-1-1  | 26/12/07 16:21:06 INFO SecurityManager: Changing view acls groups to: 
+worker-1-1  | 26/12/07 16:21:06 INFO SecurityManager: Changing modify acls groups to: 
+worker-2-1  | 26/12/07 16:21:07 INFO Utils: Successfully started service 'sparkWorker' on port 46325.
+worker-2-1  | 26/12/07 16:21:07 INFO Worker: Worker decommissioning not enabled.
+master-1    | 26/12/07 16:21:11 INFO Master: Started daemon with process name: 1@master
+driver-1    | 26/12/07 16:21:31 INFO SecurityManager: Changing view acls to: spark
+worker-1-1  | 26/12/07 16:21:06 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-1-1  | 26/12/07 16:21:07 INFO Utils: Successfully started service 'sparkWorker' on port 44817.
+worker-1-1  | 26/12/07 16:21:07 INFO Worker: Worker decommissioning not enabled.
+worker-1-1  | 26/12/07 16:21:07 INFO Worker: Starting Spark worker worker-1:44817 with 1 cores, 512.0 MiB RAM
+worker-1-1  | 26/12/07 16:21:07 INFO Worker: Running Spark version 3.5.10
+worker-1-1  | 26/12/07 16:21:07 INFO Worker: Spark home: /opt/spark
+worker-1-1  | 26/12/07 16:21:08 INFO ResourceUtils: ==============================================================
+worker-1-1  | 26/12/07 16:21:08 INFO ResourceUtils: No custom resources configured for spark.worker.
+worker-1-1  | 26/12/07 16:21:08 INFO ResourceUtils: ==============================================================
+worker-1-1  | 26/12/07 16:21:08 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+worker-1-1  | 26/12/07 16:21:08 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+master-1    | 26/12/07 16:21:11 INFO SignalUtils: Registering signal handler for TERM
+master-1    | 26/12/07 16:21:11 INFO SignalUtils: Registering signal handler for HUP
+worker-2-1  | 26/12/07 16:21:07 INFO Worker: Starting Spark worker worker-2:46325 with 1 cores, 512.0 MiB RAM
+driver-1    | 26/12/07 16:21:31 INFO SecurityManager: Changing modify acls to: spark
+driver-1    | 26/12/07 16:21:31 INFO SecurityManager: Changing view acls groups to: 
+driver-1    | 26/12/07 16:21:31 INFO SecurityManager: Changing modify acls groups to: 
+driver-1    | 26/12/07 16:21:31 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+driver-1    | 26/12/07 16:21:31 INFO Utils: Successfully started service 'sparkDriver' on port 34415.
+driver-1    | 26/12/07 16:21:32 INFO SparkEnv: Registering MapOutputTracker
+driver-1    | 26/12/07 16:21:32 INFO SparkEnv: Registering BlockManagerMaster
+driver-1    | 26/12/07 16:21:32 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+master-1    | 26/12/07 16:21:11 INFO SignalUtils: Registering signal handler for INT
+master-1    | 26/12/07 16:21:14 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+worker-1-1  | 26/12/07 16:21:08 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://worker-1:8081
+worker-1-1  | 26/12/07 16:21:08 INFO Worker: Connecting to master master:7077...
+worker-1-1  | 26/12/07 16:21:08 WARN Worker: Failed to connect to master master:7077
+worker-1-1  | org.apache.spark.SparkException: Exception thrown in awaitResult: 
+worker-2-1  | 26/12/07 16:21:07 INFO Worker: Running Spark version 3.5.10
+worker-2-1  | 26/12/07 16:21:07 INFO Worker: Spark home: /opt/spark
+master-1    | 26/12/07 16:21:14 INFO SecurityManager: Changing view acls to: spark
+master-1    | 26/12/07 16:21:14 INFO SecurityManager: Changing modify acls to: spark
+master-1    | 26/12/07 16:21:14 INFO SecurityManager: Changing view acls groups to: 
+master-1    | 26/12/07 16:21:14 INFO SecurityManager: Changing modify acls groups to: 
+worker-1-1  | 	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+worker-2-1  | 26/12/07 16:21:08 INFO ResourceUtils: ==============================================================
+worker-1-1  | 	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+worker-1-1  | 	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+worker-1-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+worker-1-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+worker-1-1  | 	at org.apache.spark.deploy.worker.Worker$$anon$1.run(Worker.scala:313)
+master-1    | 26/12/07 16:21:14 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-2-1  | 26/12/07 16:21:08 INFO ResourceUtils: No custom resources configured for spark.worker.
+worker-2-1  | 26/12/07 16:21:08 INFO ResourceUtils: ==============================================================
+worker-2-1  | 26/12/07 16:21:08 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+worker-2-1  | 26/12/07 16:21:08 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+worker-2-1  | 26/12/07 16:21:08 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://worker-2:8081
+worker-2-1  | 26/12/07 16:21:08 INFO Worker: Connecting to master master:7077...
+driver-1    | 26/12/07 16:21:32 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+driver-1    | 26/12/07 16:21:32 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+driver-1    | 26/12/07 16:21:32 INFO DiskBlockManager: Created local directory at /tmp/spark/20261207T162044108323Z/driver/blockmgr-d28862f2-dc42-48bc-b41c-6a60a82ecd34
+driver-1    | 26/12/07 16:21:32 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+master-1    | 26/12/07 16:21:16 INFO Utils: Successfully started service 'sparkMaster' on port 7077.
+master-1    | 26/12/07 16:21:16 INFO Master: Starting Spark master at spark://master:7077
+master-1    | 26/12/07 16:21:16 INFO Master: Running Spark version 3.5.10
+master-1    | 26/12/07 16:21:17 INFO JettyUtils: Start Jetty 0.0.0.0:8080 for MasterUI
+master-1    | 26/12/07 16:21:17 INFO Utils: Successfully started service 'MasterUI' on port 8080.
+driver-1    | 26/12/07 16:21:32 INFO SparkEnv: Registering OutputCommitCoordinator
+worker-2-1  | 26/12/07 16:21:08 WARN Worker: Failed to connect to master master:7077
+worker-1-1  | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+worker-1-1  | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+worker-1-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+worker-1-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+worker-1-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+worker-1-1  | Caused by: java.io.IOException: Failed to connect to master/172.23.0.2:7077
+worker-1-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:294)
+worker-1-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:214)
+worker-1-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:226)
+worker-1-1  | 	at org.apache.spark.rpc.netty.NettyRpcEnv.createClient(NettyRpcEnv.scala:204)
+worker-1-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:202)
+master-1    | 26/12/07 16:21:18 INFO MasterWebUI: Bound MasterWebUI to 0.0.0.0, and started at http://master:8080
+master-1    | 26/12/07 16:21:19 INFO Master: I have been elected leader! New state: ALIVE
+master-1    | 26/12/07 16:21:19 INFO Master: Registering worker worker-1:44817 with 1 cores, 512.0 MiB RAM
+master-1    | 26/12/07 16:21:23 INFO Master: Registering worker worker-2:46325 with 1 cores, 512.0 MiB RAM
+worker-2-1  | org.apache.spark.SparkException: Exception thrown in awaitResult: 
+worker-1-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:198)
+master-1    | 26/12/07 16:21:34 INFO Master: Registering app INUDI-Analisis
+worker-2-1  | 	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+master-1    | 26/12/07 16:21:34 INFO Master: Registered app INUDI-Analisis with ID app-20261207162134-0000
+worker-2-1  | 	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+driver-1    | 26/12/07 16:21:32 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+worker-1-1  | 	... 4 more
+worker-1-1  | Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: master/172.23.0.2:7077
+worker-1-1  | Caused by: java.net.ConnectException: Connection refused
+worker-1-1  | 	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+master-1    | 26/12/07 16:21:34 INFO Master: Start scheduling for app app-20261207162134-0000 with rpId: 0
+worker-1-1  | 	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684)
+worker-1-1  | 	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+driver-1    | 26/12/07 16:21:33 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+driver-1    | 26/12/07 16:21:33 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://master:7077...
+driver-1    | 26/12/07 16:21:33 INFO TransportClientFactory: Successfully created connection to master/172.23.0.2:7077 after 84 ms (0 ms spent in bootstraps)
+worker-2-1  | 	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+worker-2-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+worker-2-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+worker-2-1  | 	at org.apache.spark.deploy.worker.Worker$$anon$1.run(Worker.scala:313)
+worker-2-1  | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+worker-2-1  | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+worker-2-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+worker-2-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+worker-2-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+worker-2-1  | Caused by: java.io.IOException: Failed to connect to master/172.23.0.2:7077
+worker-2-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:294)
+worker-2-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:214)
+worker-2-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:226)
+worker-2-1  | 	at org.apache.spark.rpc.netty.NettyRpcEnv.createClient(NettyRpcEnv.scala:204)
+worker-2-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:202)
+worker-2-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:198)
+worker-2-1  | 	... 4 more
+worker-2-1  | Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: master/172.23.0.2:7077
+worker-2-1  | Caused by: java.net.ConnectException: Connection refused
+worker-2-1  | 	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+worker-2-1  | 	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684)
+worker-2-1  | 	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+worker-2-1  | 	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+worker-2-1  | 	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+driver-1    | 26/12/07 16:21:34 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261207162134-0000
+driver-1    | 26/12/07 16:21:34 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39571.
+driver-1    | 26/12/07 16:21:34 INFO NettyBlockTransferService: Server created on driver 0.0.0.0:39571
+driver-1    | 26/12/07 16:21:34 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+driver-1    | 26/12/07 16:21:34 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, driver, 39571, None)
+driver-1    | 26/12/07 16:21:34 INFO BlockManagerMasterEndpoint: Registering block manager driver:39571 with 117.0 MiB RAM, BlockManagerId(driver, driver, 39571, None)
+driver-1    | 26/12/07 16:21:34 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, driver, 39571, None)
+driver-1    | 26/12/07 16:21:34 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, driver, 39571, None)
+driver-1    | 26/12/07 16:21:34 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261207162134-0000/0 on worker-20261207162107-worker-2-46325 (worker-2:46325) with 1 core(s)
+driver-1    | 26/12/07 16:21:34 INFO StandaloneSchedulerBackend: Granted executor ID app-20261207162134-0000/0 on hostPort worker-2:46325 with 1 core(s), 512.0 MiB RAM
+driver-1    | 26/12/07 16:21:34 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261207162134-0000/1 on worker-20261207162107-worker-1-44817 (worker-1:44817) with 1 core(s)
+driver-1    | 26/12/07 16:21:34 INFO StandaloneSchedulerBackend: Granted executor ID app-20261207162134-0000/1 on hostPort worker-1:44817 with 1 core(s), 512.0 MiB RAM
+master-1    | 26/12/07 16:21:34 INFO Master: Launching executor app-20261207162134-0000/0 on worker worker-20261207162107-worker-2-46325
+master-1    | 26/12/07 16:21:34 INFO Master: Launching executor app-20261207162134-0000/1 on worker worker-20261207162107-worker-1-44817
+master-1    | 26/12/07 16:21:35 INFO Master: Start scheduling for app app-20261207162134-0000 with rpId: 0
+master-1    | 26/12/07 16:21:35 INFO Master: Start scheduling for app app-20261207162134-0000 with rpId: 0
+master-1    | 26/12/07 16:22:21 INFO Master: Removing executor app-20261207162134-0000/1 because it is EXITED
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+master-1    | 26/12/07 16:22:21 INFO Master: Start scheduling for app app-20261207162134-0000 with rpId: 0
+master-1    | 26/12/07 16:22:21 INFO Master: Launching executor app-20261207162134-0000/2 on worker worker-20261207162107-worker-1-44817
+master-1    | 26/12/07 16:22:21 INFO Master: Removing executor app-20261207162134-0000/0 because it is EXITED
+master-1    | 26/12/07 16:22:21 INFO Master: Start scheduling for app app-20261207162134-0000 with rpId: 0
+master-1    | 26/12/07 16:22:21 INFO Master: Launching executor app-20261207162134-0000/3 on worker worker-20261207162107-worker-2-46325
+master-1    | 26/12/07 16:22:21 INFO Master: Start scheduling for app app-20261207162134-0000 with rpId: 0
+master-1    | 26/12/07 16:22:21 INFO Master: Start scheduling for app app-20261207162134-0000 with rpId: 0
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+worker-1-1  | 	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+driver-1    | 26/12/07 16:21:34 INFO SingleEventLogFileWriter: Logging events to file:/datos/20261207T162044108323Z/eventos/app-20261207162134-0000.inprogress
+worker-1-1  | 	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+worker-1-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+master-1    | 26/12/07 16:24:24 INFO Master: 172.23.0.5:47250 got disassociated, removing it.
+driver-1    | 26/12/07 16:21:35 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261207162134-0000/1 is now RUNNING
+driver-1    | 26/12/07 16:21:35 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261207162134-0000/0 is now RUNNING
+driver-1    | 26/12/07 16:21:35 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+driver-1    | [54.683s][warning][os,thread] Failed to start thread "Unknown thread" - pthread_create failed (EAGAIN) for attributes: stacksize: 1024k, guardsize: 0k, detached.
+driver-1    | [54.685s][warning][os,thread] Failed to start the native thread for java.lang.Thread "block-manager-storage-async-thread-pool-33"
+driver-1    | [54.685s][warning][os,thread] Failed to start thread "Unknown thread" - pthread_create failed (EAGAIN) for attributes: stacksize: 1024k, guardsize: 0k, detached.
+driver-1    | [54.685s][warning][os,thread] Failed to start the native thread for java.lang.Thread "block-manager-ask-thread-pool-66"
+driver-1    | [54.686s][warning][os,thread] Failed to start thread "Unknown thread" - pthread_create failed (EAGAIN) for attributes: stacksize: 1024k, guardsize: 0k, detached.
+driver-1    | [54.687s][warning][os,thread] Failed to start the native thread for java.lang.Thread "block-manager-ask-thread-pool-67"
+worker-1-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+worker-1-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+worker-1-1  | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+worker-1-1  | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+worker-1-1  | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+worker-1-1  | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+worker-1-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+worker-1-1  | 26/12/07 16:21:18 INFO Worker: Retrying connection to master (attempt # 1)
+worker-1-1  | 26/12/07 16:21:18 INFO Worker: Connecting to master master:7077...
+worker-1-1  | 26/12/07 16:21:18 INFO TransportClientFactory: Successfully created connection to master/172.23.0.2:7077 after 1 ms (0 ms spent in bootstraps)
+driver-1    | java.lang.IllegalStateException: problem in scala.concurrent internal callback
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.reportFailure(Future.scala:877)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1(Promise.scala:288)
+master-1    | 26/12/07 16:24:24 INFO Master: driver:34415 got disassociated, removing it.
+master-1    | 26/12/07 16:24:24 INFO Master: Removing app app-20261207162134-0000
+master-1    | 26/12/07 16:24:24 WARN Master: Got status update for unknown executor app-20261207162134-0000/3
+worker-2-1  | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+worker-2-1  | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+master-1    | 26/12/07 16:24:25 WARN Master: Got status update for unknown executor app-20261207162134-0000/2
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1$adapted(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+worker-1-1  | 26/12/07 16:21:19 INFO Worker: Successfully registered with master spark://master:7077
+worker-1-1  | 26/12/07 16:21:34 INFO Worker: Asked to launch executor app-20261207162134-0000/1 for INUDI-Analisis
+driver-1    | 	at scala.concurrent.Promise.tryFailure(Promise.scala:112)
+driver-1    | 	at scala.concurrent.Promise.tryFailure$(Promise.scala:112)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryFailure(Promise.scala:187)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.org$apache$spark$rpc$netty$NettyRpcEnv$$onFailure$1(NettyRpcEnv.scala:214)
+worker-2-1  | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+worker-2-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+worker-1-1  | 26/12/07 16:21:34 INFO SecurityManager: Changing view acls to: spark
+worker-1-1  | 26/12/07 16:21:34 INFO SecurityManager: Changing modify acls to: spark
+worker-1-1  | 26/12/07 16:21:34 INFO SecurityManager: Changing view acls groups to: 
+worker-1-1  | 26/12/07 16:21:34 INFO SecurityManager: Changing modify acls groups to: 
+worker-1-1  | 26/12/07 16:21:34 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:223)
+worker-1-1  | 26/12/07 16:21:34 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx512M" "-Dspark.driver.port=34415" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@driver:34415" "--executor-id" "1" "--hostname" "worker-1" "--cores" "1" "--app-id" "app-20261207162134-0000" "--worker-url" "spark://Worker@worker-1:44817" "--resourceProfileId" "0"
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:239)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:238)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.run(Promise.scala:64)
+driver-1    | 	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+driver-1    | 	at scala.concurrent.impl.ExecutionContextImpl$$anon$4.execute(ExecutionContextImpl.scala:138)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1$adapted(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+driver-1    | 	at scala.concurrent.Promise.complete(Promise.scala:53)
+driver-1    | 	at scala.concurrent.Promise.complete$(Promise.scala:52)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:187)
+driver-1    | 	at scala.concurrent.Promise.success(Promise.scala:86)
+driver-1    | 	at scala.concurrent.Promise.success$(Promise.scala:86)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:187)
+worker-1-1  | 26/12/07 16:22:21 INFO Worker: Executor app-20261207162134-0000/1 finished with state EXITED message Command exited with code 0 exitStatus 0
+worker-1-1  | 26/12/07 16:22:21 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+worker-2-1  | 26/12/07 16:21:23 INFO Worker: Retrying connection to master (attempt # 1)
+worker-2-1  | 26/12/07 16:21:23 INFO Worker: Connecting to master master:7077...
+driver-1    | 	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcCallContext.sendFailure(NettyRpcCallContext.scala:36)
+driver-1    | 	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:108)
+driver-1    | 	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+worker-1-1  | 26/12/07 16:22:21 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261207162134-0000, execId=1)
+worker-1-1  | 26/12/07 16:22:21 INFO Worker: Asked to launch executor app-20261207162134-0000/2 for INUDI-Analisis
+worker-1-1  | 26/12/07 16:22:21 INFO SecurityManager: Changing view acls to: spark
+worker-1-1  | 26/12/07 16:22:21 INFO SecurityManager: Changing modify acls to: spark
+worker-1-1  | 26/12/07 16:22:21 INFO SecurityManager: Changing view acls groups to: 
+worker-1-1  | 26/12/07 16:22:21 INFO SecurityManager: Changing modify acls groups to: 
+worker-2-1  | 26/12/07 16:21:23 INFO TransportClientFactory: Successfully created connection to master/172.23.0.2:7077 after 4 ms (0 ms spent in bootstraps)
+worker-2-1  | 26/12/07 16:21:23 INFO Worker: Successfully registered with master spark://master:7077
+worker-2-1  | 26/12/07 16:21:34 INFO Worker: Asked to launch executor app-20261207162134-0000/0 for INUDI-Analisis
+worker-2-1  | 26/12/07 16:21:34 INFO SecurityManager: Changing view acls to: spark
+worker-2-1  | 26/12/07 16:21:34 INFO SecurityManager: Changing modify acls to: spark
+worker-2-1  | 26/12/07 16:21:34 INFO SecurityManager: Changing view acls groups to: 
+worker-2-1  | 26/12/07 16:21:34 INFO SecurityManager: Changing modify acls groups to: 
+worker-2-1  | 26/12/07 16:21:34 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-2-1  | 26/12/07 16:21:34 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx512M" "-Dspark.driver.port=34415" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@driver:34415" "--executor-id" "0" "--hostname" "worker-2" "--cores" "1" "--app-id" "app-20261207162134-0000" "--worker-url" "spark://Worker@worker-2:46325" "--resourceProfileId" "0"
+worker-2-1  | 26/12/07 16:22:21 INFO Worker: Executor app-20261207162134-0000/0 finished with state EXITED message Command exited with code 0 exitStatus 0
+driver-1    | 	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+worker-2-1  | 26/12/07 16:22:21 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+worker-2-1  | 26/12/07 16:22:21 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261207162134-0000, execId=0)
+worker-2-1  | 26/12/07 16:22:21 INFO Worker: Asked to launch executor app-20261207162134-0000/3 for INUDI-Analisis
+worker-2-1  | 26/12/07 16:22:21 INFO SecurityManager: Changing view acls to: spark
+worker-2-1  | 26/12/07 16:22:21 INFO SecurityManager: Changing modify acls to: spark
+worker-2-1  | 26/12/07 16:22:21 INFO SecurityManager: Changing view acls groups to: 
+worker-2-1  | 26/12/07 16:22:21 INFO SecurityManager: Changing modify acls groups to: 
+worker-2-1  | 26/12/07 16:22:21 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-1-1  | 26/12/07 16:22:21 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-1-1  | 26/12/07 16:22:21 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx512M" "-Dspark.driver.port=34415" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@driver:34415" "--executor-id" "2" "--hostname" "worker-1" "--cores" "1" "--app-id" "app-20261207162134-0000" "--worker-url" "spark://Worker@worker-1:44817" "--resourceProfileId" "0"
+worker-1-1  | 26/12/07 16:24:25 INFO Worker: Asked to kill executor app-20261207162134-0000/2
+worker-1-1  | 26/12/07 16:24:25 INFO ExecutorRunner: Runner thread for executor app-20261207162134-0000/2 interrupted
+worker-2-1  | 26/12/07 16:22:21 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx512M" "-Dspark.driver.port=34415" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@driver:34415" "--executor-id" "3" "--hostname" "worker-2" "--cores" "1" "--app-id" "app-20261207162134-0000" "--worker-url" "spark://Worker@worker-2:46325" "--resourceProfileId" "0"
+worker-2-1  | 26/12/07 16:24:24 INFO Worker: Executor app-20261207162134-0000/3 finished with state EXITED message Command exited with code 0 exitStatus 0
+worker-2-1  | 26/12/07 16:24:24 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 3
+worker-2-1  | 26/12/07 16:24:24 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261207162134-0000, execId=3)
+worker-2-1  | 26/12/07 16:24:24 INFO Worker: Asked to kill unknown executor app-20261207162134-0000/3
+worker-2-1  | 26/12/07 16:24:25 INFO ExternalShuffleBlockResolver: Application app-20261207162134-0000 removed, cleanupLocalDirs = true
+worker-2-1  | 26/12/07 16:24:25 INFO Worker: Cleaning up local directories for application app-20261207162134-0000
+worker-1-1  | 26/12/07 16:24:25 INFO ExecutorRunner: Killing process!
+driver-1    | 	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+worker-1-1  | 26/12/07 16:24:25 INFO Worker: Executor app-20261207162134-0000/2 finished with state KILLED exitStatus 0
+worker-1-1  | 26/12/07 16:24:25 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 2
+worker-1-1  | 26/12/07 16:24:25 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261207162134-0000, execId=2)
+driver-1    | 	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+worker-1-1  | 26/12/07 16:24:25 INFO Worker: Cleaning up local directories for application app-20261207162134-0000
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+worker-1-1  | 26/12/07 16:24:25 INFO ExternalShuffleBlockResolver: Application app-20261207162134-0000 removed, cleanupLocalDirs = true
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | Caused by: java.lang.IllegalArgumentException: requirement failed
+driver-1    | 	at scala.Predef$.require(Predef.scala:268)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:55)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.processBatch$1(BatchingExecutor.scala:76)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.$anonfun$run$1(BatchingExecutor.scala:82)
+driver-1    | 	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+driver-1    | 	at scala.concurrent.BlockContext$.withBlockContext(BlockContext.scala:85)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:59)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute(BatchingExecutor.scala:110)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute$(BatchingExecutor.scala:107)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.execute(Future.scala:873)
+driver-1    | 	... 34 more
+driver-1    | 26/12/07 16:22:20 WARN TransportChannelHandler: Exception in connection from /172.23.0.3:56042
+driver-1    | java.lang.IllegalStateException: problem in scala.concurrent internal callback
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.reportFailure(Future.scala:877)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1$adapted(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+driver-1    | 	at scala.concurrent.Promise.trySuccess(Promise.scala:94)
+driver-1    | 	at scala.concurrent.Promise.trySuccess$(Promise.scala:94)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:187)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:225)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$7(NettyRpcEnv.scala:246)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$7$adapted(NettyRpcEnv.scala:246)
+driver-1    | 	at org.apache.spark.rpc.netty.RpcOutboxMessage.onSuccess(Outbox.scala:90)
+driver-1    | 	at org.apache.spark.network.client.TransportResponseHandler.handle(TransportResponseHandler.java:196)
+driver-1    | 	at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:142)
+driver-1    | 	at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:53)
+driver-1    | 	at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:286)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:103)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+driver-1    | 	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+driver-1    | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+driver-1    | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+driver-1    | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | Caused by: java.lang.IllegalArgumentException: requirement failed
+driver-1    | 	at scala.Predef$.require(Predef.scala:268)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:55)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.processBatch$1(BatchingExecutor.scala:76)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.$anonfun$run$1(BatchingExecutor.scala:82)
+driver-1    | 	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+driver-1    | 	at scala.concurrent.BlockContext$.withBlockContext(BlockContext.scala:85)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:59)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute(BatchingExecutor.scala:110)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute$(BatchingExecutor.scala:107)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.execute(Future.scala:873)
+driver-1    | 	... 43 more
+driver-1    | 26/12/07 16:22:20 ERROR TransportResponseHandler: Still have 1 requests outstanding when connection from /172.23.0.3:56042 is closed
+driver-1    | 26/12/07 16:22:20 ERROR Inbox: An error happened while processing message in the inbox for BlockManagerEndpoint1
+driver-1    | java.lang.OutOfMemoryError: unable to create native thread: possibly out of memory or process/resource limits reached
+driver-1    | 	at java.base/java.lang.Thread.start0(Native Method)
+driver-1    | 	at java.base/java.lang.Thread.start(Thread.java:809)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.addWorker(ThreadPoolExecutor.java:945)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.execute(ThreadPoolExecutor.java:1353)
+driver-1    | 	at scala.concurrent.impl.ExecutionContextImpl$$anon$4.execute(ExecutionContextImpl.scala:138)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+driver-1    | 	at scala.concurrent.impl.Promise$KeptPromise$Kept.onComplete(Promise.scala:372)
+driver-1    | 	at scala.concurrent.impl.Promise$KeptPromise$Kept.onComplete$(Promise.scala:371)
+driver-1    | 	at scala.concurrent.impl.Promise$KeptPromise$Successful.onComplete(Promise.scala:379)
+driver-1    | 	at scala.concurrent.impl.Promise.transform(Promise.scala:33)
+driver-1    | 	at scala.concurrent.impl.Promise.transform$(Promise.scala:31)
+driver-1    | 	at scala.concurrent.impl.Promise$KeptPromise$Successful.transform(Promise.scala:379)
+driver-1    | 	at scala.concurrent.Future.map(Future.scala:292)
+driver-1    | 	at scala.concurrent.Future.map$(Future.scala:292)
+driver-1    | 	at scala.concurrent.impl.Promise$KeptPromise$Successful.map(Promise.scala:379)
+driver-1    | 	at scala.concurrent.Future$.apply(Future.scala:659)
+driver-1    | 	at org.apache.spark.storage.BlockManagerStorageEndpoint.org$apache$spark$storage$BlockManagerStorageEndpoint$$doAsync(BlockManagerStorageEndpoint.scala:99)
+driver-1    | 	at org.apache.spark.storage.BlockManagerStorageEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerStorageEndpoint.scala:57)
+driver-1    | 	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+driver-1    | 	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+driver-1    | 	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+driver-1    | 	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+driver-1    | 	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | [54.691s][warning][os,thread] Failed to start thread "Unknown thread" - pthread_create failed (EAGAIN) for attributes: stacksize: 1024k, guardsize: 0k, detached.
+driver-1    | [54.692s][warning][os,thread] Failed to start the native thread for java.lang.Thread "block-manager-ask-thread-pool-68"
+driver-1    | [54.692s][warning][os,thread] Failed to start thread "Unknown thread" - pthread_create failed (EAGAIN) for attributes: stacksize: 1024k, guardsize: 0k, detached.
+driver-1    | [54.692s][warning][os,thread] Failed to start the native thread for java.lang.Thread "dispatcher-BlockManagerEndpoint1"
+driver-1    | Exception in thread "dispatcher-BlockManagerEndpoint1" java.lang.OutOfMemoryError: unable to create native thread: possibly out of memory or process/resource limits reached
+driver-1    | 	at java.base/java.lang.Thread.start0(Native Method)
+driver-1    | 	at java.base/java.lang.Thread.start(Thread.java:809)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.addWorker(ThreadPoolExecutor.java:945)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.processWorkerExit(ThreadPoolExecutor.java:1013)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1150)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | 26/12/07 16:22:20 WARN TransportResponseHandler: RpcResponseCallback.onFailure throws exception
+driver-1    | java.lang.IllegalStateException: problem in scala.concurrent internal callback
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.reportFailure(Future.scala:877)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1$adapted(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+driver-1    | 	at scala.concurrent.Promise.tryFailure(Promise.scala:112)
+driver-1    | 	at scala.concurrent.Promise.tryFailure$(Promise.scala:112)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryFailure(Promise.scala:187)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.org$apache$spark$rpc$netty$NettyRpcEnv$$onFailure$1(NettyRpcEnv.scala:214)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$6(NettyRpcEnv.scala:245)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$6$adapted(NettyRpcEnv.scala:245)
+driver-1    | 	at org.apache.spark.rpc.netty.RpcOutboxMessage.onFailure(Outbox.scala:86)
+driver-1    | 	at org.apache.spark.network.client.TransportResponseHandler.failOutstandingRequests(TransportResponseHandler.java:118)
+driver-1    | 	at org.apache.spark.network.client.TransportResponseHandler.exceptionCaught(TransportResponseHandler.java:157)
+driver-1    | 	at org.apache.spark.network.server.TransportChannelHandler.exceptionCaught(TransportChannelHandler.java:90)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:346)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:447)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:286)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:103)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+driver-1    | 	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+driver-1    | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+driver-1    | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+driver-1    | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | Caused by: java.lang.IllegalArgumentException: requirement failed
+driver-1    | 	at scala.Predef$.require(Predef.scala:268)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:55)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.processBatch$1(BatchingExecutor.scala:76)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.$anonfun$run$1(BatchingExecutor.scala:82)
+driver-1    | 	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+driver-1    | 	at scala.concurrent.BlockContext$.withBlockContext(BlockContext.scala:85)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:59)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute(BatchingExecutor.scala:110)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute$(BatchingExecutor.scala:107)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.execute(Future.scala:873)
+driver-1    | 	... 43 more
+driver-1    | [54.784s][warning][os,thread] Failed to start thread "Unknown thread" - pthread_create failed (EAGAIN) for attributes: stacksize: 1024k, guardsize: 0k, detached.
+driver-1    | [54.784s][warning][os,thread] Failed to start the native thread for java.lang.Thread "block-manager-ask-thread-pool-69"
+driver-1    | 26/12/07 16:22:21 WARN TransportChannelHandler: Exception in connection from /172.23.0.4:43366
+driver-1    | java.lang.IllegalStateException: problem in scala.concurrent internal callback
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.reportFailure(Future.scala:877)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1$adapted(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+driver-1    | 	at scala.concurrent.Promise.trySuccess(Promise.scala:94)
+driver-1    | 	at scala.concurrent.Promise.trySuccess$(Promise.scala:94)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:187)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:225)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$7(NettyRpcEnv.scala:246)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$7$adapted(NettyRpcEnv.scala:246)
+driver-1    | 	at org.apache.spark.rpc.netty.RpcOutboxMessage.onSuccess(Outbox.scala:90)
+driver-1    | 	at org.apache.spark.network.client.TransportResponseHandler.handle(TransportResponseHandler.java:196)
+driver-1    | 	at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:142)
+driver-1    | 	at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:53)
+driver-1    | 	at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:286)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:103)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+driver-1    | 	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+driver-1    | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+driver-1    | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+driver-1    | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | Caused by: java.lang.IllegalArgumentException: requirement failed
+driver-1    | 	at scala.Predef$.require(Predef.scala:268)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:55)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.processBatch$1(BatchingExecutor.scala:76)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.$anonfun$run$1(BatchingExecutor.scala:82)
+driver-1    | 	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+driver-1    | 	at scala.concurrent.BlockContext$.withBlockContext(BlockContext.scala:85)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:59)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute(BatchingExecutor.scala:110)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute$(BatchingExecutor.scala:107)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.execute(Future.scala:873)
+driver-1    | 	... 43 more
+driver-1    | 26/12/07 16:22:21 ERROR TransportResponseHandler: Still have 1 requests outstanding when connection from /172.23.0.4:43366 is closed
+driver-1    | [54.788s][warning][os,thread] Failed to start thread "Unknown thread" - pthread_create failed (EAGAIN) for attributes: stacksize: 1024k, guardsize: 0k, detached.
+driver-1    | [54.788s][warning][os,thread] Failed to start the native thread for java.lang.Thread "block-manager-ask-thread-pool-70"
+driver-1    | 26/12/07 16:22:21 WARN TransportResponseHandler: RpcResponseCallback.onFailure throws exception
+driver-1    | java.lang.IllegalStateException: problem in scala.concurrent internal callback
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.reportFailure(Future.scala:877)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1$adapted(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+driver-1    | 	at scala.concurrent.Promise.tryFailure(Promise.scala:112)
+driver-1    | 	at scala.concurrent.Promise.tryFailure$(Promise.scala:112)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryFailure(Promise.scala:187)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.org$apache$spark$rpc$netty$NettyRpcEnv$$onFailure$1(NettyRpcEnv.scala:214)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$6(NettyRpcEnv.scala:245)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$6$adapted(NettyRpcEnv.scala:245)
+driver-1    | 	at org.apache.spark.rpc.netty.RpcOutboxMessage.onFailure(Outbox.scala:86)
+driver-1    | 	at org.apache.spark.network.client.TransportResponseHandler.failOutstandingRequests(TransportResponseHandler.java:118)
+driver-1    | 	at org.apache.spark.network.client.TransportResponseHandler.exceptionCaught(TransportResponseHandler.java:157)
+driver-1    | 	at org.apache.spark.network.server.TransportChannelHandler.exceptionCaught(TransportChannelHandler.java:90)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:346)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:447)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:286)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:103)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+driver-1    | 	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+driver-1    | 	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+driver-1    | 	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+driver-1    | 	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+driver-1    | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+driver-1    | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+driver-1    | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+driver-1    | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | Caused by: java.lang.IllegalArgumentException: requirement failed
+driver-1    | 	at scala.Predef$.require(Predef.scala:268)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:55)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.processBatch$1(BatchingExecutor.scala:76)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.$anonfun$run$1(BatchingExecutor.scala:82)
+driver-1    | 	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+driver-1    | 	at scala.concurrent.BlockContext$.withBlockContext(BlockContext.scala:85)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:59)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute(BatchingExecutor.scala:110)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute$(BatchingExecutor.scala:107)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.execute(Future.scala:873)
+driver-1    | 	... 43 more
+driver-1    | 26/12/07 16:22:21 ERROR TaskSchedulerImpl: Lost executor 1 on worker-1: Command exited with code 0
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_6_6 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_6_0 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_6_2 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_6_5 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_21_6 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_21_3 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_21_0 !
+driver-1    | 26/12/07 16:22:21 ERROR TaskSchedulerImpl: Lost executor 0 on worker-2: Command exited with code 0
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_6_1 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_21_5 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_6_3 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_6_4 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_21_4 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_21_7 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_6_7 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_21_1 !
+driver-1    | 26/12/07 16:22:21 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_21_2 !
+driver-1    | [55.689s][warning][os,thread] Failed to start thread "Unknown thread" - pthread_create failed (EAGAIN) for attributes: stacksize: 1024k, guardsize: 0k, detached.
+driver-1    | [55.689s][warning][os,thread] Failed to start the native thread for java.lang.Thread "QueryStageCreator-10"
+driver-1    | 26/12/07 16:24:20 WARN NettyRpcEnv: Ignored failure: java.util.concurrent.TimeoutException: Cannot receive any reply from /172.23.0.4:43366 in 120 seconds
+driver-1    | 26/12/07 16:24:20 WARN NettyRpcEnv: Ignored failure: java.util.concurrent.TimeoutException: Cannot receive any reply from driver:34415 in 120 seconds
+driver-1    | 26/12/07 16:24:20 WARN NettyRpcEnv: Ignored failure: java.util.concurrent.TimeoutException: Cannot receive any reply from /172.23.0.3:56042 in 120 seconds
+driver-1    | 26/12/07 16:24:20 WARN NettyRpcEnv: Ignored failure: java.util.concurrent.TimeoutException: Cannot receive any reply from /172.23.0.4:43366 in 120 seconds
+driver-1    | 26/12/07 16:24:20 WARN NettyRpcEnv: Ignored failure: java.util.concurrent.TimeoutException: Cannot receive any reply from /172.23.0.3:56042 in 120 seconds
+driver-1    | 26/12/07 16:24:20 WARN BlockManagerMasterEndpoint: Error trying to remove broadcast 11. The executor driver may have been lost.
+driver-1    | org.apache.spark.rpc.RpcTimeoutException: Cannot receive any reply from driver:34415 in 120 seconds. This timeout is controlled by spark.rpc.askTimeout
+driver-1    | 	at org.apache.spark.rpc.RpcTimeout.org$apache$spark$rpc$RpcTimeout$$createRpcTimeoutException(RpcTimeout.scala:47)
+driver-1    | 	at org.apache.spark.rpc.RpcTimeout$$anonfun$addMessageIfTimeout$1.applyOrElse(RpcTimeout.scala:62)
+driver-1    | 	at org.apache.spark.rpc.RpcTimeout$$anonfun$addMessageIfTimeout$1.applyOrElse(RpcTimeout.scala:58)
+driver-1    | 	at scala.runtime.AbstractPartialFunction.apply(AbstractPartialFunction.scala:38)
+driver-1    | 	at scala.util.Failure.recover(Try.scala:234)
+driver-1    | 	at scala.concurrent.Future.$anonfun$recover$1(Future.scala:395)
+driver-1    | 	at scala.concurrent.impl.Promise.liftedTree1$1(Promise.scala:33)
+driver-1    | 	at scala.concurrent.impl.Promise.$anonfun$transform$1(Promise.scala:33)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.run(Promise.scala:64)
+driver-1    | 	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+driver-1    | 	at scala.concurrent.impl.ExecutionContextImpl$$anon$4.execute(ExecutionContextImpl.scala:138)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1$adapted(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+driver-1    | 	at scala.concurrent.Promise.complete(Promise.scala:53)
+driver-1    | 	at scala.concurrent.Promise.complete$(Promise.scala:52)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:187)
+driver-1    | 	at scala.concurrent.impl.Promise.$anonfun$transform$1(Promise.scala:33)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.run(Promise.scala:64)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.processBatch$1(BatchingExecutor.scala:67)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.$anonfun$run$1(BatchingExecutor.scala:82)
+driver-1    | 	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+driver-1    | 	at scala.concurrent.BlockContext$.withBlockContext(BlockContext.scala:85)
+driver-1    | 	at scala.concurrent.BatchingExecutor$Batch.run(BatchingExecutor.scala:59)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.unbatchedExecute(Future.scala:875)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute(BatchingExecutor.scala:110)
+driver-1    | 	at scala.concurrent.BatchingExecutor.execute$(BatchingExecutor.scala:107)
+driver-1    | 	at scala.concurrent.Future$InternalCallbackExecutor$.execute(Future.scala:873)
+driver-1    | 	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1$adapted(Promise.scala:288)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+driver-1    | 	at scala.concurrent.Promise.tryFailure(Promise.scala:112)
+driver-1    | 	at scala.concurrent.Promise.tryFailure$(Promise.scala:112)
+driver-1    | 	at scala.concurrent.impl.Promise$DefaultPromise.tryFailure(Promise.scala:187)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv.org$apache$spark$rpc$netty$NettyRpcEnv$$onFailure$1(NettyRpcEnv.scala:214)
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv$$anon$1.run(NettyRpcEnv.scala:264)
+driver-1    | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+driver-1    | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+driver-1    | 	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | Caused by: java.util.concurrent.TimeoutException: Cannot receive any reply from driver:34415 in 120 seconds
+driver-1    | 	at org.apache.spark.rpc.netty.NettyRpcEnv$$anon$1.run(NettyRpcEnv.scala:265)
+driver-1    | 	... 6 more

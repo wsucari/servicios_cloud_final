@@ -28,8 +28,8 @@ def main():
     try:
         for index in range(1, 22):
             student = request("/api/v1/alumnos", {
-                "nombres": f"Alumno UI {index:02d}", "apellidos": "Paginación Demo",
-                "email": f"paginacion.{run_id}.{index:02d}@example.com",
+                "nombres": ["Camila", "Valeria", "Javier", "Diego", "Sofía"][index % 5], "apellidos": ["Ramos Soto", "Salas Flores", "Ortega Ruiz"][index % 3],
+                "email": f"contacto.{run_id}.{index:02d}@example.com",
             })
             dataset["alumnos"].append(student)
             dataset["matriculas"].append(request("/api/v1/matriculas", {

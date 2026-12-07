@@ -1,6 +1,6 @@
 # API local de alumnos y matrículas
 
-Versión `0.4.0`. Base: `http://127.0.0.1:8010`. Documentación interactiva: `/docs`; pantallas en `/`. Los contratos de alumnos, cursos y matrículas no cambian. Se añade el encabezado `X-INUDI-Instancia` y el campo `instancia` de los logs para comprobar réplicas; no contienen datos del alumno. El resumen JSON está en `/api/v1`. Prototipo con datos ficticios, sin autenticación. Ver [Pantallas](INTERFAZ_LOCAL.md) y [Kubernetes local](KUBERNETES_LOCAL.md).
+Documento interno de mantenimiento. Base: `http://127.0.0.1:8010`; pantallas en `/`. Los contratos de alumnos, cursos y matrículas se conservan. El encabezado `X-INUDI-Instancia` y el campo `instancia` de los logs permiten comprobar réplicas; no contienen datos del alumno. El resumen JSON está en `/api/v1`. Se deshabilitan `/docs`, `/redoc` y `/openapi.json` para evitar publicar metadatos y versiones en el producto. Entorno con datos ficticios y sin autenticación. Ver [Pantallas](INTERFAZ_LOCAL.md), [Kubernetes local](KUBERNETES_LOCAL.md) y [Normas de presentación](NORMAS_PRESENTACION.md).
 
 ## Operaciones
 
@@ -13,15 +13,16 @@ Versión `0.4.0`. Base: `http://127.0.0.1:8010`. Documentación interactiva: `/d
 | POST | `/api/v1/matriculas` | Registrar un alumno en un curso. |
 | GET | `/api/v1/matriculas` | Listar y filtrar matrículas. |
 | GET | `/api/v1/matriculas/{id}` | Consultar una matrícula. |
+| GET | `/api/v1/reportes` | Consultar el último corte de resultados analíticos publicado. |
 
 ## Crear alumno
 
-En `/docs`, abrir `POST /api/v1/alumnos`, seleccionar `Try it out` y usar datos ficticios:
+Enviar `POST /api/v1/alumnos` con un cuerpo JSON como este, usando datos ficticios:
 
 ```json
 {
   "nombres": "Sofía",
-  "apellidos": "Alumno Demo",
+  "apellidos": "Quispe Rojas",
   "email": "sofia.alumno.demo@example.com"
 }
 ```

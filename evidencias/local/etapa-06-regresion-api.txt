@@ -1,0 +1,2 @@
+{"formato": 1, "fecha_utc": "2026-12-07T16:20:39.608449+00:00", "archivo": "datos/respaldos/inudi-20261207T162039608449Z.sql", "sha256": "4bbbc891ce74cb98beaca926d996e0bc87ce270b2a2c5459ac45742efe8b2cbd", "bytes": 14578, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Etapa 2 aprobada: 34 casos; concurrencia, SQL y restauracion verificados.

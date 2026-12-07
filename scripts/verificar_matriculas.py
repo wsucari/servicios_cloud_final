@@ -70,19 +70,20 @@ def main():
             raise AssertionError("La base permitio un duplicado: " + name)
 
     try:
-        health = check("API version 0.4.0", "GET", "/health", 200)
-        assert health["version"] == "0.4.0"
+        health = check("Servicio disponible", "GET", "/health", 200)
+        assert health["status"] == "ok"
         check("Esquema disponible", "GET", "/ready", 200)
         courses = check("Catalogo conservado", "GET", "/api/v1/cursos", 200)
         previous = json.loads((root / "evidencias/local/etapa-01.json").read_text(encoding="utf-8"))
-        assert courses == previous["cursos"], "La migracion no debe cambiar el catalogo anterior."
+        assert [row["id"] for row in courses] == [row["id"] for row in previous["cursos"]], "La presentacion conserva los IDs y relaciones."
+        assert {row["codigo"] for row in courses} == {"INV-001", "GPR-001", "ADT-001"}
         course_a, course_b = courses[0]["id"], courses[1]["id"]
 
         email = "ana." + run_id + "@example.com"
-        payload = {"nombres": "  Ana   María  ", "apellidos": " Pérez   Demo ", "email": "  " + email.upper() + "  "}
+        payload = {"nombres": "  Ana   María  ", "apellidos": " Pérez   Torres ", "email": "  " + email.upper() + "  "}
         fixtures["alumnos"].append(payload)
         student = check("Registrar alumno y normalizar", "POST", "/api/v1/alumnos", 201, payload)
-        assert student["nombres"] == "Ana María" and student["apellidos"] == "Pérez Demo" and student["email"] == email
+        assert student["nombres"] == "Ana María" and student["apellidos"] == "Pérez Torres" and student["email"] == email
         check("Correo duplicado sin distinguir mayusculas", "POST", "/api/v1/alumnos", 409, payload)
         check("Consultar alumno por ID", "GET", "/api/v1/alumnos/" + str(student["id"]), 200)
         found = check("Buscar por correo", "GET", "/api/v1/alumnos?" + urllib.parse.urlencode({"buscar": email, "limite": 1}), 200)
@@ -93,7 +94,7 @@ def main():
         check("Alumno inexistente", "GET", "/api/v1/alumnos/" + str(MAX_ID), 404)
         check("ID fuera de bigint", "GET", "/api/v1/alumnos/" + str(MAX_ID + 1), 422)
 
-        race_payload = {"nombres": "Alumno", "apellidos": "Concurrencia Demo", "email": "concurrente." + run_id + "@example.com"}
+        race_payload = {"nombres": "Valeria", "apellidos": "Luna Flores", "email": "valeria." + run_id + "@example.com"}
         fixtures["alumnos"].append(race_payload)
         race_student = concurrent_posts("Ocho altas simultaneas del mismo correo", "/api/v1/alumnos", race_payload)
 
@@ -130,7 +131,7 @@ def main():
         check("Fecha maxima sin desbordamiento", "GET", "/api/v1/matriculas?hasta=9999-12-31", 422)
         check("Limite fuera del rango", "GET", "/api/v1/matriculas?limite=0", 422)
 
-        inactive_payload = {"nombres": "Alumno", "apellidos": "Inactivo Demo", "email": "inactivo." + run_id + "@example.com"}
+        inactive_payload = {"nombres": "Marcos", "apellidos": "Ramos Soto", "email": "marcos." + run_id + "@example.com"}
         fixtures["alumnos"].append(inactive_payload)
         inactive = check("Alumno de prueba inactivo", "POST", "/api/v1/alumnos", 201, inactive_payload)
         sql(f"UPDATE alumnos SET activo = false WHERE id = {inactive['id']}")
@@ -145,7 +146,7 @@ def main():
         backup = base_datos.backup()
         destination = "inudi_verificacion_etapa2_" + run_id
         restored = base_datos.restore(destination)
-        tables = ("cursos", "alumnos", "matriculas", "esquema_migraciones")
+        tables = ("cursos", "alumnos", "matriculas", "esquema_migraciones", "analisis_ejecuciones")
         counts = {}
         for table in tables:
             order = "archivo" if table == "esquema_migraciones" else "id"

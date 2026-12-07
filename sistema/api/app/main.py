@@ -16,16 +16,21 @@ from pydantic import BaseModel
 from .alumnos import router as alumnos_router
 from .database import database_connection
 from .matriculas import router as matriculas_router
+from .reportes import router as reportes_router
 
 
 app = FastAPI(
-    title="INUDI - Matrículas (prototipo local)",
-    description="Pantallas y API de matrículas; ejecución local con réplicas Kubernetes.",
-    version="0.4.0",
+    title="INUDI Perú - Matrículas",
+    description="Gestión de cursos, alumnos, matrículas y reportes.",
+    version="0.5.0",
+    docs_url=None,
+    redoc_url=None,
+    openapi_url=None,
     telemetry={"tracing": False, "metrics": False, "logs": False},
 )
 app.include_router(alumnos_router)
 app.include_router(matriculas_router)
+app.include_router(reportes_router)
 STATIC = Path(__file__).resolve().parent / "static"
 app.mount("/assets", StaticFiles(directory=STATIC), name="assets")
 INSTANCE = os.getenv("POD_NAME", os.getenv("HOSTNAME", "local"))
@@ -83,19 +88,17 @@ def interfaz():
 def inicio():
     return {
         "sistema": "INUDI - Matrículas",
-        "entorno": "prototipo local con datos ficticios",
-        "etapa": "5 - Orquestación local; cursos, alumnos y matrículas",
         "interfaz": "/",
-        "documentacion": "/docs",
         "cursos": "/api/v1/cursos",
         "alumnos": "/api/v1/alumnos",
         "matriculas": "/api/v1/matriculas",
+        "reportes": "/api/v1/reportes",
     }
 
 
 @app.get("/health", tags=["Estado"])
 def salud():
-    return {"status": "ok", "servicio": "matriculas-api", "version": "0.4.0"}
+    return {"status": "ok"}
 
 
 @app.get("/ready", tags=["Estado"])
@@ -104,6 +107,7 @@ def disponibilidad():
         with database_connection() as connection:
             connection.execute("SELECT 1 FROM alumnos LIMIT 0")
             connection.execute("SELECT 1 FROM matriculas LIMIT 0")
+            connection.execute("SELECT 1 FROM analisis_ejecuciones LIMIT 0")
     except psycopg.Error:
         raise HTTPException(status_code=503, detail="Base de datos no disponible") from None
     return {"status": "ready", "database": "connected"}

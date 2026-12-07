@@ -34,13 +34,13 @@ def main():
             "-U", config["POSTGRES_USER"], "-d", database, "-c", query).decode("utf-8").strip()
 
     counts = {}
-    for table in ("cursos", "alumnos", "matriculas", "esquema_migraciones"):
+    for table in ("cursos", "alumnos", "matriculas", "esquema_migraciones", "analisis_ejecuciones"):
         order = "archivo" if table == "esquema_migraciones" else "id"
         query = f"SELECT COALESCE(json_agg(t ORDER BY {order}), '[]'::json)::text FROM {table} t"
         original = json.loads(sql(query, config["POSTGRES_DB"]))
         assert original == json.loads(sql(query, destination)), table
         counts[table] = len(original)
-    for sequence in ("cursos_id_seq", "alumnos_id_seq", "matriculas_id_seq"):
+    for sequence in ("cursos_id_seq", "alumnos_id_seq", "matriculas_id_seq", "analisis_ejecuciones_id_seq"):
         query = f"SELECT last_value, is_called FROM {sequence}"
         assert sql(query, config["POSTGRES_DB"]) == sql(query, destination), sequence
     evidence.update(aprobado=True, respaldo=backup, restauracion=restored,

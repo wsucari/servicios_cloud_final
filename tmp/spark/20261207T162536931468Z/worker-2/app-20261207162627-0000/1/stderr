@@ -1,0 +1,1148 @@
+Spark Executor Command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx512M" "-Dspark.driver.port=37835" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@driver:37835" "--executor-id" "1" "--hostname" "worker-2" "--cores" "1" "--app-id" "app-20261207162627-0000" "--worker-url" "spark://Worker@worker-2:43579" "--resourceProfileId" "0"
+========================================
+
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/07 16:26:30 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 59@worker-2
+26/12/07 16:26:30 INFO SignalUtils: Registering signal handler for TERM
+26/12/07 16:26:30 INFO SignalUtils: Registering signal handler for HUP
+26/12/07 16:26:30 INFO SignalUtils: Registering signal handler for INT
+26/12/07 16:26:31 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/07 16:26:31 INFO SecurityManager: Changing view acls to: spark
+26/12/07 16:26:31 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 16:26:31 INFO SecurityManager: Changing view acls groups to: 
+26/12/07 16:26:31 INFO SecurityManager: Changing modify acls groups to: 
+26/12/07 16:26:31 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/07 16:26:32 INFO TransportClientFactory: Successfully created connection to driver/172.23.0.5:37835 after 194 ms (0 ms spent in bootstraps)
+26/12/07 16:26:32 INFO SecurityManager: Changing view acls to: spark
+26/12/07 16:26:32 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 16:26:32 INFO SecurityManager: Changing view acls groups to: 
+26/12/07 16:26:32 INFO SecurityManager: Changing modify acls groups to: 
+26/12/07 16:26:32 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/07 16:26:32 INFO TransportClientFactory: Successfully created connection to driver/172.23.0.5:37835 after 1 ms (0 ms spent in bootstraps)
+26/12/07 16:26:32 INFO DiskBlockManager: Created local directory at /tmp/spark/20261207T162536931468Z/worker-2-cache/spark-d2e2d60c-5b45-4044-a9df-58cec7ac82d0/executor-8de28129-0370-4f93-9e13-32ecf42b24ba/blockmgr-706df7c7-4edd-45d2-b126-dda34932c372
+26/12/07 16:26:32 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+26/12/07 16:26:33 INFO CoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@driver:37835
+26/12/07 16:26:33 INFO WorkerWatcher: Connecting to worker spark://Worker@worker-2:43579
+26/12/07 16:26:33 INFO TransportClientFactory: Successfully created connection to worker-2/172.23.0.4:43579 after 1 ms (0 ms spent in bootstraps)
+26/12/07 16:26:33 INFO WorkerWatcher: Successfully connected to spark://Worker@worker-2:43579
+26/12/07 16:26:33 INFO ResourceUtils: ==============================================================
+26/12/07 16:26:33 INFO ResourceUtils: No custom resources configured for spark.executor.
+26/12/07 16:26:33 INFO ResourceUtils: ==============================================================
+26/12/07 16:26:33 INFO CoarseGrainedExecutorBackend: Successfully registered with driver
+26/12/07 16:26:33 INFO Executor: Starting executor ID 1 on host worker-2
+26/12/07 16:26:33 INFO Executor: OS info Linux, 6.18.40.1-microsoft-standard-WSL2, amd64
+26/12/07 16:26:33 INFO Executor: Java version 17.0.21.1
+26/12/07 16:26:33 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42815.
+26/12/07 16:26:33 INFO NettyBlockTransferService: Server created on worker-2:42815
+26/12/07 16:26:33 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/07 16:26:33 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(1, worker-2, 42815, None)
+26/12/07 16:26:33 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(1, worker-2, 42815, None)
+26/12/07 16:26:33 INFO BlockManager: Initialized BlockManager: BlockManagerId(1, worker-2, 42815, None)
+26/12/07 16:26:33 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/07 16:26:33 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@971a71c for default.
+26/12/07 16:26:36 INFO CoarseGrainedExecutorBackend: Got assigned task 1
+26/12/07 16:26:36 INFO Executor: Running task 1.0 in stage 0.0 (TID 1)
+26/12/07 16:26:36 INFO TorrentBroadcast: Started reading broadcast variable 1 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:36 INFO TransportClientFactory: Successfully created connection to driver/172.23.0.5:45911 after 2 ms (0 ms spent in bootstraps)
+26/12/07 16:26:36 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 7.9 KiB, free 117.0 MiB)
+26/12/07 16:26:36 INFO TorrentBroadcast: Reading broadcast variable 1 took 308 ms
+26/12/07 16:26:37 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 15.6 KiB, free 116.9 MiB)
+26/12/07 16:26:38 INFO FileScanRDD: Reading File path: file:///datos/20261207T162536931468Z/carga/matriculas.csv, range: 4194304-7133569, partition values: [empty row]
+26/12/07 16:26:39 INFO CodeGenerator: Code generated in 402.017176 ms
+26/12/07 16:26:39 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:39 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.7 KiB, free 116.8 MiB)
+26/12/07 16:26:39 INFO TorrentBroadcast: Reading broadcast variable 0 took 83 ms
+26/12/07 16:26:39 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 379.5 KiB, free 116.5 MiB)
+26/12/07 16:26:41 INFO Executor: Finished task 1.0 in stage 0.0 (TID 1). 1799 bytes result sent to driver
+26/12/07 16:26:42 INFO CoarseGrainedExecutorBackend: Got assigned task 3
+26/12/07 16:26:42 INFO Executor: Running task 1.0 in stage 1.0 (TID 3)
+26/12/07 16:26:42 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+26/12/07 16:26:42 INFO TorrentBroadcast: Started reading broadcast variable 2 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:42 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 8.9 KiB, free 116.5 MiB)
+26/12/07 16:26:42 INFO TorrentBroadcast: Reading broadcast variable 2 took 78 ms
+26/12/07 16:26:42 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 19.2 KiB, free 116.5 MiB)
+26/12/07 16:26:42 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+26/12/07 16:26:42 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:26:43 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:26:43 INFO ShuffleBlockFetcherIterator: Getting 2 (339.9 KiB) non-empty blocks including 1 (145.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (194.1 KiB) remote blocks
+26/12/07 16:26:43 INFO TransportClientFactory: Successfully created connection to worker-1/172.23.0.3:43439 after 1 ms (0 ms spent in bootstraps)
+26/12/07 16:26:43 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 282 ms
+26/12/07 16:26:44 INFO MemoryStore: Block rdd_6_1 stored as values in memory (estimated size 222.4 KiB, free 116.3 MiB)
+26/12/07 16:26:44 INFO CodeGenerator: Code generated in 9.098395 ms
+26/12/07 16:26:44 INFO CodeGenerator: Code generated in 95.437559 ms
+26/12/07 16:26:44 INFO CodeGenerator: Code generated in 86.76989 ms
+26/12/07 16:26:45 INFO Executor: Finished task 1.0 in stage 1.0 (TID 3). 4358 bytes result sent to driver
+26/12/07 16:26:45 INFO CoarseGrainedExecutorBackend: Got assigned task 5
+26/12/07 16:26:45 INFO Executor: Running task 3.0 in stage 1.0 (TID 5)
+26/12/07 16:26:45 INFO ShuffleBlockFetcherIterator: Getting 2 (339.9 KiB) non-empty blocks including 1 (145.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (194.1 KiB) remote blocks
+26/12/07 16:26:45 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 3 ms
+26/12/07 16:26:45 INFO MemoryStore: Block rdd_6_3 stored as values in memory (estimated size 222.9 KiB, free 116.1 MiB)
+26/12/07 16:26:45 INFO Executor: Finished task 3.0 in stage 1.0 (TID 5). 4358 bytes result sent to driver
+26/12/07 16:26:45 INFO CoarseGrainedExecutorBackend: Got assigned task 6
+26/12/07 16:26:45 INFO Executor: Running task 4.0 in stage 1.0 (TID 6)
+26/12/07 16:26:45 INFO ShuffleBlockFetcherIterator: Getting 2 (339.9 KiB) non-empty blocks including 1 (145.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (194.1 KiB) remote blocks
+26/12/07 16:26:45 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:26:45 INFO MemoryStore: Block rdd_6_4 stored as values in memory (estimated size 222.0 KiB, free 115.9 MiB)
+26/12/07 16:26:45 INFO Executor: Finished task 4.0 in stage 1.0 (TID 6). 4358 bytes result sent to driver
+26/12/07 16:26:45 INFO CoarseGrainedExecutorBackend: Got assigned task 8
+26/12/07 16:26:45 INFO Executor: Running task 6.0 in stage 1.0 (TID 8)
+26/12/07 16:26:45 INFO ShuffleBlockFetcherIterator: Getting 2 (339.9 KiB) non-empty blocks including 1 (145.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (194.1 KiB) remote blocks
+26/12/07 16:26:45 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:26:46 INFO MemoryStore: Block rdd_6_6 stored as values in memory (estimated size 222.5 KiB, free 115.6 MiB)
+26/12/07 16:26:46 INFO Executor: Finished task 6.0 in stage 1.0 (TID 8). 4358 bytes result sent to driver
+26/12/07 16:26:47 INFO CoarseGrainedExecutorBackend: Got assigned task 11
+26/12/07 16:26:47 INFO Executor: Running task 0.0 in stage 3.0 (TID 11)
+26/12/07 16:26:47 INFO MapOutputTrackerWorker: Updating epoch to 2 and clearing cache
+26/12/07 16:26:47 INFO TorrentBroadcast: Started reading broadcast variable 5 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:47 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 115.7 MiB)
+26/12/07 16:26:47 INFO TorrentBroadcast: Reading broadcast variable 5 took 92 ms
+26/12/07 16:26:47 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 15.0 KiB, free 115.6 MiB)
+26/12/07 16:26:47 INFO FileScanRDD: Reading File path: file:///datos/20261207T162536931468Z/carga/actividad.csv, range: 0-4194304, partition values: [empty row]
+26/12/07 16:26:47 INFO CodeGenerator: Code generated in 21.196946 ms
+26/12/07 16:26:47 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:47 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 34.7 KiB, free 115.5 MiB)
+26/12/07 16:26:47 INFO TorrentBroadcast: Reading broadcast variable 4 took 99 ms
+26/12/07 16:26:47 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 379.5 KiB, free 115.2 MiB)
+26/12/07 16:26:51 INFO Executor: Finished task 0.0 in stage 3.0 (TID 11). 1756 bytes result sent to driver
+26/12/07 16:26:51 INFO CoarseGrainedExecutorBackend: Got assigned task 14
+26/12/07 16:26:51 INFO Executor: Running task 0.0 in stage 4.0 (TID 14)
+26/12/07 16:26:51 INFO MapOutputTrackerWorker: Updating epoch to 3 and clearing cache
+26/12/07 16:26:51 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 8.7 KiB, free 115.2 MiB)
+26/12/07 16:26:51 INFO TorrentBroadcast: Reading broadcast variable 6 took 69 ms
+26/12/07 16:26:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 18.4 KiB, free 115.2 MiB)
+26/12/07 16:26:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 2, fetching them
+26/12/07 16:26:51 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:26:51 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:26:51 INFO ShuffleBlockFetcherIterator: Getting 3 (544.5 KiB) non-empty blocks including 1 (234.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 2 (309.7 KiB) remote blocks
+26/12/07 16:26:51 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 5 ms
+26/12/07 16:26:51 INFO MemoryStore: Block rdd_21_0 stored as values in memory (estimated size 345.0 KiB, free 114.9 MiB)
+26/12/07 16:26:51 INFO Executor: Finished task 0.0 in stage 4.0 (TID 14). 4401 bytes result sent to driver
+26/12/07 16:26:51 INFO CoarseGrainedExecutorBackend: Got assigned task 17
+26/12/07 16:26:51 INFO Executor: Running task 3.0 in stage 4.0 (TID 17)
+26/12/07 16:26:51 INFO ShuffleBlockFetcherIterator: Getting 3 (544.5 KiB) non-empty blocks including 1 (234.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 2 (309.7 KiB) remote blocks
+26/12/07 16:26:51 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:26:52 INFO MemoryStore: Block rdd_21_3 stored as values in memory (estimated size 344.7 KiB, free 114.5 MiB)
+26/12/07 16:26:52 INFO Executor: Finished task 3.0 in stage 4.0 (TID 17). 4315 bytes result sent to driver
+26/12/07 16:26:52 INFO CoarseGrainedExecutorBackend: Got assigned task 19
+26/12/07 16:26:52 INFO Executor: Running task 5.0 in stage 4.0 (TID 19)
+26/12/07 16:26:52 INFO ShuffleBlockFetcherIterator: Getting 3 (544.5 KiB) non-empty blocks including 1 (234.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 2 (309.7 KiB) remote blocks
+26/12/07 16:26:52 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:26:52 INFO MemoryStore: Block rdd_21_5 stored as values in memory (estimated size 345.4 KiB, free 114.2 MiB)
+26/12/07 16:26:52 INFO Executor: Finished task 5.0 in stage 4.0 (TID 19). 4358 bytes result sent to driver
+26/12/07 16:26:52 INFO CoarseGrainedExecutorBackend: Got assigned task 21
+26/12/07 16:26:52 INFO Executor: Running task 7.0 in stage 4.0 (TID 21)
+26/12/07 16:26:52 INFO ShuffleBlockFetcherIterator: Getting 3 (544.5 KiB) non-empty blocks including 1 (234.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 2 (309.7 KiB) remote blocks
+26/12/07 16:26:52 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:26:52 INFO MemoryStore: Block rdd_21_7 stored as values in memory (estimated size 345.1 KiB, free 113.9 MiB)
+26/12/07 16:26:52 INFO Executor: Finished task 7.0 in stage 4.0 (TID 21). 4315 bytes result sent to driver
+26/12/07 16:26:52 INFO CoarseGrainedExecutorBackend: Got assigned task 22
+26/12/07 16:26:52 INFO Executor: Running task 0.0 in stage 5.0 (TID 22)
+26/12/07 16:26:52 INFO MapOutputTrackerWorker: Updating epoch to 4 and clearing cache
+26/12/07 16:26:52 INFO TorrentBroadcast: Started reading broadcast variable 7 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:53 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 6.0 KiB, free 113.9 MiB)
+26/12/07 16:26:53 INFO TorrentBroadcast: Reading broadcast variable 7 took 191 ms
+26/12/07 16:26:53 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 12.5 KiB, free 113.8 MiB)
+26/12/07 16:26:53 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 3, fetching them
+26/12/07 16:26:53 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:26:53 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:26:53 INFO ShuffleBlockFetcherIterator: Getting 8 (480.0 B) non-empty blocks including 4 (240.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (240.0 B) remote blocks
+26/12/07 16:26:53 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 4 ms
+26/12/07 16:26:53 INFO CodeGenerator: Code generated in 100.840377 ms
+26/12/07 16:26:53 INFO Executor: Finished task 0.0 in stage 5.0 (TID 22). 4081 bytes result sent to driver
+26/12/07 16:26:56 INFO CoarseGrainedExecutorBackend: Got assigned task 23
+26/12/07 16:26:56 INFO Executor: Running task 1.0 in stage 7.0 (TID 23)
+26/12/07 16:26:56 INFO TorrentBroadcast: Started reading broadcast variable 8 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:56 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 13.0 KiB, free 113.9 MiB)
+26/12/07 16:26:56 INFO TorrentBroadcast: Reading broadcast variable 8 took 219 ms
+26/12/07 16:26:56 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 28.3 KiB, free 113.9 MiB)
+26/12/07 16:26:56 INFO BlockManager: Found block rdd_6_1 locally
+26/12/07 16:26:56 INFO CodeGenerator: Code generated in 10.803786 ms
+26/12/07 16:26:56 INFO CodeGenerator: Code generated in 24.936654 ms
+26/12/07 16:26:56 INFO CodeGenerator: Code generated in 11.61113 ms
+26/12/07 16:26:57 INFO Executor: Finished task 1.0 in stage 7.0 (TID 23). 3726 bytes result sent to driver
+26/12/07 16:26:57 INFO CoarseGrainedExecutorBackend: Got assigned task 25
+26/12/07 16:26:57 INFO Executor: Running task 3.0 in stage 7.0 (TID 25)
+26/12/07 16:26:57 INFO BlockManager: Found block rdd_6_3 locally
+26/12/07 16:26:57 INFO Executor: Finished task 3.0 in stage 7.0 (TID 25). 3726 bytes result sent to driver
+26/12/07 16:26:57 INFO CoarseGrainedExecutorBackend: Got assigned task 27
+26/12/07 16:26:57 INFO Executor: Running task 4.0 in stage 7.0 (TID 27)
+26/12/07 16:26:57 INFO BlockManager: Found block rdd_6_4 locally
+26/12/07 16:26:57 INFO Executor: Finished task 4.0 in stage 7.0 (TID 27). 3726 bytes result sent to driver
+26/12/07 16:26:57 INFO CoarseGrainedExecutorBackend: Got assigned task 30
+26/12/07 16:26:57 INFO Executor: Running task 6.0 in stage 7.0 (TID 30)
+26/12/07 16:26:57 INFO BlockManager: Found block rdd_6_6 locally
+26/12/07 16:26:57 INFO Executor: Finished task 6.0 in stage 7.0 (TID 30). 3726 bytes result sent to driver
+26/12/07 16:26:57 INFO CoarseGrainedExecutorBackend: Got assigned task 31
+26/12/07 16:26:57 INFO Executor: Running task 0.0 in stage 8.0 (TID 31)
+26/12/07 16:26:57 INFO MapOutputTrackerWorker: Updating epoch to 5 and clearing cache
+26/12/07 16:26:57 INFO TorrentBroadcast: Started reading broadcast variable 9 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:57 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 6.0 KiB, free 113.9 MiB)
+26/12/07 16:26:57 INFO TorrentBroadcast: Reading broadcast variable 9 took 28 ms
+26/12/07 16:26:57 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 12.5 KiB, free 113.9 MiB)
+26/12/07 16:26:58 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 4, fetching them
+26/12/07 16:26:58 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:26:58 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:26:58 INFO ShuffleBlockFetcherIterator: Getting 8 (480.0 B) non-empty blocks including 4 (240.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (240.0 B) remote blocks
+26/12/07 16:26:58 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:26:58 INFO Executor: Finished task 0.0 in stage 8.0 (TID 31). 3988 bytes result sent to driver
+26/12/07 16:26:58 INFO CoarseGrainedExecutorBackend: Got assigned task 33
+26/12/07 16:26:58 INFO Executor: Running task 0.0 in stage 10.0 (TID 33)
+26/12/07 16:26:58 INFO TorrentBroadcast: Started reading broadcast variable 10 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:58 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 12.7 KiB, free 113.9 MiB)
+26/12/07 16:26:58 INFO TorrentBroadcast: Reading broadcast variable 10 took 182 ms
+26/12/07 16:26:58 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 27.6 KiB, free 113.9 MiB)
+26/12/07 16:26:58 INFO BlockManager: Found block rdd_21_0 locally
+26/12/07 16:26:59 INFO CodeGenerator: Code generated in 98.181532 ms
+26/12/07 16:26:59 INFO Executor: Finished task 0.0 in stage 10.0 (TID 33). 3769 bytes result sent to driver
+26/12/07 16:26:59 INFO CoarseGrainedExecutorBackend: Got assigned task 35
+26/12/07 16:26:59 INFO Executor: Running task 3.0 in stage 10.0 (TID 35)
+26/12/07 16:26:59 INFO BlockManager: Found block rdd_21_3 locally
+26/12/07 16:26:59 INFO Executor: Finished task 3.0 in stage 10.0 (TID 35). 3726 bytes result sent to driver
+26/12/07 16:26:59 INFO CoarseGrainedExecutorBackend: Got assigned task 37
+26/12/07 16:26:59 INFO Executor: Running task 5.0 in stage 10.0 (TID 37)
+26/12/07 16:26:59 INFO BlockManager: Found block rdd_21_5 locally
+26/12/07 16:26:59 INFO Executor: Finished task 5.0 in stage 10.0 (TID 37). 3726 bytes result sent to driver
+26/12/07 16:26:59 INFO CoarseGrainedExecutorBackend: Got assigned task 39
+26/12/07 16:26:59 INFO Executor: Running task 7.0 in stage 10.0 (TID 39)
+26/12/07 16:26:59 INFO BlockManager: Found block rdd_21_7 locally
+26/12/07 16:26:59 INFO Executor: Finished task 7.0 in stage 10.0 (TID 39). 3726 bytes result sent to driver
+26/12/07 16:26:59 INFO CoarseGrainedExecutorBackend: Got assigned task 40
+26/12/07 16:26:59 INFO Executor: Running task 0.0 in stage 11.0 (TID 40)
+26/12/07 16:26:59 INFO MapOutputTrackerWorker: Updating epoch to 6 and clearing cache
+26/12/07 16:26:59 INFO TorrentBroadcast: Started reading broadcast variable 11 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:26:59 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 6.0 KiB, free 113.9 MiB)
+26/12/07 16:26:59 INFO TorrentBroadcast: Reading broadcast variable 11 took 23 ms
+26/12/07 16:26:59 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 12.5 KiB, free 113.9 MiB)
+26/12/07 16:26:59 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 5, fetching them
+26/12/07 16:26:59 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:26:59 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:26:59 INFO ShuffleBlockFetcherIterator: Getting 8 (480.0 B) non-empty blocks including 4 (240.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (240.0 B) remote blocks
+26/12/07 16:26:59 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 6 ms
+26/12/07 16:26:59 INFO Executor: Finished task 0.0 in stage 11.0 (TID 40). 3988 bytes result sent to driver
+26/12/07 16:27:02 INFO CoarseGrainedExecutorBackend: Got assigned task 41
+26/12/07 16:27:02 INFO Executor: Running task 1.0 in stage 13.0 (TID 41)
+26/12/07 16:27:02 INFO TorrentBroadcast: Started reading broadcast variable 12 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:02 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 18.7 KiB, free 113.9 MiB)
+26/12/07 16:27:02 INFO TorrentBroadcast: Reading broadcast variable 12 took 72 ms
+26/12/07 16:27:02 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 41.7 KiB, free 113.9 MiB)
+26/12/07 16:27:02 INFO BlockManager: Found block rdd_6_1 locally
+26/12/07 16:27:02 INFO CodeGenerator: Code generated in 16.171584 ms
+26/12/07 16:27:02 INFO CodeGenerator: Code generated in 474.925373 ms
+26/12/07 16:27:03 INFO CodeGenerator: Code generated in 13.679148 ms
+26/12/07 16:27:03 INFO CodeGenerator: Code generated in 78.879413 ms
+26/12/07 16:27:03 INFO CodeGenerator: Code generated in 8.23995 ms
+26/12/07 16:27:03 INFO CodeGenerator: Code generated in 10.648682 ms
+26/12/07 16:27:04 INFO Executor: Finished task 1.0 in stage 13.0 (TID 41). 4081 bytes result sent to driver
+26/12/07 16:27:04 INFO CoarseGrainedExecutorBackend: Got assigned task 43
+26/12/07 16:27:04 INFO Executor: Running task 3.0 in stage 13.0 (TID 43)
+26/12/07 16:27:04 INFO BlockManager: Found block rdd_6_3 locally
+26/12/07 16:27:04 INFO Executor: Finished task 3.0 in stage 13.0 (TID 43). 4038 bytes result sent to driver
+26/12/07 16:27:04 INFO CoarseGrainedExecutorBackend: Got assigned task 45
+26/12/07 16:27:04 INFO Executor: Running task 4.0 in stage 13.0 (TID 45)
+26/12/07 16:27:04 INFO BlockManager: Found block rdd_6_4 locally
+26/12/07 16:27:05 INFO Executor: Finished task 4.0 in stage 13.0 (TID 45). 4038 bytes result sent to driver
+26/12/07 16:27:05 INFO CoarseGrainedExecutorBackend: Got assigned task 47
+26/12/07 16:27:05 INFO Executor: Running task 6.0 in stage 13.0 (TID 47)
+26/12/07 16:27:05 INFO BlockManager: Found block rdd_6_6 locally
+26/12/07 16:27:05 INFO Executor: Finished task 6.0 in stage 13.0 (TID 47). 4038 bytes result sent to driver
+26/12/07 16:27:05 INFO CoarseGrainedExecutorBackend: Got assigned task 49
+26/12/07 16:27:05 INFO Executor: Running task 0.0 in stage 14.0 (TID 49)
+26/12/07 16:27:05 INFO MapOutputTrackerWorker: Updating epoch to 7 and clearing cache
+26/12/07 16:27:05 INFO TorrentBroadcast: Started reading broadcast variable 13 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:05 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 19.1 KiB, free 113.9 MiB)
+26/12/07 16:27:05 INFO TorrentBroadcast: Reading broadcast variable 13 took 15 ms
+26/12/07 16:27:05 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 41.9 KiB, free 113.8 MiB)
+26/12/07 16:27:05 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 6, fetching them
+26/12/07 16:27:05 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:05 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:05 INFO ShuffleBlockFetcherIterator: Getting 8 (936.0 B) non-empty blocks including 4 (468.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (468.0 B) remote blocks
+26/12/07 16:27:05 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:05 INFO CodeGenerator: Code generated in 66.059413 ms
+26/12/07 16:27:05 INFO CodeGenerator: Code generated in 9.900641 ms
+26/12/07 16:27:05 INFO Executor: Finished task 0.0 in stage 14.0 (TID 49). 6375 bytes result sent to driver
+26/12/07 16:27:05 INFO CoarseGrainedExecutorBackend: Got assigned task 51
+26/12/07 16:27:05 INFO Executor: Running task 6.0 in stage 14.0 (TID 51)
+26/12/07 16:27:05 INFO ShuffleBlockFetcherIterator: Getting 8 (1032.0 B) non-empty blocks including 4 (516.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (516.0 B) remote blocks
+26/12/07 16:27:05 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:27:06 INFO Executor: Finished task 6.0 in stage 14.0 (TID 51). 6375 bytes result sent to driver
+26/12/07 16:27:06 INFO CoarseGrainedExecutorBackend: Got assigned task 55
+26/12/07 16:27:06 INFO Executor: Running task 4.0 in stage 14.0 (TID 55)
+26/12/07 16:27:06 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:06 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 3 ms
+26/12/07 16:27:06 INFO Executor: Finished task 4.0 in stage 14.0 (TID 55). 6181 bytes result sent to driver
+26/12/07 16:27:06 INFO CoarseGrainedExecutorBackend: Got assigned task 56
+26/12/07 16:27:06 INFO Executor: Running task 7.0 in stage 14.0 (TID 56)
+26/12/07 16:27:06 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:06 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 4 ms
+26/12/07 16:27:06 INFO Executor: Finished task 7.0 in stage 14.0 (TID 56). 6181 bytes result sent to driver
+26/12/07 16:27:06 INFO CoarseGrainedExecutorBackend: Got assigned task 57
+26/12/07 16:27:06 INFO Executor: Running task 0.0 in stage 17.0 (TID 57)
+26/12/07 16:27:06 INFO TorrentBroadcast: Started reading broadcast variable 14 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:06 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 19.4 KiB, free 113.8 MiB)
+26/12/07 16:27:06 INFO TorrentBroadcast: Reading broadcast variable 14 took 79 ms
+26/12/07 16:27:06 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 42.4 KiB, free 113.8 MiB)
+26/12/07 16:27:06 INFO CodeGenerator: Code generated in 16.467201 ms
+26/12/07 16:27:06 INFO ShuffleBlockFetcherIterator: Getting 8 (936.0 B) non-empty blocks including 4 (468.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (468.0 B) remote blocks
+26/12/07 16:27:06 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:27:07 INFO Executor: Finished task 0.0 in stage 17.0 (TID 57). 6326 bytes result sent to driver
+26/12/07 16:27:07 INFO CoarseGrainedExecutorBackend: Got assigned task 59
+26/12/07 16:27:07 INFO Executor: Running task 6.0 in stage 17.0 (TID 59)
+26/12/07 16:27:07 INFO ShuffleBlockFetcherIterator: Getting 8 (1032.0 B) non-empty blocks including 4 (516.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (516.0 B) remote blocks
+26/12/07 16:27:07 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:07 INFO Executor: Finished task 6.0 in stage 17.0 (TID 59). 6326 bytes result sent to driver
+26/12/07 16:27:07 INFO CoarseGrainedExecutorBackend: Got assigned task 63
+26/12/07 16:27:07 INFO Executor: Running task 4.0 in stage 17.0 (TID 63)
+26/12/07 16:27:07 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:07 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:07 INFO Executor: Finished task 4.0 in stage 17.0 (TID 63). 6197 bytes result sent to driver
+26/12/07 16:27:07 INFO CoarseGrainedExecutorBackend: Got assigned task 65
+26/12/07 16:27:07 INFO Executor: Running task 0.0 in stage 18.0 (TID 65)
+26/12/07 16:27:07 INFO MapOutputTrackerWorker: Updating epoch to 8 and clearing cache
+26/12/07 16:27:07 INFO TorrentBroadcast: Started reading broadcast variable 15 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:07 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 17.8 KiB, free 113.7 MiB)
+26/12/07 16:27:07 INFO TorrentBroadcast: Reading broadcast variable 15 took 108 ms
+26/12/07 16:27:07 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 38.3 KiB, free 113.7 MiB)
+26/12/07 16:27:07 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 7, fetching them
+26/12/07 16:27:07 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:07 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:07 INFO ShuffleBlockFetcherIterator: Getting 1 (129.0 B) non-empty blocks including 1 (129.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:07 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:07 INFO CodeGenerator: Code generated in 42.384918 ms
+26/12/07 16:27:07 INFO CodeGenerator: Code generated in 100.600901 ms
+26/12/07 16:27:08 INFO Executor: Finished task 0.0 in stage 18.0 (TID 65). 7760 bytes result sent to driver
+26/12/07 16:27:08 INFO CoarseGrainedExecutorBackend: Got assigned task 67
+26/12/07 16:27:08 INFO Executor: Running task 1.0 in stage 18.0 (TID 67)
+26/12/07 16:27:08 INFO ShuffleBlockFetcherIterator: Getting 1 (117.0 B) non-empty blocks including 1 (117.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:08 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:08 INFO Executor: Finished task 1.0 in stage 18.0 (TID 67). 7709 bytes result sent to driver
+26/12/07 16:27:10 INFO CoarseGrainedExecutorBackend: Got assigned task 68
+26/12/07 16:27:10 INFO Executor: Running task 0.0 in stage 20.0 (TID 68)
+26/12/07 16:27:10 INFO TorrentBroadcast: Started reading broadcast variable 16 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:10 INFO MemoryStore: Block broadcast_16_piece0 stored as bytes in memory (estimated size 20.6 KiB, free 113.9 MiB)
+26/12/07 16:27:10 INFO TorrentBroadcast: Reading broadcast variable 16 took 14 ms
+26/12/07 16:27:10 INFO MemoryStore: Block broadcast_16 stored as values in memory (estimated size 45.4 KiB, free 113.9 MiB)
+26/12/07 16:27:10 INFO BlockManager: Found block rdd_21_0 locally
+26/12/07 16:27:10 INFO CodeGenerator: Code generated in 91.80253 ms
+26/12/07 16:27:10 INFO CodeGenerator: Code generated in 8.329957 ms
+26/12/07 16:27:10 INFO CodeGenerator: Code generated in 71.072994 ms
+26/12/07 16:27:10 INFO CodeGenerator: Code generated in 5.722314 ms
+26/12/07 16:27:11 INFO Executor: Finished task 0.0 in stage 20.0 (TID 68). 4081 bytes result sent to driver
+26/12/07 16:27:11 INFO CoarseGrainedExecutorBackend: Got assigned task 70
+26/12/07 16:27:11 INFO Executor: Running task 3.0 in stage 20.0 (TID 70)
+26/12/07 16:27:11 INFO BlockManager: Found block rdd_21_3 locally
+26/12/07 16:27:11 INFO Executor: Finished task 3.0 in stage 20.0 (TID 70). 4038 bytes result sent to driver
+26/12/07 16:27:11 INFO CoarseGrainedExecutorBackend: Got assigned task 72
+26/12/07 16:27:11 INFO Executor: Running task 5.0 in stage 20.0 (TID 72)
+26/12/07 16:27:11 INFO BlockManager: Found block rdd_21_5 locally
+26/12/07 16:27:12 INFO Executor: Finished task 5.0 in stage 20.0 (TID 72). 4038 bytes result sent to driver
+26/12/07 16:27:12 INFO CoarseGrainedExecutorBackend: Got assigned task 73
+26/12/07 16:27:12 INFO Executor: Running task 7.0 in stage 20.0 (TID 73)
+26/12/07 16:27:12 INFO BlockManager: Found block rdd_21_7 locally
+26/12/07 16:27:12 INFO Executor: Finished task 7.0 in stage 20.0 (TID 73). 4081 bytes result sent to driver
+26/12/07 16:27:12 INFO CoarseGrainedExecutorBackend: Got assigned task 76
+26/12/07 16:27:12 INFO Executor: Running task 0.0 in stage 21.0 (TID 76)
+26/12/07 16:27:12 INFO MapOutputTrackerWorker: Updating epoch to 9 and clearing cache
+26/12/07 16:27:12 INFO TorrentBroadcast: Started reading broadcast variable 17 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:12 INFO MemoryStore: Block broadcast_17_piece0 stored as bytes in memory (estimated size 21.1 KiB, free 113.9 MiB)
+26/12/07 16:27:12 INFO TorrentBroadcast: Reading broadcast variable 17 took 13 ms
+26/12/07 16:27:12 INFO MemoryStore: Block broadcast_17 stored as values in memory (estimated size 46.7 KiB, free 113.8 MiB)
+26/12/07 16:27:12 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 8, fetching them
+26/12/07 16:27:12 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:12 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:12 INFO ShuffleBlockFetcherIterator: Getting 8 (1071.0 B) non-empty blocks including 4 (529.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (542.0 B) remote blocks
+26/12/07 16:27:12 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 3 ms
+26/12/07 16:27:12 INFO CodeGenerator: Code generated in 95.987659 ms
+26/12/07 16:27:12 INFO Executor: Finished task 0.0 in stage 21.0 (TID 76). 6431 bytes result sent to driver
+26/12/07 16:27:12 INFO CoarseGrainedExecutorBackend: Got assigned task 78
+26/12/07 16:27:12 INFO Executor: Running task 2.0 in stage 21.0 (TID 78)
+26/12/07 16:27:12 INFO ShuffleBlockFetcherIterator: Getting 8 (776.0 B) non-empty blocks including 4 (388.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (388.0 B) remote blocks
+26/12/07 16:27:12 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:12 INFO Executor: Finished task 2.0 in stage 21.0 (TID 78). 6365 bytes result sent to driver
+26/12/07 16:27:12 INFO CoarseGrainedExecutorBackend: Got assigned task 80
+26/12/07 16:27:12 INFO Executor: Running task 5.0 in stage 21.0 (TID 80)
+26/12/07 16:27:12 INFO ShuffleBlockFetcherIterator: Getting 8 (914.0 B) non-empty blocks including 4 (457.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (457.0 B) remote blocks
+26/12/07 16:27:12 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:27:13 INFO Executor: Finished task 5.0 in stage 21.0 (TID 80). 6398 bytes result sent to driver
+26/12/07 16:27:13 INFO CoarseGrainedExecutorBackend: Got assigned task 83
+26/12/07 16:27:13 INFO Executor: Running task 4.0 in stage 21.0 (TID 83)
+26/12/07 16:27:13 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:13 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 10 ms
+26/12/07 16:27:13 INFO Executor: Finished task 4.0 in stage 21.0 (TID 83). 6181 bytes result sent to driver
+26/12/07 16:27:13 INFO CoarseGrainedExecutorBackend: Got assigned task 84
+26/12/07 16:27:13 INFO Executor: Running task 0.0 in stage 24.0 (TID 84)
+26/12/07 16:27:13 INFO TorrentBroadcast: Started reading broadcast variable 18 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:13 INFO MemoryStore: Block broadcast_18_piece0 stored as bytes in memory (estimated size 21.5 KiB, free 113.8 MiB)
+26/12/07 16:27:13 INFO TorrentBroadcast: Reading broadcast variable 18 took 27 ms
+26/12/07 16:27:13 INFO MemoryStore: Block broadcast_18 stored as values in memory (estimated size 47.4 KiB, free 113.7 MiB)
+26/12/07 16:27:13 INFO ShuffleBlockFetcherIterator: Getting 8 (1071.0 B) non-empty blocks including 4 (529.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (542.0 B) remote blocks
+26/12/07 16:27:13 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 13 ms
+26/12/07 16:27:14 INFO Executor: Finished task 0.0 in stage 24.0 (TID 84). 6331 bytes result sent to driver
+26/12/07 16:27:14 INFO CoarseGrainedExecutorBackend: Got assigned task 86
+26/12/07 16:27:14 INFO Executor: Running task 2.0 in stage 24.0 (TID 86)
+26/12/07 16:27:14 INFO ShuffleBlockFetcherIterator: Getting 8 (776.0 B) non-empty blocks including 4 (388.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (388.0 B) remote blocks
+26/12/07 16:27:14 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 3 ms
+26/12/07 16:27:14 INFO Executor: Finished task 2.0 in stage 24.0 (TID 86). 6374 bytes result sent to driver
+26/12/07 16:27:14 INFO CoarseGrainedExecutorBackend: Got assigned task 89
+26/12/07 16:27:14 INFO Executor: Running task 6.0 in stage 24.0 (TID 89)
+26/12/07 16:27:14 INFO ShuffleBlockFetcherIterator: Getting 8 (881.0 B) non-empty blocks including 4 (435.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (446.0 B) remote blocks
+26/12/07 16:27:14 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:14 INFO Executor: Finished task 6.0 in stage 24.0 (TID 89). 6331 bytes result sent to driver
+26/12/07 16:27:14 INFO CoarseGrainedExecutorBackend: Got assigned task 91
+26/12/07 16:27:14 INFO Executor: Running task 4.0 in stage 24.0 (TID 91)
+26/12/07 16:27:14 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:14 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:14 INFO Executor: Finished task 4.0 in stage 24.0 (TID 91). 6202 bytes result sent to driver
+26/12/07 16:27:14 INFO CoarseGrainedExecutorBackend: Got assigned task 93
+26/12/07 16:27:14 INFO Executor: Running task 1.0 in stage 25.0 (TID 93)
+26/12/07 16:27:14 INFO MapOutputTrackerWorker: Updating epoch to 10 and clearing cache
+26/12/07 16:27:14 INFO TorrentBroadcast: Started reading broadcast variable 19 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:14 INFO MemoryStore: Block broadcast_19_piece0 stored as bytes in memory (estimated size 19.5 KiB, free 113.7 MiB)
+26/12/07 16:27:14 INFO TorrentBroadcast: Reading broadcast variable 19 took 115 ms
+26/12/07 16:27:14 INFO MemoryStore: Block broadcast_19 stored as values in memory (estimated size 42.1 KiB, free 113.7 MiB)
+26/12/07 16:27:14 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 9, fetching them
+26/12/07 16:27:14 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:14 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:14 INFO ShuffleBlockFetcherIterator: Getting 3 (216.0 B) non-empty blocks including 2 (144.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (72.0 B) remote blocks
+26/12/07 16:27:14 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:27:14 INFO Executor: Finished task 1.0 in stage 25.0 (TID 93). 7702 bytes result sent to driver
+26/12/07 16:27:14 INFO CoarseGrainedExecutorBackend: Got assigned task 94
+26/12/07 16:27:14 INFO Executor: Running task 3.0 in stage 25.0 (TID 94)
+26/12/07 16:27:15 INFO ShuffleBlockFetcherIterator: Getting 3 (216.0 B) non-empty blocks including 1 (72.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 2 (144.0 B) remote blocks
+26/12/07 16:27:15 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:15 INFO Executor: Finished task 3.0 in stage 25.0 (TID 94). 7700 bytes result sent to driver
+26/12/07 16:27:15 INFO CoarseGrainedExecutorBackend: Got assigned task 96
+26/12/07 16:27:15 INFO Executor: Running task 4.0 in stage 25.0 (TID 96)
+26/12/07 16:27:15 INFO ShuffleBlockFetcherIterator: Getting 1 (106.0 B) non-empty blocks including 1 (106.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:15 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:15 INFO Executor: Finished task 4.0 in stage 25.0 (TID 96). 7702 bytes result sent to driver
+26/12/07 16:27:15 INFO CoarseGrainedExecutorBackend: Got assigned task 97
+26/12/07 16:27:15 INFO Executor: Running task 6.0 in stage 25.0 (TID 97)
+26/12/07 16:27:15 INFO ShuffleBlockFetcherIterator: Getting 2 (160.0 B) non-empty blocks including 1 (72.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (88.0 B) remote blocks
+26/12/07 16:27:15 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:15 INFO Executor: Finished task 6.0 in stage 25.0 (TID 97). 7701 bytes result sent to driver
+26/12/07 16:27:16 INFO CoarseGrainedExecutorBackend: Got assigned task 100
+26/12/07 16:27:16 INFO Executor: Running task 0.0 in stage 27.0 (TID 100)
+26/12/07 16:27:16 INFO TorrentBroadcast: Started reading broadcast variable 20 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:16 INFO MemoryStore: Block broadcast_20_piece0 stored as bytes in memory (estimated size 18.7 KiB, free 113.9 MiB)
+26/12/07 16:27:16 INFO TorrentBroadcast: Reading broadcast variable 20 took 72 ms
+26/12/07 16:27:16 INFO MemoryStore: Block broadcast_20 stored as values in memory (estimated size 40.4 KiB, free 113.8 MiB)
+26/12/07 16:27:16 INFO BlockManager: Found block rdd_21_0 locally
+26/12/07 16:27:16 INFO CodeGenerator: Code generated in 18.07979 ms
+26/12/07 16:27:16 INFO CodeGenerator: Code generated in 16.643812 ms
+26/12/07 16:27:16 INFO CodeGenerator: Code generated in 88.669359 ms
+26/12/07 16:27:17 INFO Executor: Finished task 0.0 in stage 27.0 (TID 100). 4137 bytes result sent to driver
+26/12/07 16:27:17 INFO CoarseGrainedExecutorBackend: Got assigned task 103
+26/12/07 16:27:17 INFO Executor: Running task 3.0 in stage 27.0 (TID 103)
+26/12/07 16:27:17 INFO BlockManager: Found block rdd_21_3 locally
+26/12/07 16:27:17 INFO Executor: Finished task 3.0 in stage 27.0 (TID 103). 4094 bytes result sent to driver
+26/12/07 16:27:17 INFO CoarseGrainedExecutorBackend: Got assigned task 105
+26/12/07 16:27:17 INFO Executor: Running task 5.0 in stage 27.0 (TID 105)
+26/12/07 16:27:17 INFO BlockManager: Found block rdd_21_5 locally
+26/12/07 16:27:17 INFO Executor: Finished task 5.0 in stage 27.0 (TID 105). 4094 bytes result sent to driver
+26/12/07 16:27:17 INFO CoarseGrainedExecutorBackend: Got assigned task 106
+26/12/07 16:27:17 INFO Executor: Running task 7.0 in stage 27.0 (TID 106)
+26/12/07 16:27:17 INFO BlockManager: Found block rdd_21_7 locally
+26/12/07 16:27:17 INFO Executor: Finished task 7.0 in stage 27.0 (TID 106). 4094 bytes result sent to driver
+26/12/07 16:27:17 INFO CoarseGrainedExecutorBackend: Got assigned task 108
+26/12/07 16:27:17 INFO Executor: Running task 3.0 in stage 28.0 (TID 108)
+26/12/07 16:27:17 INFO MapOutputTrackerWorker: Updating epoch to 11 and clearing cache
+26/12/07 16:27:17 INFO TorrentBroadcast: Started reading broadcast variable 21 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:17 INFO MemoryStore: Block broadcast_21_piece0 stored as bytes in memory (estimated size 19.3 KiB, free 113.9 MiB)
+26/12/07 16:27:17 INFO TorrentBroadcast: Reading broadcast variable 21 took 12 ms
+26/12/07 16:27:17 INFO MemoryStore: Block broadcast_21 stored as values in memory (estimated size 41.6 KiB, free 113.8 MiB)
+26/12/07 16:27:17 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 10, fetching them
+26/12/07 16:27:17 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:17 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Getting 8 (528.0 B) non-empty blocks including 4 (264.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (264.0 B) remote blocks
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:17 INFO CodeGenerator: Code generated in 17.064835 ms
+26/12/07 16:27:17 INFO Executor: Finished task 3.0 in stage 28.0 (TID 108). 6388 bytes result sent to driver
+26/12/07 16:27:17 INFO CoarseGrainedExecutorBackend: Got assigned task 111
+26/12/07 16:27:17 INFO Executor: Running task 0.0 in stage 28.0 (TID 111)
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:17 INFO Executor: Finished task 0.0 in stage 28.0 (TID 111). 6237 bytes result sent to driver
+26/12/07 16:27:17 INFO CoarseGrainedExecutorBackend: Got assigned task 112
+26/12/07 16:27:17 INFO Executor: Running task 1.0 in stage 28.0 (TID 112)
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:17 INFO Executor: Finished task 1.0 in stage 28.0 (TID 112). 6323 bytes result sent to driver
+26/12/07 16:27:17 INFO CoarseGrainedExecutorBackend: Got assigned task 113
+26/12/07 16:27:17 INFO Executor: Running task 2.0 in stage 28.0 (TID 113)
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:17 INFO Executor: Finished task 2.0 in stage 28.0 (TID 113). 6237 bytes result sent to driver
+26/12/07 16:27:17 INFO CoarseGrainedExecutorBackend: Got assigned task 115
+26/12/07 16:27:17 INFO Executor: Running task 6.0 in stage 28.0 (TID 115)
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 2 ms
+26/12/07 16:27:17 INFO Executor: Finished task 6.0 in stage 28.0 (TID 115). 6237 bytes result sent to driver
+26/12/07 16:27:17 INFO CoarseGrainedExecutorBackend: Got assigned task 116
+26/12/07 16:27:17 INFO Executor: Running task 3.0 in stage 31.0 (TID 116)
+26/12/07 16:27:17 INFO TorrentBroadcast: Started reading broadcast variable 22 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:17 INFO MemoryStore: Block broadcast_22_piece0 stored as bytes in memory (estimated size 19.4 KiB, free 113.8 MiB)
+26/12/07 16:27:17 INFO TorrentBroadcast: Reading broadcast variable 22 took 14 ms
+26/12/07 16:27:17 INFO MemoryStore: Block broadcast_22 stored as values in memory (estimated size 41.5 KiB, free 113.8 MiB)
+26/12/07 16:27:17 INFO ShuffleBlockFetcherIterator: Getting 8 (528.0 B) non-empty blocks including 4 (264.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (264.0 B) remote blocks
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 13 ms
+26/12/07 16:27:18 INFO Executor: Finished task 3.0 in stage 31.0 (TID 116). 6383 bytes result sent to driver
+26/12/07 16:27:18 INFO CoarseGrainedExecutorBackend: Got assigned task 119
+26/12/07 16:27:18 INFO Executor: Running task 0.0 in stage 31.0 (TID 119)
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 2 ms
+26/12/07 16:27:18 INFO Executor: Finished task 0.0 in stage 31.0 (TID 119). 6254 bytes result sent to driver
+26/12/07 16:27:18 INFO CoarseGrainedExecutorBackend: Got assigned task 120
+26/12/07 16:27:18 INFO Executor: Running task 1.0 in stage 31.0 (TID 120)
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:18 INFO Executor: Finished task 1.0 in stage 31.0 (TID 120). 6254 bytes result sent to driver
+26/12/07 16:27:18 INFO CoarseGrainedExecutorBackend: Got assigned task 121
+26/12/07 16:27:18 INFO Executor: Running task 2.0 in stage 31.0 (TID 121)
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 3 ms
+26/12/07 16:27:18 INFO Executor: Finished task 2.0 in stage 31.0 (TID 121). 6254 bytes result sent to driver
+26/12/07 16:27:18 INFO CoarseGrainedExecutorBackend: Got assigned task 123
+26/12/07 16:27:18 INFO Executor: Running task 6.0 in stage 31.0 (TID 123)
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:18 INFO Executor: Finished task 6.0 in stage 31.0 (TID 123). 6254 bytes result sent to driver
+26/12/07 16:27:18 INFO CoarseGrainedExecutorBackend: Got assigned task 125
+26/12/07 16:27:18 INFO Executor: Running task 1.0 in stage 32.0 (TID 125)
+26/12/07 16:27:18 INFO MapOutputTrackerWorker: Updating epoch to 12 and clearing cache
+26/12/07 16:27:18 INFO TorrentBroadcast: Started reading broadcast variable 23 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:18 INFO MemoryStore: Block broadcast_23_piece0 stored as bytes in memory (estimated size 18.4 KiB, free 113.7 MiB)
+26/12/07 16:27:18 INFO TorrentBroadcast: Reading broadcast variable 23 took 13 ms
+26/12/07 16:27:18 INFO MemoryStore: Block broadcast_23 stored as values in memory (estimated size 39.3 KiB, free 113.7 MiB)
+26/12/07 16:27:18 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 11, fetching them
+26/12/07 16:27:18 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:18 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Getting 1 (66.0 B) non-empty blocks including 1 (66.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:18 INFO Executor: Finished task 1.0 in stage 32.0 (TID 125). 7719 bytes result sent to driver
+26/12/07 16:27:19 INFO CoarseGrainedExecutorBackend: Got assigned task 129
+26/12/07 16:27:19 INFO Executor: Running task 1.0 in stage 34.0 (TID 129)
+26/12/07 16:27:19 INFO TorrentBroadcast: Started reading broadcast variable 24 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:19 INFO MemoryStore: Block broadcast_24_piece0 stored as bytes in memory (estimated size 18.7 KiB, free 113.9 MiB)
+26/12/07 16:27:19 INFO TorrentBroadcast: Reading broadcast variable 24 took 13 ms
+26/12/07 16:27:19 INFO MemoryStore: Block broadcast_24 stored as values in memory (estimated size 41.7 KiB, free 113.9 MiB)
+26/12/07 16:27:19 INFO BlockManager: Found block rdd_6_1 locally
+26/12/07 16:27:19 INFO Executor: Finished task 1.0 in stage 34.0 (TID 129). 4081 bytes result sent to driver
+26/12/07 16:27:19 INFO CoarseGrainedExecutorBackend: Got assigned task 131
+26/12/07 16:27:19 INFO Executor: Running task 3.0 in stage 34.0 (TID 131)
+26/12/07 16:27:19 INFO BlockManager: Found block rdd_6_3 locally
+26/12/07 16:27:19 INFO Executor: Finished task 3.0 in stage 34.0 (TID 131). 4038 bytes result sent to driver
+26/12/07 16:27:19 INFO CoarseGrainedExecutorBackend: Got assigned task 133
+26/12/07 16:27:19 INFO Executor: Running task 4.0 in stage 34.0 (TID 133)
+26/12/07 16:27:19 INFO BlockManager: Found block rdd_6_4 locally
+26/12/07 16:27:20 INFO Executor: Finished task 4.0 in stage 34.0 (TID 133). 4038 bytes result sent to driver
+26/12/07 16:27:20 INFO CoarseGrainedExecutorBackend: Got assigned task 134
+26/12/07 16:27:20 INFO Executor: Running task 6.0 in stage 34.0 (TID 134)
+26/12/07 16:27:20 INFO BlockManager: Found block rdd_6_6 locally
+26/12/07 16:27:20 INFO Executor: Finished task 6.0 in stage 34.0 (TID 134). 4038 bytes result sent to driver
+26/12/07 16:27:20 INFO CoarseGrainedExecutorBackend: Got assigned task 137
+26/12/07 16:27:20 INFO Executor: Running task 5.0 in stage 35.0 (TID 137)
+26/12/07 16:27:20 INFO MapOutputTrackerWorker: Updating epoch to 13 and clearing cache
+26/12/07 16:27:20 INFO TorrentBroadcast: Started reading broadcast variable 25 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:20 INFO MemoryStore: Block broadcast_25_piece0 stored as bytes in memory (estimated size 19.1 KiB, free 113.9 MiB)
+26/12/07 16:27:20 INFO TorrentBroadcast: Reading broadcast variable 25 took 14 ms
+26/12/07 16:27:20 INFO MemoryStore: Block broadcast_25 stored as values in memory (estimated size 41.9 KiB, free 113.8 MiB)
+26/12/07 16:27:20 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 12, fetching them
+26/12/07 16:27:20 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:20 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Getting 8 (936.0 B) non-empty blocks including 4 (468.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (468.0 B) remote blocks
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 3 ms
+26/12/07 16:27:20 INFO Executor: Finished task 5.0 in stage 35.0 (TID 137). 6332 bytes result sent to driver
+26/12/07 16:27:20 INFO CoarseGrainedExecutorBackend: Got assigned task 139
+26/12/07 16:27:20 INFO Executor: Running task 1.0 in stage 35.0 (TID 139)
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:20 INFO Executor: Finished task 1.0 in stage 35.0 (TID 139). 6267 bytes result sent to driver
+26/12/07 16:27:20 INFO CoarseGrainedExecutorBackend: Got assigned task 141
+26/12/07 16:27:20 INFO Executor: Running task 3.0 in stage 35.0 (TID 141)
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:20 INFO Executor: Finished task 3.0 in stage 35.0 (TID 141). 6181 bytes result sent to driver
+26/12/07 16:27:20 INFO CoarseGrainedExecutorBackend: Got assigned task 145
+26/12/07 16:27:20 INFO Executor: Running task 5.0 in stage 38.0 (TID 145)
+26/12/07 16:27:20 INFO TorrentBroadcast: Started reading broadcast variable 26 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:20 INFO MemoryStore: Block broadcast_26_piece0 stored as bytes in memory (estimated size 19.4 KiB, free 113.9 MiB)
+26/12/07 16:27:20 INFO TorrentBroadcast: Reading broadcast variable 26 took 13 ms
+26/12/07 16:27:20 INFO MemoryStore: Block broadcast_26 stored as values in memory (estimated size 42.4 KiB, free 113.8 MiB)
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Getting 8 (936.0 B) non-empty blocks including 4 (468.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (468.0 B) remote blocks
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:20 INFO Executor: Finished task 5.0 in stage 38.0 (TID 145). 6326 bytes result sent to driver
+26/12/07 16:27:20 INFO CoarseGrainedExecutorBackend: Got assigned task 146
+26/12/07 16:27:20 INFO Executor: Running task 6.0 in stage 38.0 (TID 146)
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Getting 8 (1032.0 B) non-empty blocks including 4 (516.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (516.0 B) remote blocks
+26/12/07 16:27:20 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:21 INFO Executor: Finished task 6.0 in stage 38.0 (TID 146). 6326 bytes result sent to driver
+26/12/07 16:27:21 INFO CoarseGrainedExecutorBackend: Got assigned task 147
+26/12/07 16:27:21 INFO Executor: Running task 1.0 in stage 38.0 (TID 147)
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:21 INFO Executor: Finished task 1.0 in stage 38.0 (TID 147). 6197 bytes result sent to driver
+26/12/07 16:27:21 INFO CoarseGrainedExecutorBackend: Got assigned task 149
+26/12/07 16:27:21 INFO Executor: Running task 3.0 in stage 38.0 (TID 149)
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:21 INFO Executor: Finished task 3.0 in stage 38.0 (TID 149). 6197 bytes result sent to driver
+26/12/07 16:27:21 INFO CoarseGrainedExecutorBackend: Got assigned task 150
+26/12/07 16:27:21 INFO Executor: Running task 4.0 in stage 38.0 (TID 150)
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 2 ms
+26/12/07 16:27:21 INFO Executor: Finished task 4.0 in stage 38.0 (TID 150). 6197 bytes result sent to driver
+26/12/07 16:27:21 INFO CoarseGrainedExecutorBackend: Got assigned task 152
+26/12/07 16:27:21 INFO Executor: Running task 0.0 in stage 39.0 (TID 152)
+26/12/07 16:27:21 INFO MapOutputTrackerWorker: Updating epoch to 14 and clearing cache
+26/12/07 16:27:21 INFO TorrentBroadcast: Started reading broadcast variable 27 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:21 INFO MemoryStore: Block broadcast_27_piece0 stored as bytes in memory (estimated size 89.9 KiB, free 113.7 MiB)
+26/12/07 16:27:21 INFO TorrentBroadcast: Reading broadcast variable 27 took 12 ms
+26/12/07 16:27:21 INFO MemoryStore: Block broadcast_27 stored as values in memory (estimated size 241.6 KiB, free 113.5 MiB)
+26/12/07 16:27:21 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/07 16:27:21 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/07 16:27:21 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/07 16:27:21 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 13, fetching them
+26/12/07 16:27:21 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:21 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Getting 1 (129.0 B) non-empty blocks including 1 (129.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Getting 1 (117.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (117.0 B) remote blocks
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Getting 1 (117.0 B) non-empty blocks including 1 (117.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:21 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:21 INFO FileOutputCommitter: Saved output of task 'attempt_202612071627202503502409299150760_0039_m_000000_152' to file:/datos/20261207T162536931468Z/salidas/carga/por_curso/_temporary/0/task_202612071627202503502409299150760_0039_m_000000
+26/12/07 16:27:21 INFO SparkHadoopMapRedUtil: attempt_202612071627202503502409299150760_0039_m_000000_152: Committed. Elapsed time: 30 ms.
+26/12/07 16:27:21 INFO Executor: Finished task 0.0 in stage 39.0 (TID 152). 8723 bytes result sent to driver
+26/12/07 16:27:22 INFO CoarseGrainedExecutorBackend: Got assigned task 154
+26/12/07 16:27:22 INFO Executor: Running task 0.0 in stage 41.0 (TID 154)
+26/12/07 16:27:22 INFO TorrentBroadcast: Started reading broadcast variable 28 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:22 INFO MemoryStore: Block broadcast_28_piece0 stored as bytes in memory (estimated size 20.6 KiB, free 113.9 MiB)
+26/12/07 16:27:22 INFO TorrentBroadcast: Reading broadcast variable 28 took 10 ms
+26/12/07 16:27:22 INFO MemoryStore: Block broadcast_28 stored as values in memory (estimated size 45.4 KiB, free 113.9 MiB)
+26/12/07 16:27:22 INFO BlockManager: Found block rdd_21_0 locally
+26/12/07 16:27:22 INFO Executor: Finished task 0.0 in stage 41.0 (TID 154). 4038 bytes result sent to driver
+26/12/07 16:27:22 INFO CoarseGrainedExecutorBackend: Got assigned task 155
+26/12/07 16:27:22 INFO Executor: Running task 3.0 in stage 41.0 (TID 155)
+26/12/07 16:27:22 INFO BlockManager: Found block rdd_21_3 locally
+26/12/07 16:27:23 INFO Executor: Finished task 3.0 in stage 41.0 (TID 155). 4081 bytes result sent to driver
+26/12/07 16:27:23 INFO CoarseGrainedExecutorBackend: Got assigned task 157
+26/12/07 16:27:23 INFO Executor: Running task 5.0 in stage 41.0 (TID 157)
+26/12/07 16:27:23 INFO BlockManager: Found block rdd_21_5 locally
+26/12/07 16:27:23 INFO Executor: Finished task 5.0 in stage 41.0 (TID 157). 4038 bytes result sent to driver
+26/12/07 16:27:23 INFO CoarseGrainedExecutorBackend: Got assigned task 159
+26/12/07 16:27:23 INFO Executor: Running task 7.0 in stage 41.0 (TID 159)
+26/12/07 16:27:23 INFO BlockManager: Found block rdd_21_7 locally
+26/12/07 16:27:23 INFO Executor: Finished task 7.0 in stage 41.0 (TID 159). 4124 bytes result sent to driver
+26/12/07 16:27:23 INFO CoarseGrainedExecutorBackend: Got assigned task 162
+26/12/07 16:27:23 INFO Executor: Running task 1.0 in stage 42.0 (TID 162)
+26/12/07 16:27:23 INFO MapOutputTrackerWorker: Updating epoch to 15 and clearing cache
+26/12/07 16:27:23 INFO TorrentBroadcast: Started reading broadcast variable 29 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:23 INFO MemoryStore: Block broadcast_29_piece0 stored as bytes in memory (estimated size 21.1 KiB, free 113.9 MiB)
+26/12/07 16:27:23 INFO TorrentBroadcast: Reading broadcast variable 29 took 13 ms
+26/12/07 16:27:23 INFO MemoryStore: Block broadcast_29 stored as values in memory (estimated size 46.7 KiB, free 113.8 MiB)
+26/12/07 16:27:23 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 14, fetching them
+26/12/07 16:27:23 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:23 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Getting 8 (1248.0 B) non-empty blocks including 4 (624.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (624.0 B) remote blocks
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:23 INFO Executor: Finished task 1.0 in stage 42.0 (TID 162). 6464 bytes result sent to driver
+26/12/07 16:27:23 INFO CoarseGrainedExecutorBackend: Got assigned task 164
+26/12/07 16:27:23 INFO Executor: Running task 3.0 in stage 42.0 (TID 164)
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Getting 8 (1045.0 B) non-empty blocks including 4 (516.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (529.0 B) remote blocks
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:23 INFO Executor: Finished task 3.0 in stage 42.0 (TID 164). 6431 bytes result sent to driver
+26/12/07 16:27:23 INFO CoarseGrainedExecutorBackend: Got assigned task 166
+26/12/07 16:27:23 INFO Executor: Running task 6.0 in stage 42.0 (TID 166)
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Getting 8 (881.0 B) non-empty blocks including 4 (435.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (446.0 B) remote blocks
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:23 INFO Executor: Finished task 6.0 in stage 42.0 (TID 166). 6398 bytes result sent to driver
+26/12/07 16:27:23 INFO CoarseGrainedExecutorBackend: Got assigned task 167
+26/12/07 16:27:23 INFO Executor: Running task 7.0 in stage 42.0 (TID 167)
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Getting 8 (903.0 B) non-empty blocks including 4 (457.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (446.0 B) remote blocks
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:27:23 INFO Executor: Finished task 7.0 in stage 42.0 (TID 167). 6398 bytes result sent to driver
+26/12/07 16:27:23 INFO CoarseGrainedExecutorBackend: Got assigned task 170
+26/12/07 16:27:23 INFO Executor: Running task 1.0 in stage 45.0 (TID 170)
+26/12/07 16:27:23 INFO TorrentBroadcast: Started reading broadcast variable 30 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:23 INFO MemoryStore: Block broadcast_30_piece0 stored as bytes in memory (estimated size 21.5 KiB, free 113.8 MiB)
+26/12/07 16:27:23 INFO TorrentBroadcast: Reading broadcast variable 30 took 14 ms
+26/12/07 16:27:23 INFO MemoryStore: Block broadcast_30 stored as values in memory (estimated size 47.4 KiB, free 113.9 MiB)
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Getting 8 (1248.0 B) non-empty blocks including 4 (624.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (624.0 B) remote blocks
+26/12/07 16:27:23 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 3 ms
+26/12/07 16:27:23 INFO Executor: Finished task 1.0 in stage 45.0 (TID 170). 6331 bytes result sent to driver
+26/12/07 16:27:24 INFO CoarseGrainedExecutorBackend: Got assigned task 172
+26/12/07 16:27:24 INFO Executor: Running task 3.0 in stage 45.0 (TID 172)
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Getting 8 (1045.0 B) non-empty blocks including 4 (516.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (529.0 B) remote blocks
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:27:24 INFO Executor: Finished task 3.0 in stage 45.0 (TID 172). 6331 bytes result sent to driver
+26/12/07 16:27:24 INFO CoarseGrainedExecutorBackend: Got assigned task 174
+26/12/07 16:27:24 INFO Executor: Running task 6.0 in stage 45.0 (TID 174)
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Getting 8 (881.0 B) non-empty blocks including 4 (435.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (446.0 B) remote blocks
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:27:24 INFO Executor: Finished task 6.0 in stage 45.0 (TID 174). 6331 bytes result sent to driver
+26/12/07 16:27:24 INFO CoarseGrainedExecutorBackend: Got assigned task 176
+26/12/07 16:27:24 INFO Executor: Running task 4.0 in stage 45.0 (TID 176)
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:24 INFO Executor: Finished task 4.0 in stage 45.0 (TID 176). 6202 bytes result sent to driver
+26/12/07 16:27:24 INFO CoarseGrainedExecutorBackend: Got assigned task 177
+26/12/07 16:27:24 INFO Executor: Running task 0.0 in stage 46.0 (TID 177)
+26/12/07 16:27:24 INFO MapOutputTrackerWorker: Updating epoch to 16 and clearing cache
+26/12/07 16:27:24 INFO TorrentBroadcast: Started reading broadcast variable 31 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:24 INFO MemoryStore: Block broadcast_31_piece0 stored as bytes in memory (estimated size 91.4 KiB, free 113.8 MiB)
+26/12/07 16:27:24 INFO TorrentBroadcast: Reading broadcast variable 31 took 10 ms
+26/12/07 16:27:24 INFO MemoryStore: Block broadcast_31 stored as values in memory (estimated size 245.5 KiB, free 113.5 MiB)
+26/12/07 16:27:24 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/07 16:27:24 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/07 16:27:24 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/07 16:27:24 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 15, fetching them
+26/12/07 16:27:24 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:24 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Getting 3 (210.0 B) non-empty blocks including 2 (144.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (66.0 B) remote blocks
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Getting 3 (216.0 B) non-empty blocks including 2 (144.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (72.0 B) remote blocks
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Getting 3 (216.0 B) non-empty blocks including 2 (144.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (72.0 B) remote blocks
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Getting 3 (216.0 B) non-empty blocks including 2 (144.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (72.0 B) remote blocks
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Getting 1 (106.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (106.0 B) remote blocks
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Getting 2 (160.0 B) non-empty blocks including 1 (88.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (72.0 B) remote blocks
+26/12/07 16:27:24 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:25 INFO ShuffleBlockFetcherIterator: Getting 2 (160.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 2 (160.0 B) remote blocks
+26/12/07 16:27:25 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 0 ms
+26/12/07 16:27:25 INFO ShuffleBlockFetcherIterator: Getting 3 (216.0 B) non-empty blocks including 2 (144.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 1 (72.0 B) remote blocks
+26/12/07 16:27:25 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:25 INFO FileOutputCommitter: Saved output of task 'attempt_20261207162723358361592801378993_0046_m_000000_177' to file:/datos/20261207T162536931468Z/salidas/carga/por_hora/_temporary/0/task_20261207162723358361592801378993_0046_m_000000
+26/12/07 16:27:25 INFO SparkHadoopMapRedUtil: attempt_20261207162723358361592801378993_0046_m_000000_177: Committed. Elapsed time: 29 ms.
+26/12/07 16:27:25 INFO Executor: Finished task 0.0 in stage 46.0 (TID 177). 8680 bytes result sent to driver
+26/12/07 16:27:25 INFO CoarseGrainedExecutorBackend: Got assigned task 179
+26/12/07 16:27:25 INFO Executor: Running task 0.0 in stage 48.0 (TID 179)
+26/12/07 16:27:25 INFO TorrentBroadcast: Started reading broadcast variable 32 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:25 INFO MemoryStore: Block broadcast_32_piece0 stored as bytes in memory (estimated size 18.7 KiB, free 113.6 MiB)
+26/12/07 16:27:25 INFO TorrentBroadcast: Reading broadcast variable 32 took 80 ms
+26/12/07 16:27:25 INFO MemoryStore: Block broadcast_32 stored as values in memory (estimated size 40.4 KiB, free 113.9 MiB)
+26/12/07 16:27:25 INFO BlockManager: Found block rdd_21_0 locally
+26/12/07 16:27:25 INFO Executor: Finished task 0.0 in stage 48.0 (TID 179). 4094 bytes result sent to driver
+26/12/07 16:27:25 INFO CoarseGrainedExecutorBackend: Got assigned task 181
+26/12/07 16:27:25 INFO Executor: Running task 3.0 in stage 48.0 (TID 181)
+26/12/07 16:27:25 INFO BlockManager: Found block rdd_21_3 locally
+26/12/07 16:27:25 INFO Executor: Finished task 3.0 in stage 48.0 (TID 181). 4094 bytes result sent to driver
+26/12/07 16:27:25 INFO CoarseGrainedExecutorBackend: Got assigned task 182
+26/12/07 16:27:25 INFO Executor: Running task 5.0 in stage 48.0 (TID 182)
+26/12/07 16:27:25 INFO BlockManager: Found block rdd_21_5 locally
+26/12/07 16:27:26 INFO Executor: Finished task 5.0 in stage 48.0 (TID 182). 4094 bytes result sent to driver
+26/12/07 16:27:26 INFO CoarseGrainedExecutorBackend: Got assigned task 185
+26/12/07 16:27:26 INFO Executor: Running task 7.0 in stage 48.0 (TID 185)
+26/12/07 16:27:26 INFO BlockManager: Found block rdd_21_7 locally
+26/12/07 16:27:26 INFO Executor: Finished task 7.0 in stage 48.0 (TID 185). 4137 bytes result sent to driver
+26/12/07 16:27:26 INFO CoarseGrainedExecutorBackend: Got assigned task 187
+26/12/07 16:27:26 INFO Executor: Running task 5.0 in stage 49.0 (TID 187)
+26/12/07 16:27:26 INFO MapOutputTrackerWorker: Updating epoch to 17 and clearing cache
+26/12/07 16:27:26 INFO TorrentBroadcast: Started reading broadcast variable 33 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:26 INFO MemoryStore: Block broadcast_33_piece0 stored as bytes in memory (estimated size 19.4 KiB, free 113.9 MiB)
+26/12/07 16:27:26 INFO TorrentBroadcast: Reading broadcast variable 33 took 8 ms
+26/12/07 16:27:26 INFO MemoryStore: Block broadcast_33 stored as values in memory (estimated size 41.6 KiB, free 113.8 MiB)
+26/12/07 16:27:26 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 16, fetching them
+26/12/07 16:27:26 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:26 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Getting 8 (528.0 B) non-empty blocks including 4 (264.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (264.0 B) remote blocks
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 1 ms
+26/12/07 16:27:26 INFO Executor: Finished task 5.0 in stage 49.0 (TID 187). 6388 bytes result sent to driver
+26/12/07 16:27:26 INFO CoarseGrainedExecutorBackend: Got assigned task 189
+26/12/07 16:27:26 INFO Executor: Running task 0.0 in stage 49.0 (TID 189)
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:26 INFO Executor: Finished task 0.0 in stage 49.0 (TID 189). 6237 bytes result sent to driver
+26/12/07 16:27:26 INFO CoarseGrainedExecutorBackend: Got assigned task 190
+26/12/07 16:27:26 INFO Executor: Running task 1.0 in stage 49.0 (TID 190)
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:26 INFO Executor: Finished task 1.0 in stage 49.0 (TID 190). 6237 bytes result sent to driver
+26/12/07 16:27:26 INFO CoarseGrainedExecutorBackend: Got assigned task 194
+26/12/07 16:27:26 INFO Executor: Running task 3.0 in stage 52.0 (TID 194)
+26/12/07 16:27:26 INFO TorrentBroadcast: Started reading broadcast variable 34 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:26 INFO MemoryStore: Block broadcast_34_piece0 stored as bytes in memory (estimated size 19.4 KiB, free 113.8 MiB)
+26/12/07 16:27:26 INFO TorrentBroadcast: Reading broadcast variable 34 took 30 ms
+26/12/07 16:27:26 INFO MemoryStore: Block broadcast_34 stored as values in memory (estimated size 41.5 KiB, free 113.8 MiB)
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Getting 8 (528.0 B) non-empty blocks including 4 (264.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 4 (264.0 B) remote blocks
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Started 1 remote fetches in 2 ms
+26/12/07 16:27:26 INFO Executor: Finished task 3.0 in stage 52.0 (TID 194). 6383 bytes result sent to driver
+26/12/07 16:27:26 INFO CoarseGrainedExecutorBackend: Got assigned task 197
+26/12/07 16:27:26 INFO Executor: Running task 0.0 in stage 52.0 (TID 197)
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:26 INFO Executor: Finished task 0.0 in stage 52.0 (TID 197). 6254 bytes result sent to driver
+26/12/07 16:27:26 INFO CoarseGrainedExecutorBackend: Got assigned task 198
+26/12/07 16:27:26 INFO Executor: Running task 1.0 in stage 52.0 (TID 198)
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:26 INFO Executor: Finished task 1.0 in stage 52.0 (TID 198). 6254 bytes result sent to driver
+26/12/07 16:27:26 INFO CoarseGrainedExecutorBackend: Got assigned task 199
+26/12/07 16:27:26 INFO Executor: Running task 2.0 in stage 52.0 (TID 199)
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:26 INFO Executor: Finished task 2.0 in stage 52.0 (TID 199). 6254 bytes result sent to driver
+26/12/07 16:27:26 INFO CoarseGrainedExecutorBackend: Got assigned task 200
+26/12/07 16:27:26 INFO Executor: Running task 4.0 in stage 52.0 (TID 200)
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:26 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:26 INFO Executor: Finished task 4.0 in stage 52.0 (TID 200). 6254 bytes result sent to driver
+26/12/07 16:27:32 INFO CoarseGrainedExecutorBackend: Got assigned task 250
+26/12/07 16:27:32 INFO Executor: Running task 1.0 in stage 68.0 (TID 250)
+26/12/07 16:27:32 INFO MapOutputTrackerWorker: Updating epoch to 25 and clearing cache
+26/12/07 16:27:32 INFO TorrentBroadcast: Started reading broadcast variable 49 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:32 INFO MemoryStore: Block broadcast_49_piece0 stored as bytes in memory (estimated size 19.1 KiB, free 113.9 MiB)
+26/12/07 16:27:32 INFO TorrentBroadcast: Reading broadcast variable 49 took 12 ms
+26/12/07 16:27:32 INFO MemoryStore: Block broadcast_49 stored as values in memory (estimated size 41.6 KiB, free 113.9 MiB)
+26/12/07 16:27:32 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 24, fetching them
+26/12/07 16:27:32 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:32 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:32 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:32 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:32 INFO Executor: Finished task 1.0 in stage 68.0 (TID 250). 6224 bytes result sent to driver
+26/12/07 16:27:32 INFO CoarseGrainedExecutorBackend: Got assigned task 251
+26/12/07 16:27:32 INFO Executor: Running task 2.0 in stage 68.0 (TID 251)
+26/12/07 16:27:32 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:32 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:32 INFO Executor: Finished task 2.0 in stage 68.0 (TID 251). 6181 bytes result sent to driver
+26/12/07 16:27:33 INFO CoarseGrainedExecutorBackend: Got assigned task 252
+26/12/07 16:27:33 INFO Executor: Running task 3.0 in stage 68.0 (TID 252)
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:33 INFO Executor: Finished task 3.0 in stage 68.0 (TID 252). 6181 bytes result sent to driver
+26/12/07 16:27:33 INFO CoarseGrainedExecutorBackend: Got assigned task 254
+26/12/07 16:27:33 INFO Executor: Running task 4.0 in stage 68.0 (TID 254)
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:33 INFO Executor: Finished task 4.0 in stage 68.0 (TID 254). 6181 bytes result sent to driver
+26/12/07 16:27:33 INFO CoarseGrainedExecutorBackend: Got assigned task 255
+26/12/07 16:27:33 INFO Executor: Running task 7.0 in stage 68.0 (TID 255)
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:33 INFO Executor: Finished task 7.0 in stage 68.0 (TID 255). 6181 bytes result sent to driver
+26/12/07 16:27:33 INFO CoarseGrainedExecutorBackend: Got assigned task 258
+26/12/07 16:27:33 INFO Executor: Running task 1.0 in stage 71.0 (TID 258)
+26/12/07 16:27:33 INFO TorrentBroadcast: Started reading broadcast variable 50 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:33 INFO MemoryStore: Block broadcast_50_piece0 stored as bytes in memory (estimated size 19.4 KiB, free 113.9 MiB)
+26/12/07 16:27:33 INFO TorrentBroadcast: Reading broadcast variable 50 took 9 ms
+26/12/07 16:27:33 INFO MemoryStore: Block broadcast_50 stored as values in memory (estimated size 42.1 KiB, free 113.8 MiB)
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:33 INFO Executor: Finished task 1.0 in stage 71.0 (TID 258). 6197 bytes result sent to driver
+26/12/07 16:27:33 INFO CoarseGrainedExecutorBackend: Got assigned task 259
+26/12/07 16:27:33 INFO Executor: Running task 2.0 in stage 71.0 (TID 259)
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:33 INFO Executor: Finished task 2.0 in stage 71.0 (TID 259). 6197 bytes result sent to driver
+26/12/07 16:27:33 INFO CoarseGrainedExecutorBackend: Got assigned task 260
+26/12/07 16:27:33 INFO Executor: Running task 3.0 in stage 71.0 (TID 260)
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:33 INFO Executor: Finished task 3.0 in stage 71.0 (TID 260). 6197 bytes result sent to driver
+26/12/07 16:27:33 INFO CoarseGrainedExecutorBackend: Got assigned task 261
+26/12/07 16:27:33 INFO Executor: Running task 4.0 in stage 71.0 (TID 261)
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:33 INFO Executor: Finished task 4.0 in stage 71.0 (TID 261). 6197 bytes result sent to driver
+26/12/07 16:27:33 INFO CoarseGrainedExecutorBackend: Got assigned task 263
+26/12/07 16:27:33 INFO Executor: Running task 7.0 in stage 71.0 (TID 263)
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:33 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:33 INFO Executor: Finished task 7.0 in stage 71.0 (TID 263). 6197 bytes result sent to driver
+26/12/07 16:27:34 INFO CoarseGrainedExecutorBackend: Got assigned task 277
+26/12/07 16:27:34 INFO Executor: Running task 0.0 in stage 75.0 (TID 277)
+26/12/07 16:27:34 INFO MapOutputTrackerWorker: Updating epoch to 27 and clearing cache
+26/12/07 16:27:34 INFO TorrentBroadcast: Started reading broadcast variable 53 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:34 INFO MemoryStore: Block broadcast_53_piece0 stored as bytes in memory (estimated size 21.2 KiB, free 113.9 MiB)
+26/12/07 16:27:34 INFO TorrentBroadcast: Reading broadcast variable 53 took 11 ms
+26/12/07 16:27:34 INFO MemoryStore: Block broadcast_53 stored as values in memory (estimated size 46.7 KiB, free 113.9 MiB)
+26/12/07 16:27:34 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 26, fetching them
+26/12/07 16:27:34 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:34 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:34 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:34 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:34 INFO Executor: Finished task 0.0 in stage 75.0 (TID 277). 6267 bytes result sent to driver
+26/12/07 16:27:34 INFO CoarseGrainedExecutorBackend: Got assigned task 278
+26/12/07 16:27:34 INFO Executor: Running task 4.0 in stage 75.0 (TID 278)
+26/12/07 16:27:34 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:34 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/07 16:27:34 INFO Executor: Finished task 4.0 in stage 75.0 (TID 278). 6181 bytes result sent to driver
+26/12/07 16:27:34 INFO CoarseGrainedExecutorBackend: Got assigned task 279
+26/12/07 16:27:34 INFO Executor: Running task 6.0 in stage 75.0 (TID 279)
+26/12/07 16:27:34 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:34 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:35 INFO Executor: Finished task 6.0 in stage 75.0 (TID 279). 6181 bytes result sent to driver
+26/12/07 16:27:35 INFO CoarseGrainedExecutorBackend: Got assigned task 281
+26/12/07 16:27:35 INFO Executor: Running task 7.0 in stage 75.0 (TID 281)
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:35 INFO Executor: Finished task 7.0 in stage 75.0 (TID 281). 6181 bytes result sent to driver
+26/12/07 16:27:35 INFO CoarseGrainedExecutorBackend: Got assigned task 285
+26/12/07 16:27:35 INFO Executor: Running task 0.0 in stage 78.0 (TID 285)
+26/12/07 16:27:35 INFO TorrentBroadcast: Started reading broadcast variable 54 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:35 INFO MemoryStore: Block broadcast_54_piece0 stored as bytes in memory (estimated size 21.5 KiB, free 113.9 MiB)
+26/12/07 16:27:35 INFO TorrentBroadcast: Reading broadcast variable 54 took 92 ms
+26/12/07 16:27:35 INFO MemoryStore: Block broadcast_54 stored as values in memory (estimated size 47.3 KiB, free 113.9 MiB)
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:35 INFO Executor: Finished task 0.0 in stage 78.0 (TID 285). 6198 bytes result sent to driver
+26/12/07 16:27:35 INFO CoarseGrainedExecutorBackend: Got assigned task 286
+26/12/07 16:27:35 INFO Executor: Running task 4.0 in stage 78.0 (TID 286)
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:35 INFO Executor: Finished task 4.0 in stage 78.0 (TID 286). 6198 bytes result sent to driver
+26/12/07 16:27:35 INFO CoarseGrainedExecutorBackend: Got assigned task 287
+26/12/07 16:27:35 INFO Executor: Running task 6.0 in stage 78.0 (TID 287)
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:35 INFO Executor: Finished task 6.0 in stage 78.0 (TID 287). 6198 bytes result sent to driver
+26/12/07 16:27:35 INFO CoarseGrainedExecutorBackend: Got assigned task 289
+26/12/07 16:27:35 INFO Executor: Running task 7.0 in stage 78.0 (TID 289)
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:35 INFO Executor: Finished task 7.0 in stage 78.0 (TID 289). 6198 bytes result sent to driver
+26/12/07 16:27:36 INFO CoarseGrainedExecutorBackend: Got assigned task 305
+26/12/07 16:27:36 INFO Executor: Running task 0.0 in stage 82.0 (TID 305)
+26/12/07 16:27:36 INFO MapOutputTrackerWorker: Updating epoch to 29 and clearing cache
+26/12/07 16:27:36 INFO TorrentBroadcast: Started reading broadcast variable 57 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:36 INFO MemoryStore: Block broadcast_57_piece0 stored as bytes in memory (estimated size 19.3 KiB, free 113.9 MiB)
+26/12/07 16:27:36 INFO TorrentBroadcast: Reading broadcast variable 57 took 9 ms
+26/12/07 16:27:36 INFO MemoryStore: Block broadcast_57 stored as values in memory (estimated size 41.6 KiB, free 113.9 MiB)
+26/12/07 16:27:37 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 28, fetching them
+26/12/07 16:27:37 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:37 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 0.0 in stage 82.0 (TID 305). 6237 bytes result sent to driver
+26/12/07 16:27:37 INFO CoarseGrainedExecutorBackend: Got assigned task 306
+26/12/07 16:27:37 INFO Executor: Running task 1.0 in stage 82.0 (TID 306)
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 1.0 in stage 82.0 (TID 306). 6237 bytes result sent to driver
+26/12/07 16:27:37 INFO CoarseGrainedExecutorBackend: Got assigned task 307
+26/12/07 16:27:37 INFO Executor: Running task 2.0 in stage 82.0 (TID 307)
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 2.0 in stage 82.0 (TID 307). 6323 bytes result sent to driver
+26/12/07 16:27:37 INFO CoarseGrainedExecutorBackend: Got assigned task 308
+26/12/07 16:27:37 INFO Executor: Running task 4.0 in stage 82.0 (TID 308)
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 4.0 in stage 82.0 (TID 308). 6237 bytes result sent to driver
+26/12/07 16:27:37 INFO CoarseGrainedExecutorBackend: Got assigned task 309
+26/12/07 16:27:37 INFO Executor: Running task 6.0 in stage 82.0 (TID 309)
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 6.0 in stage 82.0 (TID 309). 6237 bytes result sent to driver
+26/12/07 16:27:37 INFO CoarseGrainedExecutorBackend: Got assigned task 313
+26/12/07 16:27:37 INFO Executor: Running task 0.0 in stage 85.0 (TID 313)
+26/12/07 16:27:37 INFO TorrentBroadcast: Started reading broadcast variable 58 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:37 INFO MemoryStore: Block broadcast_58_piece0 stored as bytes in memory (estimated size 19.4 KiB, free 113.9 MiB)
+26/12/07 16:27:37 INFO TorrentBroadcast: Reading broadcast variable 58 took 12 ms
+26/12/07 16:27:37 INFO MemoryStore: Block broadcast_58 stored as values in memory (estimated size 41.6 KiB, free 113.8 MiB)
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 0.0 in stage 85.0 (TID 313). 6254 bytes result sent to driver
+26/12/07 16:27:37 INFO CoarseGrainedExecutorBackend: Got assigned task 314
+26/12/07 16:27:37 INFO Executor: Running task 1.0 in stage 85.0 (TID 314)
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 1.0 in stage 85.0 (TID 314). 6254 bytes result sent to driver
+26/12/07 16:27:37 INFO CoarseGrainedExecutorBackend: Got assigned task 315
+26/12/07 16:27:37 INFO Executor: Running task 2.0 in stage 85.0 (TID 315)
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 2.0 in stage 85.0 (TID 315). 6254 bytes result sent to driver
+26/12/07 16:27:37 INFO CoarseGrainedExecutorBackend: Got assigned task 316
+26/12/07 16:27:37 INFO Executor: Running task 4.0 in stage 85.0 (TID 316)
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 4.0 in stage 85.0 (TID 316). 6254 bytes result sent to driver
+26/12/07 16:27:37 INFO CoarseGrainedExecutorBackend: Got assigned task 317
+26/12/07 16:27:37 INFO Executor: Running task 6.0 in stage 85.0 (TID 317)
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:37 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:37 INFO Executor: Finished task 6.0 in stage 85.0 (TID 317). 6254 bytes result sent to driver
+26/12/07 16:27:38 INFO CoarseGrainedExecutorBackend: Got assigned task 333
+26/12/07 16:27:38 INFO Executor: Running task 1.0 in stage 89.0 (TID 333)
+26/12/07 16:27:38 INFO MapOutputTrackerWorker: Updating epoch to 31 and clearing cache
+26/12/07 16:27:38 INFO TorrentBroadcast: Started reading broadcast variable 61 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:38 INFO MemoryStore: Block broadcast_61_piece0 stored as bytes in memory (estimated size 19.1 KiB, free 113.9 MiB)
+26/12/07 16:27:38 INFO TorrentBroadcast: Reading broadcast variable 61 took 9 ms
+26/12/07 16:27:38 INFO MemoryStore: Block broadcast_61 stored as values in memory (estimated size 41.6 KiB, free 113.9 MiB)
+26/12/07 16:27:38 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 30, fetching them
+26/12/07 16:27:38 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:38 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:38 INFO Executor: Finished task 1.0 in stage 89.0 (TID 333). 6181 bytes result sent to driver
+26/12/07 16:27:38 INFO CoarseGrainedExecutorBackend: Got assigned task 334
+26/12/07 16:27:38 INFO Executor: Running task 2.0 in stage 89.0 (TID 334)
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:38 INFO Executor: Finished task 2.0 in stage 89.0 (TID 334). 6181 bytes result sent to driver
+26/12/07 16:27:38 INFO CoarseGrainedExecutorBackend: Got assigned task 335
+26/12/07 16:27:38 INFO Executor: Running task 3.0 in stage 89.0 (TID 335)
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:38 INFO Executor: Finished task 3.0 in stage 89.0 (TID 335). 6181 bytes result sent to driver
+26/12/07 16:27:38 INFO CoarseGrainedExecutorBackend: Got assigned task 336
+26/12/07 16:27:38 INFO Executor: Running task 4.0 in stage 89.0 (TID 336)
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:38 INFO Executor: Finished task 4.0 in stage 89.0 (TID 336). 6224 bytes result sent to driver
+26/12/07 16:27:38 INFO CoarseGrainedExecutorBackend: Got assigned task 337
+26/12/07 16:27:38 INFO Executor: Running task 7.0 in stage 89.0 (TID 337)
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:38 INFO Executor: Finished task 7.0 in stage 89.0 (TID 337). 6181 bytes result sent to driver
+26/12/07 16:27:38 INFO CoarseGrainedExecutorBackend: Got assigned task 341
+26/12/07 16:27:38 INFO Executor: Running task 1.0 in stage 92.0 (TID 341)
+26/12/07 16:27:38 INFO TorrentBroadcast: Started reading broadcast variable 62 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:38 INFO MemoryStore: Block broadcast_62_piece0 stored as bytes in memory (estimated size 19.4 KiB, free 113.9 MiB)
+26/12/07 16:27:38 INFO TorrentBroadcast: Reading broadcast variable 62 took 7 ms
+26/12/07 16:27:38 INFO MemoryStore: Block broadcast_62 stored as values in memory (estimated size 42.1 KiB, free 113.8 MiB)
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:38 INFO Executor: Finished task 1.0 in stage 92.0 (TID 341). 6197 bytes result sent to driver
+26/12/07 16:27:38 INFO CoarseGrainedExecutorBackend: Got assigned task 342
+26/12/07 16:27:38 INFO Executor: Running task 2.0 in stage 92.0 (TID 342)
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:38 INFO Executor: Finished task 2.0 in stage 92.0 (TID 342). 6197 bytes result sent to driver
+26/12/07 16:27:38 INFO CoarseGrainedExecutorBackend: Got assigned task 343
+26/12/07 16:27:38 INFO Executor: Running task 3.0 in stage 92.0 (TID 343)
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:38 INFO Executor: Finished task 3.0 in stage 92.0 (TID 343). 6197 bytes result sent to driver
+26/12/07 16:27:38 INFO CoarseGrainedExecutorBackend: Got assigned task 344
+26/12/07 16:27:38 INFO Executor: Running task 4.0 in stage 92.0 (TID 344)
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:39 INFO Executor: Finished task 4.0 in stage 92.0 (TID 344). 6197 bytes result sent to driver
+26/12/07 16:27:39 INFO CoarseGrainedExecutorBackend: Got assigned task 346
+26/12/07 16:27:39 INFO Executor: Running task 7.0 in stage 92.0 (TID 346)
+26/12/07 16:27:39 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:39 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:39 INFO Executor: Finished task 7.0 in stage 92.0 (TID 346). 6197 bytes result sent to driver
+26/12/07 16:27:40 INFO CoarseGrainedExecutorBackend: Got assigned task 358
+26/12/07 16:27:40 INFO Executor: Running task 0.0 in stage 96.0 (TID 358)
+26/12/07 16:27:40 INFO MapOutputTrackerWorker: Updating epoch to 33 and clearing cache
+26/12/07 16:27:40 INFO TorrentBroadcast: Started reading broadcast variable 65 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:40 INFO MemoryStore: Block broadcast_65_piece0 stored as bytes in memory (estimated size 21.2 KiB, free 113.9 MiB)
+26/12/07 16:27:40 INFO TorrentBroadcast: Reading broadcast variable 65 took 8 ms
+26/12/07 16:27:40 INFO MemoryStore: Block broadcast_65 stored as values in memory (estimated size 46.7 KiB, free 113.9 MiB)
+26/12/07 16:27:40 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 32, fetching them
+26/12/07 16:27:40 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:40 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:40 INFO Executor: Finished task 0.0 in stage 96.0 (TID 358). 6181 bytes result sent to driver
+26/12/07 16:27:40 INFO CoarseGrainedExecutorBackend: Got assigned task 359
+26/12/07 16:27:40 INFO Executor: Running task 4.0 in stage 96.0 (TID 359)
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:40 INFO Executor: Finished task 4.0 in stage 96.0 (TID 359). 6181 bytes result sent to driver
+26/12/07 16:27:40 INFO CoarseGrainedExecutorBackend: Got assigned task 360
+26/12/07 16:27:40 INFO Executor: Running task 6.0 in stage 96.0 (TID 360)
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:40 INFO Executor: Finished task 6.0 in stage 96.0 (TID 360). 6181 bytes result sent to driver
+26/12/07 16:27:40 INFO CoarseGrainedExecutorBackend: Got assigned task 361
+26/12/07 16:27:40 INFO Executor: Running task 7.0 in stage 96.0 (TID 361)
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:40 INFO Executor: Finished task 7.0 in stage 96.0 (TID 361). 6267 bytes result sent to driver
+26/12/07 16:27:40 INFO CoarseGrainedExecutorBackend: Got assigned task 366
+26/12/07 16:27:40 INFO Executor: Running task 0.0 in stage 99.0 (TID 366)
+26/12/07 16:27:40 INFO TorrentBroadcast: Started reading broadcast variable 66 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:40 INFO MemoryStore: Block broadcast_66_piece0 stored as bytes in memory (estimated size 21.5 KiB, free 113.8 MiB)
+26/12/07 16:27:40 INFO TorrentBroadcast: Reading broadcast variable 66 took 9 ms
+26/12/07 16:27:40 INFO MemoryStore: Block broadcast_66 stored as values in memory (estimated size 47.3 KiB, free 113.9 MiB)
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:40 INFO Executor: Finished task 0.0 in stage 99.0 (TID 366). 6198 bytes result sent to driver
+26/12/07 16:27:40 INFO CoarseGrainedExecutorBackend: Got assigned task 367
+26/12/07 16:27:40 INFO Executor: Running task 4.0 in stage 99.0 (TID 367)
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:40 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:41 INFO Executor: Finished task 4.0 in stage 99.0 (TID 367). 6198 bytes result sent to driver
+26/12/07 16:27:41 INFO CoarseGrainedExecutorBackend: Got assigned task 368
+26/12/07 16:27:41 INFO Executor: Running task 6.0 in stage 99.0 (TID 368)
+26/12/07 16:27:41 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:41 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:41 INFO Executor: Finished task 6.0 in stage 99.0 (TID 368). 6198 bytes result sent to driver
+26/12/07 16:27:41 INFO CoarseGrainedExecutorBackend: Got assigned task 369
+26/12/07 16:27:41 INFO Executor: Running task 7.0 in stage 99.0 (TID 369)
+26/12/07 16:27:41 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:41 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:41 INFO Executor: Finished task 7.0 in stage 99.0 (TID 369). 6198 bytes result sent to driver
+26/12/07 16:27:42 INFO CoarseGrainedExecutorBackend: Got assigned task 383
+26/12/07 16:27:42 INFO Executor: Running task 0.0 in stage 103.0 (TID 383)
+26/12/07 16:27:42 INFO MapOutputTrackerWorker: Updating epoch to 35 and clearing cache
+26/12/07 16:27:42 INFO TorrentBroadcast: Started reading broadcast variable 69 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:42 INFO MemoryStore: Block broadcast_69_piece0 stored as bytes in memory (estimated size 19.3 KiB, free 113.9 MiB)
+26/12/07 16:27:42 INFO TorrentBroadcast: Reading broadcast variable 69 took 8 ms
+26/12/07 16:27:42 INFO MemoryStore: Block broadcast_69 stored as values in memory (estimated size 41.6 KiB, free 113.9 MiB)
+26/12/07 16:27:42 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 34, fetching them
+26/12/07 16:27:42 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:37835)
+26/12/07 16:27:42 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:42 INFO Executor: Finished task 0.0 in stage 103.0 (TID 383). 6237 bytes result sent to driver
+26/12/07 16:27:42 INFO CoarseGrainedExecutorBackend: Got assigned task 384
+26/12/07 16:27:42 INFO Executor: Running task 1.0 in stage 103.0 (TID 384)
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:42 INFO Executor: Finished task 1.0 in stage 103.0 (TID 384). 6237 bytes result sent to driver
+26/12/07 16:27:42 INFO CoarseGrainedExecutorBackend: Got assigned task 385
+26/12/07 16:27:42 INFO Executor: Running task 2.0 in stage 103.0 (TID 385)
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:42 INFO Executor: Finished task 2.0 in stage 103.0 (TID 385). 6237 bytes result sent to driver
+26/12/07 16:27:42 INFO CoarseGrainedExecutorBackend: Got assigned task 386
+26/12/07 16:27:42 INFO Executor: Running task 4.0 in stage 103.0 (TID 386)
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:42 INFO Executor: Finished task 4.0 in stage 103.0 (TID 386). 6237 bytes result sent to driver
+26/12/07 16:27:42 INFO CoarseGrainedExecutorBackend: Got assigned task 387
+26/12/07 16:27:42 INFO Executor: Running task 6.0 in stage 103.0 (TID 387)
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:42 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:42 INFO Executor: Finished task 6.0 in stage 103.0 (TID 387). 6237 bytes result sent to driver
+26/12/07 16:27:43 INFO CoarseGrainedExecutorBackend: Got assigned task 391
+26/12/07 16:27:43 INFO Executor: Running task 0.0 in stage 106.0 (TID 391)
+26/12/07 16:27:43 INFO TorrentBroadcast: Started reading broadcast variable 70 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 16:27:43 INFO MemoryStore: Block broadcast_70_piece0 stored as bytes in memory (estimated size 19.4 KiB, free 113.9 MiB)
+26/12/07 16:27:43 INFO TorrentBroadcast: Reading broadcast variable 70 took 11 ms
+26/12/07 16:27:43 INFO MemoryStore: Block broadcast_70 stored as values in memory (estimated size 41.6 KiB, free 113.8 MiB)
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:43 INFO Executor: Finished task 0.0 in stage 106.0 (TID 391). 6254 bytes result sent to driver
+26/12/07 16:27:43 INFO CoarseGrainedExecutorBackend: Got assigned task 392
+26/12/07 16:27:43 INFO Executor: Running task 1.0 in stage 106.0 (TID 392)
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:43 INFO Executor: Finished task 1.0 in stage 106.0 (TID 392). 6254 bytes result sent to driver
+26/12/07 16:27:43 INFO CoarseGrainedExecutorBackend: Got assigned task 393
+26/12/07 16:27:43 INFO Executor: Running task 2.0 in stage 106.0 (TID 393)
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:43 INFO Executor: Finished task 2.0 in stage 106.0 (TID 393). 6254 bytes result sent to driver
+26/12/07 16:27:43 INFO CoarseGrainedExecutorBackend: Got assigned task 394
+26/12/07 16:27:43 INFO Executor: Running task 4.0 in stage 106.0 (TID 394)
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:43 INFO Executor: Finished task 4.0 in stage 106.0 (TID 394). 6254 bytes result sent to driver
+26/12/07 16:27:43 INFO CoarseGrainedExecutorBackend: Got assigned task 395
+26/12/07 16:27:43 INFO Executor: Running task 6.0 in stage 106.0 (TID 395)
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/07 16:27:43 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/07 16:27:43 INFO Executor: Finished task 6.0 in stage 106.0 (TID 395). 6254 bytes result sent to driver
+26/12/07 16:27:49 INFO CoarseGrainedExecutorBackend: Driver commanded a shutdown
+26/12/07 16:27:49 ERROR CoarseGrainedExecutorBackend: RECEIVED SIGNAL TERM
+tdown

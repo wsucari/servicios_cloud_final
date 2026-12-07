@@ -1,0 +1,19 @@
+{
+  "aprobado": true,
+  "fecha_utc": "2026-12-07T16:29:02.851312+00:00",
+  "corte": "2026-12-07T16:25:45.566348+00:00",
+  "ejecucion": "20261207T162536931468Z",
+  "sha256_entradas_iguales": true,
+  "dos_referencias_iguales": true,
+  "reporte_http_igual": true,
+  "presentacion_http_sin_notas": true,
+  "metadatos_no_publicados": true,
+  "tareas_por_ejecutor": {
+    "worker-2:42815": 159,
+    "worker-1:43439": 240
+  },
+  "particiones_en_cache": 32,
+  "bytes_en_cache": 4685086,
+  "matriculas_publicadas": 35,
+  "solicitudes_publicadas": 310
+}

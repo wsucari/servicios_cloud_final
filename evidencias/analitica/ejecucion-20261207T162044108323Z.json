@@ -1,0 +1,8 @@
+{
+  "ejecucion": "20261207T162044108323Z",
+  "fecha_utc": "2026-12-07T16:20:44.108323+00:00",
+  "aprobado": false,
+  "error": "AssertionError({'Status': 'exited', 'Running': False, 'Paused': False, 'Restarting': False, 'OOMKilled': False, 'Dead': False, 'Pid': 0, 'ExitCode': 143, 'Error': '', 'StartedAt': '2026-12-07T16:21:25.864981025Z', 'FinishedAt': '2026-12-07T16:24:24.864346331Z'})",
+  "errores_cierre": [],
+  "ruta": "datos/analitica/20261207T162044108323Z"
+}

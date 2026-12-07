@@ -57,11 +57,11 @@ def sql(query, database=None):
 
 def snapshot(database=None):
     tables = {}
-    for name in ("cursos", "alumnos", "matriculas", "esquema_migraciones"):
+    for name in ("cursos", "alumnos", "matriculas", "esquema_migraciones", "analisis_ejecuciones"):
         order = "archivo" if name == "esquema_migraciones" else "id"
         tables[name] = json.loads(sql(f"SELECT COALESCE(json_agg(t ORDER BY {order}), '[]'::json)::text FROM {name} t", database))
     return {"tablas": tables, "secuencias": {name: sql("SELECT last_value, is_called FROM " + name, database)
-        for name in ("cursos_id_seq", "alumnos_id_seq", "matriculas_id_seq")}}
+        for name in ("cursos_id_seq", "alumnos_id_seq", "matriculas_id_seq", "analisis_ejecuciones_id_seq")}}
 
 
 def write_json(path, value):
