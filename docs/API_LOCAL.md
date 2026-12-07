@@ -1,6 +1,6 @@
 # API local de alumnos y matrículas
 
-Versión `0.3.0`. Base: `http://127.0.0.1:8010`. Documentación interactiva: `/docs`. La interfaz de usuario está en `/`; ver [Pantallas locales](INTERFAZ_LOCAL.md). Es un prototipo local con datos ficticios y sin autenticación. El resumen JSON antes disponible en `/` se consulta ahora en `/api/v1`; los contratos de alumnos, cursos y matrículas no cambian.
+Versión `0.4.0`. Base: `http://127.0.0.1:8010`. Documentación interactiva: `/docs`; pantallas en `/`. Los contratos de alumnos, cursos y matrículas no cambian. Se añade el encabezado `X-INUDI-Instancia` y el campo `instancia` de los logs para comprobar réplicas; no contienen datos del alumno. El resumen JSON está en `/api/v1`. Prototipo con datos ficticios, sin autenticación. Ver [Pantallas](INTERFAZ_LOCAL.md) y [Kubernetes local](KUBERNETES_LOCAL.md).
 
 ## Operaciones
 

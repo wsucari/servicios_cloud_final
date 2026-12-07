@@ -40,6 +40,12 @@ if (Test-Path -LiteralPath $backupPointer) {
     }
 }
 
+$kubernetesNode = @(& docker ps --filter 'name=^/k3d-inudi-server-0$' --format '{{.ID}}')
+if ($kubernetesNode.Count -gt 0) {
+    & python -B (Join-Path $PSScriptRoot 'kubernetes_local.py') exportar
+    if ($LASTEXITCODE -ne 0) { throw 'No se sincronizo: falta exportar el estado de Kubernetes.' }
+}
+
 Invoke-ProjectGit -GitArguments @('add', '-f', '-A', '--', '.')
 & (Join-Path $PSScriptRoot 'verificar-versionado.ps1')
 Invoke-ProjectGit -GitArguments @('status', '--short')

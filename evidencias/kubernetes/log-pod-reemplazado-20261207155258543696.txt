@@ -1,0 +1,83 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     10.42.0.1:37334 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:37336 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:37352 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:38480 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:38488 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:38498 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:58746 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:58750 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:58762 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:33380 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:33392 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:57420 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:57434 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:57444 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:54508 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:54518 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:54532 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:42386 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:42400 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:57982 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:57996 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:58004 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:52930 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:52938 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:52954 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:27.536160+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/assets/app.js", "estado_http": 200, "latencia_ms": 3.952}
+INFO:     10.42.0.1:28048 - "GET /assets/app.js?v=0.3.0 HTTP/1.1" 200 OK
+INFO:     10.42.0.1:46896 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:28048 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:46912 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:22121 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:31505 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:53675 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:36291 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:56916 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:56924 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:56938 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:52750 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:52752 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.42.0.1:52756 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:33132 - "GET /ready HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.000877+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 14.381}
+INFO:     10.42.0.1:1893 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.038045+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 12.993}
+INFO:     10.42.0.1:28411 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.154119+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 12.707}
+INFO:     10.42.0.1:64064 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.339202+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 12.271}
+INFO:     10.42.0.1:59018 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.387089+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 11.577}
+INFO:     10.42.0.1:39571 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.403760+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 13.195}
+INFO:     10.42.0.1:47081 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.419569+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 12.121}
+INFO:     10.42.0.1:36866 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.457379+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 12.183}
+INFO:     10.42.0.1:31329 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.489502+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 13.311}
+INFO:     10.42.0.1:28764 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.523435+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 13.031}
+INFO:     10.42.0.1:49392 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.540849+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 12.552}
+INFO:     10.42.0.1:24041 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.557740+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 12.134}
+INFO:     10.42.0.1:10358 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.588986+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 12.335}
+INFO:     10.42.0.1:60904 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.611474+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 17.596}
+INFO:     10.42.0.1:6450 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.642703+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 24.596}
+INFO:     10.42.0.1:7632 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.710432+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 35.822}
+INFO:     10.42.0.1:49856 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.784160+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 61.236}
+INFO:     10.42.0.1:22160 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+{"timestamp": "2026-12-07T15:52:59.882101+00:00", "servicio": "matriculas-api", "instancia": "matriculas-777b97996-68bkt", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 20.301}
+INFO:     10.42.0.1:22256 - "GET /api/v1/cursos HTTP/1.1" 200 OK
+INFO:     10.42.0.1:3561 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:33144 - "GET /ready HTTP/1.1" 200 OK

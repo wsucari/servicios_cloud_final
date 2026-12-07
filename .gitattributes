@@ -22,3 +22,4 @@
 *.docx binary
 *.pptx binary
 *.xlsx binary
+*.exe binary

@@ -26,6 +26,9 @@
 
 ## Datos, configuración y recuperación local
 
+- Desde el paso 5, el modo Kubernetes usa `scripts/kubernetes_local.py` y dos API en K3s/k3d; PostgreSQL principal continúa en Compose. No iniciar simultáneamente la API Compose en 8010 ni crear otra base de negocio. Los scripts de inicio/parada/versionado contemplan este modo.
+- Usar el kubectl del nodo mediante el script del proyecto; conservar los perfiles Minikube y kubeconfig/contextos globales existentes. Los logs por pod están en `datos/logs/kubernetes/` y el estado/exportaciones en `evidencias/kubernetes/`.
+
 - Emplear datos simulados para el prototipo. Preparar configuración de desarrollo portable y documentada, con credenciales de prueba cuando sean necesarias.
 - No dejar la única copia de información necesaria en un volumen Docker, servicio remoto, carpeta externa al repositorio o base de datos local.
 - Antes de dar por terminada una funcionalidad con persistencia, implementar y verificar la exportación a `datos/respaldos/` y la restauración en una base o entorno local independiente dentro de esta PC, sin sobrescribir los datos de trabajo. Integrar después esa exportación en el cierre de sesión y documentar su ejecución.

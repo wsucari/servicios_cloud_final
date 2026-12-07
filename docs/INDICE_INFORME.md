@@ -80,6 +80,8 @@ Actualización 2026-12-07: la ejecución será completamente local. El capítulo
 
 4.11. Inventario de CPU/RAM/discos, muestras de consumo, cuotas cgroup, conectividad y modos secuenciales de operación. Ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 
+4.12. Kubernetes local: nodo, Deployment/Service, dos réplicas, sondas, cuotas/políticas, balanceo observado, sustitución del pod, logs persistidos y conservación/restauración SQL. Ver [Kubernetes local](KUBERNETES_LOCAL.md).
+
 ## 5. Conclusiones y recomendaciones técnicas
 
 5.1. Cumplimiento comprobado de objetivos/requisitos, adaptaciones y brechas de alcance.

@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Estado: pantallas de cursos, alumnos y matrículas implementadas y paso 4 de recursos/red/recuperación local comprobado. Siguiente: Kubernetes local. Actualización: 2026-12-07, America/Lima; todos los componentes se ejecutarán en esta única PC.
+Estado: pasos 0 a 5 comprobados; pantallas/API con dos réplicas Kubernetes y la base principal conservada. Siguiente: dataset, Spark y reportes. Actualización: 2026-12-07, America/Lima; todo en esta única PC.
 
 ## Caso empresarial
 
@@ -74,8 +74,8 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos e
 
 ## Pendientes de definición
 
-1. Preparar el piloto Kubernetes local y medir su consumo antes de integrar los módulos pendientes.
+1. Definir dataset y procesamiento distribuido, midiendo recursos antes de añadir los servicios de Spark.
 2. Comprobar capacidad de la pila futura: medición actual 7.83 GiB físicos y 3.74 GiB en Docker, con memoria libre de Windows ajustada; ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
-3. Elegir distribución Kubernetes local, nodos y cuotas con mediciones nuevas; modos normal/recuperación/reposo del sistema actual ya definidos y verificados.
+3. Dimensionar la integración futura sobre el piloto K3s/k3d ya probado; modos Kubernetes, Compose, recuperación y reposo documentados en [Kubernetes local](KUBERNETES_LOCAL.md).
 4. Fijar dataset, métricas de éxito y alcance del fallo controlado.
 5. Definir integrantes y fecha calendario de entrega según la programación del curso.

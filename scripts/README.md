@@ -12,8 +12,10 @@
 | `verificar_matriculas.py` | Prueba alumnos/matrículas, duplicados concurrentes y por SQL, filtros y restauración de datos/secuencias; conserva datos y evidencias de cada ejecución. |
 | `verificar_interfaz.py` | Comprueba seis recursos/rutas HTTP de la interfaz y restaura todas las tablas/secuencias en otra base de esta PC; no sustituye las pruebas visuales. |
 | `preparar_datos_interfaz.py` | Añade y conserva 21 alumnos y 21 matrículas ficticios para comprobar paginación; registra dataset y genera respaldo. No hace falta ejecutarlo para usar el sistema. |
-| `revisar_recursos.ps1` | Inventaría CPU/RAM/discos/runtime, cuotas, cgroup API y cinco muestras de consumo (2–10 con `-Muestras`); conserva última medición e histórico JSON. |
+| `revisar_recursos.ps1` | Detecta Compose o Kubernetes; inventaría CPU/RAM/discos/runtime, cuotas/cgroup y 2–10 muestras (`-Muestras`). Separa mediciones Kubernetes de la evidencia del paso 4. |
 | `verificar_recuperacion_local.py` | Requiere principal iniciado; comprueba aislamiento, lo pausa, recupera en un volumen nuevo y localhost:8011, compara tablas/secuencias y prueba altas/duplicados. Exporta y detiene la copia, reanuda el principal intacto y conserva todos los artefactos. `--puerto` permite otro puerto libre. |
+| `kubernetes_local.py` | `iniciar`, `detener`, `estado`, `exportar`, `kubectl`: K3s/k3d con PostgreSQL principal conservado, configuración/políticas, trazas y estado exportado; no modifica contexto global. |
+| `verificar_kubernetes_local.py` | Comprueba dos réplicas/balanceo, sonda aislada, matrícula, reemplazo de un pod sin estado y respaldo/restauración. Conserva un alumno/matrícula nuevos por ejecución y logs del pod eliminado. |
 
 Usar desde la raíz según [Sincronización](../docs/SINCRONIZACION.md). Los scripts conservan rutas relativas al repositorio para permitir recuperación local sin depender de una unidad o nombre de carpeta particular.
 

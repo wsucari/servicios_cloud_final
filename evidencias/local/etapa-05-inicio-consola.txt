@@ -1,0 +1,15 @@
+{"formato": 1, "fecha_utc": "2026-12-07T15:46:20.636141+00:00", "archivo": "datos/respaldos/inudi-20261207T154620636141Z.sql", "sha256": "32beb19ec68f1ff876445857e73abce101c6ea43942fb27475864284e72630fd", "bytes": 12250, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Construyendo API; se conservara PostgreSQL y se pausara la API Compose.
+Creando un nodo K3s limitado a 2.5 GiB; sin agentes ni ingress adicional.
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\kubernetes_local.py", line 178, in <module>
+    main()
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\kubernetes_local.py", line 164, in main
+    if args.accion == "iniciar": start()
+                                 ^^^^^^^
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\kubernetes_local.py", line 100, in start
+    run([K3D, "cluster", "create", CONFIG["cluster"], "--servers", "1", "--agents", "0", "--no-lb", "--no-rollback",
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\kubernetes_local.py", line 35, in run
+    raise RuntimeError(result.stderr.decode("utf-8", errors="replace")[-3500:])
+RuntimeError: FATA[0000] failed to transform ports: port-mapping of type 'proxy' specified, but loadbalancer is disabled 
+

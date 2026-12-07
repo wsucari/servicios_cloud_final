@@ -1,0 +1,1 @@
+Kubernetes usa el puerto local. Ejecuta python -B scripts/kubernetes_local.py detener antes de volver a Compose.

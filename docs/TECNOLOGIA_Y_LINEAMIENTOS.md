@@ -19,14 +19,17 @@ La guía también pide despliegue híbrido/cloud. La elección actual de laborat
 | API | Python 3.11 y FastAPI | Implementación pequeña, validación de datos y documentación OpenAPI. Python permite mantener el mismo lenguaje para el posterior PySpark. |
 | Base de datos | PostgreSQL 16 | Datos relacionales, restricciones y exportación/restauración mediante herramientas del motor. |
 | Interfaz del sistema | HTML, CSS y JavaScript | Implementada en etapa 3; recursos locales servidos por FastAPI, sin compilación ni nuevas dependencias. |
-| Entorno local | Docker Compose | Iniciar API y base de datos de forma reproducible en esta PC. No sustituye la posterior demostración de Kubernetes. |
-| Infraestructura local posterior | Kubernetes, Spark/PySpark, Prometheus y Grafana locales | Tecnologías alineadas con el curso; ejecución dentro de esta misma PC, todavía pendiente. |
+| Entorno local | Docker Compose | Conserva PostgreSQL y el modo alternativo de API única; Kubernetes utiliza la misma base principal. |
+| Orquestación local | K3s 1.37.3+k3s1 mediante k3d 5.9.0 | Un nodo y dos réplicas probados; PostgreSQL principal conservado en Compose. |
+| Infraestructura local posterior | Spark/PySpark, Prometheus y Grafana locales | Todavía pendientes; integración con Kubernetes sujeta a mediciones y cuotas en esta misma PC. |
 
 Estas son decisiones de implementación del proyecto, no marcas impuestas por el docente. Se pueden revisar y registrar como nuevas decisiones si el usuario cambia la tecnología.
 
 ## Etapas locales
 
 La primera etapa creó la API, conexión, catálogo ficticio y respaldo/restauración. La segunda implementó alumnos, matrículas y protección de duplicados. La tercera añadió las [pantallas locales](INTERFAZ_LOCAL.md), probadas desde navegador. Los contratos y ejemplos actuales están en [API local](API_LOCAL.md).
+
+El paso 5 incorporó [Kubernetes probado](KUBERNETES_LOCAL.md): réplicas, balanceo, sondas/políticas, sustitución de pod y ciclo de cierre/inicio. No se habilitó Kubernetes global de Docker Desktop ni se modificó el Minikube existente.
 
 El paso 4 midió 7.83 GiB RAM física, 12 procesadores lógicos y 3.74 GiB visibles en Docker. Se comprobaron cuotas, red y recuperación en un volumen independiente; ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md). Se trabaja por etapas y con modos secuenciales; la pila integrada de Kubernetes, Spark y monitoreo sigue pendiente de ejecución y dimensionamiento.
 

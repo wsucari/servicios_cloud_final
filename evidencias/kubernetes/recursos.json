@@ -1,0 +1,304 @@
+{
+  "fecha_utc": "2026-12-07T15:54:45.1337088Z",
+  "modo": "kubernetes",
+  "zona_documentacion": "America/Lima",
+  "cpu": {
+    "Name": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+    "NumberOfCores": 6,
+    "NumberOfLogicalProcessors": 12
+  },
+  "memoria_fisica_bytes": 8406032384,
+  "memoria_windows_visible_bytes": 8406032384,
+  "sistema": {
+    "nombre": "Microsoft Windows 11 Pro",
+    "version": "10.0.22631"
+  },
+  "discos": [
+    {
+      "DeviceID": "C:",
+      "Size": 491526455296,
+      "FreeSpace": 12227612672
+    },
+    {
+      "DeviceID": "D:",
+      "Size": 363004424192,
+      "FreeSpace": 196505853952
+    },
+    {
+      "DeviceID": "E:",
+      "Size": 104856530944,
+      "FreeSpace": 24669573120
+    }
+  ],
+  "unidad_repositorio": "D:\\",
+  "docker": {
+    "version": "29.8.0",
+    "cpu_logicos": 12,
+    "memoria_bytes": 4015501312,
+    "cgroup": "2",
+    "almacenamiento": "overlayfs",
+    "kernel": "6.18.40.1-microsoft-standard-WSL2",
+    "uso_disco": [
+      "TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE",
+      "Images          18        9         4.804GB   1.026GB (21%)",
+      "Containers      15        3         9.724MB   4.289MB (44%)",
+      "Local Volumes   10        10        2.121GB   0B (0%)",
+      "Build Cache     55        0         1.841GB   438.5MB"
+    ]
+  },
+  "contenedores": [
+    {
+      "servicio": "postgres",
+      "id": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "imagen": "postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+      "memoria_limite_bytes": 536870912,
+      "cpu_limite": 1,
+      "pids_limite": 100,
+      "puertos": {
+        "5432/tcp": null
+      },
+      "redes": [
+        "inudi-local_datos"
+      ],
+      "volumenes": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/run/desktop/mnt/host/d/wsucari/servicios-cloud/proyecto-final/infraestructura/local/postgres/001_catalogo.sql",
+          "Destination": "/docker-entrypoint-initdb.d/001_catalogo.sql"
+        },
+        {
+          "Type": "volume",
+          "Name": "inudi-local-postgres",
+          "Source": "/var/lib/docker/volumes/inudi-local-postgres/_data",
+          "Destination": "/var/lib/postgresql/data"
+        }
+      ]
+    },
+    {
+      "servicio": "k3d-inudi-server-0",
+      "id": "75b063e551cd2c48681652b22f0dc9cbab6f316edb8752dc9816d6ec9b1e363c",
+      "imagen": "rancher/k3s:v1.37.3-k3s1@sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956",
+      "memoria_limite_bytes": 2684354560,
+      "cpu_limite": 2,
+      "pids_limite": null,
+      "puertos": {},
+      "redes": [
+        "inudi-local_datos",
+        "k3d-inudi"
+      ],
+      "volumenes": [
+        {
+          "Type": "volume",
+          "Name": "k3d-inudi-images",
+          "Source": "k3d-inudi-images",
+          "Destination": "/k3d/images"
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "C:\\Users\\USER/.config/k3d/.k3d-inudi-server-0/meminfo",
+          "Destination": "/proc/meminfo"
+        },
+        {
+          "Type": "volume",
+          "Name": "02403fb77c3ae7407c127abde509a7c7e151f2989b9e3a0fd96a86b5a430de83",
+          "Source": "/var/lib/docker/volumes/02403fb77c3ae7407c127abde509a7c7e151f2989b9e3a0fd96a86b5a430de83/_data",
+          "Destination": "/var/log"
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:/wsucari/servicios-cloud/proyecto-final/datos/logs/kubernetes",
+          "Destination": "/var/inudi/logs"
+        },
+        {
+          "Type": "volume",
+          "Name": "4b5ea2193e2bc66c10ff4075fb0c8f73823105490e48dd5eab15abfc20fbd2fe",
+          "Source": "/var/lib/docker/volumes/4b5ea2193e2bc66c10ff4075fb0c8f73823105490e48dd5eab15abfc20fbd2fe/_data",
+          "Destination": "/var/lib/cni"
+        },
+        {
+          "Type": "volume",
+          "Name": "7f252f18e95bce17a51ea3122eeb0d74115a83f4b85253099b98a6fcddcb55a7",
+          "Source": "/var/lib/docker/volumes/7f252f18e95bce17a51ea3122eeb0d74115a83f4b85253099b98a6fcddcb55a7/_data",
+          "Destination": "/var/lib/kubelet"
+        },
+        {
+          "Type": "volume",
+          "Name": "5b480dac91b1b84e7610dd8a96a4c9a2ab121366200ff5d5f4d69f0ad2ffa8e9",
+          "Source": "/var/lib/docker/volumes/5b480dac91b1b84e7610dd8a96a4c9a2ab121366200ff5d5f4d69f0ad2ffa8e9/_data",
+          "Destination": "/var/lib/rancher/k3s"
+        }
+      ]
+    },
+    {
+      "servicio": "k3d-inudi-serverlb",
+      "id": "bd788367a51573954c92db2b7902cc64c703e2e5e5bb888ce6fb1ba22db2fc33",
+      "imagen": "ghcr.io/k3d-io/k3d-proxy:5.9.0",
+      "memoria_limite_bytes": 67108864,
+      "cpu_limite": 0.25,
+      "pids_limite": 64,
+      "puertos": {
+        "30080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8010"
+          }
+        ],
+        "6443/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "6550"
+          }
+        ]
+      },
+      "redes": [
+        "k3d-inudi"
+      ],
+      "volumenes": [
+        {
+          "Type": "volume",
+          "Name": "k3d-inudi-images",
+          "Source": "k3d-inudi-images",
+          "Destination": "/k3d/images"
+        }
+      ]
+    }
+  ],
+  "muestras": [
+    {
+      "fecha_utc": "2026-12-07T15:54:36.4017354Z",
+      "memoria_windows_libre_bytes": 802631680,
+      "contenedores": [
+        {
+          "BlockIO": "324kB / 13.4MB",
+          "CPUPerc": "3.56%",
+          "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+          "ID": "fce008d30ee4",
+          "MemPerc": "8.84%",
+          "MemUsage": "45.28MiB / 512MiB",
+          "Name": "inudi-local-postgres-1",
+          "NetIO": "431kB / 520kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "569kB / 418MB",
+          "CPUPerc": "7.35%",
+          "Container": "75b063e551cd",
+          "ID": "75b063e551cd",
+          "MemPerc": "24.56%",
+          "MemUsage": "628.7MiB / 2.5GiB",
+          "Name": "k3d-inudi-server-0",
+          "NetIO": "35.4MB / 2.02MB",
+          "PIDs": "104"
+        },
+        {
+          "BlockIO": "0B / 12.3kB",
+          "CPUPerc": "0.00%",
+          "Container": "bd788367a515",
+          "ID": "bd788367a515",
+          "MemPerc": "19.70%",
+          "MemUsage": "12.61MiB / 64MiB",
+          "Name": "k3d-inudi-serverlb",
+          "NetIO": "254kB / 254kB",
+          "PIDs": "23"
+        }
+      ]
+    },
+    {
+      "fecha_utc": "2026-12-07T15:54:39.5506546Z",
+      "memoria_windows_libre_bytes": 815394816,
+      "contenedores": [
+        {
+          "BlockIO": "324kB / 13.7MB",
+          "CPUPerc": "0.76%",
+          "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+          "ID": "fce008d30ee4",
+          "MemPerc": "8.86%",
+          "MemUsage": "45.36MiB / 512MiB",
+          "Name": "inudi-local-postgres-1",
+          "NetIO": "432kB / 521kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "569kB / 418MB",
+          "CPUPerc": "5.27%",
+          "Container": "75b063e551cd",
+          "ID": "75b063e551cd",
+          "MemPerc": "24.57%",
+          "MemUsage": "629.1MiB / 2.5GiB",
+          "Name": "k3d-inudi-server-0",
+          "NetIO": "35.4MB / 2.03MB",
+          "PIDs": "104"
+        },
+        {
+          "BlockIO": "0B / 12.3kB",
+          "CPUPerc": "0.00%",
+          "Container": "bd788367a515",
+          "ID": "bd788367a515",
+          "MemPerc": "19.70%",
+          "MemUsage": "12.61MiB / 64MiB",
+          "Name": "k3d-inudi-serverlb",
+          "NetIO": "254kB / 254kB",
+          "PIDs": "23"
+        }
+      ]
+    },
+    {
+      "fecha_utc": "2026-12-07T15:54:42.6885537Z",
+      "memoria_windows_libre_bytes": 824254464,
+      "contenedores": [
+        {
+          "BlockIO": "324kB / 13.9MB",
+          "CPUPerc": "0.47%",
+          "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+          "ID": "fce008d30ee4",
+          "MemPerc": "8.81%",
+          "MemUsage": "45.13MiB / 512MiB",
+          "Name": "inudi-local-postgres-1",
+          "NetIO": "433kB / 523kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "569kB / 418MB",
+          "CPUPerc": "5.48%",
+          "Container": "75b063e551cd",
+          "ID": "75b063e551cd",
+          "MemPerc": "24.52%",
+          "MemUsage": "627.7MiB / 2.5GiB",
+          "Name": "k3d-inudi-server-0",
+          "NetIO": "35.4MB / 2.03MB",
+          "PIDs": "104"
+        },
+        {
+          "BlockIO": "0B / 12.3kB",
+          "CPUPerc": "0.00%",
+          "Container": "bd788367a515",
+          "ID": "bd788367a515",
+          "MemPerc": "19.70%",
+          "MemUsage": "12.61MiB / 64MiB",
+          "Name": "k3d-inudi-serverlb",
+          "NetIO": "254kB / 254kB",
+          "PIDs": "23"
+        }
+      ]
+    }
+  ],
+  "cgroup_api": {
+    "memory.max": "201326592",
+    "memory.current": "53952512",
+    "cpu.max": "40000 100000",
+    "pids.max": "max",
+    "io.max": "",
+    "meminfo_linux": [
+      "MemTotal:        3921388 kB",
+      "MemAvailable:    2434128 kB"
+    ]
+  },
+  "limites": [
+    "Sin generador de carga; la actividad habitual de Windows puede influir.",
+    "No se han configurado cuotas de espacio o ancho de banda por servicio; no se afirma que el runtime las soporte o impida.",
+    "La medicion actual no demuestra capacidad para Kubernetes, Spark y monitoreo simultaneos."
+  ]
+}

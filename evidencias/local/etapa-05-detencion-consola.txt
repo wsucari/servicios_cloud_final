@@ -1,0 +1,2 @@
+{"formato": 1, "fecha_utc": "2026-12-07T15:54:45.940800+00:00", "archivo": "datos/respaldos/inudi-20261207T155445940800Z.sql", "sha256": "5791b643e124d22bbfd62e9d27e3c5cccc5ef71908e79e6c2aec54f288e4d81e", "bytes": 12833, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Kubernetes detenido; PostgreSQL, SQL, logs y nodo conservados. Para Compose: scripts/iniciar-local.ps1

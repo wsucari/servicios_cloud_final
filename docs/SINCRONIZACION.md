@@ -41,6 +41,8 @@ Si hay trabajo local sin guardar o historias divergentes, conservarlo y resolver
 
 ## Al terminar una sesión
 
+Desde el paso 5, si Kubernetes está activo, `sincronizar.ps1` exporta también recursos/eventos del namespace y el respaldo principal mediante `kubernetes_local.py exportar`. Se incluyen los logs persistidos por pod, manifiestos, configuración generada, evidencias y k3d Windows versionado. El clúster usa el mismo PostgreSQL principal; no hay un segundo respaldo de negocio que deba fusionarse.
+
 1. Actualizar bitácora, decisiones y documentos afectados.
 2. Mantener Docker Desktop iniciado; el script de sincronización generará el respaldo consistente de PostgreSQL en `datos/respaldos/`.
 3. Conservar también temporales y archivos locales necesarios dentro de la raíz.

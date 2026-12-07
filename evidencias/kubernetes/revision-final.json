@@ -1,0 +1,32 @@
+{
+  "fecha": "2026-12-07 America/Lima",
+  "enlaces_locales_validos": 157,
+  "sintaxis_python": true,
+  "sha256_k3d": true,
+  "pruebas_kubernetes_http": 51,
+  "casos_api": 34,
+  "dos_pods_saludables": true,
+  "principal_alumnos_matriculas": [
+    32,
+    32
+  ],
+  "volumen_principal_conservado": true,
+  "compose_api_detenida": true,
+  "kubeconfig_global_sin_cambios": true,
+  "sin_gitignore": true,
+  "sql_pruebas_integros": true,
+  "sintaxis_powershell": true,
+  "respaldo_principal_cierre": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T16:04:38.775003+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T160438775003Z.sql",
+    "sha256": "ddd00b11cec98ed1f60e94609b3ad4c30204835e71ab52ed69927904c56e3468",
+    "bytes": 12833,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "sha256_binario_y_sql_en_indice_git": true,
+  "archivos_locales": 272,
+  "archivos_incluidos_git": 272,
+  "nota_formato": "SQL de pg_dump y salidas brutas conservados; formato revisado en codigo/documentacion, sin alterar respaldos."
+}

@@ -268,6 +268,37 @@ La API queda disponible en `http://127.0.0.1:8010/docs`. Próximo paso funcional
 - [Revisión de cierre](../evidencias/local/etapa-04-revision-final.json): sintaxis de scripts, enlaces locales, integridad de SQL/snapshots, copia detenida y principal saludable. Se audita también cobertura total de archivos. Las líneas finales de `pg_dump` y espacios de salidas brutas se conservan; no se normalizan los respaldos.
 - Sincronización: exportación actualizada del principal, `git add -f -A -- .`, auditoría `scripts/verificar-versionado.ps1`, revisión de código/documentación, commit, push y comparación del hash remoto. Se suben también los SQL de la copia, logs, configuración y temporales; sin `.gitignore` ni exclusiones.
 
+## 2026-12-07 - Paso 5: Kubernetes local ajustado a esta PC
+
+### Implementación y recursos
+
+- Solicitud: configurar Kubernetes local, considerar recursos, registrar y subir todos los archivos sin `.gitignore`.
+- Se consultaron las referencias oficiales y publicaciones de k3d/K3s. k3d 5.9.0 Windows amd64 se descargó y verificó por SHA-256 `49d0b9c796f5b8ba6f58a1dd5469e8b7b34bf9b6ce9078633eedb2789680a034`; binario, checksums, licencia y origen conservados en `herramientas/k3d/v5.9.0/`. Manifiestos de publicaciones en `tmp/kubernetes/`.
+- K3s 1.37.3+k3s1 fijado por digest `sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956`; un nodo `k3d-inudi-server-0` de 2 CPU/2.5 GiB, sin agentes. Proxy de entrada `k3d-inudi-serverlb` limitado a 0.25 CPU/64 MiB/64 PIDs. Desactivados Traefik, ServiceLB, metrics-server, local-storage y Gateway API CRDs del piloto.
+- Se conservaron Minikube `actividad11` detenido y kubeconfig global: hash `026ef3ce3b62233d2f908e061e935374543810ca2ed0e0d0185db9702775721a` sin cambios observados. Se usa kubectl del nodo, sin cambiar contextos globales ni ajustes WSL.
+- Deployment de dos API, cada una con request 100m/96 MiB y limit 400m/192 MiB; startup/readiness/liveness, preStop de 3 s, usuario 1000, raíz de solo lectura y sin token de ServiceAccount. ResourceQuota y NetworkPolicy con denegación por defecto.
+- PostgreSQL principal continúa en Compose y volumen `inudi-local-postgres`; la API Compose queda detenida al usar Kubernetes. Service/EndpointSlice y permiso al IP/5432 se generan al iniciar. Entrada de aplicación loopback:8010; API Kubernetes loopback:6550. No se publicó PostgreSQL ni se creó otra fuente de negocio.
+- API/imagen actualizada a 0.4.0, sin cambiar contratos de negocio; encabezado `X-INUDI-Instancia` y campo `instancia` de logs. Un archivo por pod en `datos/logs/kubernetes/`, conservado tras su sustitución/parada.
+- [Tres muestras reales](../evidencias/kubernetes/recursos.json): nodo con sus pods 627.7–629.1 MiB, proxy 12.61 MiB y PostgreSQL 45.13–45.36 MiB; suma simultánea 685.44–687.07 MiB. Windows libre 765.4–786.1 MiB en esas muestras. No se suman dos veces los pods al nodo, ni se interpreta como consumo máximo de Windows/WSL.
+- Cgroup API confirma 192 MiB/400m; no se configuraron PIDs por pod, cuota de espacio de hostPath, IOPS o tasa de red. R03 sigue parcial. No se afirma que toda la pila con Spark/monitoreo quepa a la vez.
+
+### Pruebas ejecutadas y persistencia
+
+- [Verificación Kubernetes aprobada](../evidencias/kubernetes/verificacion-actual.json): 51 respuestas HTTP con estado esperado e instancia; 30 consultas repartidas 18/12 entre las réplicas; recursos de pantalla, registro y consultas correctos.
+- Sonda sin etiqueta de la API bloqueada hacia PostgreSQL; definición, logs y objeto terminado conservados. Acceso positivo comprobado mediante consultas/altas desde las API.
+- Log del pod `matriculas-777b97996-68bkt` guardado antes de eliminarlo; el controlador lo sustituyó y se observaron dos pods listos en 8.622 s. Diez consultas durante la prueba respondieron HTTP 200. Se compararon filas y secuencias completas antes/después; matrícula conservada y duplicado rechazado.
+- SQL del ensayo Kubernetes restaurado en una base independiente del mismo PostgreSQL: cuatro tablas y tres secuencias iguales. Después se ejecutaron nuevamente los [34 casos de API](../evidencias/local/etapa-02.json) sobre las réplicas, incluida concurrencia y otra restauración completa.
+- La sesión añadió cuatro alumnos/matrículas ficticios en el principal: uno de cada uno del ensayo Kubernetes y tres de cada uno de regresión. Total al terminar pruebas: 3 cursos, 32 alumnos, 32 matrículas y un registro de migración. Se conservan datasets y todos los SQL; no se tocaron migraciones aplicadas ni los datos exclusivos de la copia del paso 4.
+- Se comprobaron parada/reanudación del clúster y `scripts/detener-local.ps1` seguido de inicio Kubernetes: mismo PostgreSQL, filas/secuencias intactas, entrada 8010 y dos pods saludables. Kubernetes queda activo y API Compose detenida. Los scripts de cierre y sincronización exportan también el estado del clúster.
+
+### Incidencias resueltas, documentos y cierre
+
+- La descarga Python del asset falló por la cadena TLS; se usó el almacén de certificados de Windows y SHA-256 oficial, sin desactivar validación. k3d rechazó puertos con `--no-lb`; se utilizó su proxy estándar con cuotas pequeñas. Tras un rollout, el NodePort aún no respondía en el primer intento; se añadió espera explícita de localhost `/ready` al inicio. Se conservaron intentos fallidos/errores, y solo la ejecución aprobada se marca como tal.
+- Decisiones D029–D031, nuevo [manual Kubernetes](KUBERNETES_LOCAL.md), configuración, arquitectura, especificaciones, matriz, plan, índice y documentación de operación/versionado alineados. Reglas permanentes actualizadas para conservar la única base y los contextos ajenos.
+- Paso 5 concluido. R04 probado; R09 parcial por sustitución básica de pod. El paso 8 completo aún requiere carga, escalado, monitoreo y criterios integrados; no se probó pérdida física de la PC. Siguiente paso 6: dataset/Spark/reportes con recursos medidos antes de integrarlos.
+- [Revisión final](../evidencias/kubernetes/revision-final.json): sintaxis Python/PowerShell, SHA de herramienta/SQL, enlaces, dos pods saludables, 32 alumnos/matrículas, volumen principal, guardia contra API Compose simultánea y kubeconfig global sin cambios, comprobados.
+- Cierre: exportación actualizada, `git add -f -A -- .`, auditoría `scripts/verificar-versionado.ps1`, commit/push y comprobación remota. Se incluyen también binario, configuración, logs, estados, eventos, SQL, datasets y temporales; sin `.gitignore` ni exclusiones.
+
 ## Plantilla para nuevas sesiones
 
 ```text

@@ -4,9 +4,11 @@ Fuente principal: [Guía y especificaciones del proyecto final](../Proyecto_Fina
 
 ## Matriz de cumplimiento
 
-Estado: tercera etapa local implementada: pantallas de cursos, alumnos y matrículas con integridad. Hay avances parciales de contenedores, persistencia y repositorio; los módulos finales de infraestructura/procesamiento siguen pendientes. Una explicación o un diagrama no sustituye la ejecución solicitada. Ver [pruebas de pantallas](../evidencias/local/etapa-03-navegador.json) y [HTTP/restauración](../evidencias/local/etapa-03-http-restauracion.json). La pausa/reanudación manual de PostgreSQL comprueba avisos y reintento; no completa R09 de recuperación automática.
+Estado: pasos 0 a 5 implementados, con pantallas, integridad, recursos/recuperación y Kubernetes local probado. Faltan procesamiento, monitoreo, escalado, pruebas integradas y entregables. La matriz distingue evidencias ejecutadas y pendientes; la aceptación académica de la adaptación local sigue sin comprobarse.
 
 ## Adaptación acordada el 2026-12-07
+
+El paso 5 añadió [Kubernetes probado](../evidencias/kubernetes/verificacion-actual.json): dos réplicas, balanceo 18/12 en 30 consultas, políticas de red, sondas y reposición automática de un pod, con datos/SQL conservados. Se midieron [recursos](../evidencias/kubernetes/recursos.json). Esto cubre R04; R09 queda parcial hasta integrar las pruebas completas, métricas y condiciones del paso 8.
 
 El paso 4 comprobó [recursos](../evidencias/local/etapa-04-recursos.json), aislamiento y [recuperación manual en contenedores/volumen nuevos](../evidencias/local/etapa-04-recuperacion.json). Se conservó intacto el principal. No completa R09 de recuperación automática ni demuestra que la pila futura quepa simultáneamente; ver [alcance y límites del ensayo](RECURSOS_Y_RECUPERACION_LOCAL.md).
 
@@ -31,12 +33,12 @@ La matriz siguiente mantiene los requisitos originales y diferencia las brechas 
 | R01 | Topología cloud con subredes públicas y privadas | Aislamiento local comprobado: API accede a PostgreSQL y sonda en entrada no; no se implementará una VPC de proveedor. | Brecha de alcance cloud; aislamiento local probado |
 | R02 | Justificar modelo público/híbrido, servicios IaaS/PaaS/CaaS y almacenamiento | Justificación conceptual y del laboratorio; sin servicios cloud contratados. | Adaptación conceptual pendiente |
 | R03 | Contenedores Docker con cuotas explícitas de CPU, RAM, almacenamiento y red | CPU/RAM/PIDs inspeccionados y cgroup de API leído; muestras de consumo conservadas. No hay cuotas de espacio/IOPS/tasa de red configuradas. | Parcial |
-| R04 | Orquestación multicontenedor, Deployments, réplicas y balanceo | YAML o equivalente, estado del clúster y solicitudes atendidas por las réplicas. | Pendiente |
+| R04 | Orquestación multicontenedor, Deployments, réplicas y balanceo | Deployment de dos API, Service/NodePort, namespace/ResourceQuota, sondas/políticas y 30 solicitudes repartidas 18/12; estados y pruebas conservados. | Probado en laboratorio local de un nodo |
 | R05 | Clúster de procesamiento distribuido para transacciones o logs | Dataset, script, ejecución distribuida y resultados. La ruta propuesta es Spark Master + 2 Workers. | Pendiente |
 | R06 | Evidenciar ejecución, DAG y cómputo in-memory | `spark-submit`, interfaz del trabajo, etapas/tareas, plan físico y uso de memoria según la implementación. | Pendiente |
 | R07 | Monitoreo mediante TSDB y dashboards de CPU, RAM, latencia y disponibilidad | Configuraciones y capturas de métricas reales del prototipo. | Pendiente |
 | R08 | Políticas de escalabilidad y demostración de escalado | Política elegida, carga aplicada y registro de adaptación de recursos. | Pendiente |
-| R09 | Fallo controlado de Worker o réplica con recuperación automática | Secuencia antes/durante/después, comandos, métricas y tiempo de recuperación. | Pendiente |
+| R09 | Fallo controlado de Worker o réplica con recuperación automática | Pod sin estado eliminado y repuesto en 8.622 s observados; diez lecturas HTTP 200 y filas/secuencias iguales. Faltan integración con monitoreo, carga y escenario final del paso 8. | Parcial |
 | R10 | Dimensionar data center: red, energía/UPS, climatización, cómputo y almacenamiento | Cálculos, supuestos, capacidades, equipos y esquema físico. | Pendiente |
 | R11 | Comparación técnica y económica de solución física y nube | Matriz teórica con capacidades comparables, costos, periodo y fuentes; sin despliegue externo. | Pendiente |
 | R12 | Informe técnico completo | PDF o DOCX con la estructura indicada en [Índice del informe](INDICE_INFORME.md). | Pendiente |

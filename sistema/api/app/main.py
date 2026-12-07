@@ -20,14 +20,15 @@ from .matriculas import router as matriculas_router
 
 app = FastAPI(
     title="INUDI - Matrículas (prototipo local)",
-    description="Etapa 3: interfaz local, cursos, alumnos y matrículas. Datos ficticios.",
-    version="0.3.0",
+    description="Pantallas y API de matrículas; ejecución local con réplicas Kubernetes.",
+    version="0.4.0",
     telemetry={"tracing": False, "metrics": False, "logs": False},
 )
 app.include_router(alumnos_router)
 app.include_router(matriculas_router)
 STATIC = Path(__file__).resolve().parent / "static"
 app.mount("/assets", StaticFiles(directory=STATIC), name="assets")
+INSTANCE = os.getenv("POD_NAME", os.getenv("HOSTNAME", "local"))
 
 logger = logging.getLogger("inudi.actividad")
 logger.setLevel(logging.INFO)
@@ -51,17 +52,21 @@ class Curso(BaseModel):
 async def registrar_actividad(request: Request, call_next):
     # Las sondas periodicas no son actividad academica del dataset de logs.
     if request.url.path in {"/health", "/ready"}:
-        return await call_next(request)
+        response = await call_next(request)
+        response.headers["X-INUDI-Instancia"] = INSTANCE
+        return response
     started = perf_counter()
     status_code = 500
     try:
         response = await call_next(request)
         status_code = response.status_code
+        response.headers["X-INUDI-Instancia"] = INSTANCE
         return response
     finally:
         logger.info(json.dumps({
             "timestamp": datetime.now(timezone.utc).isoformat(),
             "servicio": "matriculas-api",
+            "instancia": INSTANCE,
             "metodo": request.method,
             "ruta": request.url.path,
             "estado_http": status_code,
@@ -79,7 +84,7 @@ def inicio():
     return {
         "sistema": "INUDI - Matrículas",
         "entorno": "prototipo local con datos ficticios",
-        "etapa": "3 - Pantallas de cursos, alumnos y matrículas",
+        "etapa": "5 - Orquestación local; cursos, alumnos y matrículas",
         "interfaz": "/",
         "documentacion": "/docs",
         "cursos": "/api/v1/cursos",
@@ -90,7 +95,7 @@ def inicio():
 
 @app.get("/health", tags=["Estado"])
 def salud():
-    return {"status": "ok", "servicio": "matriculas-api", "version": "0.3.0"}
+    return {"status": "ok", "servicio": "matriculas-api", "version": "0.4.0"}
 
 
 @app.get("/ready", tags=["Estado"])

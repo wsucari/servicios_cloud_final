@@ -10,7 +10,7 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 
 ## En qué paso vamos
 
-**Pasos 0 a 4 terminados; siguiente: paso 5, Kubernetes local.** El paso 4 añadió [cinco muestras de recursos](../evidencias/local/etapa-04-recursos.json) y [recuperación en un entorno independiente](../evidencias/local/etapa-04-recuperacion.json). Se conservan los 34 casos HTTP/SQL y 24 comprobaciones de navegador del paso 3. La restauración es manual; no completa la recuperación automática del paso 8 ni demuestra viabilidad de toda la pila simultánea.
+**Pasos 0 a 5 terminados; siguiente: paso 6, dataset/Spark/reportes.** El paso 5 comprobó [dos réplicas, balanceo, aislamiento y sustitución de pod](../evidencias/kubernetes/verificacion-actual.json), restauración y 34 casos de API a través de Kubernetes. Se conserva la evidencia anterior. La sustitución básica no completa escalado/carga/dashboards del paso 8 ni demuestra viabilidad de toda la pila simultánea.
 
 | Paso | Trabajo | Estado | Resultado de salida |
 | --- | --- | --- | --- |
@@ -19,14 +19,14 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 | 2 | Alumnos y matrículas | Hecho | Registro/consultas, filtros y duplicados protegidos por PostgreSQL. |
 | 3 | Interfaz web | Hecho | Cursos, alumnos y matrículas desde pantallas; flujo y duplicados comprobados. |
 | 4 | Recursos, red y recuperación local | Hecho | Capacidad medida, aislamiento probado y restauración con volumen nuevo, sin alterar el principal. |
-| 5 | Kubernetes local | Pendiente | Réplicas, balanceo, persistencia y aislamiento comprobados. |
+| 5 | Kubernetes local | Hecho | K3s/k3d, dos réplicas, balanceo 18/12, aislamiento, datos conservados y pod repuesto automáticamente. |
 | 6 | Dataset, Spark y reportes | Pendiente | Master + 2 Workers, procesamiento y resultados en el sistema. |
 | 7 | Prometheus y Grafana locales | Pendiente | CPU, RAM, latencia y disponibilidad visibles. |
 | 8 | Escalabilidad y recuperación | Pendiente | Prueba de carga y recuperación automática documentadas. |
 | 9 | Diseño del data center y comparación | Pendiente | Cálculos físicos y comparación teórica con nube. |
 | 10 | Informe, presentación y sustentación | Pendiente | Entregables y demostración integrados. |
 
-Los pasos 0 a 4 completados no significan que la mayor parte de la rúbrica esté cubierta: todavía faltan módulos de infraestructura, procesamiento y pruebas. No se asigna un porcentaje de avance sin un criterio acordado.
+Los pasos 0 a 5 completados no significan que toda la rúbrica esté cubierta: faltan procesamiento, monitoreo, escalado, pruebas integradas y entregables. No se asigna un porcentaje de avance sin un criterio acordado.
 
 ## Paso 0. Preparación y documentación - hecho
 
@@ -82,17 +82,19 @@ Detalle en [Recursos y recuperación local](RECURSOS_Y_RECUPERACION_LOCAL.md). S
 
 No está comprobado que Kubernetes, Spark y monitoreo quepan simultáneamente. Windows tenía aproximadamente 536–551 MiB libres durante las muestras. Los siguientes componentes se probarán por etapas con mediciones nuevas, sin asumir recursos disponibles ni añadir otro equipo. Git conserva respaldos; no replica una base activa en tiempo real.
 
-## Paso 5. Orquestación local
+## Paso 5. Orquestación local - hecho
 
-- [ ] Elegir la distribución Kubernetes local después de medir recursos; no usar un servicio administrado externo.
-- [ ] Preparar manifiestos, configuración y arranque reproducible dentro del repositorio.
-- [ ] Definir acceso del clúster a PostgreSQL y persistencia sin crear una segunda base divergente.
-- [ ] Desplegar réplicas del servicio de matrículas y configurar balanceo.
-- [ ] Incorporar sondas de salud/disponibilidad, recursos y políticas de aislamiento.
-- [ ] Comprobar distribución de solicitudes y conservación de datos tras recrear una réplica.
-- [ ] Guardar comandos, topología y estados reales del clúster.
+- [x] K3s 1.37.3+k3s1 mediante k3d 5.9.0: un nodo, 2 CPU/2.5 GiB, proxy de 64 MiB y componentes opcionales desactivados.
+- [x] Manifiestos, configuración, k3d verificado/versionado y scripts de inicio/parada/exportación dentro del repositorio, sin alterar el contexto global.
+- [x] Service/EndpointSlice hacia el mismo PostgreSQL principal de Compose; logs por pod en el repositorio y respaldo lógico del principal.
+- [x] Dos réplicas y Service NodePort detrás de la entrada loopback 8010; 30 consultas repartidas 18/12.
+- [x] Startup/readiness/liveness, cierre gradual, requests/limits, ResourceQuota y NetworkPolicy con denegación por defecto; sonda aislada bloqueada.
+- [x] Sustitución automática observada en 8.622 s, diez lecturas HTTP 200 durante la prueba, matrícula/filas/secuencias conservadas, SQL restaurado y 34 casos de API aprobados.
+- [x] Comandos, eventos, estados y tres muestras: aproximadamente 685–687 MiB entre nodo (incluye pods), proxy y PostgreSQL. Cierre/reinicio integrado probado.
 
 Criterio de salida: réplicas atendiendo detrás de una entrada estable en local. Varios nodos contenedorizados en una sola PC comparten el mismo punto de fallo físico; no demuestran continuidad ante la pérdida de esa PC.
+
+Uso y límites en [Kubernetes local](KUBERNETES_LOCAL.md). No hay todavía HPA, Prometheus/Grafana o carga dimensionada; R09 queda parcial y el paso 8 sigue pendiente como conjunto.
 
 ## Paso 6. Datos, Spark y reportes
 

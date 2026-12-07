@@ -1,0 +1,463 @@
+{
+  "tablas": {
+    "cursos": [
+      {
+        "id": 1,
+        "codigo": "DEMO-INV",
+        "nombre": "Investigación científica",
+        "descripcion": "Curso ficticio para probar el catálogo.",
+        "activo": true
+      },
+      {
+        "id": 2,
+        "codigo": "DEMO-PRO",
+        "nombre": "Gestión de proyectos",
+        "descripcion": "Curso ficticio para probar el proceso de matrícula.",
+        "activo": true
+      },
+      {
+        "id": 3,
+        "codigo": "DEMO-CLD",
+        "nombre": "Servicios Cloud",
+        "descripcion": "Curso ficticio para el proyecto académico.",
+        "activo": true
+      }
+    ],
+    "alumnos": [
+      {
+        "id": 1,
+        "nombres": "Ana María",
+        "apellidos": "Pérez Demo",
+        "email": "ana.20261204210545908340@example.com",
+        "fecha_registro": "2026-12-04T21:05:46.050061+00:00",
+        "activo": true
+      },
+      {
+        "id": 4,
+        "nombres": "Alumno",
+        "apellidos": "Concurrencia Demo",
+        "email": "concurrente.20261204210545908340@example.com",
+        "fecha_registro": "2026-12-04T21:05:46.33256+00:00",
+        "activo": true
+      },
+      {
+        "id": 11,
+        "nombres": "Alumno",
+        "apellidos": "Inactivo Demo",
+        "email": "inactivo.20261204210545908340@example.com",
+        "fecha_registro": "2026-12-04T21:05:48.107228+00:00",
+        "activo": false
+      },
+      {
+        "id": 13,
+        "nombres": "Lucía",
+        "apellidos": "Quispe Demo",
+        "email": "pantallas.1796656140993@example.com",
+        "fecha_registro": "2026-12-07T15:09:01.481496+00:00",
+        "activo": true
+      },
+      {
+        "id": 15,
+        "nombres": "Ana María",
+        "apellidos": "Pérez Demo",
+        "email": "ana.20261207151209426840@example.com",
+        "fecha_registro": "2026-12-07T15:12:09.539889+00:00",
+        "activo": true
+      },
+      {
+        "id": 17,
+        "nombres": "Alumno",
+        "apellidos": "Concurrencia Demo",
+        "email": "concurrente.20261207151209426840@example.com",
+        "fecha_registro": "2026-12-07T15:12:09.753238+00:00",
+        "activo": true
+      },
+      {
+        "id": 25,
+        "nombres": "Alumno",
+        "apellidos": "Inactivo Demo",
+        "email": "inactivo.20261207151209426840@example.com",
+        "fecha_registro": "2026-12-07T15:12:11.021962+00:00",
+        "activo": false
+      },
+      {
+        "id": 27,
+        "nombres": "Alumno UI 01",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.01@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.019443+00:00",
+        "activo": true
+      },
+      {
+        "id": 28,
+        "nombres": "Alumno UI 02",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.02@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.086211+00:00",
+        "activo": true
+      },
+      {
+        "id": 29,
+        "nombres": "Alumno UI 03",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.03@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.129715+00:00",
+        "activo": true
+      },
+      {
+        "id": 30,
+        "nombres": "Alumno UI 04",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.04@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.198266+00:00",
+        "activo": true
+      },
+      {
+        "id": 31,
+        "nombres": "Alumno UI 05",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.05@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.266395+00:00",
+        "activo": true
+      },
+      {
+        "id": 32,
+        "nombres": "Alumno UI 06",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.06@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.337352+00:00",
+        "activo": true
+      },
+      {
+        "id": 33,
+        "nombres": "Alumno UI 07",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.07@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.406819+00:00",
+        "activo": true
+      },
+      {
+        "id": 34,
+        "nombres": "Alumno UI 08",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.08@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.480404+00:00",
+        "activo": true
+      },
+      {
+        "id": 35,
+        "nombres": "Alumno UI 09",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.09@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.550271+00:00",
+        "activo": true
+      },
+      {
+        "id": 36,
+        "nombres": "Alumno UI 10",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.10@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.742752+00:00",
+        "activo": true
+      },
+      {
+        "id": 37,
+        "nombres": "Alumno UI 11",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.11@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.852829+00:00",
+        "activo": true
+      },
+      {
+        "id": 38,
+        "nombres": "Alumno UI 12",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.12@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.042628+00:00",
+        "activo": true
+      },
+      {
+        "id": 39,
+        "nombres": "Alumno UI 13",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.13@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.156475+00:00",
+        "activo": true
+      },
+      {
+        "id": 40,
+        "nombres": "Alumno UI 14",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.14@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.342534+00:00",
+        "activo": true
+      },
+      {
+        "id": 41,
+        "nombres": "Alumno UI 15",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.15@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.42681+00:00",
+        "activo": true
+      },
+      {
+        "id": 42,
+        "nombres": "Alumno UI 16",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.16@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.514879+00:00",
+        "activo": true
+      },
+      {
+        "id": 43,
+        "nombres": "Alumno UI 17",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.17@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.574636+00:00",
+        "activo": true
+      },
+      {
+        "id": 44,
+        "nombres": "Alumno UI 18",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.18@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.662421+00:00",
+        "activo": true
+      },
+      {
+        "id": 45,
+        "nombres": "Alumno UI 19",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.19@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.723614+00:00",
+        "activo": true
+      },
+      {
+        "id": 46,
+        "nombres": "Alumno UI 20",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.20@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.781349+00:00",
+        "activo": true
+      },
+      {
+        "id": 47,
+        "nombres": "Alumno UI 21",
+        "apellidos": "Paginación Demo",
+        "email": "paginacion.20261207151216966164.21@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.834802+00:00",
+        "activo": true
+      }
+    ],
+    "matriculas": [
+      {
+        "id": 1,
+        "alumno_id": 1,
+        "curso_id": 1,
+        "fecha": "2026-12-04T21:05:46.541133+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 3,
+        "alumno_id": 1,
+        "curso_id": 2,
+        "fecha": "2026-12-04T21:05:46.668024+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 4,
+        "alumno_id": 4,
+        "curso_id": 1,
+        "fecha": "2026-12-04T21:05:46.926217+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 13,
+        "alumno_id": 13,
+        "curso_id": 3,
+        "fecha": "2026-12-07T15:09:27.213036+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 15,
+        "alumno_id": 15,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:09.979839+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 17,
+        "alumno_id": 15,
+        "curso_id": 2,
+        "fecha": "2026-12-07T15:12:10.077542+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 18,
+        "alumno_id": 17,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:10.344976+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 27,
+        "alumno_id": 27,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.048327+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 28,
+        "alumno_id": 28,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.10673+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 29,
+        "alumno_id": 29,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.148318+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 30,
+        "alumno_id": 30,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.226982+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 31,
+        "alumno_id": 31,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.312196+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 32,
+        "alumno_id": 32,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.380641+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 33,
+        "alumno_id": 33,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.444884+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 34,
+        "alumno_id": 34,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.500466+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 35,
+        "alumno_id": 35,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.652612+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 36,
+        "alumno_id": 36,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.767995+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 37,
+        "alumno_id": 37,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.948869+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 38,
+        "alumno_id": 38,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.065289+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 39,
+        "alumno_id": 39,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.252182+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 40,
+        "alumno_id": 40,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.369713+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 41,
+        "alumno_id": 41,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.463517+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 42,
+        "alumno_id": 42,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.546695+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 43,
+        "alumno_id": 43,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.613668+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 44,
+        "alumno_id": 44,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.681333+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 45,
+        "alumno_id": 45,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.741666+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 46,
+        "alumno_id": 46,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.813193+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 47,
+        "alumno_id": 47,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.851893+00:00",
+        "estado": "ACTIVA"
+      }
+    ],
+    "esquema_migraciones": [
+      {
+        "archivo": "002_alumnos_matriculas.sql",
+        "sha256": "567b34a274f52ab7d26829f43ee04bb0f4a3eabb3d2c040b322f5a38dc406261",
+        "fecha": "2026-12-04T21:00:45.541432+00:00"
+      }
+    ]
+  },
+  "secuencias": {
+    "cursos_id_seq": "3|t",
+    "alumnos_id_seq": "47|t",
+    "matriculas_id_seq": "47|t"
+  }
+}

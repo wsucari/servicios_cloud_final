@@ -7,6 +7,8 @@ $composeArguments = @('compose', '--env-file', (Join-Path $repositoryRoot 'confi
 
 & docker info --format '{{.ServerVersion}}' | Out-Null
 if ($LASTEXITCODE -ne 0) { throw 'Inicia Docker Desktop antes de ejecutar este script.' }
+$kubernetesNode = @(& docker ps --filter 'name=^/k3d-inudi-server-0$' --format '{{.ID}}')
+if ($kubernetesNode.Count -gt 0) { throw 'Kubernetes usa el puerto local. Ejecuta python -B scripts/kubernetes_local.py detener antes de volver a Compose.' }
 
 $existingVolumes = @(& docker volume ls --format '{{.Name}}')
 if ($LASTEXITCODE -ne 0) { throw 'No se pudieron consultar los volumenes.' }

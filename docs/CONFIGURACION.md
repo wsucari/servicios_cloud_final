@@ -1,6 +1,6 @@
 # Registro de configuración
 
-Estado: pantallas/API 0.3.0 implementadas; paso 4 de recursos/red/recuperación local verificado el 2026-12-07. Todos los servicios se ejecutan en esta única PC, sin aprovisionamiento cloud. Ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
+Estado: API 0.4.0 con pantallas, recursos/recuperación y Kubernetes local verificados el 2026-12-07. Todo se ejecuta en esta PC, sin aprovisionamiento cloud. Ver [Kubernetes local](KUBERNETES_LOCAL.md).
 
 ## Configuración conocida
 
@@ -23,11 +23,11 @@ Estado: pantallas/API 0.3.0 implementadas; paso 4 de recursos/red/recuperación 
 | Capa | Propuesta | Falta definir |
 | --- | --- | --- |
 | Interfaz | HTML/CSS/JavaScript en `sistema/api/app/static/` | Implementada; servida por FastAPI, sin nuevas dependencias ni recursos externos. Reportes pendientes. |
-| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | API 0.3.0: pantallas, salud, catálogo, alumnos y matrículas implementados; reportes pendientes. |
+| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | API 0.4.0: mismas funciones, encabezado `X-INUDI-Instancia` y logs por réplica; reportes pendientes. |
 | Base de datos | PostgreSQL 16.16, cliente psycopg 3.3.9 | Cursos, alumnos y matrículas; respaldo/restauración y secuencias verificados. |
 | Validación de correo | email-validator 2.4.0 y dnspython 2.9.2 | Utilizados por EmailStr; no hay envío de correos ni integración con cuentas reales. |
 | Contenedores | Docker Engine 29.8.0 y Compose 5.5.1 en esta PC | API y PostgreSQL locales; posteriores servicios todavía pendientes. |
-| Orquestación | Kubernetes local | Distribución, nodos, manifiestos y almacenamiento según capacidad medida. |
+| Orquestación | K3s 1.37.3+k3s1 / k3d 5.9.0 | Un nodo 2 CPU/2.5 GiB, dos API de 192 MiB, proxy 64 MiB; balanceo, aislamiento, sustitución y reinicio comprobados. |
 | Procesamiento | Spark/PySpark locales, Master + 2 Workers | Versión, cuotas, particiones y entradas/salidas compartidas. |
 | Métricas | Prometheus y exportadores locales | Versiones, objetivos, consultas y retención. |
 | Dashboards | Grafana local | Versión, fuente de datos, paneles y acceso. |
@@ -45,7 +45,7 @@ Estado: pantallas/API 0.3.0 implementadas; paso 4 de recursos/red/recuperación 
 - Redes Compose: `entrada` y `datos`; `datos` tiene `internal: true`. Es aislamiento local, no una VPC de proveedor. La diferencia con la guía se registra en la matriz de requisitos.
 - Cuotas locales: API 0.5 CPU y 256 MiB; PostgreSQL 1 CPU y 512 MiB. Cuotas de almacenamiento/red y escalado se desarrollarán en etapas posteriores.
 - Volumen: `inudi-local-postgres`; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`. Actualización sin reiniciar datos: `infraestructura/local/postgres/migraciones/002_alumnos_matriculas.sql`.
-- Imagen API: `inudi-matriculas-api:0.3.0`. Bases Python y PostgreSQL fijadas por digest en Dockerfile/Compose. Se conservan referencias históricas y las de la API actual en `evidencias/local/`.
+- Imagen API: `inudi-matriculas-api:0.4.0`. Bases Python/PostgreSQL fijadas por digest; K3s y herramienta en `config/kubernetes/local.json`. Referencias históricas conservadas y estado actual en `evidencias/kubernetes/`.
 - Interfaz: 20 filas por página; consulta 21 para detectar página siguiente. Timeout HTTP de 15 segundos; sin reintento automático de escrituras. Fechas mostradas en America/Lima y filtros diarios UTC, etiquetados expresamente.
 - Dependencias directas: `sistema/api/requirements.txt`; dependencias resueltas: `requirements.lock.txt`, aplicado como restricciones durante la construcción.
 - Python en el host de esta PC: 3.11.9, utilizado solo para los scripts. Los scripts requieren Python 3.11 o posterior.
@@ -69,7 +69,24 @@ python -B scripts/base_datos.py respaldar
 - Red: API publica solo localhost:8010; PostgreSQL sin puerto host en `datos` interna. DNS/TCP permitido desde API y bloqueado desde una sonda en `entrada` solamente.
 - Copia de recuperación: `infraestructura/recuperacion/compose.yaml`, proyecto/volumen nuevos por ejecución, puerto predeterminado localhost:8011 (alternativo mediante `--puerto`), mismas cuotas que el principal, redes independientes y `restart: "no"`.
 - `scripts/verificar_recuperacion_local.py` genera `datos/recuperacion/<ejecucion>/recuperacion.env`, con credenciales ficticias y rutas relativas; pausa el principal, respalda/restaura la copia, prueba sus operaciones, la exporta y detiene, y reanuda el principal. No borra contenedores/volúmenes.
-- Modos normal, ensayo y reposo en [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md). Los perfiles futuros de Kubernetes/Spark/monitoreo siguen pendientes de ejecución y dimensionamiento.
+- Modos Compose, ensayo y reposo del paso 4 en [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md). Kubernetes ya tiene un perfil probado; Spark/monitoreo y la pila conjunta siguen pendientes de dimensionamiento.
+
+## Kubernetes activo desde el paso 5
+
+- Nombre `inudi`; nodo `k3d-inudi-server-0`, proxy `k3d-inudi-serverlb`, namespace `inudi`. Sin nodos agentes. k3d/CLI y manifiestos están versionados; kubectl se ejecuta dentro del nodo, sin modificar el contexto global ni Minikube.
+- Entrada localhost:8010 al NodePort 30080 y API Kubernetes localhost:6550. PostgreSQL conserva Compose y su volumen; API Compose detenida mientras el clúster atiende.
+- Cada API: requests 100m/96 MiB, limits 400m/192 MiB, raíz de solo lectura, usuario 1000 y sin token de ServiceAccount. Startup `/health`, readiness `/ready`, liveness `/health`; preStop 3 s y terminación 15 s.
+- ResourceQuota y NetworkPolicy en `infraestructura/kubernetes/aplicacion.yaml`; Secret ficticio, EndpointSlice y permiso de PostgreSQL se recalculan en `config/kubernetes/conexion-generada.json`.
+- Logs por pod en `datos/logs/kubernetes/`, montados en `/var/inudi/logs` del nodo. No hay cuota de espacio del hostPath, IOPS o tasa de red, ni límite de PIDs por pod configurado.
+- Medición de tres muestras: 685.44–687.07 MiB entre nodo (incluye pods), proxy y PostgreSQL; Windows libre 765.4–786.1 MiB. No implica capacidad para Spark/monitoreo simultáneos.
+
+```powershell
+python -B scripts/kubernetes_local.py iniciar
+python -B scripts/kubernetes_local.py estado
+python -B scripts/verificar_kubernetes_local.py
+```
+
+El cierre general `scripts/detener-local.ps1` exporta/detiene Kubernetes antes de PostgreSQL. `scripts/sincronizar.ps1` también exporta el estado si el clúster está activo. Ver comandos para volver a Compose y límites en [Kubernetes local](KUBERNETES_LOCAL.md).
 
 ```powershell
 .\scripts\revisar_recursos.ps1

@@ -1,0 +1,5 @@
+{"formato": 1, "fecha_utc": "2026-12-07T15:57:17.941887+00:00", "archivo": "datos/respaldos/inudi-20261207T155717941887Z.sql", "sha256": "43fe040316bf99ed541165c1bc1ea038d427897c263d45e5343f76f2a8528f34", "bytes": 12833, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Construyendo API; se conservara PostgreSQL y se pausara la API Compose.
+{"formato": 1, "fecha_utc": "2026-12-07T15:57:22.611109+00:00", "archivo": "datos/respaldos/inudi-20261207T155722611109Z.sql", "sha256": "216778140ea695d9d1983f7c86076a9518ed233b98110c9333a05bc5f46c6e53", "bytes": 12833, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Importando la imagen local y aplicando dos replicas con cuotas y aislamiento.
+Kubernetes preparado en http://127.0.0.1:8010/

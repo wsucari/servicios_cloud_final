@@ -23,8 +23,8 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 - Los correos de alumnos son únicos y se normalizan; una matrícula alumno/curso no se duplica, incluso con solicitudes concurrentes.
 - Pantallas con búsqueda, registro, filtros, paginación, avisos de duplicados y fechas en Lima. Ver [uso y pruebas de la interfaz](docs/INTERFAZ_LOCAL.md).
 - **Paso 4 completado:** recursos medidos, aislamiento de red comprobado y recuperación local independiente verificada. Ver [recursos y recuperación](docs/RECURSOS_Y_RECUPERACION_LOCAL.md).
-- **Siguiente paso: Kubernetes local**, ajustando el piloto a los recursos disponibles.
-- Kubernetes local, Spark, monitoreo, escalado, fallo controlado e informe siguen pendientes. La autenticación queda fuera del alcance mínimo actual.
+- **Paso 5 completado:** Kubernetes local con dos réplicas, balanceo, políticas de red, sondas y sustitución automática de pod verificados. Ver [Kubernetes local](docs/KUBERNETES_LOCAL.md).
+- **Siguiente paso: dataset, Spark y reportes.** Monitoreo, escalado, pruebas completas de carga/fallo e informe siguen pendientes. La autenticación queda fuera del alcance mínimo actual.
 - Medición: 7.83 GiB RAM física y 3.74 GiB visibles en Docker; memoria libre de Windows ajustada. La pila completa todavía no está integrada ni dimensionada mediante pruebas. No se planifica un segundo equipo ni despliegue externo.
 
 ## Por dónde empezar
@@ -35,6 +35,7 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 | [API local](docs/API_LOCAL.md) | Cómo registrar alumnos y matrículas y cómo se evitan los duplicados. |
 | [Pantallas locales](docs/INTERFAZ_LOCAL.md) | Uso de cursos, alumnos y matrículas, capturas y pruebas. |
 | [Recursos y recuperación](docs/RECURSOS_Y_RECUPERACION_LOCAL.md) | Capacidad medida, red, cuotas y ensayo con volumen independiente. |
+| [Kubernetes local](docs/KUBERNETES_LOCAL.md) | Operación del clúster, recursos, réplicas, pruebas y límites. |
 | [Especificaciones](docs/ESPECIFICACIONES.md) | Caso empresarial, alcance, funciones y datos del prototipo. |
 | [Requisitos y rúbrica](docs/REQUISITOS_Y_RUBRICA.md) | Obligaciones de la guía, puntajes y evidencias necesarias. |
 | [Arquitectura](docs/ARQUITECTURA.md) | Componentes propuestos y relaciones entre ellos. |
@@ -48,19 +49,19 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 
 ## Iniciar el sistema local
 
-Requisitos del equipo: Git, Docker Desktop con motor Linux iniciado y Python 3.11 o posterior para los scripts de respaldo. La API y PostgreSQL se ejecutan en contenedores.
+Requisitos del equipo: Git, Docker Desktop con motor Linux iniciado y Python 3.11 o posterior. El binario k3d verificado está incluido en el repositorio. Modo actual: API/interfaz en Kubernetes y el mismo PostgreSQL de Compose.
 
 ```powershell
-.\scripts\iniciar-local.ps1
+python -B scripts/kubernetes_local.py iniciar
 ```
 
-En una copia nueva sin el volumen local, el script restaura el último respaldo versionado. Si ya existe el volumen, conserva sus datos. Después aplica migraciones pendientes sin reinicializar el catálogo y actualiza la API.
+Se conserva la base y se pausa la API Compose para compartir la entrada localhost:8010. Para preparar una copia nueva sin volumen, ejecutar primero `scripts/iniciar-local.ps1`, que restaura el SQL versionado, y después iniciar Kubernetes. Para volver a Compose: `python -B scripts/kubernetes_local.py detener` seguido de `scripts/iniciar-local.ps1`.
 
 Para comprobar la etapa:
 
 ```powershell
 python -B scripts/verificar_matriculas.py
-python -B scripts/verificar_interfaz.py
+python -B scripts/verificar_kubernetes_local.py
 ```
 
 El verificador crea y conserva alumnos y matrículas ficticios de prueba; genera evidencia de concurrencia y respaldo/restauración. El verificador de etapa 1 se conserva como comprobación histórica del catálogo.
@@ -75,7 +76,7 @@ Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGU
 
 ## Ruta de trabajo actual
 
-Pasos 0 a 4 terminados: preparación, API/catálogo, alumnos/matrículas, interfaz y verificación local de recursos/red/recuperación. Continúa el paso 5 (Kubernetes local), luego Spark/reportes, monitoreo, pruebas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
+Pasos 0 a 5 terminados. Continúa el paso 6 (dataset/Spark/reportes), luego monitoreo, pruebas completas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
 
 ## Organización
 

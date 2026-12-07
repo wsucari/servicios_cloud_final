@@ -1,0 +1,5 @@
+{"formato": 1, "fecha_utc": "2026-12-07T15:47:39.229571+00:00", "archivo": "datos/respaldos/inudi-20261207T154739229571Z.sql", "sha256": "4506784b9c5132b28e14e3c3e75c38605734389381710da49353847a0f5d395e", "bytes": 12250, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Construyendo API; se conservara PostgreSQL y se pausara la API Compose.
+Creando un nodo K3s limitado a 2.5 GiB; sin agentes ni ingress adicional.
+Importando la imagen local y aplicando dos replicas con cuotas y aislamiento.
+Kubernetes preparado en http://127.0.0.1:8010/

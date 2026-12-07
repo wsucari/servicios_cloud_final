@@ -19,7 +19,7 @@ services:
       retries: 20
     restart: "no"
   api:
-    image: inudi-matriculas-api:0.3.0
+    image: inudi-matriculas-api:0.4.0
     build:
       context: ../../sistema/api
     environment:

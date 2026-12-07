@@ -70,8 +70,8 @@ def main():
             raise AssertionError("La base permitio un duplicado: " + name)
 
     try:
-        health = check("API version 0.3.0", "GET", "/health", 200)
-        assert health["version"] == "0.3.0"
+        health = check("API version 0.4.0", "GET", "/health", 200)
+        assert health["version"] == "0.4.0"
         check("Esquema disponible", "GET", "/ready", 200)
         courses = check("Catalogo conservado", "GET", "/api/v1/cursos", 200)
         previous = json.loads((root / "evidencias/local/etapa-01.json").read_text(encoding="utf-8"))

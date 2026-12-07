@@ -1,0 +1,4 @@
+Dos replicas saludables; 30 solicitudes distribuidas entre ambas.
+Pod reemplazado automaticamente; matricula y secuencias conservadas.
+{"formato": 1, "fecha_utc": "2026-12-07T15:53:15.737407+00:00", "archivo": "datos/respaldos/inudi-20261207T155315737407Z.sql", "sha256": "7d867d3194613cb4ee42f480dfecb245fcf954f0e66ecaabdbb642d702d741dc", "bytes": 12403, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"aprobado": true, "balanceo": {"matriculas-777b97996-68bkt": 18, "matriculas-777b97996-n2zc8": 12}, "recuperacion_segundos": 8.622, "filas": {"cursos": 3, "alumnos": 29, "matriculas": 29, "esquema_migraciones": 1}}

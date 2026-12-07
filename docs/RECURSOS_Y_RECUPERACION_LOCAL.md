@@ -2,6 +2,8 @@
 
 Verificado el 2026-12-07, America/Lima. El sistema principal queda iniciado en <http://127.0.0.1:8010/>. Se conservó su volumen y no se modificaron sus alumnos, matrículas ni secuencias durante el ensayo.
 
+Actualización posterior del paso 5: el modo activo es [Kubernetes local](KUBERNETES_LOCAL.md), con el mismo PostgreSQL. Para repetir este ensayo del paso 4, detener Kubernetes y volver primero a Compose con los comandos de ese documento. Las mediciones y los 28 registros citados aquí corresponden al ensayo histórico del paso 4; el estado posterior se documenta por separado.
+
 ## Recursos de la PC
 
 Fuente: [inventario y cinco muestras](../evidencias/local/etapa-04-recursos.json), recogidas con `scripts/revisar_recursos.ps1`. Son observaciones sin generador de carga; la actividad habitual de Windows puede influir. No sustituyen las pruebas de carga del paso 8.
@@ -59,7 +61,7 @@ Resultado: [ensayo aprobado](../evidencias/local/etapa-04-recuperacion.json). El
 8. Se exportó la copia con `pg_dump` a un SQL versionado, incluidos los datos adicionales. Se detuvieron sus servicios, conservando contenedores, redes, volumen, configuración, snapshots y logs.
 9. Se reanudaron los servicios principales. Se comprobaron el volumen original, igualdad de todas las tablas/secuencias y `/ready` saludable en 8010.
 
-Se usó Docker ya instalado y las imágenes/caché disponibles; no se reinstalaron Windows ni Docker y no se simuló la pérdida del disco físico. Es recuperación **manual** en otra instancia local de PostgreSQL, más amplia que restaurar en otra base del mismo servidor. La recuperación automática de Kubernetes/Workers sigue pendiente en los pasos 5 y 8.
+Se usó Docker ya instalado y las imágenes/caché disponibles; no se reinstalaron Windows ni Docker y no se simuló la pérdida del disco físico. Es recuperación **manual** en otra instancia local de PostgreSQL. Posteriormente, el paso 5 comprobó la sustitución automática de un pod; el escenario integrado con Workers, carga y monitoreo del paso 8 sigue pendiente.
 
 Archivos conservados del ensayo:
 
@@ -76,7 +78,7 @@ Estos son modos de operación documentados; no se presentan como claves `profile
 | Trabajo normal | API y PostgreSQL principales, puerto 8010; cuotas conjuntas 768 MiB. | `iniciar-local.ps1`; al cerrar, `detener-local.ps1` respalda antes de detener. |
 | Ensayo de recuperación | Principal pausado; copia temporal en 8011 con las mismas cuotas. | El verificador exporta la copia, la detiene y reanuda el principal. Cada ejecución usa un volumen distinto. |
 | Reposo | Servicios detenidos. | SQL, logs, contenedores y volúmenes conservados; no se ejecutan borrados, `down -v` ni `prune`. |
-| Kubernetes/Spark/monitoreo | Todavía no implementados. | Preparación y pruebas por etapas en esta misma PC; viabilidad integrada pendiente. |
+| Kubernetes posterior del paso 5 | Perfil ya implementado; ver su documento. | Spark/monitoreo y viabilidad integrada siguen pendientes, con pruebas por etapas en esta PC. |
 
 Desde la raíz del repositorio, con el sistema principal iniciado:
 

@@ -19,7 +19,7 @@ Los diálogos permiten navegación por teclado, foco inicial y cierre con Escape
 
 - HTML, CSS, JavaScript y favicon locales en `sistema/api/app/static/`; sin compilación, fuentes externas, CDN ni nuevas dependencias de ejecución.
 - FastAPI sirve el documento en `/` y los recursos en `/assets/`; interfaz y API comparten origen/puerto. Se usa `StaticFiles` según la [documentación oficial](https://fastapi.tiangolo.com/tutorial/static-files/).
-- El antiguo resumen JSON de `/` queda disponible en `/api/v1`; `/docs` conserva la documentación técnica. API e imagen de aplicación: `0.3.0`.
+- El antiguo resumen JSON de `/` queda disponible en `/api/v1`; `/docs` conserva la documentación técnica. La interfaz se incorporó con API 0.3.0; la versión actual es 0.4.0 y sus dos réplicas se describen en [Kubernetes local](KUBERNETES_LOCAL.md).
 - Las vistas usan `#cursos`, `#alumnos` y `#matriculas`. Una recarga conserva la vista; filtros y selección son estado temporal de pantalla. Los datos persistentes se consultan nuevamente en PostgreSQL.
 - El contenido de alumnos/cursos se inserta como texto mediante DOM; los mensajes de validación se muestran en español. Las respuestas antiguas de búsqueda no reemplazan resultados de una solicitud más reciente.
 - No cambian tablas, migraciones, puerto 8010, cuotas ni aislamiento de PostgreSQL.
@@ -43,4 +43,4 @@ Para preparar más de una página de datos: `python -B scripts/preparar_datos_in
 
 Incidencias corregidas: el adorno del banner se ocultó en anchos menores a 450 px para evitar solapamientos; el indicador de conexión se actualiza tras una consulta satisfactoria al reintentar. La captura inicial estrecha se conserva para trazabilidad.
 
-La pausa/reanudación manual de PostgreSQL verifica mensajes y recuperación de consulta en la interfaz. No completa el módulo de recuperación automática ni demuestra disponibilidad ante el fallo físico de esta PC. Kubernetes, Spark, reportes, monitoreo y escalado siguen pendientes.
+La pausa/reanudación manual del paso 3 verifica mensajes y reintento. Después, el paso 5 incorporó Kubernetes y comprobó sustitución de un pod. Spark, reportes, monitoreo, escalado y las pruebas integradas del paso 8 siguen pendientes; ninguna de estas pruebas demuestra disponibilidad ante el fallo físico de la PC.

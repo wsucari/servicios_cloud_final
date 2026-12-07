@@ -3,6 +3,7 @@
 - `datasets/`: entradas, datos generados y resultados analíticos reproducibles.
 - `respaldos/`: exportaciones consistentes de PostgreSQL y metadatos de restauración.
 - `logs/`: actividad JSONL de la API, escrita directamente dentro del repositorio.
+- `logs/kubernetes/`: un JSONL por pod; se conserva aunque el pod sea sustituido. Los probes de salud/disponibilidad se excluyen como antes del dataset de actividad.
 - `recuperacion/<ejecucion>/`: configuración ficticia, snapshots, comandos, logs y SQL de cada copia independiente del ensayo de recuperación; incluye sus datos de prueba exclusivos.
 
 Todos estos archivos se versionan. PostgreSQL contiene el catálogo de tres cursos ficticios y las tablas de alumnos y matrículas añadidas en la migración 002. `respaldos/ultimo.json` identifica el último SQL y su SHA-256; se conservan también los anteriores.
@@ -14,3 +15,5 @@ El paso 4 añadió la recuperación en un PostgreSQL nuevo con volumen independi
 `datasets/pruebas-matriculas-*.json` conserva solicitudes ficticias usadas en las pruebas funcionales. Sus alumnos y matrículas se conservan también en la base y en los respaldos; no son datos reales de INUDI ni el dataset distribuido final.
 
 Los archivos físicos activos de PostgreSQL permanecen en el volumen Docker; los datos se conservan y recuperan mediante los SQL consistentes, el esquema, los scripts y la configuración versionados, no copiando archivos físicos abiertos. Ver [Sincronización](../docs/SINCRONIZACION.md).
+
+El paso 5 mantiene ese mismo PostgreSQL como fuente de las dos API en Kubernetes. Las pruebas añadieron cuatro alumnos y cuatro matrículas ficticios (uno por el verificador Kubernetes y tres por la regresión): principal con 32 de cada uno, exportado/restaurado. Esto no modifica la copia independiente del paso 4. Las cantidades son del cierre de esas pruebas, no un total fijo requerido por la guía.

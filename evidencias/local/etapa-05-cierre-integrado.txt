@@ -1,0 +1,7 @@
+{"formato": 1, "fecha_utc": "2026-12-07T15:56:56.113009+00:00", "archivo": "datos/respaldos/inudi-20261207T155656113009Z.sql", "sha256": "ff3ecb3f80d2a0a44e99a5edc619c272c714d1b677feb8ddd9bb1ecfc7f387e9", "bytes": 12833, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Kubernetes detenido; PostgreSQL, SQL, logs y nodo conservados. Para Compose: scripts/iniciar-local.ps1
+{"formato": 1, "fecha_utc": "2026-12-07T15:57:06.318941+00:00", "archivo": "datos/respaldos/inudi-20261207T155706318941Z.sql", "sha256": "2b5427594214284795b97320303d85b98e6e95174690d1d6fa5998bb8f86f3ab", "bytes": 12833, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+ Container inudi-local-api-1 Stopping 
+ Container inudi-local-api-1 Stopped 
+ Container inudi-local-postgres-1 Stopping 
+ Container inudi-local-postgres-1 Stopped 

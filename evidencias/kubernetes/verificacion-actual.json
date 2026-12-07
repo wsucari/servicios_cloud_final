@@ -1,0 +1,369 @@
+{
+  "fecha_utc": "2026-12-07T15:52:58.543696+00:00",
+  "aprobado": true,
+  "casos": [
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 22.878
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 36.899
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 34.362
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 16.783
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 30.246
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 33.843
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 33.487
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 33.981
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 33.635
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 15.456
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 16.579
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 17.041
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 34.897
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 17.611
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 29.611
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 16.8
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 15.749
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 38.184
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 31.537
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 34.299
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 17.228
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 16.383
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 31.63
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 23.642
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 37.295
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 65.896
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 69.877
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 30.597
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 39.489
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 25.689
+    },
+    {
+      "ruta": "/",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 5.992
+    },
+    {
+      "ruta": "/assets/styles.css",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 6.067
+    },
+    {
+      "ruta": "/assets/app.js",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 9.765
+    },
+    {
+      "ruta": "/assets/favicon.svg",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 5.885
+    },
+    {
+      "ruta": "/ready",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 15.395
+    },
+    {
+      "ruta": "/health",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 27.1
+    },
+    {
+      "ruta": "/api/v1/alumnos",
+      "estado": 201,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 77.289
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 15.904
+    },
+    {
+      "ruta": "/api/v1/matriculas",
+      "estado": 201,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 79.625
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-68bkt",
+      "ms": 67.64
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 21.582
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 76.945
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 18.398
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 26.417
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 16.532
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 17.093
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 31.878
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 27.906
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 25.149
+    },
+    {
+      "ruta": "/api/v1/matriculas/48",
+      "estado": 200,
+      "instancia": "matriculas-777b97996-n2zc8",
+      "ms": 45.265
+    },
+    {
+      "ruta": "/api/v1/matriculas",
+      "estado": 409,
+      "instancia": "matriculas-777b97996-4th4s",
+      "ms": 28.619
+    }
+  ],
+  "balanceo": {
+    "matriculas-777b97996-68bkt": 18,
+    "matriculas-777b97996-n2zc8": 12
+  },
+  "aislamiento_sonda": true,
+  "alumno_creado": {
+    "id": 48,
+    "nombres": "Alumno Kubernetes",
+    "apellidos": "Demo Local",
+    "email": "kubernetes.20261207155258543696@example.com",
+    "fecha_registro": "2026-12-07T15:53:04.307923Z",
+    "activo": true
+  },
+  "matricula_creada": {
+    "id": 48,
+    "alumno_id": 48,
+    "curso_id": 1,
+    "fecha": "2026-12-07T15:53:04.408988Z",
+    "estado": "ACTIVA",
+    "alumno_nombre": "Alumno Kubernetes Demo Local",
+    "alumno_email": "kubernetes.20261207155258543696@example.com",
+    "curso_codigo": "DEMO-INV",
+    "curso_nombre": "Investigación científica"
+  },
+  "reemplazo": {
+    "pod_eliminado": "matriculas-777b97996-68bkt",
+    "uid_eliminado": "9f16f9ed-957d-472a-8fe6-5f211de89315",
+    "pods_finales": [
+      "matriculas-777b97996-4th4s",
+      "matriculas-777b97996-n2zc8"
+    ],
+    "segundos": 8.622,
+    "solicitudes_durante": 10,
+    "datos_y_secuencias_iguales": true
+  },
+  "respaldo": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T15:53:15.737407+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T155315737407Z.sql",
+    "sha256": "7d867d3194613cb4ee42f480dfecb245fcf954f0e66ecaabdbb642d702d741dc",
+    "bytes": 12403,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "restauracion": {
+    "destino": "inudi_kubernetes_20261207155258543696",
+    "archivo": "datos/respaldos/inudi-20261207T155315737407Z.sql",
+    "sha256": "7d867d3194613cb4ee42f480dfecb245fcf954f0e66ecaabdbb642d702d741dc"
+  },
+  "filas_restauradas": {
+    "cursos": 3,
+    "alumnos": 29,
+    "matriculas": 29,
+    "esquema_migraciones": 1
+  },
+  "secuencias_restauradas_iguales": true,
+  "limite": "Un nodo fisico; prueba de sustitucion de pod sin estado. No demuestra perdida del host, escalado ni dashboards del paso 8."
+}
