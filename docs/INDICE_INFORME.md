@@ -103,3 +103,7 @@
 - Inventario de configuraciones y scripts.
 - Datos de prueba y explicación de su generación.
 - Evidencias complementarias y resultados detallados.
+
+## Material disponible para la sección 3
+
+[Diseño del data center](DISENO_DATA_CENTER.md), [comparación técnica y económica](COMPARACION_TECNICA_Y_ECONOMICA.md), [fuentes](FUENTES_DISENO.md), [tablas generadas](../datos/diseno/TABLAS.md) y [figuras](../evidencias/diseno/figuras/). Incorporar carga/crecimiento, reservas normales/degradadas, rack/red, energía/UPS/frío, CAPEX/OPEX a 36 meses, sensibilidad y límites. Diferenciar la propuesta empresarial de lo medido en la PC y no presentar compras, SLA o infraestructura cloud como ejecutados. El informe final y las diapositivas todavía no están generados.

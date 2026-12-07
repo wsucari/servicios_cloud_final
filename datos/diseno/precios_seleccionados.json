@@ -1,0 +1,145 @@
+[
+  {
+    "archivo": "tmp/diseno/azure-vm-precios.json",
+    "meterId": "17a4cba9-d983-5344-a8ef-ac7c8e0d34af",
+    "medidor": "D8s v5",
+    "producto": "Virtual Machines Dsv5 Series",
+    "precio": 0.384,
+    "unidad": "1 Hour",
+    "tramo_desde": 0,
+    "vigente_desde": "2021-11-01T00:00:00Z",
+    "region": "eastus"
+  },
+  {
+    "archivo": "tmp/diseno/azure-disco_p15.json",
+    "meterId": "3edf40c0-4da2-4e8e-8124-c845caeaf249",
+    "medidor": "P15 LRS Disk",
+    "producto": "Premium SSD Managed Disks",
+    "precio": 38.012142,
+    "unidad": "1/Month",
+    "tramo_desde": 0,
+    "vigente_desde": "2018-05-01T00:00:00Z",
+    "region": "eastus"
+  },
+  {
+    "archivo": "tmp/diseno/azure-disco_os.json",
+    "meterId": "d10d7086-9771-4cfa-b049-3287c97c5f1d",
+    "medidor": "E6 LRS Disk",
+    "producto": "Standard SSD Managed Disks",
+    "precio": 4.8,
+    "unidad": "1/Month",
+    "tramo_desde": 0,
+    "vigente_desde": "2019-01-01T00:00:00Z",
+    "region": "eastus"
+  },
+  {
+    "archivo": "tmp/diseno/azure-disco_os.json",
+    "meterId": "ce957933-8287-4f8b-83ee-53a5cbe056d9",
+    "medidor": "E6 LRS Disk Operations",
+    "producto": "Standard SSD Managed Disks",
+    "precio": 0.002,
+    "unidad": "10K",
+    "tramo_desde": 0,
+    "vigente_desde": "2018-11-01T00:00:00Z",
+    "region": "eastus"
+  },
+  {
+    "archivo": "tmp/diseno/azure-blob-hot.json",
+    "meterId": "8375a86c-cc34-458a-aaf1-c8e2caf3ea71",
+    "medidor": "Hot GRS Data Stored",
+    "producto": "General Block Blob v2",
+    "precio": 0.0458,
+    "unidad": "1 GB/Month",
+    "tramo_desde": 0,
+    "vigente_desde": "2017-02-03T00:00:00Z",
+    "region": "eastus"
+  },
+  {
+    "archivo": "tmp/diseno/azure-blob-hot.json",
+    "meterId": "7b5c8556-24e2-42bc-8f46-da45ac53aee4",
+    "medidor": "Hot GRS Write Operations",
+    "producto": "General Block Blob v2",
+    "precio": 0.1,
+    "unidad": "10K",
+    "tramo_desde": 0,
+    "vigente_desde": "2016-11-01T00:00:00Z",
+    "region": "eastus"
+  },
+  {
+    "archivo": "tmp/diseno/azure-blob-hot.json",
+    "meterId": "c5248cf8-ecba-4807-9304-6a8f14b5805a",
+    "medidor": "Hot Read Operations",
+    "producto": "General Block Blob v2",
+    "precio": 0.004,
+    "unidad": "10K",
+    "tramo_desde": 0,
+    "vigente_desde": "2016-11-01T00:00:00Z",
+    "region": "eastus"
+  },
+  {
+    "archivo": "tmp/diseno/azure-lb.json",
+    "meterId": "27827eb0-7f60-4928-940b-f5fe15e7a4cb",
+    "medidor": "Standard Included LB Rules and Outbound Rules",
+    "producto": "Load Balancer",
+    "precio": 0.025,
+    "unidad": "1 Hour",
+    "tramo_desde": 0,
+    "vigente_desde": "2018-04-11T00:00:00Z",
+    "region": "Global"
+  },
+  {
+    "archivo": "tmp/diseno/azure-lb.json",
+    "meterId": "dfc7cc11-fbe2-41c8-b6fa-24a574223938",
+    "medidor": "Standard Data Processed",
+    "producto": "Load Balancer",
+    "precio": 0.005,
+    "unidad": "1 GB",
+    "tramo_desde": 0,
+    "vigente_desde": "2018-04-11T00:00:00Z",
+    "region": "Global"
+  },
+  {
+    "archivo": "tmp/diseno/azure-nat.json",
+    "meterId": "ae30040a-67f5-485b-b0f4-a6ef50504d9c",
+    "medidor": "Standard Gateway",
+    "producto": "NAT Gateway",
+    "precio": 0.045,
+    "unidad": "1 Hour",
+    "tramo_desde": 0,
+    "vigente_desde": "2020-06-01T00:00:00Z",
+    "region": "Global"
+  },
+  {
+    "archivo": "tmp/diseno/azure-nat.json",
+    "meterId": "d32b6352-b66b-4c4c-8f21-60e94058e04d",
+    "medidor": "Standard Data Processed",
+    "producto": "NAT Gateway",
+    "precio": 0.045,
+    "unidad": "1 GB",
+    "tramo_desde": 0,
+    "vigente_desde": "2020-06-01T00:00:00Z",
+    "region": "Global"
+  },
+  {
+    "archivo": "tmp/diseno/azure-red.json",
+    "meterId": "9c150bf9-2bad-430e-a53c-c213804f49ef",
+    "medidor": "Standard IPv4 Static Public IP",
+    "producto": "IP Addresses",
+    "precio": 0.005,
+    "unidad": "1 Hour",
+    "tramo_desde": 0,
+    "vigente_desde": "2018-06-01T00:00:00Z",
+    "region": "eastus"
+  },
+  {
+    "archivo": "tmp/diseno/azure-bandwidth.json",
+    "meterId": "9995d93a-7d35-4d3f-9c69-7a7fea447ef4",
+    "medidor": "Standard Data Transfer Out",
+    "producto": "Rtn Preference: MGN",
+    "precio": 0.087,
+    "unidad": "1 GB",
+    "tramo_desde": 100,
+    "vigente_desde": "2022-05-01T00:00:00Z",
+    "region": "eastus"
+  }
+]

@@ -154,3 +154,16 @@ Configuración e imágenes fijadas en `config/monitoreo/`, Compose/RBAC en `infr
 `config/pruebas/carga.json`: 12 solicitudes/s, concurrencia máxima 8, timeout 3 s; fases 20/60/90/75/135 s. Política Prometheus GET [1m]: subir sobre 6/s durante 15 s, bajar bajo 1/s durante 45 s, enfriamiento 60 s; mínimo 2/máximo 3. Windows mínimo 512 MiB para crecer y 384 MiB para continuar; nodo máximo observado permitido 2048 MiB. Criterios: <=1 % errores, p95 <=1000 ms, >=90 % de envíos y recuperación <=60 s.
 
 `scripts/probar_carga_local.py` pausa Grafana, prueba una matrícula concurrente, lee, escala, elimina un pod, compara datos y restaura SQL; reanuda Grafana y deja dos réplicas al cerrar. `escalado_local.py --segundos 300` ejecuta solo política acotada; no lanzar simultáneamente. `graficar_pruebas.py` usa Matplotlib fijado en `config/pruebas/requirements-graficos.txt`, caché local en `tmp/graficos/`; exporta PNG/SVG sin versiones editoriales. [Resultados, capturas y límites](PRUEBAS_CARGA_Y_RECUPERACION.md).
+
+## Cálculo documental del paso 9
+
+Parámetros y presupuestos editables: [config/diseno/escenario.json](../config/diseno/escenario.json). Moneda USD, horizonte 36 meses, 730 h/mes, crecimiento 30 % anual, región de referencia East US. Tarifa eléctrica USD 0.18/kWh y costos por cotizar son hipótesis, no configuración activa del sistema.
+
+```powershell
+python -B scripts/calcular_diseno.py
+python -B scripts/graficar_diseno.py
+```
+
+El primer comando solo lee archivos y genera JSON/tablas Markdown en `datos/diseno/`; no consulta cuentas ni aprovisiona recursos. Consume las respuestas públicas archivadas en `tmp/diseno/`. El segundo usa la misma dependencia Matplotlib fijada en `config/pruebas/requirements-graficos.txt` y genera cuatro PNG/SVG en `evidencias/diseno/figuras/`. No se instala software adicional ni se requieren credenciales cloud. [Fuentes](FUENTES_DISENO.md), [resultados](../datos/diseno/TABLAS.md).
+
+Las capacidades, direcciones, puertos y equipos empresariales son propuestas; **no aplicarlos sobre Docker/Kubernetes local**. La configuración realmente ejecutada permanece en sus directorios anteriores. Para ampliar el horizonte de 36 meses se deben revisar crecimiento y reposiciones; el cálculo rechaza un periodo distinto sin esa revisión.

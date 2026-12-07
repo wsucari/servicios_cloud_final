@@ -79,7 +79,7 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`. La matrícu
 1. Completar revisión visual/capturas de seguimiento; monitoreo ya está implementado y probado por API, con recursos medidos.
 2. Comprobar capacidad de la pila futura: medición actual 7.83 GiB físicos y 3.74 GiB en Docker, con memoria libre de Windows ajustada; ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 3. Dimensionar la integración futura sobre el piloto K3s/k3d ya probado; modos Kubernetes, Compose, recuperación y reposo documentados en [Kubernetes local](KUBERNETES_LOCAL.md).
-4. Preparar diseño/comparación empresarial con fuentes y supuestos; carga/escalado/fallo ya cuentan con protocolo y resultados verificables.
+4. Integrar al informe el [diseño empresarial](DISENO_DATA_CENTER.md) y la [comparación a 36 meses](COMPARACION_TECNICA_Y_ECONOMICA.md), ya documentados; separar hipótesis, mediciones y precios. No se autoriza implementar ni comprar esa arquitectura.
 5. Definir integrantes y fecha calendario de entrega según la programación del curso.
 
 ## Seguimiento operativo
@@ -89,3 +89,7 @@ Solicitudes, respuesta, latencia, CPU/RAM por réplica y comprobación de dispon
 ## Carga y recuperación comprobadas
 
 [Protocolo y resultados](PRUEBAS_CARGA_Y_RECUPERACION.md): 2700 lecturas a 12/s, sin errores, p95 47/47/63 ms; controlador temporal Prometheus entre dos y tres réplicas, pod repuesto en 16.668 s, datos/secuencias preservados y SQL restaurado. Un alumno/matrícula ficticios añadidos y conservados: 36 de cada uno. Reporte analítico mantiene su corte anterior. No implica HPA permanente ni continuidad ante pérdida del host.
+
+## Escenario empresarial de referencia
+
+El paso 9 prepara un escenario distinto del volumen real de la PC: media inicial 2 solicitudes/s, pico 50/s, crecimiento anual 30 %, tres nodos lógicos 8 vCPU/32 GiB y objetivos de disponibilidad/recuperación sujetos a validación. [Diseño](DISENO_DATA_CENTER.md), [comparación](COMPARACION_TECNICA_Y_ECONOMICA.md) y [fuentes](FUENTES_DISENO.md). Es análisis documental; no cambia las funciones ni los límites de la aplicación ejecutada, no integra INUDI real ni añade servidores al proyecto.

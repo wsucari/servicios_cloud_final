@@ -1,10 +1,10 @@
 {
-  "fecha_utc": "2026-12-07T18:52:35.273942+00:00",
-  "directorio": "datos/respaldos/monitoreo/20261207T185229923358Z",
+  "fecha_utc": "2026-12-07T19:41:57.762658+00:00",
+  "directorio": "datos/respaldos/monitoreo/20261207T194147795364Z",
   "resultado": {
-    "archivos": 8,
-    "bytes_comprimidos": 2129437,
-    "sha256": "47b07bf9ade92098f4eafcc0882acd9b09a021a1a211d3e400bd3d4b5824277f"
+    "archivos": 11,
+    "bytes_comprimidos": 3179280,
+    "sha256": "51e7301504ba11bc525cae3b4018ce101df516230d9f1e1fd36cd08f419790a9"
   },
   "consistente_servicios_detenidos": true
 }

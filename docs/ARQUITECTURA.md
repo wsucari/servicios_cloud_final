@@ -53,7 +53,7 @@ La medición del paso 4 confirmó 7.83 GiB RAM física y 3.74 GiB visibles en Do
 
 Los Workers de Spark son dos contenedores con un ejecutor cada uno sobre esta PC. El procesamiento distribuido entre ellos no demuestra continuidad ante la pérdida física del host. El cálculo pausa la atención de matrículas y debe programarse como mantenimiento; no existe actualización analítica continua ni recuperación automática del trabajo por el script.
 
-La guía original pide un prototipo híbrido/cloud. Este laboratorio es la adaptación elegida por el usuario; la conformidad académica de ese cambio no está confirmada. La comparación económica con nube será documental.
+La guía original pide un prototipo híbrido/cloud. Este laboratorio es la adaptación elegida por el usuario; la conformidad académica de ese cambio no está confirmada. La [comparación económica con nube](COMPARACION_TECNICA_Y_ECONOMICA.md) está preparada como análisis documental, sin despliegue.
 
 ## Pruebas previstas
 
@@ -80,3 +80,9 @@ TSDB/WAL y SQLite se archivan completos con servicios detenidos; copia nueva con
 ## Escalado y fallo controlado
 
 Controlador local iniciado por comando consulta Prometheus y ajusta el Deployment 2–3; no es HPA ni proceso residente. Respeta frescura, enfriamiento y margen de Windows; réplicas conservan cuotas. En ensayo, Grafana se pausa para liberar memoria mientras Prometheus/Blackbox siguen capturando; al terminar vuelve a iniciarse. Se elimina un pod sin estado y Kubernetes lo reconcilia con otro UID; PostgreSQL permanece como única fuente. [Carga, métricas, datos y límites comprobados](PRUEBAS_CARGA_Y_RECUPERACION.md).
+
+## Diseño empresarial documental
+
+[Infraestructura física](DISENO_DATA_CENTER.md): tres hosts con una VM Kubernetes 8 vCPU/32 GiB por host, tres API/PostgreSQL/control, dos Workers, almacenamiento en espejo, redes A/B y respaldo externo. Se pausa Spark al perder un host; la base requeriría replicación y elección de primario con exclusión del anterior. [Alternativa Azure](COMPARACION_TECNICA_Y_ECONOMICA.md): tres VM del mismo presupuesto lógico en tres zonas, discos independientes y Blob GRS. La separación geográfica es mayor que la de una sala: no se afirma equivalencia de dominios de fallo.
+
+Las cuatro figuras están en [evidencias/diseno/figuras](../evidencias/diseno/figuras/). El único despliegue real sigue siendo esta PC, con PostgreSQL único y modos secuenciales; no se cambiaron sus réplicas, cuotas, red ni servicios por este diseño.

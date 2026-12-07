@@ -46,6 +46,9 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 | D040 | 2026-12-07 | Guardar protocolo antes del ensayo: 12 solicitudes/s, ocho operaciones máximas y criterios explícitos de error/latencia/recuperación. | Evitar criterios retrospectivos; conservar abortos y comprobar datos/SQL. | 2700 lecturas, 0 errores, recuperación 16.668 s; SQL idéntico |
 | D041 | 2026-12-07 | Pausar Grafana durante carga manteniendo Prometheus/Blackbox; cerrar Brave tras autorización adicional del usuario. | Primer intento sin margen de memoria; recuperar capacidad sin reducir umbrales ni modificar WSL. | Grafana reanudado; cierre de Brave registrado, variación del entorno declarada |
 | D042 | 2026-12-07 | Conservar capturas reales de Docker y figuras PNG/SVG derivadas de mediciones, con origen y límites. | Solicitud adicional de capturas para el informe; no fabricar una captura Grafana si el control no permite obtenerla. | Seis capturas (una de espera) y tres figuras en dos formatos; Grafana visual pendiente |
+| D043 | 2026-12-07 | Preparar diseño empresarial de tres hosts y comparación a 36 meses, solo documental; operación real continúa en esta PC. | Solicitud del paso 9; no comprar ni desplegar recursos. | Alcance documental confirmado; arquitectura empresarial propuesta sin implementar |
+| D044 | 2026-12-07 | Usar Azure East US Linux PAYG como referencia, misma carga y presupuesto lógico; declarar diferencias entre núcleos/vCPU y sala/zonas. | API pública reproducible sin cuenta; proveedor elegido para análisis, no exigido por docente. | Comparación preparada; ninguna contratación autorizada |
+| D045 | 2026-12-07 | Separar precios públicos de reservas por cotizar y fuentes descartadas; conservar JSON, cálculos y cuatro figuras PNG/SVG. | Trazabilidad y ausencia de cotización local completa; autonomía UPS y objetivos sujetos a validación. | Documentado; revisión numérica y visual registrada |
 
 ## Plantilla de nueva entrada
 

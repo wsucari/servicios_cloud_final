@@ -1,0 +1,107 @@
+warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ARQUITECTURA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/CONFIGURACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ESPECIFICACIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INDICE_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PLAN_DE_TRABAJO.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+{"formato": 1, "fecha_utc": "2026-12-07T19:41:41.222298+00:00", "archivo": "datos/respaldos/inudi-20261207T194141222298Z.sql", "sha256": "16cb05237e409d1d41b6cf6165306bd45521266d778d0350bbd4ac51060d7298", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-07T19:41:43.407671+00:00", "archivo": "datos/respaldos/inudi-20261207T194143407671Z.sql", "sha256": "25bd853f5443cd61bc7c86db3f871bf1ba14aeb9d9001189303cd812814ef7f0", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"fecha_utc": "2026-12-07T19:41:57.762658+00:00", "directorio": "datos/respaldos/monitoreo/20261207T194147795364Z", "resultado": {"archivos": 11, "bytes_comprimidos": 3179280, "sha256": "51e7301504ba11bc525cae3b4018ce101df516230d9f1e1fd36cd08f419790a9"}, "consistente_servicios_detenidos": true}
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk
+warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/monitoreo/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ARQUITECTURA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/CONFIGURACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ESPECIFICACIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INDICE_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PLAN_DE_TRABAJO.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/diseno/TABLAS.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/diseno/comparacion.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/diseno/dimensionamiento.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/diseno/entradas_sha256.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/diseno/fuentes.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/diseno/precios_seleccionados.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/figuras/comparacion-costos.svg', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/figuras/rack-y-energia.svg', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/figuras/topologia-cloud.svg', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/figuras/topologia-fisica.svg', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/indice-figuras.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/preparacion-sincronizacion.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/verificacion-calculos.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/verificacion-calculos.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T194142466308Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T194147472798Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T194142466308Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/diseno/azure-bandwidth.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/diseno/azure-blob-hot.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/diseno/azure-blob.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/diseno/azure-disco_os.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/diseno/azure-disco_p15.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/diseno/azure-lb.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/diseno/azure-nat.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/diseno/azure-red.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/diseno/azure-vm-precios.json', CRLF will be replaced by LF the next time Git touches it
+Archivos locales del proyecto: 629
+Archivos incluidos en el indice Git: 629
+Tamano local total: 165.72 MiB
+Correcto: todos los archivos locales estan incluidos en Git. Falta commit/push si hay cambios pendientes.
+M  README.md
+A  config/diseno/escenario.json
+A  datos/diseno/TABLAS.md
+A  datos/diseno/comparacion.json
+A  datos/diseno/dimensionamiento.json
+A  datos/diseno/entradas_sha256.json
+A  datos/diseno/fuentes.json
+A  datos/diseno/precios_seleccionados.json
+A  datos/respaldos/inudi-20261207T194141222298Z.sql
+A  datos/respaldos/inudi-20261207T194143407671Z.sql
+A  datos/respaldos/monitoreo/20261207T194147795364Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T194147795364Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T194147795364Z/monitoreo.tar.gz
+M  datos/respaldos/monitoreo/ultimo.json
+M  datos/respaldos/ultimo.json
+M  docs/ARQUITECTURA.md
+A  docs/COMPARACION_TECNICA_Y_ECONOMICA.md
+M  docs/CONFIGURACION.md
+M  docs/DECISIONES.md
+A  docs/DISENO_DATA_CENTER.md
+M  docs/ESPECIFICACIONES.md
+A  docs/FUENTES_DISENO.md
+M  docs/INDICE_INFORME.md
+M  docs/PLAN_DE_TRABAJO.md
+M  docs/REQUISITOS_Y_RUBRICA.md
+A  evidencias/diseno/figuras/comparacion-costos.png
+A  evidencias/diseno/figuras/comparacion-costos.svg
+A  evidencias/diseno/figuras/rack-y-energia.png
+A  evidencias/diseno/figuras/rack-y-energia.svg
+A  evidencias/diseno/figuras/topologia-cloud.png
+A  evidencias/diseno/figuras/topologia-cloud.svg
+A  evidencias/diseno/figuras/topologia-fisica.png
+A  evidencias/diseno/figuras/topologia-fisica.svg
+A  evidencias/diseno/indice-figuras.json
+AM evidencias/diseno/preparacion-sincronizacion.txt
+A  evidencias/diseno/verificacion-calculos.json
+A  evidencias/diseno/verificacion-calculos.txt
+A  evidencias/kubernetes/comandos-20261207T194142466308Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T194147472798Z.jsonl
+A  evidencias/kubernetes/estado-20261207T194142466308Z.json
+A  evidencias/kubernetes/eventos-20261207T194142466308Z.txt
+A  scripts/calcular_diseno.py
+A  scripts/graficar_diseno.py
+A  tmp/diseno/actualizar_documentacion.py
+A  tmp/diseno/azure-bandwidth.json
+A  tmp/diseno/azure-blob-hot.json
+A  tmp/diseno/azure-blob.json
+A  tmp/diseno/azure-disco_os.json
+A  tmp/diseno/azure-disco_p15.json
+A  tmp/diseno/azure-lb.json
+A  tmp/diseno/azure-nat.json
+A  tmp/diseno/azure-red.json
+A  tmp/diseno/azure-vm-precios.json
+A  tmp/diseno/verificar_calculos.py
+Preparacion terminada. No se creo commit ni se subieron cambios.

@@ -1,0 +1,38 @@
+[
+  {
+    "nombre": "comparacion-costos",
+    "origen": "Flujos de costos estimados en comparacion.json",
+    "inspeccion_visual": "Revisado en pantalla; texto y elementos completos. No es una captura de infraestructura.",
+    "archivos": {
+      "evidencias/diseno/figuras/comparacion-costos.png": "c304983a966257b1d38705ccace35829c2cfffb66c60921b68c31e165fdd3f3e",
+      "evidencias/diseno/figuras/comparacion-costos.svg": "ed22e7a05ca27691fc71ec4024c7271c2bbe52c634d800379d36b010a3b81614"
+    }
+  },
+  {
+    "nombre": "rack-y-energia",
+    "origen": "Diagrama propuesto",
+    "inspeccion_visual": "Revisado en pantalla; texto y elementos completos. No es una captura de infraestructura.",
+    "archivos": {
+      "evidencias/diseno/figuras/rack-y-energia.png": "249c02da5585c6208bc04f56b977990714003566d7cd457b5932b25149a1f9b7",
+      "evidencias/diseno/figuras/rack-y-energia.svg": "2e692e3bda9167470bea4e0ac19d577bf933fe563c26ce6e23acb8f346a654cd"
+    }
+  },
+  {
+    "nombre": "topologia-cloud",
+    "origen": "Diagrama propuesto",
+    "inspeccion_visual": "Revisado en pantalla; texto y elementos completos. No es una captura de infraestructura.",
+    "archivos": {
+      "evidencias/diseno/figuras/topologia-cloud.png": "a6916ee4e987ac7c6010bba928bf305562222be5108c3f9eb151a6d95e20a5ea",
+      "evidencias/diseno/figuras/topologia-cloud.svg": "4ef256c17ad1f1f295fb9d5d93ffd4125caab9fbaf3fdf355f447c5ba960afdd"
+    }
+  },
+  {
+    "nombre": "topologia-fisica",
+    "origen": "Diagrama propuesto",
+    "inspeccion_visual": "Revisado en pantalla; texto y elementos completos. No es una captura de infraestructura.",
+    "archivos": {
+      "evidencias/diseno/figuras/topologia-fisica.png": "1ac5a9197244ce5926cd45c6aa1b022c9492a276ebbb4189ea0f7439ad7f530c",
+      "evidencias/diseno/figuras/topologia-fisica.svg": "66dc6a2fb9a82ec95167654b10a412e61a5e15c30091cd6deae304d1610f31ff"
+    }
+  }
+]

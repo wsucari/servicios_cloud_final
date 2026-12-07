@@ -1,0 +1,209 @@
+{
+  "fecha_recopilacion": "2026-12-07",
+  "zona": "America/Lima",
+  "fuentes": [
+    {
+      "id": "F01",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Dell PowerEdge R360",
+          "https://www.dell.com/en-in/shop/ipovw/poweredge-r360"
+        ]
+      ],
+      "alcance": "Familia, 1U, CPU/memoria ECC, fuentes redundantes, rieles y conectividad. **No hay precio verificado del equipo completo**; USD 5000/unidad es una reserva por cotizar."
+    },
+    {
+      "id": "F02",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "MikroTik CRS309",
+          "https://mikrotik.com/product/crs309_1g_8s_in"
+        ]
+      ],
+      "alcance": "Ocho SFP+ 10 Gb/s, puerto de gestión y precio sugerido USD 269. No equivale a precio entregado en Perú."
+    },
+    {
+      "id": "F03",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Schneider Electric / APC SMT2200RMI2UC",
+          "https://www.se.com/uk/en/product/SMT2200RMI2UC/apc-smartups-line-interactive-2200va-rackmount-2u-230v-8x-iec-c13%201x-iec-c19-outlets-smartconnect-port%20smartslot-avr-lcd/"
+        ]
+      ],
+      "alcance": "2200 VA/1980 W, 230 V, 2U. No se ha verificado autonomía de 15 min a 900 W. No se usa el precio GBP en el presupuesto USD."
+    },
+    {
+      "id": "F04",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Newtown Spares, mismo SKU",
+          "https://www.newtownspares.com/smt2200rmi2uc/"
+        ]
+      ],
+      "alcance": "Referencia anunciada USD 1533.12/unidad. Condición, batería, garantía, impuestos y envío Perú por cotizar. El peso mostrado por el comercio es inconsistente y no se usa para diseño físico."
+    },
+    {
+      "id": "F05",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Azure Retail Prices API",
+          "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices"
+        ]
+      ],
+      "alcance": "Fuente de tarifas USD, Consumption, East US o Global. JSON originales y consultas en [tmp/diseno](../tmp/diseno/); selección con meterId y vigencia en [precios](../datos/diseno/precios_seleccionados.json)."
+    },
+    {
+      "id": "F06",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "VM Dsv5",
+          "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv5-series"
+        ]
+      ],
+      "alcance": "D8s_v5: 8 vCPU/32 GiB; sin disco temporal local."
+    },
+    {
+      "id": "F07",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Tipos de discos Azure",
+          "https://learn.microsoft.com/en-us/azure/virtual-machines/disks-types"
+        ],
+        [
+          "precios de discos",
+          "https://azure.microsoft.com/en-us/pricing/details/managed-disks/"
+        ]
+      ],
+      "alcance": "P15 256 GiB, 1100 IOPS base, 125 MB/s. Shared Disk Mount no aplicado; discos de montaje exclusivo."
+    },
+    {
+      "id": "F08",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Bandwidth Azure",
+          "https://azure.microsoft.com/en-us/pricing/details/bandwidth/"
+        ]
+      ],
+      "alcance": "Salida desde Norteamérica: 100 GB mensuales iniciales sin cargo y siguiente tramo USD 0.087/GB. GB de red en base decimal en el cálculo."
+    },
+    {
+      "id": "F09",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Costos y unidades Blob",
+          "https://learn.microsoft.com/en-us/azure/storage/common/storage-plan-manage-costs"
+        ],
+        [
+          "niveles de acceso",
+          "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview"
+        ]
+      ],
+      "alcance": "Capacidad en base 2; se selecciona Hot GRS para no aplicar permanencia Cool a archivos de corta retención."
+    },
+    {
+      "id": "F10",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Precios Blob",
+          "https://azure.microsoft.com/en-us/pricing/details/storage/blobs/"
+        ]
+      ],
+      "alcance": "La transferencia de georreplicación es un concepto adicional; **USD 0.03/GiB es una reserva**, no precio específico verificado."
+    },
+    {
+      "id": "F11",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Recurso NAT Gateway",
+          "https://learn.microsoft.com/en-us/azure/nat-gateway/nat-gateway-resource"
+        ]
+      ],
+      "alcance": "Standard zonal frente a StandardV2; se presupuestan tres Standard."
+    },
+    {
+      "id": "F12",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Zonas de disponibilidad Azure",
+          "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview"
+        ]
+      ],
+      "alcance": "Transferencia entre zonas de la misma región sin cargo. Prima sobre antiguos medidores aún presentes en la API."
+    },
+    {
+      "id": "F13",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Topologías HA Kubernetes",
+          "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/ha-topology/"
+        ]
+      ],
+      "alcance": "Tres miembros de control/etcd colocados; propuesta, no implementación nueva."
+    },
+    {
+      "id": "F14",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Replicación PostgreSQL",
+          "https://www.postgresql.org/docs/current/warm-standby.html"
+        ]
+      ],
+      "alcance": "Streaming, sincronía y límites del archivo de WAL; no demuestra failover ya configurado."
+    },
+    {
+      "id": "S01",
+      "consultado_fecha": "2026-12-07",
+      "zona": "America/Lima",
+      "referencias": [
+        [
+          "Supuestos editables",
+          "../config/diseno/escenario.json"
+        ]
+      ],
+      "alcance": "Carga, reserva de precios físicos, COP, tarifa eléctrica, personal, red, espacio, mantenimiento y objetivos. Son hipótesis propias sin cotización local."
+    }
+  ],
+  "consultas_sin_precio_utilizable": [
+    {
+      "url": "https://savemyserver.com/products/dell-poweredge-r360-8-bay-e2488-64gb-1920gb-ssd",
+      "resultado": "Redirige al catálogo; no se selecciona precio del servidor."
+    },
+    {
+      "url": "https://www.startech.com/en-us/server-management/rk2433bkm",
+      "resultado": "Sin precio verificable; rack del presupuesto es reserva por cotizar."
+    }
+  ],
+  "notas": [
+    "Los importes con S01 son hipótesis, no cotizaciones.",
+    "La consulta inicial VM carecía de hora propia; se conserva su contenido sin inventar timestamp.",
+    "El resto de consultas guarda consultado_utc cuando estaba disponible."
+  ]
+}

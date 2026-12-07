@@ -1,0 +1,42 @@
+{
+  "crecimiento_fin_mes_36": 2.197,
+  "pico_rps_fin": 109.85,
+  "api_cpu_requerida_supuesto": 3.138571428571429,
+  "logs_gib_fin": 32.58489990234375,
+  "bd_gib_estimados_fin": 7.618446350097656,
+  "alumnos_fin": 139900.0,
+  "matriculas_fin": 595760.0,
+  "normal_cpu": 17.5,
+  "normal_ram_gib": 75,
+  "degradado_cpu": 10.5,
+  "degradado_ram_gib": 37,
+  "backup_gib_con_margen": 1344.0,
+  "it_medio_w": 525,
+  "it_pico_w": 900,
+  "ups_requerido_w_por_ruta": 1125.0,
+  "ups_requerido_va_por_ruta": 1250.0,
+  "bateria_wh_por_ruta_teorica": 413.6029411764706,
+  "frio_btu_h_requerido": 5110.7953,
+  "instalacion_media_w": 837.7309782608696,
+  "pue_estimado": 1.5956780538302278,
+  "energia_kwh_mes": 611.5436141304348,
+  "wan_pico_mbps": 21.5973888,
+  "restaurar_100_gib_horas_70_mbps": 3.408704203174603,
+  "distribucion_normal_cpu_ram_datos_gib": [
+    [
+      6.5,
+      29,
+      170
+    ],
+    [
+      6.0,
+      27,
+      170
+    ],
+    [
+      5.0,
+      19,
+      190
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "config/diseno/escenario.json": "9dfb7e6f85fc4761f0211f47e3c8abc9191fa0abbca3fbeed0deccc5518d5306",
+  "scripts/calcular_diseno.py": "41c603d63b9566305ca3c06b047e416db015019d33aa7c877810e26b14c22f32",
+  "scripts/graficar_diseno.py": "695daf23fbb7c96b89e1ca4895e3017e8658a46bbeb256781279f61c1b81cb18",
+  "tmp/diseno/azure-bandwidth.json": "56844fecef75650a7974f29b65ec6ffe91336157db5c5b994491cf3a13f00467",
+  "tmp/diseno/azure-blob-hot.json": "e47d8a28693f08c579fb033709db700db6dc1fedaf9b89c0c32e3f665e75d009",
+  "tmp/diseno/azure-blob.json": "027f3b7109d4f0078ff1a26e025f4f9c90e23acb2837368818f1fb2e6a6b0c6b",
+  "tmp/diseno/azure-disco_os.json": "545af975c4586745b94b1ed8dd53397506a8c316a6255e5363c16a2abd0b796f",
+  "tmp/diseno/azure-disco_p15.json": "1a854d5f0663a0ba14949fa7351fa8323968b42c3cc3166cc2151fda5c19b95b",
+  "tmp/diseno/azure-lb.json": "a8dc7b03cffa7f923408af95a89757b0295c0a0184626d95e5d397331a9e8e90",
+  "tmp/diseno/azure-nat.json": "1a43b26c3c72530d5da50e4f8191e910885cafd338c505d30410a2778d897a53",
+  "tmp/diseno/azure-red.json": "b2021075bb777b093543ef3ad618158ba712e326a02d02130ded5085070961ed",
+  "tmp/diseno/azure-vm-precios.json": "684507d7bc277fa70e1819d747e0a0066bfed2e39fca522b753c2e009ffe1a3a"
+}
