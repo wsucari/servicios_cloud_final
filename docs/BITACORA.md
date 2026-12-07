@@ -162,6 +162,39 @@ La API queda disponible en `http://127.0.0.1:8010/docs`. Próximo paso funcional
 - Se ejecuta nuevamente el cierre completo: respaldo PostgreSQL actualizado, inclusión de todos los archivos, auditoría y verificación del hash remoto.
 - Esta sesión no modifica funcionalidades ni introduce `.gitignore`; conserva el historial y todos los respaldos anteriores.
 
+## 2026-12-07 - Ejecución completamente local y nuevo plan
+
+### Instrucción y alcance vigente
+
+- El usuario indicó que no se desplegará en nube y que todo se hará localmente; pidió una nueva anotación, estado y plan completo.
+- Se registra D021: API, interfaz, PostgreSQL, Kubernetes, Spark y monitoreo se ejecutarán en los equipos locales. No se crearán cuentas/créditos ni se contratará hosting.
+- Se mantiene GitHub para sincronizar archivos entre PC y laptop, según el acuerdo previo; no es un despliegue del sistema.
+- Se conserva el requisito híbrido/cloud de la guía original y se documenta la adaptación, sin atribuir al docente una aceptación no comprobada.
+- La comparación física/cloud se mantiene como cálculo teórico para el informe, sin aprovisionar recursos.
+
+### Estado revisado
+
+- Pasos 0 a 2 terminados: preparación/Git, API/catálogo y alumnos/matrículas sin duplicados.
+- Se revisó la evidencia del 2026-12-04: 34 casos aprobados, concurrencia y restauración. No se ejecutaron nuevamente esas pruebas en esta sesión.
+- El siguiente trabajo es el paso 3, interfaz web. Siguen pendientes capacidad/portabilidad real en laptop, Kubernetes local, Spark/reportes, métricas, escala/fallos y entregables.
+- Docker Desktop está apagado en esta revisión; no se afirma que la API esté actualmente en línea.
+
+### Documentación modificada
+
+- Plan completo reorganizado en pasos 0 a 10 con tareas, dependencias, criterios de cierre y estado real.
+- Plan anterior conservado íntegro en [Histórico 2026-12-04](historico/PLAN_DE_TRABAJO_2026-12-04.md).
+- Actualizados README, instrucciones permanentes, decisiones, especificaciones, arquitectura, configuración, matriz de requisitos, índice del informe y notas de sincronización.
+- Se retiraron del plan vigente las tareas de elegir proveedor, validar créditos y aprovisionar nube; D008 queda reemplazada por D021.
+- Se registra la medición pendiente de laptop y la falta de comprobación de que toda la pila quepa simultáneamente en la PC de 7.8 GiB. Repartir servicios por LAN es una opción a evaluar, no una implementación existente.
+
+### Datos y verificación
+
+- Sesión exclusiva de documentación: no se modificó código de aplicación, esquema, datasets ni datos de PostgreSQL.
+- Se validó el SHA-256 del respaldo existente [SQL del 2026-12-04](../datos/respaldos/inudi-20261204T215700103764Z.sql), identificado por `datos/respaldos/ultimo.json`: `46b1bc802de87b9f479b0f9b0f23d0d01d53044bcaa007ce129bcc68b869ac1b`.
+- No se generó un nuevo respaldo ni se afirma haber inspeccionado el contenido actual de un volumen Docker apagado.
+- Las verificaciones de cierre de esta documentación son enlaces/coherencia, ausencia de `.gitignore`, cobertura de archivos y comparación del commit local con el remoto al sincronizar. No se añaden pruebas que repitan la documentación.
+- Se conservan PDF, temporales, datos, respaldos e historial previos; no se realiza limpieza.
+
 ## Plantilla para nuevas sesiones
 
 ```text

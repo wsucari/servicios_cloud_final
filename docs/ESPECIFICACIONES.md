@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Estado: segunda etapa local implementada; catálogo, alumnos, matrículas y prevención de duplicados. Interfaz y módulos cloud pendientes. Fecha de registro: 2026-12-04, America/Lima.
+Estado: segunda etapa local implementada; catálogo, alumnos, matrículas y prevención de duplicados. Siguiente: interfaz web. Actualización de alcance: 2026-12-07, America/Lima; todos los componentes se ejecutarán en local.
 
 ## Caso empresarial
 
@@ -10,7 +10,7 @@ El prototipo se inspira en INUDI Perú como contexto educativo. Los fallos y vol
 
 ## Objetivo
 
-Implementar un módulo acotado de matrículas y análisis de actividad sobre una arquitectura cloud segmentada, contenerizada, escalable y monitoreada, y demostrar recuperación automática ante un fallo controlado.
+Implementar un módulo acotado de matrículas y análisis de actividad sobre un laboratorio local segmentado, contenerizado, escalable y monitoreado, y demostrar recuperación automática ante un fallo controlado. No se desplegará el sistema en proveedores cloud o hosting externo.
 
 ## Alcance funcional propuesto
 
@@ -27,9 +27,11 @@ Implementar un módulo acotado de matrículas y análisis de actividad sobre una
 
 Las pantallas iniciales propuestas son catálogo, registro/consulta de matrículas y reportes. La carga de datos históricos puede ser un script en lugar de una pantalla adicional.
 
-## Alcance técnico obligatorio
+## Requisitos originales y adaptación acordada
 
-La matriz completa está en [Requisitos y rúbrica](REQUISITOS_Y_RUBRICA.md). Deben integrarse red pública/privada, almacenamiento justificado, Docker, orquestación con réplicas, procesamiento distribuido real, métricas en una TSDB, dashboards, escalabilidad y recuperación automática.
+La guía pide un prototipo híbrido/cloud con red pública/privada, almacenamiento justificado, Docker, orquestación con réplicas, procesamiento distribuido, TSDB/dashboards, escalabilidad y recuperación automática. La matriz original se conserva en [Requisitos y rúbrica](REQUISITOS_Y_RUBRICA.md).
+
+Por instrucción del usuario del 2026-12-07, se implementarán los componentes en local. Las redes se describirán como redes del laboratorio, sin presentarlas como una VPC de proveedor. La aceptación académica de esta adaptación no está documentada. El cuadro físico/cloud se elaborará teóricamente, sin aprovisionamiento externo.
 
 La aplicación es el soporte para demostrar estas capacidades. Un formulario funcionando por sí solo no completa el proyecto.
 
@@ -67,13 +69,13 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos e
 - Utilizar datos de prueba y un entorno separado de la plataforma real.
 - No incluir inicialmente pagos reales, facturación, alojamiento de videos, certificados ni un LMS completo.
 - No conectar sistemas o bases de datos reales de INUDI como parte de esta planificación.
-- La interfaz, el lenguaje y el proveedor son decisiones de implementación; la guía no impone una marca o un framework.
+- La interfaz y el lenguaje son decisiones de implementación; la guía no impone un framework. Proveedores cloud, cuentas/créditos y hosting externo quedan fuera del alcance vigente.
 - El dimensionamiento empresarial del informe puede ser mayor que el prototipo, pero deben documentarse sus diferencias y correspondencia.
 
 ## Pendientes de definición
 
 1. Diseñar la interfaz de usuario para las operaciones ya disponibles en la API.
 2. Revisar capacidad de la laptop; PC revisada: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
-3. Elegir proveedor y comprobar créditos o presupuesto.
+3. Elegir distribución Kubernetes local y perfiles de ejecución después de medir recursos.
 4. Fijar dataset, métricas de éxito y alcance del fallo controlado.
 5. Definir integrantes y fecha calendario de entrega según la programación del curso.

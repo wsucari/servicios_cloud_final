@@ -4,6 +4,9 @@
 
 - Este repositorio corresponde al proyecto final del curso Servicios Cloud. La guía principal es `Proyecto_Final_Indicaciones.pdf`.
 - La propuesta académica es un prototipo de matrículas y análisis de actividad para una plataforma de cursos inspirada en INUDI Perú. No asumir acceso a su plataforma real ni modificar producción.
+- Decisión vigente del usuario, 2026-12-07: ejecutar todo el sistema y sus servicios en local. No desplegar en proveedores cloud ni hosting externo, ni crear cuentas, créditos o recursos de nube para este proyecto salvo nueva instrucción explícita.
+- Se mantiene GitHub para sincronizar los archivos entre PC y laptop; esto no constituye un despliegue del sistema. Docker, Kubernetes, Spark y monitoreo se planifican como laboratorio local.
+- La guía original pide un prototipo híbrido/cloud. Conservar esa exigencia y documentar la adaptación local; no afirmar que redes locales equivalen a una VPC ni que el docente ya aceptó el cambio.
 - Responder al usuario en español, de forma breve y concreta. Los detalles extensos deben guardarse en los documentos del repositorio.
 - Distinguir siempre requisitos de la guía, propuestas, decisiones confirmadas y elementos pendientes. No presentar una propuesta de arquitectura o proveedor como obligación del docente.
 - No generar sistemas adicionales ni infraestructura de pago sin una tarea que lo autorice. La documentación inicial no implica que la aplicación ya esté implementada.

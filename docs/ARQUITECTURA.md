@@ -1,6 +1,6 @@
 # Arquitectura propuesta
 
-Estado: arquitectura objetivo del proyecto; segunda etapa local implementada. El proveedor cloud y su dimensionamiento siguen pendientes. La configuración ejecutada se registra en [Configuración](CONFIGURACION.md).
+Estado: arquitectura objetivo local, por decisión del usuario del 2026-12-07; segunda etapa de la API implementada. No habrá despliegue en nube. El dimensionamiento de la pila local sigue pendiente. Ver [Configuración](CONFIGURACION.md) y [Plan completo](PLAN_DE_TRABAJO.md).
 
 ## Base local implementada
 
@@ -12,27 +12,27 @@ Relaciones implementadas: `alumnos (1) -> (N) matriculas (N) <- (1) cursos`. El 
 
 | Componente | Responsabilidad | Consideraciones |
 | --- | --- | --- |
-| Entrada pública y balanceo | Recibir tráfico del usuario y distribuirlo. | Mantener procesamiento y datos en la parte privada. |
+| Entrada local/LAN y balanceo | Recibir tráfico del usuario y distribuirlo. | Publicar solo la entrada necesaria y aislar procesamiento/datos dentro del laboratorio. |
 | Interfaz web | Consultar cursos, registrar matrículas y mostrar resultados. | Interfaz pequeña; no reconstruir un LMS completo. |
 | Servicio de matrículas | Validar y registrar operaciones. | Propuesta inicial: 2 réplicas sin estado, con recursos declarados. La cantidad no es una exigencia fija de la guía. |
 | Servicio de reportes | Exponer resultados agregados. | Separar consulta de resultados y ejecución del trabajo distribuido. |
 | PostgreSQL | Persistencia transaccional del prototipo. | Cursos, alumnos y matrículas implementados; integridad, respaldo y restauración a otra base local comprobados. |
-| Archivos de datos | Conservar datasets, exportaciones y resultados. | Seleccionar almacenamiento de objetos o mecanismo compartido según despliegue. |
+| Archivos de datos | Conservar datasets, exportaciones y resultados. | Carpetas/volúmenes compartidos locales, definidos según los hosts elegidos y respaldados en el repositorio. |
 | Spark Master + 2 Workers | Distribuir el análisis de matrículas y actividad. | Mostrar un trabajo distribuido, sus tareas y su DAG, no solo procesos encendidos. |
 | Prometheus y exportadores | Recolectar y almacenar métricas temporales. | Incluir métricas del host y de solicitudes de la aplicación. |
 | Grafana | Visualizar métricas y comportamiento de pruebas. | CPU, RAM, latencia y disponibilidad como mínimo. |
-| Kubernetes | Orquestación, réplicas y recuperación. | Distribuir cargas y reservar capacidad para las pruebas. |
+| Kubernetes local | Orquestación, réplicas y recuperación. | Elegir distribución según recursos, distribuir cargas y reservar margen para pruebas. |
 
 ## Flujo de datos propuesto
 
 ```mermaid
 flowchart TD
-    Usuario[Usuario de prueba] --> Entrada[Entrada publica y balanceo]
+    Usuario[Usuario de prueba] --> Entrada[Entrada local y balanceo]
     Entrada --> Web[Interfaz web]
     Web --> Matriculas[Servicio de matriculas con replicas]
     Matriculas --> BD[Base de datos persistente]
     BD --> Exportacion[Exportacion consistente de datos]
-    Historico[Dataset historico de prueba] --> Archivos[Archivos compartidos u objetos]
+    Historico[Dataset historico de prueba] --> Archivos[Archivos compartidos locales]
     Exportacion --> Archivos
     Archivos --> Spark[Spark Master y 2 Workers]
     Spark --> Resultados[Resultados analiticos]
@@ -43,13 +43,17 @@ flowchart TD
     Prometheus --> Grafana[Dashboards Grafana]
 ```
 
-Los componentes internos se colocarán en redes privadas o con aislamiento equivalente según la nube elegida. El diagrama muestra funciones lógicas; no representa todavía la topología implementada ni una máquina exclusiva por cada componente.
+Los componentes internos se colocarán en redes del laboratorio con aislamiento verificado. Son redes locales; no se presentan como subredes cloud de un proveedor. El diagrama muestra el objetivo lógico, no componentes que ya estén implementados ni una máquina exclusiva para cada servicio.
 
-## Despliegue pendiente
+## Integración local pendiente
 
-Se evaluarán cuentas y créditos antes de elegir proveedor. Las opciones discutidas fueron máquinas virtuales con Kubernetes ligero o Kubernetes administrado en una nube pública. Ninguna está contratada ni creada.
+Se descarta el aprovisionamiento de proveedores y la contratación de hosting. API, interfaz, PostgreSQL, Kubernetes, Spark, Prometheus y Grafana se ejecutarán sobre los equipos locales disponibles. GitHub conserva su función de sincronización de archivos, no de ejecución del sistema.
 
-El desarrollo local precederá al despliegue. Los Workers de Spark no equivalen necesariamente a máquinas virtuales adicionales: son parte del sistema de procesamiento y pueden ejecutarse en contenedores sobre los nodos del clúster.
+La PC revisada tiene aproximadamente 7.8 GiB RAM. Medir recursos antes de elegir distribución, número de nodos y perfiles. Si hace falta capacidad adicional, evaluar PC y laptop en LAN local, manteniendo una sola fuente de datos de negocio y procedimientos de persistencia/recuperación definidos. No hay capacidad ni topología multihost ya verificadas.
+
+Los Workers de Spark pueden ser procesos/contenedores sobre los nodos locales. Varios nodos contenedorizados en una PC comparten el fallo físico del host; una prueba de pérdida de réplica no demuestra continuidad ante la pérdida de esa PC.
+
+La guía original pide un prototipo híbrido/cloud. Este laboratorio es la adaptación elegida por el usuario; la conformidad académica de ese cambio no está confirmada. La comparación económica con nube será documental.
 
 ## Pruebas previstas
 

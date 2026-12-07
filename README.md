@@ -8,7 +8,9 @@ La propuesta de trabajo es un **prototipo de matrículas y análisis de activida
 
 El escenario académico simula alta demanda y fallos de servicios. No se afirma que la plataforma real de INUDI tenga esos problemas. Se utilizarán datos de prueba y un entorno independiente de producción.
 
-La aplicación estará acompañada por los cinco módulos de la guía: redes y almacenamiento; contenedores y orquestación; procesamiento distribuido; monitoreo, escalabilidad y resiliencia; y diseño de un data center físico con comparación económica frente a la nube.
+**Decisión vigente del 2026-12-07: toda la ejecución será local.** API, base de datos, futura interfaz, Kubernetes, Spark y monitoreo se desarrollarán en los equipos disponibles, sin hosting ni servicios cloud contratados. GitHub se mantiene para sincronizar archivos entre PC y laptop.
+
+Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento distribuido, monitoreo y resiliencia en un laboratorio local. El diseño físico y la comparación económica frente a nube serán documentales. La guía original pide despliegue híbrido/cloud: esta diferencia queda registrada, sin suponer aceptación del docente.
 
 ## Estado actual
 
@@ -19,8 +21,9 @@ La aplicación estará acompañada por los cinco módulos de la guía: redes y a
 - Documentación local de la API: <http://127.0.0.1:8010/docs>. Catálogo: <http://127.0.0.1:8010/api/v1/cursos>.
 - Respaldos SQL, restauración a otra base y logs locales guardados dentro del repositorio.
 - Los correos de alumnos son únicos y se normalizan; una matrícula alumno/curso no se duplica, incluso con solicitudes concurrentes.
-- La interfaz web del sistema y la autenticación siguen pendientes. Tampoco hay Kubernetes, Spark, monitoreo ni despliegue cloud implementados.
-- El proveedor de nube, los créditos disponibles, el presupuesto y el dimensionamiento están pendientes de validar.
+- **Siguiente paso: interfaz web** para utilizar desde pantallas los cursos, alumnos y matrículas ya disponibles en la API.
+- Kubernetes local, Spark, monitoreo, escalado, fallo controlado e informe siguen pendientes. La autenticación queda fuera del alcance mínimo actual.
+- El dimensionamiento y la prueba real en laptop siguen pendientes. Elegir proveedor, créditos y desplegar en nube dejaron de formar parte del plan.
 
 ## Por dónde empezar
 
@@ -64,6 +67,10 @@ Para detenerla conservando un respaldo:
 ```
 
 Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGURACION.md).
+
+## Ruta de trabajo actual
+
+Pasos 0 a 2 terminados: preparación, API/catálogo y alumnos/matrículas. Continúa el paso 3 (interfaz), luego capacidad/red/portabilidad, Kubernetes local, Spark/reportes, monitoreo, pruebas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
 
 ## Organización
 

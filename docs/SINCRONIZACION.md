@@ -6,6 +6,8 @@ Todo el trabajo necesario debe estar en este repositorio: PDF, documentación, c
 
 Git comparte archivos y su historial. No instala programas ni transporta automáticamente el estado interno de Docker, de un servidor cloud o de una base de datos.
 
+El alcance vigente del 2026-12-07 establece ejecución totalmente local. Se mantiene GitHub para sincronizar los archivos de ambos equipos; subir el repositorio no despliega el sistema ni sus servicios en la nube.
+
 ## Primera vez en otro equipo
 
 Elegir una carpeta de trabajo y clonar:
@@ -83,6 +85,12 @@ git push origin main
 ```
 
 Usar `main` mientras sea la rama elegida. Si no hay cambios nuevos, no hace falta crear otro commit. Una subida rechazada debe resolverse sin descartar el trabajo local.
+
+### Sesiones exclusivas de documentación con Docker apagado
+
+La regla permanente permite documentar que no se modificaron datos y qué respaldo se validó. Si la sesión solo cambia documentación y no accede ni escribe en PostgreSQL, puede conservarse el último SQL versionado, verificando su SHA-256 y registrando archivo/fecha en la bitácora. No se presenta como un respaldo recién exportado ni como comprobación del estado actual de un volumen apagado.
+
+En ese caso se puede usar `git add -f -A -- .`, la auditoría, commit y push manuales, con comprobación del hash remoto. El script habitual sigue exigiendo respaldo activo y no se modifica para omitirlo silenciosamente. Si hubo cambios en datos o no puede justificarse su ausencia, corresponde iniciar el entorno y exportar antes de declarar completa la sincronización de datos.
 
 ## Base de datos: respaldo y restauración implementados
 

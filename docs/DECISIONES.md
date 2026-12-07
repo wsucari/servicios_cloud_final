@@ -11,7 +11,7 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 | D005 | 2026-12-04 | Planificar un prototipo de matrículas y análisis de actividad inspirado en INUDI Perú. | Caso propuesto en la conversación para una plataforma educativa; el alcance exacto sigue ajustable. | Propuesta base |
 | D006 | 2026-12-04 | Usar datos de prueba y un entorno independiente de producción. | El trabajo es un prototipo académico; no se ha autorizado intervenir la plataforma real. | Base de planificación |
 | D007 | 2026-12-04 | Seguir la ruta Docker, Kubernetes, Spark, Prometheus y Grafana. | Alinea los cinco módulos de la guía con el material del curso. Son elecciones de implementación, no todas marcas obligatorias. | Propuesta |
-| D008 | 2026-12-04 | Elegir nube después de comprobar recursos, créditos y presupuesto. | No hay cuenta ni oferta verificada. AWS, Azure y Google Cloud se discutieron como alternativas. | Pendiente |
+| D008 | 2026-12-04 | Elegir nube después de comprobar recursos, créditos y presupuesto. | No hay cuenta ni oferta verificada. AWS, Azure y Google Cloud se discutieron como alternativas. | Reemplazada por D021 el 2026-12-07 |
 | D009 | 2026-12-04 | Exportar y restaurar la base de datos mediante respaldos versionados. | Git no transporta automáticamente datos dentro de un volumen Docker o un servidor de base de datos. | Implementada en etapa 1; detalle en D015 |
 | D010 | 2026-12-04 | No limpiar temporales ni excluir archivos por ser derivados. | El usuario quiere conservar también esos archivos. Los temporales de esta etapa quedan dentro del repositorio. | Confirmada |
 | D011 | 2026-12-04 | No crear ni conservar un `.gitignore` del proyecto, aunque esté vacío o solo contenga comentarios. | Aclaración del usuario: quiere incluir todo y no quiere ese archivo. Se eliminó y se amplió la regla permanente de D002. | Confirmada |
@@ -24,6 +24,9 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 | D018 | 2026-12-04 | Permitir una matrícula por alumno/curso con restricción UNIQUE y claves foráneas. | Petición del usuario de evitar duplicados. Se comprobó concurrencia de ocho solicitudes y rechazo SQL directo. | Implementada y probada |
 | D019 | 2026-12-04 | Actualizar bases con migraciones numeradas, inmutables después de aplicar, registradas con SHA-256. | Conservar cursos/datos en PC y laptop, sin reinicializar el volumen. Respaldar antes de cambiar y aplicar dentro de transacción. | Implementada y probada |
 | D020 | 2026-12-04 | Mantener por ahora matrícula ACTIVA sin cohortes, reingresos o anulación; fechas de API/filtros en UTC. | Alcance acotado de esta etapa. La interfaz y futuros cambios del proceso se abordarán después. | Aplicada |
+| D021 | 2026-12-07 | Ejecutar todo el sistema y sus componentes en local, sin desplegar en nube ni contratar hosting. | Instrucción explícita del usuario. Se mantiene GitHub para sincronizar archivos, según el acuerdo previo. Reemplaza D008. | Confirmada |
+| D022 | 2026-12-07 | Conservar la comparación física/cloud como análisis teórico y registrar la diferencia entre despliegue local y guía híbrida/cloud. | Mantener trazabilidad académica sin desplegar servicios externos ni afirmar aceptación docente no comprobada. | Planificada; aceptación académica no verificada |
+| D023 | 2026-12-07 | Dimensionar la pila local antes de integrar todos los servicios; evaluar uno o dos equipos en LAN según mediciones. | La PC tiene aproximadamente 7.8 GiB RAM; la laptop no está medida. No se garantiza que toda la pila quepa en un solo host. | Evaluación pendiente |
 
 ## Plantilla de nueva entrada
 

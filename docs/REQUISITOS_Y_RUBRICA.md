@@ -6,10 +6,26 @@ Fuente principal: [Guía y especificaciones del proyecto final](../Proyecto_Fina
 
 Estado: segunda etapa local implementada: catálogo, alumnos, matrículas e integridad. Hay avances parciales de contenedores, persistencia y repositorio; los módulos finales cloud/distribuidos siguen pendientes. Una explicación o un diagrama no sustituye la ejecución solicitada.
 
+## Adaptación acordada el 2026-12-07
+
+El usuario decidió ejecutar todo el sistema en local. No habrá despliegue ni contratación cloud. Se mantiene GitHub como medio de sincronización de archivos y se conserva la guía original sin modificaciones.
+
+La guía pide un prototipo híbrido/cloud; la aceptación académica de reemplazarlo por un laboratorio local no está comprobada. Esa diferencia debe declararse en informe y sustentación. El plan local continúa por instrucción del usuario, sin presentar esa adaptación como conformidad docente.
+
+| Exigencia original | Trabajo adoptado | Límite que se debe declarar |
+| --- | --- | --- |
+| Despliegue híbrido/cloud | Laboratorio ejecutado en los equipos locales disponibles. | No se demuestra despliegue en un proveedor ni una nube híbrida real. |
+| Subredes públicas/privadas | Redes del laboratorio, entrada controlada y aislamiento de servicios/datos. | Una red Docker o una política Kubernetes no es una VPC de proveedor. |
+| Modelos de despliegue/servicio | Explicación conceptual y justificación del laboratorio local. | No se presentan IaaS/PaaS contratados como servicios ejecutados. |
+| Comparativa física frente a nube | Dimensionamiento y comparación técnica/económica teóricos. | No requiere activar cuentas ni desplegar recursos externos. |
+| Orquestación, Spark, métricas y resiliencia | Implementación y pruebas reales en local. | Sus resultados no demuestran tolerancia a la pérdida física de un host si todo corre en él. |
+
+La matriz siguiente mantiene los requisitos originales y diferencia las brechas de alcance del trabajo local pendiente.
+
 | ID | Requisito de la guía | Evidencia que debe prepararse | Estado |
 | --- | --- | --- | --- |
-| R01 | Topología cloud con subredes públicas y privadas | Diagrama, configuración y pruebas de comunicación/aislamiento. | Pendiente |
-| R02 | Justificar modelo público/híbrido, servicios IaaS/PaaS/CaaS y almacenamiento | Decisiones técnicas que relacionen cada servicio con el caso y sus datos. | Pendiente |
+| R01 | Topología cloud con subredes públicas y privadas | Se planifica aislamiento local; no se implementará una VPC de proveedor. | Brecha de alcance; adaptación local pendiente |
+| R02 | Justificar modelo público/híbrido, servicios IaaS/PaaS/CaaS y almacenamiento | Justificación conceptual y del laboratorio; sin servicios cloud contratados. | Adaptación conceptual pendiente |
 | R03 | Contenedores Docker con cuotas explícitas de CPU, RAM, almacenamiento y red | API y PostgreSQL locales con CPU/RAM declaradas; faltan controles y evidencias completas del módulo. | Parcial |
 | R04 | Orquestación multicontenedor, Deployments, réplicas y balanceo | YAML o equivalente, estado del clúster y solicitudes atendidas por las réplicas. | Pendiente |
 | R05 | Clúster de procesamiento distribuido para transacciones o logs | Dataset, script, ejecución distribuida y resultados. La ruta propuesta es Spark Master + 2 Workers. | Pendiente |
@@ -18,7 +34,7 @@ Estado: segunda etapa local implementada: catálogo, alumnos, matrículas e inte
 | R08 | Políticas de escalabilidad y demostración de escalado | Política elegida, carga aplicada y registro de adaptación de recursos. | Pendiente |
 | R09 | Fallo controlado de Worker o réplica con recuperación automática | Secuencia antes/durante/después, comandos, métricas y tiempo de recuperación. | Pendiente |
 | R10 | Dimensionar data center: red, energía/UPS, climatización, cómputo y almacenamiento | Cálculos, supuestos, capacidades, equipos y esquema físico. | Pendiente |
-| R11 | Comparación técnica y económica de solución física y nube | Matriz con capacidades comparables, costos, periodo y fuentes de estimación. | Pendiente |
+| R11 | Comparación técnica y económica de solución física y nube | Matriz teórica con capacidades comparables, costos, periodo y fuentes; sin despliegue externo. | Pendiente |
 | R12 | Informe técnico completo | PDF o DOCX con la estructura indicada en [Índice del informe](INDICE_INFORME.md). | Pendiente |
 | R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | API de cursos/alumnos/matrículas, migración, pruebas, respaldos y configuración versionados; faltan los demás módulos y dataset final. | Parcial |
 | R14 | Presentación ejecutiva y sustentación | Máximo 10 diapositivas de alto contraste, demo en vivo con fallo y preguntas individuales. | Pendiente |
@@ -43,7 +59,7 @@ El proyecto equivale al 40 % del promedio final. Es grupal, de 3 a 4 integrantes
 - No exige un número fijo de registros, un proveedor cloud específico ni un framework web determinado.
 - No establece que todos los patrones, productos o ejercicios del curso deban implementarse.
 - La caída de una réplica y la caída de un nodo completo son ensayos distintos. Debe indicarse cuál se demuestra; no atribuir a uno resultados que no se probaron.
-- Los laboratorios locales sirven para desarrollar. La aceptación de una entrega completamente local no está confirmada por la guía, que pide un prototipo híbrido/cloud.
+- El laboratorio será la ejecución final elegida por el usuario. Su equivalencia académica con el prototipo híbrido/cloud no está confirmada por la guía; debe declararse como adaptación.
 
 ## Material de apoyo revisado
 

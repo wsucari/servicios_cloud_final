@@ -1,6 +1,6 @@
 # Registro de configuración
 
-Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin duplicados. No hay infraestructura cloud creada. La elección tecnológica se explica en [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md).
+Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin duplicados. Decisión del 2026-12-07: todos los servicios se ejecutarán en local, sin aprovisionamiento cloud. Ver [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md).
 
 ## Configuración conocida
 
@@ -27,12 +27,12 @@ Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin dupl
 | Base de datos | PostgreSQL 16.16, cliente psycopg 3.3.9 | Cursos, alumnos y matrículas; respaldo/restauración y secuencias verificados. |
 | Validación de correo | email-validator 2.4.0 y dnspython 2.9.2 | Utilizados por EmailStr; no hay envío de correos ni integración con cuentas reales. |
 | Contenedores | Docker Engine 29.8.0 y Compose 5.5.1 en esta PC | API y PostgreSQL locales; posteriores servicios todavía pendientes. |
-| Orquestación | Kubernetes | Distribución, nodos, manifiestos y almacenamiento. |
-| Procesamiento | Spark y PySpark, ruta Master + 2 Workers | Versión, cuotas, particiones, entrada/salida y modo de ejecución. |
-| Métricas | Prometheus y exportadores | Versiones, objetivos, consultas y retención. |
-| Dashboards | Grafana | Versión, fuente de datos, paneles y acceso. |
-| Nube | Sin elegir | Cuenta, elegibilidad de créditos, región, cuotas, costos y red. |
-| Aprovisionamiento | Archivos declarativos versionados | Evaluar Terraform u otra herramienta; Terraform no es obligación explícita de la guía. |
+| Orquestación | Kubernetes local | Distribución, nodos, manifiestos y almacenamiento según capacidad medida. |
+| Procesamiento | Spark/PySpark locales, Master + 2 Workers | Versión, cuotas, particiones y entradas/salidas compartidas. |
+| Métricas | Prometheus y exportadores locales | Versiones, objetivos, consultas y retención. |
+| Dashboards | Grafana local | Versión, fuente de datos, paneles y acceso. |
+| Despliegue externo | Fuera del alcance vigente | No crear cuentas/créditos, hosting ni recursos cloud. |
+| Aprovisionamiento | Compose y futuros YAML de Kubernetes local | Archivos declarativos versionados; no aprovisionamiento en un proveedor. |
 
 ## Entorno local ejecutable
 
@@ -42,7 +42,7 @@ Estado: etapa 2 local implementada con catálogo, alumnos y matrículas sin dupl
 - Documentación: `/docs`; salud: `/health`; disponibilidad del esquema: `/ready`; rutas de negocio: `/api/v1/cursos`, `/api/v1/alumnos`, `/api/v1/matriculas`. Ver [API local](API_LOCAL.md).
 - Base: `inudi_matriculas`; usuario local de prueba: `inudi_local`. La contraseña ficticia está en `config/local.env`.
 - PostgreSQL escucha solo en la red interna Docker, sin publicar 5432 al host.
-- Redes Compose: `entrada` y `datos`; `datos` tiene `internal: true`. Esto no sustituye todavía la VPC/subredes del despliegue cloud.
+- Redes Compose: `entrada` y `datos`; `datos` tiene `internal: true`. Es aislamiento local, no una VPC de proveedor. La diferencia con la guía se registra en la matriz de requisitos.
 - Cuotas locales: API 0.5 CPU y 256 MiB; PostgreSQL 1 CPU y 512 MiB. Cuotas de almacenamiento/red y escalado se desarrollarán en etapas posteriores.
 - Volumen: `inudi-local-postgres`; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`. Actualización sin reiniciar datos: `infraestructura/local/postgres/migraciones/002_alumnos_matriculas.sql`.
 - Imagen API: `inudi-matriculas-api:0.2.0`. Bases Python y PostgreSQL fijadas por digest en Dockerfile/Compose. Se conservan referencias históricas y las de la API actual en `evidencias/local/`.
@@ -82,7 +82,7 @@ FastAPI 0.165.1 con OpenTelemetry API 1.46.0 produjo inicialmente HTTP 500 en su
 
 - Versiones exactas de runtimes, dependencias, imágenes y herramientas.
 - Comandos para instalar, construir, iniciar, detener y verificar cada componente.
-- Puertos internos, entradas públicas, rutas, DNS y reglas de acceso.
+- Puertos internos, entradas localhost/LAN, rutas, DNS y reglas de acceso del laboratorio.
 - Cuotas y reservas de CPU, RAM, almacenamiento y red; mecanismo usado para aplicarlas.
 - Ubicación lógica de los datos, volúmenes, objetos y resultados.
 - Cadena de conexión de desarrollo portable, con credenciales de prueba cuando corresponda.
@@ -90,13 +90,13 @@ FastAPI 0.165.1 con OpenTelemetry API 1.46.0 produjo inicialmente HTTP 500 en su
 - Réplicas mínimas/máximas, métricas, umbrales y tiempos de escalado.
 - Frecuencia y retención de métricas y procedimiento de acceso a interfaces de monitoreo.
 - Fallo ensayado, objetivo de recuperación y recursos necesarios.
-- Crédito disponible, vigencia, servicios elegibles y consumo comprobado. No suponer que una cuenta dispone de una oferta hasta verificarla.
+- Capacidad y consumo efectivos de PC/laptop, perfiles de ejecución y costos estimados del laboratorio. Los precios cloud solo se consultarán para el cuadro comparativo teórico, sin contratar servicios.
 - Cómo exportar, identificar, restaurar y validar la base de datos antes de cambiar de equipo.
 
 ## Reglas de portabilidad
 
 Las configuraciones de desarrollo necesarias se guardarán en `config/` o en el componente correspondiente y se versionarán. Usar rutas relativas y variables de entorno. No depender de una unidad, un nombre de usuario o una carpeta particular de la PC.
 
-Las credenciales reales de nube se obtendrán de mecanismos de autenticación del equipo autorizado. Documentar sus nombres y procedimiento de acceso, sin registrar el valor secreto en la documentación.
+No se necesitan credenciales de proveedores cloud para el alcance vigente. La autenticación existente de GitHub sigue limitada a sincronizar archivos. No registrar valores secretos en la documentación.
 
 Los cambios de configuración deben enlazarse desde [Bitácora](BITACORA.md) y, si cambian una decisión de diseño, desde [Decisiones](DECISIONES.md).

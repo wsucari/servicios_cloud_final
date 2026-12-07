@@ -1,80 +1,168 @@
-# Plan de trabajo
+# Plan completo: sistema INUDI en local
 
-Las tareas se marcan únicamente con evidencia real. Fecha inicial: 2026-12-04, America/Lima.
+Actualizado: 2026-12-07, America/Lima. Plan anterior conservado en [Histórico 2026-12-04](historico/PLAN_DE_TRABAJO_2026-12-04.md).
 
-## Etapa 0: base del proyecto
+## Decisión vigente
 
-- [x] Revisar la guía principal y los 24 PDF recibidos.
-- [x] Conservar el repositorio Git, su historial y su remoto existentes.
-- [x] Documentar caso propuesto, requisitos, arquitectura y entregables.
-- [x] Establecer la política de versionar todo y registrar futuras anotaciones.
-- [x] Preparar carpetas para sistema, infraestructura, datos, evidencias y entregables.
-- [x] Verificar las herramientas de auditoría y sincronizar la documentación con el remoto.
+Todo el sistema y sus servicios se ejecutarán en local. No se contratarán ni desplegarán servicios en AWS, Azure, Google Cloud u otro hosting. Se mantiene GitHub para sincronizar archivos entre PC y laptop.
 
-## Etapa 1: decisiones y recursos
+Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido/cloud. La diferencia está registrada en [Requisitos y rúbrica](REQUISITOS_Y_RUBRICA.md); no se presupone aceptación del docente. La comparación física frente a nube se conserva como análisis documental, sin desplegar servicios externos.
 
-- [x] Iniciar el caso de matrículas y actividad de INUDI con primera etapa de catálogo y persistencia.
-- [x] Revisar RAM y CPU de la PC actual: aproximadamente 7.8 GiB y 12 procesadores lógicos.
-- [ ] Revisar capacidad y espacio de la laptop; completar dimensionamiento de ambos equipos.
-- [ ] Comprobar elegibilidad, restricciones y vigencia de créditos cloud.
-- [ ] Elegir proveedor y estimar el consumo antes de crear recursos.
-- [ ] Definir carga de prueba, dataset, criterios de éxito y alcance del fallo.
-- [ ] Registrar integrantes y fecha calendario de entrega.
+## En qué paso vamos
 
-## Etapa 2: aplicación local
+**Pasos 0, 1 y 2 terminados; siguiente: paso 3, interfaz web.** Las evidencias funcionales disponibles son del 2026-12-04: [34 casos aprobados](../evidencias/local/etapa-02.json), incluidas concurrencia y restauración. Revisar evidencia guardada no equivale a ejecutar nuevamente esas pruebas.
 
-- [x] Implementar API y catálogo persistente de cursos ficticios.
-- [x] Implementar alumnos, registro/consulta de matrículas y validación de duplicados, incluida concurrencia.
-- [x] Actualizar bases existentes con migración versionada sin reinicializar cursos.
-- [ ] Implementar la interfaz web sobre los endpoints locales.
-- [x] Preparar tres cursos iniciales reproducibles y logs locales de la API.
-- [ ] Generar dataset histórico para el procesamiento distribuido.
-- [x] Crear exportación y restauración SQL consistente dentro del repositorio.
-- [x] Integrar el respaldo consistente en la sincronización de Git.
-- [x] Verificar datos restaurados en otra base del servidor local.
-- [ ] Verificar el arranque y restauración reales en la laptop.
+| Paso | Trabajo | Estado | Resultado de salida |
+| --- | --- | --- | --- |
+| 0 | Documentación, Git y alcance | Hecho | Material, decisiones, bitácora y política de conservar todo. |
+| 1 | Base local y catálogo | Hecho | FastAPI/PostgreSQL en Docker, cursos y salud de servicios. |
+| 2 | Alumnos y matrículas | Hecho | Registro/consultas, filtros y duplicados protegidos por PostgreSQL. |
+| 3 | Interfaz web | Siguiente | Registrar y consultar desde pantallas del sistema. |
+| 4 | Recursos, red y portabilidad local | Parcial | Entorno reproducible y restauración real en laptop. |
+| 5 | Kubernetes local | Pendiente | Réplicas, balanceo, persistencia y aislamiento comprobados. |
+| 6 | Dataset, Spark y reportes | Pendiente | Master + 2 Workers, procesamiento y resultados en el sistema. |
+| 7 | Prometheus y Grafana locales | Pendiente | CPU, RAM, latencia y disponibilidad visibles. |
+| 8 | Escalabilidad y recuperación | Pendiente | Prueba de carga y recuperación automática documentadas. |
+| 9 | Diseño del data center y comparación | Pendiente | Cálculos físicos y comparación teórica con nube. |
+| 10 | Informe, presentación y sustentación | Pendiente | Entregables y demostración integrados. |
 
-## Etapa 3: contenedores y orquestación
+Los pasos 0 a 2 completados no significan que la mayor parte de la rúbrica esté cubierta: todavía faltan módulos de infraestructura, procesamiento y pruebas. No se asigna un porcentaje de avance sin un criterio acordado.
 
-- [x] Crear Dockerfile de la API y Compose local con PostgreSQL; documentar construcción/ejecución.
-- [ ] Contenerizar los demás componentes conforme se implementen.
-- [ ] Configurar y comprobar CPU, RAM, almacenamiento y red.
-- [ ] Preparar manifiestos, réplicas y balanceo.
-- [ ] Documentar la distribución de cargas y los datos persistentes.
+## Paso 0. Preparación y documentación - hecho
 
-## Etapa 4: procesamiento distribuido
+- [x] Revisar la guía y el material del curso.
+- [x] Preparar README, especificaciones, arquitectura, índice, bitácora y decisiones.
+- [x] Conservar Git, remoto e historial; incluir todos los archivos sin `.gitignore`.
+- [x] Registrar el cambio a ejecución completamente local.
 
-- [ ] Desplegar Spark Master y 2 Workers con cuotas declaradas.
-- [ ] Implementar el pipeline PySpark y el acceso al dataset.
-- [ ] Ejecutar con `spark-submit` y validar resultados.
-- [ ] Guardar evidencia de etapas, tareas, DAG y uso de memoria.
+## Paso 1. API y PostgreSQL - hecho
 
-## Etapa 5: monitoreo y resiliencia
+- [x] API FastAPI y PostgreSQL en contenedores con configuración portable.
+- [x] Catálogo de tres cursos ficticios y rutas de salud/disponibilidad.
+- [x] CPU/RAM locales declaradas, redes de entrada/datos y logs conservados.
+- [x] Exportación SQL, SHA-256 y restauración a otra base local.
 
-- [ ] Desplegar Prometheus, exportadores y Grafana.
-- [ ] Instrumentar CPU, RAM, latencia y disponibilidad.
-- [ ] Definir y ejecutar la política de escalabilidad con carga controlada.
-- [ ] Ejecutar el fallo controlado y medir recuperación automática.
-- [ ] Conservar resultados, comandos y capturas antes/durante/después.
+## Paso 2. Alumnos y matrículas - hecho
 
-## Etapa 6: nube y red
+- [x] Registrar y consultar alumnos con correo validado, normalizado y único.
+- [x] Registrar y consultar matrículas por alumno y curso, sin duplicados.
+- [x] Validar referencias, actividad, filtros y paginación.
+- [x] Proteger integridad con transacciones, claves foráneas y UNIQUE.
+- [x] Actualizar el esquema con migración versionada sin reinicializar cursos.
+- [x] Probar solicitudes simultáneas, rechazo SQL directo, respaldo/restauración y secuencias.
 
-- [ ] Aprovisionar red y componentes en el proveedor elegido.
-- [ ] Verificar segmentación pública/privada y acceso al almacenamiento.
-- [ ] Desplegar la versión integrada y repetir las pruebas necesarias.
-- [ ] Registrar consumo, costos y procedimiento de cierre de recursos.
+## Paso 3. Interfaz web - próximo trabajo
 
-## Etapa 7: data center e informe
+Tecnología propuesta vigente: HTML, CSS y JavaScript sobre la API actual.
 
-- [ ] Dimensionar red, cómputo, almacenamiento, energía/UPS y climatización.
-- [ ] Comparar solución física y nube con supuestos equivalentes.
-- [ ] Completar el informe usando evidencias reales.
-- [ ] Auditar cada requisito y registrar limitaciones.
+- [ ] Diseñar navegación y pantallas de cursos, alumnos y matrículas.
+- [ ] Mostrar el catálogo desde datos reales de la API.
+- [ ] Crear formulario/listado de alumnos con búsqueda y validaciones visibles.
+- [ ] Crear matrícula seleccionando alumno y curso; presentar el resultado y explicar un conflicto 409.
+- [ ] Listar y filtrar matrículas desde la API.
+- [ ] Manejar carga, listas vacías, errores de validación y servicio no disponible.
+- [ ] Presentar fechas en America/Lima, conservando el contrato UTC de la API.
+- [ ] Verificar el flujo completo en navegador y conservar capturas reales.
 
-## Etapa 8: entrega y sustentación
+Criterio de salida: completar una matrícula desde las pantallas y comprobar que repetirla no crea otro registro. La documentación `/docs` no sustituye estas pantallas. Los reportes analíticos se añadirán en el paso 6, cuando existan resultados de Spark.
 
-- [ ] Preparar un máximo de 10 diapositivas de alto contraste.
-- [ ] Preparar y ensayar la demo en vivo, incluido el fallo controlado.
-- [ ] Verificar que los integrantes pueden explicar las decisiones.
-- [ ] Probar recuperación del repositorio y de los datos en el segundo equipo.
-- [ ] Subir los entregables antes de la sesión 35 de la semana 18.
+## Paso 4. Capacidad, red y portabilidad - parcial
+
+- [x] PC revisada: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
+- [x] Scripts de inicio, migración, respaldo, restauración y sincronización.
+- [x] Restauración verificada en otra base del servidor local.
+- [ ] Revisar RAM, CPU y espacio disponible en la laptop y actualizar medición de la PC.
+- [ ] Medir consumo de los servicios y reservar capacidad para recuperación y pruebas.
+- [ ] Probar clon, inicio y restauración reales en la laptop; comparar filas y secuencias.
+- [ ] Definir puertos, DNS y conectividad permitida entre servicios; verificar aislamiento de datos.
+- [ ] Documentar límites efectivos de CPU, RAM, almacenamiento y red según el runtime; señalar los que no se puedan aplicar.
+- [ ] Definir perfiles de ejecución y comandos de inicio/cierre que conserven todos los datos.
+
+No está comprobado que la pila completa de Kubernetes, Spark y monitoreo quepa simultáneamente en esta PC. Si la medición muestra recursos insuficientes, evaluar repartir servicios entre PC y laptop por una LAN local, manteniendo una sola fuente de datos de negocio. Git transporta respaldos, no replica una base activa en tiempo real.
+
+## Paso 5. Orquestación local
+
+- [ ] Elegir la distribución Kubernetes local después de medir recursos; no usar un servicio administrado externo.
+- [ ] Preparar manifiestos, configuración y arranque reproducible dentro del repositorio.
+- [ ] Definir acceso del clúster a PostgreSQL y persistencia sin crear una segunda base divergente.
+- [ ] Desplegar réplicas del servicio de matrículas y configurar balanceo.
+- [ ] Incorporar sondas de salud/disponibilidad, recursos y políticas de aislamiento.
+- [ ] Comprobar distribución de solicitudes y conservación de datos tras recrear una réplica.
+- [ ] Guardar comandos, topología y estados reales del clúster.
+
+Criterio de salida: réplicas atendiendo detrás de una entrada estable en local. Varios nodos contenedorizados en una sola PC comparten el mismo punto de fallo físico; no demuestran continuidad ante la pérdida de esa PC.
+
+## Paso 6. Datos, Spark y reportes
+
+- [ ] Definir esquema, semilla y volumen de un dataset ficticio de matrículas y actividad.
+- [ ] Exportar o generar entradas reproducibles, sin datos de producción.
+- [ ] Desplegar Spark Master + 2 Workers locales con acceso al mismo dataset y cuotas medidas.
+- [ ] Implementar PySpark: matrículas por curso, actividad por horario y resumen de errores según los datos disponibles.
+- [ ] Ejecutar con `spark-submit` y comprobar resultados frente a un conjunto de referencia.
+- [ ] Conservar DAG, etapas, tareas distribuidas y uso de memoria; no limitar evidencia a procesos encendidos.
+- [ ] Guardar entradas, scripts, salidas y registros dentro del repositorio.
+- [ ] Exponer resultados mediante API y añadir una pantalla de reportes.
+
+Criterio de salida: trabajo realmente distribuido y resultados verificables consultables desde el sistema. La guía no fija una cantidad obligatoria de registros; el tamaño se justificará con el caso y los recursos.
+
+## Paso 7. Monitoreo local
+
+- [ ] Añadir Prometheus y exportadores con configuración y retención documentadas.
+- [ ] Instrumentar la API y los recursos del entorno.
+- [ ] Crear paneles Grafana de CPU, RAM, latencia y disponibilidad; añadir tráfico/errores para interpretar las pruebas.
+- [ ] Verificar que las métricas corresponden a los servicios ejecutados.
+- [ ] Conservar configuración de paneles, datos/evidencias y comandos de recuperación.
+
+Criterio de salida: métricas almacenadas en TSDB y dashboards con actividad real del prototipo.
+
+## Paso 8. Carga, escalabilidad y fallo controlado
+
+- [ ] Definir carga, duración, métricas, umbrales y criterios de éxito antes de ensayar.
+- [ ] Implementar la política de escalado elegida según la capacidad disponible y observar su actuación.
+- [ ] Registrar comportamiento sin carga y con carga: réplicas, latencia, errores y recursos.
+- [ ] Detener una réplica de aplicación o un Worker y observar recuperación automática.
+- [ ] Medir el tiempo de recuperación y verificar integridad de matrículas/resultados.
+- [ ] Guardar evidencia antes/durante/después y documentar fallos, correcciones y límites.
+
+La primera prueba propuesta es sobre una réplica de aplicación. La caída de Worker o de un equipo completo es una extensión que se ensayará solo si la arquitectura preparada permite demostrarla. No se requiere afirmar recuperación de fallos que no se probaron.
+
+## Paso 9. Data center y comparación documental
+
+- [ ] Definir carga empresarial, crecimiento y disponibilidad objetivo del caso INUDI.
+- [ ] Dimensionar cómputo, RAM, almacenamiento, red y redundancia.
+- [ ] Calcular energía, UPS/respaldo y climatización, con supuestos y unidades.
+- [ ] Preparar diagramas de la solución física y distinguirla del tamaño del laboratorio.
+- [ ] Comparar técnicamente y económicamente infraestructura física con una alternativa cloud teórica, usando cargas y periodos equivalentes.
+- [ ] Registrar fuentes y fechas de precios cuando se elabore el cálculo; distinguir gasto real del laboratorio de estimaciones.
+
+Este paso produce documentos y cálculos: no compra hardware, no crea cuentas cloud ni despliega servidores externos.
+
+## Paso 10. Informe y sustentación
+
+- [ ] Completar el [índice del informe](INDICE_INFORME.md) con decisiones y evidencias de cada paso.
+- [ ] Explicar la ejecución exclusivamente local y su diferencia con el despliegue híbrido/cloud pedido por la guía.
+- [ ] Auditar la [matriz de requisitos](REQUISITOS_Y_RUBRICA.md), separando lo probado, lo adaptado y lo pendiente.
+- [ ] Generar el informe PDF o DOCX final.
+- [ ] Preparar máximo 10 diapositivas de alto contraste y guion de demostración.
+- [ ] Ensayar matrícula, procesamiento distribuido, dashboards, escalado y fallo controlado.
+- [ ] Comprobar que los integrantes pueden explicar sus decisiones y resultados.
+- [ ] Revisar repositorio/respaldos y entregar en la plataforma educativa según el calendario del curso.
+
+## Forma de trabajo en todos los pasos
+
+- Actualizar bitácora, decisiones, configuración y matriz junto con cada avance.
+- Conservar código, SQL, datasets, salidas, logs, capturas y temporales; sin `.gitignore`.
+- Respaldar datos modificados y comprobar que los archivos estén incluidos en Git y en el remoto al sincronizar.
+- No marcar tareas terminadas por tener archivos de configuración sin haberlas ejecutado y probado.
+- Documentar límites de un laboratorio sobre uno o dos equipos sin atribuirle disponibilidad de producción.
+
+No se fijan fechas ni horas de trabajo por paso: falta confirmar la fecha de entrega y la disponibilidad del equipo. Las tareas de diseño físico e informe pueden avanzar en paralelo, pero las conclusiones de rendimiento deben basarse en pruebas reales.
+
+## Pendientes administrativos
+
+- [ ] Completar integrantes y fecha calendario de entrega; la guía solo indica sesión 35, semana 18.
+- [ ] Registrar expresamente cualquier indicación académica sobre la adaptación local que se reciba, sin suponerla de antemano.
+
+## Fuera del alcance mínimo actual
+
+Despliegue o contratación cloud, integración con INUDI real, pagos, alojamiento de videos, certificados, cohortes/reingresos y un LMS completo. Autenticación y otras ampliaciones solo se incorporarán si se solicita ampliar el alcance del prototipo.

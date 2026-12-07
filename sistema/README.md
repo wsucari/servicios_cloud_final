@@ -2,6 +2,8 @@
 
 El prototipo de [Especificaciones](../docs/ESPECIFICACIONES.md) se construye por etapas. La base actual es Python/FastAPI y PostgreSQL en Docker Compose; la interfaz propuesta será HTML/CSS/JavaScript. La guía no obliga a usar un framework web particular: ver [Tecnología y lineamientos](../docs/TECNOLOGIA_Y_LINEAMIENTOS.md).
 
+Decisión del 2026-12-07: el sistema y sus componentes se ejecutarán completamente en local; no se publicarán en hosting ni proveedores cloud. Se mantiene GitHub para sincronizar archivos. El siguiente paso es la interfaz web; ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
+
 ## Qué funciona ahora
 
 - API versión `0.2.0` y documentación OpenAPI.

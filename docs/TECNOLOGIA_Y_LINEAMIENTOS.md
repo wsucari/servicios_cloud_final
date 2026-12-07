@@ -2,11 +2,15 @@
 
 Fecha de decisión: 2026-12-04, America/Lima. Corresponde al inicio local solicitado por el usuario.
 
+Actualización 2026-12-07: todos los componentes se ejecutarán en local; se descarta el despliegue en proveedores cloud y hosting externo. GitHub sigue sirviendo para sincronizar archivos. El [plan vigente](PLAN_DE_TRABAJO.md) reemplaza las antiguas tareas de elegir proveedor/créditos.
+
 ## Qué fija la guía
 
 La [guía del proyecto](../Proyecto_Final_Indicaciones.pdf) no obliga a usar Python, PHP, Java, Node.js, React ni un framework web específico. Tampoco exige reconstruir una plataforma educativa completa.
 
 Sí exige integrar contenedores Docker con recursos definidos, orquestación con réplicas y balanceo, procesamiento distribuido, redes segmentadas, monitoreo con TSDB y dashboards, escalabilidad, recuperación automática y el diseño/comparación de infraestructura física frente a nube. La ruta elegida debe permitir demostrar esos requisitos.
+
+La guía también pide despliegue híbrido/cloud. La elección actual de laboratorio local es una adaptación del usuario, no una aceptación docente comprobada. Se documentará esa diferencia sin alterar el PDF original.
 
 ## Tecnología elegida para avanzar
 
@@ -16,7 +20,7 @@ Sí exige integrar contenedores Docker con recursos definidos, orquestación con
 | Base de datos | PostgreSQL 16 | Datos relacionales, restricciones y exportación/restauración mediante herramientas del motor. |
 | Interfaz del sistema | HTML, CSS y JavaScript | Propuesta para las siguientes etapas: interfaz ligera y sin compilación inicial. Todavía no implementada. |
 | Entorno local | Docker Compose | Iniciar API y base de datos de forma reproducible en ambos equipos. No sustituye la posterior demostración de Kubernetes. |
-| Etapas cloud posteriores | Kubernetes, Spark/PySpark, Prometheus y Grafana | Ruta alineada con el material del curso y las evidencias de la guía. Todavía pendientes. |
+| Infraestructura local posterior | Kubernetes, Spark/PySpark, Prometheus y Grafana locales | Tecnologías alineadas con el curso; ejecución en PC/laptop, todavía pendiente. |
 
 Estas son decisiones de implementación del proyecto, no marcas impuestas por el docente. Se pueden revisar y registrar como nuevas decisiones si el usuario cambia la tecnología.
 
@@ -35,7 +39,7 @@ El puerto 8000 ya estaba ocupado por otro proceso. La API se publica en `127.0.0
 3. Fijar dependencias y referencias de imágenes, y documentar sus versiones verificadas.
 4. Registrar avances reales por etapas, sin marcar como terminado todo el proyecto por tener la API encendida.
 5. Exportar la base de datos antes de sincronizar y probar su restauración. Versionar también SQL, configuración de desarrollo y logs.
-6. Construir por etapas: catálogo; alumnos/matrículas; interfaz; módulos cloud. Catálogo y alumnos/matrículas ya están implementados.
+6. Construir por etapas: catálogo; alumnos/matrículas; interfaz; orquestación/procesamiento/monitoreo locales. Catálogo y alumnos/matrículas ya están implementados.
 7. Conservar todas las anotaciones, evidencias y temporales, sin crear `.gitignore`.
 
 ## Referencias técnicas consultadas

@@ -2,6 +2,8 @@
 
 Base: sección 4.1 de [la guía](../Proyecto_Final_Indicaciones.pdf). Los cinco capítulos principales corresponden a su estructura; las subsecciones organizan el desarrollo propuesto para INUDI.
 
+Actualización 2026-12-07: la ejecución será completamente local. El capítulo 2 adapta el apartado de arquitectura cloud de la guía a un laboratorio local y explica esa diferencia; no se afirma despliegue externo ni aceptación académica no documentada.
+
 ## 1. Carátula y resumen ejecutivo
 
 1.1. Curso, docente, integrantes y fecha.
@@ -10,17 +12,17 @@ Base: sección 4.1 de [la guía](../Proyecto_Final_Indicaciones.pdf). Los cinco 
 
 1.3. Problema simulado, necesidades y objetivos.
 
-1.4. Alcance del prototipo y diferencia frente al sistema real.
+1.4. Alcance local, diferencia frente al sistema real y adaptación del despliegue pedido en la guía.
 
 1.5. Resumen de la solución y resultados obtenidos.
 
-## 2. Arquitectura de la solución cloud
+## 2. Arquitectura de la solución: laboratorio local
 
 2.1. Requerimientos funcionales y técnicos.
 
-2.2. Modelo de despliegue y modelos de servicio elegidos.
+2.2. Modelo de ejecución local y correspondencia conceptual con modelos de servicio.
 
-2.3. Diagrama de red, direccionamiento, subredes públicas/privadas y accesos.
+2.3. Topología, direccionamiento, accesos y aislamiento de redes locales; diferencias frente a subredes cloud.
 
 2.4. Servicios de aplicación, contenedores, clúster, réplicas y balanceo.
 
@@ -31,6 +33,8 @@ Base: sección 4.1 de [la guía](../Proyecto_Final_Indicaciones.pdf). Los cinco 
 2.7. Monitoreo, escalabilidad y patrones cloud aplicados.
 
 2.8. Justificación de decisiones y puntos únicos de fallo identificados.
+
+2.9. Capacidad de los equipos, distribución de servicios y límites del laboratorio.
 
 ## 3. Diseño de data center empresarial
 
@@ -48,13 +52,13 @@ Base: sección 4.1 de [la guía](../Proyecto_Final_Indicaciones.pdf). Los cinco 
 
 3.7. Esquema de la infraestructura física propuesta.
 
-3.8. Matriz técnica y económica de solución física frente a nube.
+3.8. Matriz técnica y económica teórica de solución física frente a nube, sin despliegue externo.
 
 3.9. Fuentes, periodo de comparación y límites de la estimación.
 
 ## 4. Bitácora de implementación y pruebas de resiliencia
 
-4.1. Entorno, versiones y procedimiento reproducible de despliegue.
+4.1. Entorno, versiones y procedimiento reproducible de despliegue local.
 
 4.2. Comandos, migraciones de base de datos y configuración de contenedores y orquestación.
 
@@ -74,7 +78,7 @@ Base: sección 4.1 de [la guía](../Proyecto_Final_Indicaciones.pdf). Los cinco 
 
 ## 5. Conclusiones y recomendaciones técnicas
 
-5.1. Cumplimiento de objetivos y requisitos.
+5.1. Cumplimiento comprobado de objetivos/requisitos, adaptaciones y brechas de alcance.
 
 5.2. Rendimiento y latencia observados.
 
