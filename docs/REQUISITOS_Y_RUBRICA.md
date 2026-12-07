@@ -8,6 +8,8 @@ Estado: tercera etapa local implementada: pantallas de cursos, alumnos y matríc
 
 ## Adaptación acordada el 2026-12-07
 
+El paso 4 comprobó [recursos](../evidencias/local/etapa-04-recursos.json), aislamiento y [recuperación manual en contenedores/volumen nuevos](../evidencias/local/etapa-04-recuperacion.json). Se conservó intacto el principal. No completa R09 de recuperación automática ni demuestra que la pila futura quepa simultáneamente; ver [alcance y límites del ensayo](RECURSOS_Y_RECUPERACION_LOCAL.md).
+
 El usuario decidió ejecutar todo el sistema en esta única PC. No habrá despliegue ni contratación cloud. Se mantiene GitHub para versionar todos los archivos y se conserva la guía original sin modificaciones.
 
 La aclaración de una sola PC queda registrada en D024; ver [revisión documental y del respaldo existente](../evidencias/local/revision-pc-unica-2026-12-07.txt). Esta revisión no ejecuta nuevamente pruebas funcionales ni completa módulos pendientes.
@@ -26,9 +28,9 @@ La matriz siguiente mantiene los requisitos originales y diferencia las brechas 
 
 | ID | Requisito de la guía | Evidencia que debe prepararse | Estado |
 | --- | --- | --- | --- |
-| R01 | Topología cloud con subredes públicas y privadas | Se planifica aislamiento local; no se implementará una VPC de proveedor. | Brecha de alcance; adaptación local pendiente |
+| R01 | Topología cloud con subredes públicas y privadas | Aislamiento local comprobado: API accede a PostgreSQL y sonda en entrada no; no se implementará una VPC de proveedor. | Brecha de alcance cloud; aislamiento local probado |
 | R02 | Justificar modelo público/híbrido, servicios IaaS/PaaS/CaaS y almacenamiento | Justificación conceptual y del laboratorio; sin servicios cloud contratados. | Adaptación conceptual pendiente |
-| R03 | Contenedores Docker con cuotas explícitas de CPU, RAM, almacenamiento y red | API y PostgreSQL locales con CPU/RAM declaradas; faltan controles y evidencias completas del módulo. | Parcial |
+| R03 | Contenedores Docker con cuotas explícitas de CPU, RAM, almacenamiento y red | CPU/RAM/PIDs inspeccionados y cgroup de API leído; muestras de consumo conservadas. No hay cuotas de espacio/IOPS/tasa de red configuradas. | Parcial |
 | R04 | Orquestación multicontenedor, Deployments, réplicas y balanceo | YAML o equivalente, estado del clúster y solicitudes atendidas por las réplicas. | Pendiente |
 | R05 | Clúster de procesamiento distribuido para transacciones o logs | Dataset, script, ejecución distribuida y resultados. La ruta propuesta es Spark Master + 2 Workers. | Pendiente |
 | R06 | Evidenciar ejecución, DAG y cómputo in-memory | `spark-submit`, interfaz del trabajo, etapas/tareas, plan físico y uso de memoria según la implementación. | Pendiente |

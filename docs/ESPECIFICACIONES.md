@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Estado: tercera etapa local implementada; pantallas de cursos, alumnos y matrículas con prevención de duplicados. Siguiente: recursos y recuperación local. Actualización de alcance: 2026-12-07, America/Lima; todos los componentes se ejecutarán en esta única PC.
+Estado: pantallas de cursos, alumnos y matrículas implementadas y paso 4 de recursos/red/recuperación local comprobado. Siguiente: Kubernetes local. Actualización: 2026-12-07, America/Lima; todos los componentes se ejecutarán en esta única PC.
 
 ## Caso empresarial
 
@@ -74,8 +74,8 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`, definidos e
 
 ## Pendientes de definición
 
-1. Medir consumo de la aplicación con interfaz y preparar su integración local con los módulos pendientes.
-2. Actualizar la medición de capacidad de esta PC y medir consumo por servicio; referencia anterior: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
-3. Elegir distribución Kubernetes local y perfiles de ejecución después de medir recursos.
+1. Preparar el piloto Kubernetes local y medir su consumo antes de integrar los módulos pendientes.
+2. Comprobar capacidad de la pila futura: medición actual 7.83 GiB físicos y 3.74 GiB en Docker, con memoria libre de Windows ajustada; ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
+3. Elegir distribución Kubernetes local, nodos y cuotas con mediciones nuevas; modos normal/recuperación/reposo del sistema actual ya definidos y verificados.
 4. Fijar dataset, métricas de éxito y alcance del fallo controlado.
 5. Definir integrantes y fecha calendario de entrega según la programación del curso.

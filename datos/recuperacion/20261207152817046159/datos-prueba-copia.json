@@ -1,0 +1,21 @@
+{
+  "alumno": {
+    "id": 48,
+    "nombres": "Recuperación",
+    "apellidos": "Demo Local",
+    "email": "recuperacion.20261207152817046159@example.com",
+    "fecha_registro": "2026-12-07T15:28:57.864650Z",
+    "activo": true
+  },
+  "matricula": {
+    "id": 48,
+    "alumno_id": 48,
+    "curso_id": 1,
+    "fecha": "2026-12-07T15:28:57.885969Z",
+    "estado": "ACTIVA",
+    "alumno_nombre": "Recuperación Demo Local",
+    "alumno_email": "recuperacion.20261207152817046159@example.com",
+    "curso_codigo": "DEMO-INV",
+    "curso_nombre": "Investigación científica"
+  }
+}

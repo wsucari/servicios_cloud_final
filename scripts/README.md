@@ -12,6 +12,8 @@
 | `verificar_matriculas.py` | Prueba alumnos/matrículas, duplicados concurrentes y por SQL, filtros y restauración de datos/secuencias; conserva datos y evidencias de cada ejecución. |
 | `verificar_interfaz.py` | Comprueba seis recursos/rutas HTTP de la interfaz y restaura todas las tablas/secuencias en otra base de esta PC; no sustituye las pruebas visuales. |
 | `preparar_datos_interfaz.py` | Añade y conserva 21 alumnos y 21 matrículas ficticios para comprobar paginación; registra dataset y genera respaldo. No hace falta ejecutarlo para usar el sistema. |
+| `revisar_recursos.ps1` | Inventaría CPU/RAM/discos/runtime, cuotas, cgroup API y cinco muestras de consumo (2–10 con `-Muestras`); conserva última medición e histórico JSON. |
+| `verificar_recuperacion_local.py` | Requiere principal iniciado; comprueba aislamiento, lo pausa, recupera en un volumen nuevo y localhost:8011, compara tablas/secuencias y prueba altas/duplicados. Exporta y detiene la copia, reanuda el principal intacto y conserva todos los artefactos. `--puerto` permite otro puerto libre. |
 
 Usar desde la raíz según [Sincronización](../docs/SINCRONIZACION.md). Los scripts conservan rutas relativas al repositorio para permitir recuperación local sin depender de una unidad o nombre de carpeta particular.
 

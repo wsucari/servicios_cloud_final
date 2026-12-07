@@ -1,0 +1,55 @@
+services:
+  postgres:
+    image: postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?}
+      POSTGRES_USER: ${POSTGRES_USER:?}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+    command: ["postgres", "-c", "max_connections=30", "-c", "shared_buffers=64MB"]
+    volumes:
+      - recuperacion_data:/var/lib/postgresql/data
+    networks: [datos]
+    cpus: 1.0
+    mem_limit: 512m
+    pids_limit: 100
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: "no"
+  api:
+    image: inudi-matriculas-api:0.3.0
+    build:
+      context: ../../sistema/api
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_DB: ${POSTGRES_DB:?}
+      POSTGRES_USER: ${POSTGRES_USER:?}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      APP_LOG_FILE: /datos/logs/api.jsonl
+    ports:
+      - "127.0.0.1:${RECUPERACION_PUERTO:?}:8000"
+    volumes:
+      - ${RECUPERACION_LOGS:?}:/datos/logs
+    networks: [entrada, datos]
+    cpus: 0.5
+    mem_limit: 256m
+    pids_limit: 100
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: "no"
+volumes:
+  recuperacion_data:
+    name: ${RECUPERACION_VOLUMEN:?}
+networks:
+  entrada: {}
+  datos:
+    internal: true

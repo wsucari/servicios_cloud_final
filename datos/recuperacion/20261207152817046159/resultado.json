@@ -1,0 +1,51 @@
+{
+  "fecha_utc": "2026-12-07T15:28:17.046159+00:00",
+  "ejecucion": "20261207152817046159",
+  "aprobado": true,
+  "limite": "Ensayo manual en una sola PC con Docker instalado e imagenes/cache disponibles; no es reinstalacion de Windows/Docker, tolerancia al fallo fisico ni recuperacion automatica.",
+  "proyecto_copia": "inudi-recuperacion-20261207152817046159",
+  "volumen_copia": "inudi-recuperacion-20261207152817046159-postgres",
+  "puerto_copia": 8011,
+  "archivos": "datos/recuperacion/20261207152817046159",
+  "volumen_principal": "inudi-local-postgres",
+  "red": {
+    "dns_tcp_api_postgres": true,
+    "datos_internal": true,
+    "postgres_sin_puerto_host": true,
+    "api_solo_loopback": true,
+    "desde_solo_entrada": {
+      "dns_bloqueado": true,
+      "tcp_bloqueado": true
+    },
+    "contenedor_sonda_conservado": "inudi-red-20261207152817046159"
+  },
+  "respaldo_origen": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T15:28:32.262467+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T152832262467Z.sql",
+    "sha256": "20f136cae021435451697cb643e6554794cc03229cd61bb254650446575907f9",
+    "bytes": 12250,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "segundos_hasta_api_recuperada": 23.405,
+  "filas_restauradas": {
+    "cursos": 3,
+    "alumnos": 28,
+    "matriculas": 28,
+    "esquema_migraciones": 1
+  },
+  "tablas_secuencias_migraciones_iguales": true,
+  "alta_y_duplicados_copia": true,
+  "ids_nuevos_copia": {
+    "alumno": 48,
+    "matricula": 48
+  },
+  "respaldo_copia": {
+    "archivo": "datos/recuperacion/20261207152817046159/respaldo-recuperado.sql",
+    "sha256": "b2f579f5f09b2923911d000284f9ea9531cffc6f14b1a85cd21c0b9bbc2db9bd",
+    "bytes": 12400
+  },
+  "principal_reiniciado_sin_cambios": true,
+  "errores_cierre": []
+}

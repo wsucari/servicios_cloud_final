@@ -1,8 +1,8 @@
 {
   "formato": 1,
-  "fecha_utc": "2026-12-07T15:21:09.587453+00:00",
-  "archivo": "datos/respaldos/inudi-20261207T152109587453Z.sql",
-  "sha256": "908c56a43f3dbf9c6d0057152044ed84f95af5343c7cfaa902ba8bdced1be055",
+  "fecha_utc": "2026-12-07T15:36:34.926118+00:00",
+  "archivo": "datos/respaldos/inudi-20261207T153634926118Z.sql",
+  "sha256": "376487dab381cbed17a7d4000fe5c6d4c6a2c95f78c1de70e54609671819a500",
   "bytes": 12250,
   "base_origen": "inudi_matriculas",
   "motor": "psql (PostgreSQL) 16.16"

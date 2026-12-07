@@ -2,7 +2,7 @@
 
 El prototipo de [Especificaciones](../docs/ESPECIFICACIONES.md) se construye por etapas. La base actual es Python/FastAPI y PostgreSQL en Docker Compose; las pantallas son HTML/CSS/JavaScript locales. La guía no obliga a usar un framework web particular: ver [Tecnología y lineamientos](../docs/TECNOLOGIA_Y_LINEAMIENTOS.md).
 
-Decisión del 2026-12-07: el sistema y sus componentes se ejecutarán completamente en esta única PC; no se publicarán en hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. El siguiente paso es medir recursos y preparar la integración local; ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
+Decisión del 2026-12-07: el sistema y sus componentes se ejecutarán completamente en esta única PC; no se publicarán en hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. El paso 4 de recursos/red/recuperación está verificado; el siguiente es Kubernetes local. Ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
 
 ## Qué funciona ahora
 
@@ -32,8 +32,8 @@ python -B scripts/verificar_interfaz.py
 .\scripts\sincronizar.ps1 -Mensaje 'Avance del sistema local'
 ```
 
-El verificador conserva datos ficticios y prueba duplicados secuenciales/concurrentes, restricciones SQL, filtros y restauración completa en otra base del mismo servidor en esta PC. Queda pendiente verificar la recreación completa en un entorno local independiente sin alterar el volumen actual. Ver [Configuración](../docs/CONFIGURACION.md) y [Sincronización](../docs/SINCRONIZACION.md).
+El verificador conserva datos ficticios y prueba duplicados secuenciales/concurrentes, restricciones SQL, filtros y restauración en otra base del mismo servidor. El paso 4 también comprobó un PostgreSQL/API con contenedores y volumen nuevos sin alterar el principal. Ver [Recursos y recuperación](../docs/RECURSOS_Y_RECUPERACION_LOCAL.md), [Configuración](../docs/CONFIGURACION.md) y [Sincronización](../docs/SINCRONIZACION.md).
 
 ## Siguiente etapa
 
-Medir recursos y verificar recuperación local antes de integrar Kubernetes, Spark y monitoreo. Mantener respaldos, logs, documentación y bitácora actualizados junto con cada cambio.
+Preparar Kubernetes local con mediciones nuevas y cuotas ajustadas; la pila simultánea de Kubernetes, Spark y monitoreo todavía no está validada. Mantener respaldos, logs, documentación y bitácora actualizados junto con cada cambio.

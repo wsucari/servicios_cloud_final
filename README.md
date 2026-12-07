@@ -19,12 +19,13 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 - Git y remoto existentes conservados: <https://github.com/wsucari/servicios_cloud_final>.
 - **Etapa 3 local implementada:** pantallas de cursos, alumnos y matrículas sobre FastAPI y PostgreSQL en Docker Compose.
 - **Abrir el sistema:** <http://127.0.0.1:8010/>. Documentación de la API: <http://127.0.0.1:8010/docs>.
-- Respaldos SQL, restauración a otra base y logs locales guardados dentro del repositorio.
+- Respaldos SQL, logs y recuperación verificada en contenedores y volumen nuevos de esta PC; archivos del ensayo conservados dentro del repositorio.
 - Los correos de alumnos son únicos y se normalizan; una matrícula alumno/curso no se duplica, incluso con solicitudes concurrentes.
 - Pantallas con búsqueda, registro, filtros, paginación, avisos de duplicados y fechas en Lima. Ver [uso y pruebas de la interfaz](docs/INTERFAZ_LOCAL.md).
-- **Siguiente paso: medir recursos y preparar la integración local** de los módulos restantes.
+- **Paso 4 completado:** recursos medidos, aislamiento de red comprobado y recuperación local independiente verificada. Ver [recursos y recuperación](docs/RECURSOS_Y_RECUPERACION_LOCAL.md).
+- **Siguiente paso: Kubernetes local**, ajustando el piloto a los recursos disponibles.
 - Kubernetes local, Spark, monitoreo, escalado, fallo controlado e informe siguen pendientes. La autenticación queda fuera del alcance mínimo actual.
-- Falta medir la capacidad necesaria para integrar los servicios en esta PC. No se planifica un segundo equipo ni despliegue externo.
+- Medición: 7.83 GiB RAM física y 3.74 GiB visibles en Docker; memoria libre de Windows ajustada. La pila completa todavía no está integrada ni dimensionada mediante pruebas. No se planifica un segundo equipo ni despliegue externo.
 
 ## Por dónde empezar
 
@@ -33,6 +34,7 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 | [Tecnología y lineamientos](docs/TECNOLOGIA_Y_LINEAMIENTOS.md) | Qué impone la guía y qué tecnologías elegimos para empezar. |
 | [API local](docs/API_LOCAL.md) | Cómo registrar alumnos y matrículas y cómo se evitan los duplicados. |
 | [Pantallas locales](docs/INTERFAZ_LOCAL.md) | Uso de cursos, alumnos y matrículas, capturas y pruebas. |
+| [Recursos y recuperación](docs/RECURSOS_Y_RECUPERACION_LOCAL.md) | Capacidad medida, red, cuotas y ensayo con volumen independiente. |
 | [Especificaciones](docs/ESPECIFICACIONES.md) | Caso empresarial, alcance, funciones y datos del prototipo. |
 | [Requisitos y rúbrica](docs/REQUISITOS_Y_RUBRICA.md) | Obligaciones de la guía, puntajes y evidencias necesarias. |
 | [Arquitectura](docs/ARQUITECTURA.md) | Componentes propuestos y relaciones entre ellos. |
@@ -73,7 +75,7 @@ Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGU
 
 ## Ruta de trabajo actual
 
-Pasos 0 a 3 terminados: preparación, API/catálogo, alumnos/matrículas e interfaz. Continúa el paso 4 (capacidad/red/recuperación en esta PC), luego Kubernetes local, Spark/reportes, monitoreo, pruebas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
+Pasos 0 a 4 terminados: preparación, API/catálogo, alumnos/matrículas, interfaz y verificación local de recursos/red/recuperación. Continúa el paso 5 (Kubernetes local), luego Spark/reportes, monitoreo, pruebas de escala/fallo y entregables. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
 
 ## Organización
 

@@ -1,6 +1,6 @@
 # Registro de configuración
 
-Estado: etapa 3 local implementada con pantallas de cursos, alumnos y matrículas sin duplicados. Decisión del 2026-12-07: todos los servicios se ejecutarán en esta única PC, sin aprovisionamiento cloud. Ver [Tecnología y lineamientos](TECNOLOGIA_Y_LINEAMIENTOS.md).
+Estado: pantallas/API 0.3.0 implementadas; paso 4 de recursos/red/recuperación local verificado el 2026-12-07. Todos los servicios se ejecutan en esta única PC, sin aprovisionamiento cloud. Ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 
 ## Configuración conocida
 
@@ -60,7 +60,21 @@ python -B scripts/base_datos.py respaldar
 .\scripts\detener-local.ps1
 ```
 
-`iniciar-local.ps1` espera healthchecks, conserva el volumen existente y restaura el respaldo cuando no hay volumen. Después ejecuta las migraciones y actualiza la API. La restauración aplica SQL en una transacción y verifica SHA-256. La prueba automatizada utiliza otra base local de esta PC; queda pendiente comprobar la recreación completa en un entorno local independiente sin alterar el volumen de trabajo.
+`iniciar-local.ps1` espera healthchecks, conserva el volumen existente y restaura el respaldo cuando no hay volumen. Después ejecuta las migraciones y actualiza la API. La restauración aplica SQL en una transacción y verifica SHA-256. Además de las pruebas en otra base del mismo servidor, el paso 4 comprobó contenedores, redes y volumen nuevos, sin alterar el entorno principal; no se reinstaló Docker ni el sistema operativo.
+
+## Recursos y perfil de recuperación verificados
+
+- PC: i5-10400, 6 núcleos/12 hilos, 7.83 GiB RAM física; Docker/WSL2 con 3.74 GiB visibles y cgroup v2. Cinco muestras de Windows libre: 535.70–550.90 MiB. Disco del repositorio D: con 183.04 GiB libres; C: con 12.35 GiB. Son observaciones fechadas, no reservas permanentes.
+- API: `memory.max=268435456`, `cpu.max=50000 100000`, `pids.max=100`. PostgreSQL inspeccionado con 512 MiB/1 CPU/100 PIDs. No hay cuotas configuradas de espacio por volumen, IOPS o tasa de red.
+- Red: API publica solo localhost:8010; PostgreSQL sin puerto host en `datos` interna. DNS/TCP permitido desde API y bloqueado desde una sonda en `entrada` solamente.
+- Copia de recuperación: `infraestructura/recuperacion/compose.yaml`, proyecto/volumen nuevos por ejecución, puerto predeterminado localhost:8011 (alternativo mediante `--puerto`), mismas cuotas que el principal, redes independientes y `restart: "no"`.
+- `scripts/verificar_recuperacion_local.py` genera `datos/recuperacion/<ejecucion>/recuperacion.env`, con credenciales ficticias y rutas relativas; pausa el principal, respalda/restaura la copia, prueba sus operaciones, la exporta y detiene, y reanuda el principal. No borra contenedores/volúmenes.
+- Modos normal, ensayo y reposo en [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md). Los perfiles futuros de Kubernetes/Spark/monitoreo siguen pendientes de ejecución y dimensionamiento.
+
+```powershell
+.\scripts\revisar_recursos.ps1
+python -B scripts/verificar_recuperacion_local.py
+```
 
 ## Esquema, integridad y migraciones
 

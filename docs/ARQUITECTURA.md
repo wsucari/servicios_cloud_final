@@ -49,7 +49,7 @@ Los componentes internos se colocarán en redes del laboratorio con aislamiento 
 
 API, interfaz, PostgreSQL, Kubernetes, Spark, Prometheus y Grafana se ejecutarán en esta única PC. GitHub conserva archivos e historial. El aprovisionamiento de proveedores y la contratación de hosting quedan fuera del alcance.
 
-La PC revisada tiene aproximadamente 7.8 GiB RAM. Medir recursos antes de elegir distribución, número de nodos y perfiles; ajustar cuotas y desarrollar por etapas en esta misma máquina. No se ha verificado capacidad suficiente para toda la pila simultánea. La topología tendrá un solo host físico y una única fuente de datos de negocio.
+La medición del paso 4 confirmó 7.83 GiB RAM física y 3.74 GiB visibles en Docker, con aproximadamente 536–551 MiB libres en Windows durante las muestras. Se usarán ensayos secuenciales y se medirá antes de elegir distribución/nodos; no se ha verificado capacidad suficiente para toda la pila simultánea. La topología tendrá un solo host físico y una única fuente de datos de negocio. Ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 
 Los Workers de Spark pueden ser procesos/contenedores sobre los nodos locales. Varios nodos contenedorizados en una PC comparten el fallo físico del host; una prueba de pérdida de réplica no demuestra continuidad ante la pérdida de esa PC.
 
@@ -69,4 +69,4 @@ La persistencia de un disco no demuestra por sí sola alta disponibilidad de la 
 
 Los archivos y el código viven en este repositorio. `scripts/base_datos.py` exporta PostgreSQL a `datos/respaldos/`, conserva versiones y registra el último SQL con SHA-256. El cierre de sesión de Git actualiza ese respaldo. El arranque en un entorno local sin volumen restaura la copia versionada antes de iniciar la API.
 
-Se verificó la restauración de cursos, alumnos, matrículas, registro de migraciones y secuencias en otra base local dentro de esta PC. Esa prueba no demuestra continuidad ante la pérdida física de la máquina. Los logs se escriben por bind mount en `datos/logs/` para conservarlos también en Git.
+Se verificó la restauración de cursos, alumnos, matrículas, registro de migraciones y secuencias en otra base local y después en un PostgreSQL con contenedores, redes y volumen nuevos. Durante el segundo ensayo el principal estuvo pausado: la copia no montó su volumen y atendió sus propios datos en localhost:8011. La copia quedó exportada y detenida, y el principal volvió saludable sin cambios. Es un modo de mantenimiento, no una segunda fuente activa de negocio ni disponibilidad física. Los logs principales están en `datos/logs/`; los de cada copia, junto con su SQL y snapshots, en `datos/recuperacion/<ejecucion>/`.

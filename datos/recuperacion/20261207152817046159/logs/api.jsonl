@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-07T15:28:57.806774+00:00", "servicio": "matriculas-api", "metodo": "GET", "ruta": "/", "estado_http": 200, "latencia_ms": 3.67}
+{"timestamp": "2026-12-07T15:28:57.836867+00:00", "servicio": "matriculas-api", "metodo": "GET", "ruta": "/api/v1/cursos", "estado_http": 200, "latencia_ms": 14.586}
+{"timestamp": "2026-12-07T15:28:57.871955+00:00", "servicio": "matriculas-api", "metodo": "POST", "ruta": "/api/v1/alumnos", "estado_http": 201, "latencia_ms": 18.387}
+{"timestamp": "2026-12-07T15:28:57.895600+00:00", "servicio": "matriculas-api", "metodo": "POST", "ruta": "/api/v1/matriculas", "estado_http": 201, "latencia_ms": 19.948}
+{"timestamp": "2026-12-07T15:28:57.917237+00:00", "servicio": "matriculas-api", "metodo": "POST", "ruta": "/api/v1/matriculas", "estado_http": 409, "latencia_ms": 17.664}
+{"timestamp": "2026-12-07T15:28:57.934071+00:00", "servicio": "matriculas-api", "metodo": "POST", "ruta": "/api/v1/alumnos", "estado_http": 409, "latencia_ms": 12.782}

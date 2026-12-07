@@ -28,7 +28,7 @@ Estas son decisiones de implementación del proyecto, no marcas impuestas por el
 
 La primera etapa creó la API, conexión, catálogo ficticio y respaldo/restauración. La segunda implementó alumnos, matrículas y protección de duplicados. La tercera añadió las [pantallas locales](INTERFAZ_LOCAL.md), probadas desde navegador. Los contratos y ejemplos actuales están en [API local](API_LOCAL.md).
 
-La PC revisada tiene aproximadamente 7.8 GiB de RAM y 12 procesadores lógicos. Se inicia una pila local pequeña; no se despliegan juntos Kubernetes, Spark y monitoreo en esta primera etapa. Falta medir cuotas y perfiles para verificar la viabilidad de la pila integrada en esta máquina.
+El paso 4 midió 7.83 GiB RAM física, 12 procesadores lógicos y 3.74 GiB visibles en Docker. Se comprobaron cuotas, red y recuperación en un volumen independiente; ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md). Se trabaja por etapas y con modos secuenciales; la pila integrada de Kubernetes, Spark y monitoreo sigue pendiente de ejecución y dimensionamiento.
 
 El puerto 8000 ya estaba ocupado por otro proceso. La API se publica en `127.0.0.1:8010`, sin detener ni modificar ese otro servicio.
 

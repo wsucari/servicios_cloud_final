@@ -238,6 +238,36 @@ La API queda disponible en `http://127.0.0.1:8010/docs`. Próximo paso funcional
 - [Revisión final](../evidencias/local/etapa-03-revision-final.txt): 104 enlaces locales válidos, sintaxis Python/JavaScript, resultados de pruebas y ausencia de `.gitignore` comprobados.
 - Cierre mediante respaldo consistente actualizado, `git add -f -A -- .`, auditoría `scripts/verificar-versionado.ps1`, revisión de enlaces/diff, commit, push y comprobación de hash remoto. Se incluyen código, datos, SQL, logs, capturas y temporales; no se crea `.gitignore` ni se limpia contenido.
 
+## 2026-12-07 - Paso 4: recursos de esta PC y recuperación local
+
+### Recursos y red
+
+- Solicitud del usuario: revisar recursos, verificar recuperación local, registrar y subir todo sin `.gitignore`.
+- Nuevo `scripts/revisar_recursos.ps1`: inventario y cinco muestras conservadas en [recursos](../evidencias/local/etapa-04-recursos.json) e histórico fechado. PC con i5-10400 de 6 núcleos/12 hilos, 7.83 GiB RAM física y Docker/WSL2 con 3.74 GiB visibles. Windows libre: 535.70–550.90 MiB en las muestras.
+- Espacio libre observado: C: 12.35 GiB, D: 183.04 GiB y E: 22.98 GiB. No se limpió ningún disco, imagen, volumen, temporal o respaldo; tampoco se modificó WSL ni se cerraron aplicaciones ajenas.
+- API: 43.87–44.10 MiB y 0.12–13.01 % de CPU reportados por Docker. PostgreSQL: 19.76–20.31 MiB y 0.00–0.01 %. Muestras sin generador de carga, no prueba de capacidad máxima. Las cuotas conjuntas de 768 MiB no representan el consumo total de Windows/WSL.
+- Cuotas inspeccionadas: API 0.5 CPU/256 MiB/100 PIDs y PostgreSQL 1 CPU/512 MiB/100 PIDs; cgroup de API confirmó `memory.max`, `cpu.max` y `pids.max`. No se configuraron cuotas de espacio, IOPS o ancho de banda; R03 continúa parcial.
+- [Prueba real de red](../evidencias/local/etapa-04-recuperacion.json): API resuelve/conecta a PostgreSQL; base en red interna sin puerto host; API solo en loopback:8010. Una sonda conectada únicamente a entrada no pudo resolver `postgres` ni conectar directamente a su IP en 5432. La sonda queda conservada y detenida.
+
+### Recuperación independiente comprobada
+
+- Nuevo `infraestructura/recuperacion/compose.yaml` y `scripts/verificar_recuperacion_local.py`. Se verificó primero que el volumen destino fuera nuevo y distinto de `inudi-local-postgres`.
+- API principal pausada, SQL lógico consistente exportado a `datos/respaldos/inudi-20261207T152832262467Z.sql` y SHA-256 validado: `20f136cae021435451697cb643e6554794cc03229cd61bb254650446575907f9`. Se guardó snapshot y se pausó PostgreSQL principal durante el ensayo.
+- Proyecto independiente `inudi-recuperacion-20261207152817046159`, con redes, contenedores, logs y volumen propios; la copia no montó el volumen principal. Restauración SQL transaccional, comparación de filas completas de 3 cursos, 28 alumnos, 28 matrículas y un registro de migración, más tres secuencias/checksum de migración: iguales.
+- API de la copia construida/iniciada en localhost:8011; pantalla HTML, `/ready` y catálogo correctos. Tiempo observado desde crear PostgreSQL de copia hasta API saludable: **23.405 segundos**. Excluye backup previo y cierre; no es RTO empresarial garantizado.
+- Se registraron un alumno y una matrícula ficticios **solo en la copia**, con IDs 48/48, y se rechazaron ambos duplicados HTTP 409. La copia final tiene 29 alumnos y 29 matrículas, exportados a [SQL propio](../datos/recuperacion/20261207152817046159/respaldo-recuperado.sql), SHA-256 `b2f579f5f09b2923911d000284f9ea9531cffc6f14b1a85cd21c0b9bbc2db9bd`.
+- Copia exportada y detenida, con contenedores/volumen conservados. Principal reanudado y saludable en 8010, mismo volumen y todas las tablas/secuencias intactas. No hubo nuevos alumnos/matrículas en el principal.
+- [Resultado aprobado sin errores de cierre](../evidencias/local/etapa-04-recuperacion.json); [comandos y salidas](../datos/recuperacion/20261207152817046159/comandos.jsonl), snapshots, configuración ficticia, logs y datos nuevos conservados en `datos/recuperacion/20261207152817046159/`.
+- Es una recuperación manual en otra instancia local con Docker ya instalado e imágenes/caché disponibles. No se reinstaló Windows/Docker, no se simuló pérdida física ni se completó R09 de recuperación automática. No se repitieron las 34 pruebas anteriores para generar más datos; se ejecutó el ensayo específico de este paso.
+
+### Decisiones, documentación y cierre
+
+- D027/D028: operación secuencial para reducir concurrencia de servicios y ensayo con volumen nuevo, exportación de la copia y reanudación del principal. No se presume capacidad para Kubernetes/Spark/monitoreo simultáneos.
+- Nuevo [detalle de recursos, límites, recuperación y modos de operación](RECURSOS_Y_RECUPERACION_LOCAL.md). Alineados README, plan, configuración, arquitectura, especificaciones, decisiones, matriz, índice y documentación de sistema/datos/scripts/infraestructura/evidencias.
+- Paso 4 concluido dentro del alcance descrito. Siguiente paso 5: piloto Kubernetes local, con mediciones nuevas y cuotas; R03 sigue parcial y los pasos 5 a 10 siguen pendientes.
+- [Revisión de cierre](../evidencias/local/etapa-04-revision-final.json): sintaxis de scripts, enlaces locales, integridad de SQL/snapshots, copia detenida y principal saludable. Se audita también cobertura total de archivos. Las líneas finales de `pg_dump` y espacios de salidas brutas se conservan; no se normalizan los respaldos.
+- Sincronización: exportación actualizada del principal, `git add -f -A -- .`, auditoría `scripts/verificar-versionado.ps1`, revisión de código/documentación, commit, push y comparación del hash remoto. Se suben también los SQL de la copia, logs, configuración y temporales; sin `.gitignore` ni exclusiones.
+
 ## Plantilla para nuevas sesiones
 
 ```text

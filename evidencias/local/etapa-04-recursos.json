@@ -1,0 +1,264 @@
+{
+  "fecha_utc": "2026-12-07T15:26:08.3797722Z",
+  "zona_documentacion": "America/Lima",
+  "cpu": {
+    "Name": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+    "NumberOfCores": 6,
+    "NumberOfLogicalProcessors": 12
+  },
+  "memoria_fisica_bytes": 8406032384,
+  "memoria_windows_visible_bytes": 8406032384,
+  "sistema": {
+    "nombre": "Microsoft Windows 11 Pro",
+    "version": "10.0.22631"
+  },
+  "discos": [
+    {
+      "DeviceID": "C:",
+      "Size": 491526455296,
+      "FreeSpace": 13258870784
+    },
+    {
+      "DeviceID": "D:",
+      "Size": 363004424192,
+      "FreeSpace": 196533641216
+    },
+    {
+      "DeviceID": "E:",
+      "Size": 104856530944,
+      "FreeSpace": 24669573120
+    }
+  ],
+  "unidad_repositorio": "D:\\",
+  "docker": {
+    "version": "29.8.0",
+    "cpu_logicos": 12,
+    "memoria_bytes": 4015501312,
+    "cgroup": "2",
+    "almacenamiento": "overlayfs",
+    "kernel": "6.18.40.1-microsoft-standard-WSL2",
+    "uso_disco": [
+      "TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE",
+      "Images          14        6         4.285GB   990.6MB (23%)",
+      "Containers      10        2         4.28MB    4.243MB (99%)",
+      "Local Volumes   4         4         1.718GB   0B (0%)",
+      "Build Cache     54        0         1.841GB   438.5MB"
+    ]
+  },
+  "contenedores": [
+    {
+      "servicio": "api",
+      "id": "0b644c49b738648a1891b5da3f57f8bd3c729e07261997eb1ad84f5de7be3359",
+      "imagen": "inudi-matriculas-api:0.3.0",
+      "memoria_limite_bytes": 268435456,
+      "cpu_limite": 0.5,
+      "pids_limite": 100,
+      "puertos": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8010"
+          }
+        ]
+      },
+      "redes": [
+        "inudi-local_datos",
+        "inudi-local_entrada"
+      ],
+      "volumenes": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "D:\\wsucari\\servicios-cloud\\proyecto-final\\datos\\logs",
+          "Destination": "/datos/logs"
+        }
+      ]
+    },
+    {
+      "servicio": "postgres",
+      "id": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+      "imagen": "postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+      "memoria_limite_bytes": 536870912,
+      "cpu_limite": 1,
+      "pids_limite": 100,
+      "puertos": {
+        "5432/tcp": null
+      },
+      "redes": [
+        "inudi-local_datos"
+      ],
+      "volumenes": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/run/desktop/mnt/host/d/wsucari/servicios-cloud/proyecto-final/infraestructura/local/postgres/001_catalogo.sql",
+          "Destination": "/docker-entrypoint-initdb.d/001_catalogo.sql"
+        },
+        {
+          "Type": "volume",
+          "Name": "inudi-local-postgres",
+          "Source": "/var/lib/docker/volumes/inudi-local-postgres/_data",
+          "Destination": "/var/lib/postgresql/data"
+        }
+      ]
+    }
+  ],
+  "muestras": [
+    {
+      "fecha_utc": "2026-12-07T15:25:54.8259985Z",
+      "memoria_windows_libre_bytes": 577658880,
+      "contenedores": [
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.12%",
+          "Container": "0b644c49b738648a1891b5da3f57f8bd3c729e07261997eb1ad84f5de7be3359",
+          "ID": "0b644c49b738",
+          "MemPerc": "17.23%",
+          "MemUsage": "44.1MiB / 256MiB",
+          "Name": "inudi-local-api-1",
+          "NetIO": "121kB / 149kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "0B / 786kB",
+          "CPUPerc": "0.00%",
+          "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+          "ID": "fce008d30ee4",
+          "MemPerc": "3.91%",
+          "MemUsage": "20.02MiB / 512MiB",
+          "Name": "inudi-local-postgres-1",
+          "NetIO": "81.3kB / 103kB",
+          "PIDs": "6"
+        }
+      ]
+    },
+    {
+      "fecha_utc": "2026-12-07T15:25:57.9786085Z",
+      "memoria_windows_libre_bytes": 572612608,
+      "contenedores": [
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "13.01%",
+          "Container": "0b644c49b738648a1891b5da3f57f8bd3c729e07261997eb1ad84f5de7be3359",
+          "ID": "0b644c49b738",
+          "MemPerc": "17.14%",
+          "MemUsage": "43.88MiB / 256MiB",
+          "Name": "inudi-local-api-1",
+          "NetIO": "123kB / 151kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "0B / 786kB",
+          "CPUPerc": "0.01%",
+          "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+          "ID": "fce008d30ee4",
+          "MemPerc": "3.86%",
+          "MemUsage": "19.76MiB / 512MiB",
+          "Name": "inudi-local-postgres-1",
+          "NetIO": "81.3kB / 103kB",
+          "PIDs": "6"
+        }
+      ]
+    },
+    {
+      "fecha_utc": "2026-12-07T15:26:00.9907519Z",
+      "memoria_windows_libre_bytes": 571604992,
+      "contenedores": [
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.13%",
+          "Container": "0b644c49b738648a1891b5da3f57f8bd3c729e07261997eb1ad84f5de7be3359",
+          "ID": "0b644c49b738",
+          "MemPerc": "17.14%",
+          "MemUsage": "43.88MiB / 256MiB",
+          "Name": "inudi-local-api-1",
+          "NetIO": "123kB / 151kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "0B / 786kB",
+          "CPUPerc": "0.00%",
+          "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+          "ID": "fce008d30ee4",
+          "MemPerc": "3.94%",
+          "MemUsage": "20.16MiB / 512MiB",
+          "Name": "inudi-local-postgres-1",
+          "NetIO": "82.5kB / 104kB",
+          "PIDs": "6"
+        }
+      ]
+    },
+    {
+      "fecha_utc": "2026-12-07T15:26:04.1147529Z",
+      "memoria_windows_libre_bytes": 561725440,
+      "contenedores": [
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.12%",
+          "Container": "0b644c49b738648a1891b5da3f57f8bd3c729e07261997eb1ad84f5de7be3359",
+          "ID": "0b644c49b738",
+          "MemPerc": "17.14%",
+          "MemUsage": "43.87MiB / 256MiB",
+          "Name": "inudi-local-api-1",
+          "NetIO": "123kB / 151kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "0B / 786kB",
+          "CPUPerc": "0.00%",
+          "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+          "ID": "fce008d30ee4",
+          "MemPerc": "3.97%",
+          "MemUsage": "20.31MiB / 512MiB",
+          "Name": "inudi-local-postgres-1",
+          "NetIO": "82.5kB / 104kB",
+          "PIDs": "6"
+        }
+      ]
+    },
+    {
+      "fecha_utc": "2026-12-07T15:26:07.2539233Z",
+      "memoria_windows_libre_bytes": 564490240,
+      "contenedores": [
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.13%",
+          "Container": "0b644c49b738648a1891b5da3f57f8bd3c729e07261997eb1ad84f5de7be3359",
+          "ID": "0b644c49b738",
+          "MemPerc": "17.14%",
+          "MemUsage": "43.87MiB / 256MiB",
+          "Name": "inudi-local-api-1",
+          "NetIO": "123kB / 151kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "0B / 786kB",
+          "CPUPerc": "0.00%",
+          "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+          "ID": "fce008d30ee4",
+          "MemPerc": "3.97%",
+          "MemUsage": "20.31MiB / 512MiB",
+          "Name": "inudi-local-postgres-1",
+          "NetIO": "82.5kB / 104kB",
+          "PIDs": "6"
+        }
+      ]
+    }
+  ],
+  "cgroup_api": {
+    "memory.max": "268435456",
+    "memory.current": "68632576",
+    "cpu.max": "50000 100000",
+    "pids.max": "100",
+    "io.max": "",
+    "meminfo_linux": [
+      "MemTotal:        3921388 kB",
+      "MemAvailable:    2988100 kB"
+    ]
+  },
+  "limites": [
+    "Sin generador de carga; la actividad habitual de Windows puede influir.",
+    "No se han configurado cuotas de espacio o ancho de banda por servicio; no se afirma que el runtime las soporte o impida.",
+    "La medicion actual no demuestra capacidad para Kubernetes, Spark y monitoreo simultaneos."
+  ]
+}

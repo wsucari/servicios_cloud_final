@@ -109,7 +109,9 @@ python -B scripts/base_datos.py restaurar --destino inudi_matriculas --reemplaza
 
 Se verifica SHA-256 antes de restaurar y se aplica el SQL en una transacción. No se elimina la base completa; si falla la carga de objetos/datos, la transacción revierte. El arranque utiliza este procedimiento automáticamente solo cuando no existe el volumen local.
 
-Se probó exportación, restauración en otra base de esta PC, igualdad de datos, cierre y reinicio. La etapa 2 añade verificación de cursos, alumnos, matrículas, registro de migraciones y secuencias de IDs. Las evidencias están en `evidencias/local/etapa-01.json`, `evidencias/local/etapa-02.json` y `tmp/prueba-cierre-reinicio-etapa-01.txt`. No se planifica un ensayo en otro equipo; queda pendiente verificar la recreación completa en un entorno local independiente, además de las restauraciones ya comprobadas.
+Se probó exportación, restauración en otra base de esta PC, igualdad de datos, cierre y reinicio. La etapa 2 añade cursos, alumnos, matrículas, migración y secuencias. El paso 4 también verificó [recreación con contenedores, redes y volumen independientes](RECURSOS_Y_RECUPERACION_LOCAL.md), conservando el principal. Se usó Docker ya instalado; no se reinstaló el runtime ni se probó fallo físico. Las evidencias previas y las del nuevo ensayo se conservan en `evidencias/local/`.
+
+Cada ensayo del paso 4 guarda además `datos/recuperacion/<ejecucion>/`: configuración ficticia, comandos, snapshots, logs y `respaldo-recuperado.sql`. Ese SQL incluye los registros creados solo en la copia y también se sube a Git. El volumen de la copia queda conservado y detenido; no reemplaza al respaldo principal identificado por `datos/respaldos/ultimo.json`.
 
 Los logs están en `datos/logs/api.jsonl` mediante bind mount y también se versionan. Las sondas operativas periódicas no se registran como actividad académica para el dataset.
 

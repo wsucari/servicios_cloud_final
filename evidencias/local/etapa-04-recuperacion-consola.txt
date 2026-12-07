@@ -1,0 +1,6 @@
+Red verificada: API accede a PostgreSQL; entrada aislada sin acceso a la base.
+{"formato": 1, "fecha_utc": "2026-12-07T15:28:32.262467+00:00", "archivo": "datos/respaldos/inudi-20261207T152832262467Z.sql", "sha256": "20f136cae021435451697cb643e6554794cc03229cd61bb254650446575907f9", "bytes": 12250, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Principal pausado; creando PostgreSQL en un volumen nuevo y restaurando SQL.
+Restauracion comparada: tablas, secuencias y migraciones coinciden.
+API recuperada verificada: pantallas, lecturas, nuevas altas y duplicados.
+{"aprobado": true, "segundos_recuperacion": 23.405, "filas": {"cursos": 3, "alumnos": 28, "matriculas": 28, "esquema_migraciones": 1}, "principal_reiniciado": true, "copia_conservada_detenida": "inudi-recuperacion-20261207152817046159"}

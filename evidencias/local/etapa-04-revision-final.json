@@ -1,0 +1,32 @@
+{
+  "fecha": "2026-12-07 America/Lima",
+  "enlaces_locales_validos": 137,
+  "sintaxis_python": true,
+  "sql_sha256_origen_copia": true,
+  "snapshots_iguales": true,
+  "copia_final_alumnos_matriculas": [
+    29,
+    29
+  ],
+  "copia_detenida": true,
+  "principal_ready": {
+    "status": "ready",
+    "database": "connected"
+  },
+  "sin_gitignore": true,
+  "limite": "No se ejecutaron de nuevo pruebas con altas en el principal; este cierre verifica artefactos y estado.",
+  "sintaxis_powershell": true,
+  "respaldo_principal_cierre": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T15:36:34.926118+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T153634926118Z.sql",
+    "sha256": "376487dab381cbed17a7d4000fe5c6d4c6a2c95f78c1de70e54609671819a500",
+    "bytes": 12250,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "sql_sha256_tambien_en_indice_git": true,
+  "archivos_fisicos": 172,
+  "archivos_incluidos_git": 172,
+  "formato_codigo_documentacion_correcto": true
+}

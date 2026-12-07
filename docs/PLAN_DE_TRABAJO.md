@@ -10,7 +10,7 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 
 ## En qué paso vamos
 
-**Pasos 0 a 3 terminados; siguiente: paso 4, recursos y recuperación local.** El 2026-12-07 se ejecutaron [34 casos de regresión HTTP/SQL](../evidencias/local/etapa-02-20261207151209426840.json), [24 comprobaciones del navegador](../evidencias/local/etapa-03-navegador.json) y [verificación de recursos HTTP/restauración](../evidencias/local/etapa-03-http-restauracion.json). La interrupción manual de PostgreSQL usada para comprobar los avisos de pantalla no completa la recuperación automática del paso 8.
+**Pasos 0 a 4 terminados; siguiente: paso 5, Kubernetes local.** El paso 4 añadió [cinco muestras de recursos](../evidencias/local/etapa-04-recursos.json) y [recuperación en un entorno independiente](../evidencias/local/etapa-04-recuperacion.json). Se conservan los 34 casos HTTP/SQL y 24 comprobaciones de navegador del paso 3. La restauración es manual; no completa la recuperación automática del paso 8 ni demuestra viabilidad de toda la pila simultánea.
 
 | Paso | Trabajo | Estado | Resultado de salida |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 | 1 | Base local y catálogo | Hecho | FastAPI/PostgreSQL en Docker, cursos y salud de servicios. |
 | 2 | Alumnos y matrículas | Hecho | Registro/consultas, filtros y duplicados protegidos por PostgreSQL. |
 | 3 | Interfaz web | Hecho | Cursos, alumnos y matrículas desde pantallas; flujo y duplicados comprobados. |
-| 4 | Recursos, red y recuperación local | Parcial | Consumo medido y entorno reproducible en esta misma PC. |
+| 4 | Recursos, red y recuperación local | Hecho | Capacidad medida, aislamiento probado y restauración con volumen nuevo, sin alterar el principal. |
 | 5 | Kubernetes local | Pendiente | Réplicas, balanceo, persistencia y aislamiento comprobados. |
 | 6 | Dataset, Spark y reportes | Pendiente | Master + 2 Workers, procesamiento y resultados en el sistema. |
 | 7 | Prometheus y Grafana locales | Pendiente | CPU, RAM, latencia y disponibilidad visibles. |
@@ -26,7 +26,7 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 | 9 | Diseño del data center y comparación | Pendiente | Cálculos físicos y comparación teórica con nube. |
 | 10 | Informe, presentación y sustentación | Pendiente | Entregables y demostración integrados. |
 
-Los pasos 0 a 2 completados no significan que la mayor parte de la rúbrica esté cubierta: todavía faltan módulos de infraestructura, procesamiento y pruebas. No se asigna un porcentaje de avance sin un criterio acordado.
+Los pasos 0 a 4 completados no significan que la mayor parte de la rúbrica esté cubierta: todavía faltan módulos de infraestructura, procesamiento y pruebas. No se asigna un porcentaje de avance sin un criterio acordado.
 
 ## Paso 0. Preparación y documentación - hecho
 
@@ -66,19 +66,21 @@ Tecnología implementada: HTML, CSS y JavaScript servidos por FastAPI en el mism
 
 Criterio de salida: completar una matrícula desde las pantallas y comprobar que repetirla no crea otro registro. La documentación `/docs` no sustituye estas pantallas. Los reportes analíticos se añadirán en el paso 6, cuando existan resultados de Spark.
 
-## Paso 4. Capacidad, red y recuperación local - parcial
+## Paso 4. Capacidad, red y recuperación local - hecho
 
 - [x] PC revisada: aproximadamente 7.8 GiB RAM y 12 procesadores lógicos.
 - [x] Scripts de inicio, migración, respaldo, restauración y sincronización.
 - [x] Restauración verificada en otra base del servidor local.
-- [ ] Actualizar medición de RAM, CPU y espacio disponible de esta PC.
-- [ ] Medir consumo de los servicios y reservar capacidad para recuperación y pruebas.
-- [ ] Verificar recreación del entorno y restauración en una base o entorno local independiente de esta PC; comparar filas y secuencias sin sobrescribir el volumen de trabajo.
-- [ ] Definir puertos, DNS y conectividad permitida entre servicios; verificar aislamiento de datos.
-- [ ] Documentar límites efectivos de CPU, RAM, almacenamiento y red según el runtime; señalar los que no se puedan aplicar.
-- [ ] Definir perfiles de ejecución y comandos de inicio/cierre que conserven todos los datos.
+- [x] Actualizar CPU/RAM/discos: 7.83 GiB RAM, 6 núcleos/12 hilos; Docker 3.74 GiB y cinco muestras conservadas.
+- [x] Medir consumo y definir recuperación/pruebas secuenciales, pausando el principal; la holgura futura es un criterio de planificación, no RAM ya reservada.
+- [x] Recrear contenedores/redes/volumen independientes; restaurar SQL y comparar todas las filas/secuencias sin sobrescribir el volumen de trabajo.
+- [x] Verificar loopback 8010, DNS/TCP API/PostgreSQL, base sin puerto host y denegación desde la red de entrada.
+- [x] Documentar cuotas CPU/RAM/PIDs y ausencia actual de cuotas de disco/IOPS/ancho de banda; no se afirma incompatibilidad del runtime sin probarla. R03 sigue parcial.
+- [x] Definir modos normal, recuperación y reposo, con comandos que exportan datos y conservan volúmenes/artefactos.
 
-No está comprobado que la pila completa de Kubernetes, Spark y monitoreo quepa simultáneamente en esta PC. Se medirán cuotas y perfiles de ejecución, desarrollando por etapas dentro de esta máquina. La viabilidad de la demostración integrada debe verificarse; si faltan recursos, se documentará el límite y se ajustará el tamaño del laboratorio, sin incorporar otra máquina ni servicios externos por iniciativa propia. Git conserva respaldos; no replica una base activa en tiempo real.
+Detalle en [Recursos y recuperación local](RECURSOS_Y_RECUPERACION_LOCAL.md). Se recuperaron 3 cursos, 28 alumnos, 28 matrículas, migración y secuencias; API saludable en la copia a los 23.405 segundos medidos. Se probaron nuevas altas/duplicados solo en la copia, se exportó y se dejó detenida; el principal volvió saludable con el mismo volumen y contenido.
+
+No está comprobado que Kubernetes, Spark y monitoreo quepan simultáneamente. Windows tenía aproximadamente 536–551 MiB libres durante las muestras. Los siguientes componentes se probarán por etapas con mediciones nuevas, sin asumir recursos disponibles ni añadir otro equipo. Git conserva respaldos; no replica una base activa en tiempo real.
 
 ## Paso 5. Orquestación local
 

@@ -72,11 +72,13 @@ Actualización 2026-12-07: la ejecución será completamente local. El capítulo
 
 4.7. Fallo controlado: condiciones, recuperación, mediciones y resultado.
 
-4.8. Recuperación local: respaldo, restauración en otra base de esta PC y verificación de datos/secuencias; documentar los límites ante un fallo físico del equipo.
+4.8. Recuperación local: respaldo, restauración en otra base y después en contenedores/volumen nuevos, igualdad de datos/secuencias, tiempo medido y reanudación intacta del principal; distinguir recuperación manual y fallo físico.
 
 4.9. Incidencias, correcciones y limitaciones del prototipo.
 
 4.10. Interfaz local: flujo de cursos, alumnos y matrículas; validaciones, duplicados, paginación y evidencias de navegador. Ver [Pantallas locales](INTERFAZ_LOCAL.md).
+
+4.11. Inventario de CPU/RAM/discos, muestras de consumo, cuotas cgroup, conectividad y modos secuenciales de operación. Ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 
 ## 5. Conclusiones y recomendaciones técnicas
 
