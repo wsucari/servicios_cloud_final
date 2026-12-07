@@ -1,0 +1,53 @@
+{
+  "fecha_utc": "2026-12-07T21:30:21.445395+00:00",
+  "aprobado": true,
+  "ejecucion": "20261207T212257750543Z",
+  "aplicacion": "app-20261207212401-0000",
+  "tipo": "Auditoría posterior de una ejecución terminada; no ejecución nueva ni alteración del intento fallido",
+  "intento_previo_conservado": "evidencias/cuotas/spark-20261207T212257750543Z.json",
+  "correccion_verificador": "El cálculo terminó con código 0 y resultados iguales; la condición fallida examinaba un error histórico ajeno a Spark al detener Grafana (PID 0). Se verifican los cuatro procesos Spark y sus inicios exactos, sin relajar sus cuotas ni sus referencias.",
+  "publicacion_reporte": false,
+  "datos_secuencias_sin_cambios": true,
+  "resultados_iguales": true,
+  "ejecutores_con_tareas": [
+    210,
+    189
+  ],
+  "referencia_datos": "evidencias/cuotas/datos-antes.json (UTF-8), contrastado también con evidencias/diseno/snapshot-datos.json",
+  "contenedores": {
+    "inudi-analitica-master-1": {
+      "inicio": "2026-12-07T21:23:25.508741882Z",
+      "raiz_solo_lectura": true,
+      "disco": "inudi-cuota-spark",
+      "red_bps_por_sentido": 20000000,
+      "salida": 143
+    },
+    "inudi-analitica-worker-1-1": {
+      "inicio": "2026-12-07T21:23:26.075275553Z",
+      "raiz_solo_lectura": true,
+      "disco": "inudi-cuota-spark",
+      "red_bps_por_sentido": 20000000,
+      "salida": 143
+    },
+    "inudi-analitica-worker-2-1": {
+      "inicio": "2026-12-07T21:23:25.870818099Z",
+      "raiz_solo_lectura": true,
+      "disco": "inudi-cuota-spark",
+      "red_bps_por_sentido": 20000000,
+      "salida": 143
+    },
+    "inudi-analitica-driver-1": {
+      "inicio": "2026-12-07T21:23:52.579331847Z",
+      "raiz_solo_lectura": true,
+      "disco": "inudi-cuota-spark",
+      "red_bps_por_sentido": 20000000,
+      "salida": 0
+    }
+  },
+  "errores_historicos_ajenos_conservados": [
+    {
+      "contenedor": "inudi-monitoreo-grafana-1",
+      "error": "['nsenter', '-t', '0', '-n', '--', 'ip', '-j', 'link', 'show']: nsenter: neither filename nor target pid supplied for ns/net\n"
+    }
+  ]
+}

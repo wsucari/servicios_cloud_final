@@ -1,0 +1,4 @@
+{"contenedor": "inudi-monitoreo-grafana-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-prometheus-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-blackbox-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-local-postgres-1", "cuota_red_aplicada": true}

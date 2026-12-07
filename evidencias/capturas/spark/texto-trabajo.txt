@@ -1,0 +1,99 @@
+ 3.5.10
+Jobs
+Stages
+Storage
+Environment
+Executors
+SQL / DataFrame
+INUDI-Analisis application UI
+Details for Job 31
+Status: SUCCEEDED
+Submitted: 2026/12/07 16:27:43
+Duration: 0.7 s
+Associated SQL Query: 19
+Completed Stages: 2
+Skipped Stages: 2
+ Event Timeline
+ DAG Visualization
+ Completed Stages (2)
+1 Pages. Jump to
+. Show
+items in a page.
+Go
+Page:
+1
+Stage Id ▾
+	
+Description
+	
+Submitted
+	
+Duration
+	Tasks: Succeeded/Total	
+Input
+	
+Output
+	
+Shuffle Read
+	
+Shuffle Write
+
+107	
+json at NativeMethodAccessorImpl.java:0
++details
+	2026/12/07 16:27:43	0.2 s	
+1/1
+		135.0 B	256.0 B	
+106	
+json at NativeMethodAccessorImpl.java:0
++details
+	2026/12/07 16:27:43	0.4 s	
+8/8
+			1513.0 B	256.0 B
+1 Pages. Jump to
+. Show
+items in a page.
+Go
+Page:
+1
+ Skipped Stages (2)
+1 Pages. Jump to
+. Show
+items in a page.
+Go
+Page:
+1
+Stage Id ▾
+	
+Description
+	
+Submitted
+	
+Duration
+	Tasks: Succeeded/Total	
+Input
+	
+Output
+	
+Shuffle Read
+	
+Shuffle Write
+
+105	
+json at NativeMethodAccessorImpl.java:0
++details
+	Unknown	Unknown	
+0/8
+				
+104	
+count at NativeMethodAccessorImpl.java:0
++details
+	Unknown	Unknown	
+0/1
+				
+1 Pages. Jump to
+. Show
+items in a page.
+Go
+Page:
+1

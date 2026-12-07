@@ -1,0 +1,16 @@
+(8) MapPartitionsRDD[138] at javaToPython at NativeMethodAccessorImpl.java:0 []
+ |  MapPartitionsRDD[137] at javaToPython at NativeMethodAccessorImpl.java:0 []
+ |  SQLExecutionRDD[136] at javaToPython at NativeMethodAccessorImpl.java:0 []
+ |  MapPartitionsRDD[135] at javaToPython at NativeMethodAccessorImpl.java:0 []
+ |  MapPartitionsRDD[134] at javaToPython at NativeMethodAccessorImpl.java:0 []
+ |  MapPartitionsRDD[133] at javaToPython at NativeMethodAccessorImpl.java:0 []
+ |  Exchange RoundRobinPartitioning(8), REPARTITION_BY_NUM, [plan_id=6]
++- FileScan csv [id#0L,alumno_id#1L,curso_id#2,codigo#3,nombre#4,fecha#5,estado#6] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/datos/20261207T212257750543Z/carga/matriculas.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<id:bigint,alumno_id:bigint,curso_id:int,codigo:string,nombre:string,fecha:timestamp,estado...
+ MapPartitionsRDD[6] at count at NativeMethodAccessorImpl.java:0 []
+ |      CachedPartitions: 8; MemorySize: 1796.8 KiB; DiskSize: 0.0 B
+ |  MapPartitionsRDD[5] at count at NativeMethodAccessorImpl.java:0 []
+ |  ShuffledRowRDD[4] at count at NativeMethodAccessorImpl.java:0 []
+ +-(2) MapPartitionsRDD[3] at count at NativeMethodAccessorImpl.java:0 []
+    |  MapPartitionsRDD[2] at count at NativeMethodAccessorImpl.java:0 []
+    |  MapPartitionsRDD[1] at count at NativeMethodAccessorImpl.java:0 []
+    |  FileScanRDD[0] at count at NativeMethodAccessorImpl.java:0 []

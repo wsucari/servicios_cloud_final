@@ -1,0 +1,263 @@
+LAST SEEN   TYPE      REASON              OBJECT                             MESSAGE
+86m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   (combined from similar events): Error creating: pods "matriculas-85f95cd65b-qc4t4" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+86m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-85f95cd65b from 1 to 2
+86m         Normal    Killing             pod/matriculas-67c9f497b5-jt5fp    Stopping container api
+86m         Normal    SuccessfulDelete    replicaset/matriculas-67c9f497b5   Deleted pod: matriculas-67c9f497b5-jt5fp
+86m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-67c9f497b5 from 2 to 1
+85m         Normal    SuccessfulCreate    replicaset/matriculas-85f95cd65b   Created pod: matriculas-85f95cd65b-2fb95
+85m         Normal    Scheduled           pod/matriculas-85f95cd65b-2fb95    Successfully assigned inudi/matriculas-85f95cd65b-2fb95 to k3d-inudi-server-0
+85m         Normal    Started             pod/matriculas-85f95cd65b-2fb95    Container started
+85m         Normal    Pulled              pod/matriculas-85f95cd65b-2fb95    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+85m         Normal    Created             pod/matriculas-85f95cd65b-2fb95    Container created
+85m         Normal    SuccessfulDelete    replicaset/matriculas-67c9f497b5   Deleted pod: matriculas-67c9f497b5-svbc5
+85m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-67c9f497b5 from 1 to 0
+85m         Normal    Killing             pod/matriculas-67c9f497b5-svbc5    Stopping container api
+85m         Warning   Unhealthy           pod/matriculas-67c9f497b5-svbc5    Readiness probe failed: Get "http://10.42.0.40:8000/ready": dial tcp 10.42.0.40:8000: connect: connection refused
+25m         Normal    Killing             pod/matriculas-85f95cd65b-px629    Stopping container api
+25m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-rsgsr" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+25m         Normal    Killing             pod/matriculas-85f95cd65b-2fb95    Stopping container api
+25m         Normal    SuccessfulCreate    replicaset/matriculas-85f95cd65b   Created pod: matriculas-85f95cd65b-6fhdz
+25m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-vtsz8" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+25m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-2jl5l" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+25m         Warning   FailedScheduling    pod/matriculas-85f95cd65b-6fhdz    0/1 nodes are available: 1 node(s) were unschedulable. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+25m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-7xk8h" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+25m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-jpxq2" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+25m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-9sj49" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+25m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-vhjnj" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedScheduling    pod/matriculas-85f95cd65b-6fhdz    0/1 nodes are available: 1 node(s) had untolerated taint(s). preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+11m         Normal    Scheduled           pod/matriculas-85f95cd65b-6fhdz    Successfully assigned inudi/matriculas-85f95cd65b-6fhdz to k3d-inudi-server-0
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-xfx55" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-lnrj6" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-nzxz5" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   (combined from similar events): Error creating: pods "matriculas-85f95cd65b-nqxvb" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-ht7z8" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-tz5nw" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-2pz6m" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-2fz2d" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-ddqzz" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-475rw" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Normal    Pulled              pod/matriculas-85f95cd65b-6fhdz    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+11m         Normal    Created             pod/matriculas-85f95cd65b-6fhdz    Container created
+11m         Normal    Started             pod/matriculas-85f95cd65b-6fhdz    Container started
+11m         Warning   Unhealthy           pod/matriculas-85f95cd65b-6fhdz    Startup probe failed: Get "http://10.42.0.47:8000/health": dial tcp 10.42.0.47:8000: connect: connection refused
+11m         Normal    SuccessfulCreate    replicaset/matriculas-85f95cd65b   Created pod: matriculas-85f95cd65b-qf2xk
+11m         Normal    Scheduled           pod/matriculas-85f95cd65b-qf2xk    Successfully assigned inudi/matriculas-85f95cd65b-qf2xk to k3d-inudi-server-0
+11m         Normal    Pulled              pod/matriculas-85f95cd65b-qf2xk    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+11m         Normal    Created             pod/matriculas-85f95cd65b-qf2xk    Container created
+11m         Normal    Started             pod/matriculas-85f95cd65b-qf2xk    Container started
+11m         Warning   Unhealthy           pod/matriculas-85f95cd65b-qf2xk    Startup probe failed: Get "http://10.42.0.48:8000/health": dial tcp 10.42.0.48:8000: connect: connection refused
+11m         Warning   Unhealthy           pod/matriculas-85f95cd65b-6fhdz    Readiness probe failed: HTTP probe failed with statuscode: 503
+11m         Warning   Unhealthy           pod/matriculas-85f95cd65b-qf2xk    Readiness probe failed: HTTP probe failed with statuscode: 503
+11m         Normal    Scheduled           pod/matriculas-586cbbf974-2k8j7    Successfully assigned inudi/matriculas-586cbbf974-2k8j7 to k3d-inudi-server-0
+11m         Normal    SuccessfulCreate    replicaset/matriculas-586cbbf974   Created pod: matriculas-586cbbf974-2k8j7
+11m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-586cbbf974 from 0 to 1
+11m         Normal    Started             pod/matriculas-586cbbf974-2k8j7    Container started
+11m         Normal    Created             pod/matriculas-586cbbf974-2k8j7    Container created
+11m         Normal    Pulled              pod/matriculas-586cbbf974-2k8j7    Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+11m         Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-4dlc4" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Normal    SuccessfulDelete    replicaset/matriculas-586cbbf974   Deleted pod: matriculas-586cbbf974-2k8j7
+11m         Normal    Killing             pod/matriculas-586cbbf974-2k8j7    Stopping container limitar-red
+11m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-586cbbf974 from 1 to 0
+11m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-59b49869f8 from 0 to 1
+11m         Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-8pc87" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-vbw7b" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-xc2gs" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-bsrgt" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-kfppz" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-ztl6g" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-bh9hs" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Normal    SuccessfulCreate    replicaset/matriculas-59b49869f8   Created pod: matriculas-59b49869f8-vs6wk
+11m         Normal    Scheduled           pod/matriculas-59b49869f8-vs6wk    Successfully assigned inudi/matriculas-59b49869f8-vs6wk to k3d-inudi-server-0
+11m         Normal    Created             pod/matriculas-59b49869f8-vs6wk    Container created
+11m         Normal    Pulled              pod/matriculas-59b49869f8-vs6wk    Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+11m         Normal    Started             pod/matriculas-59b49869f8-vs6wk    Container started
+11m         Normal    Pulled              pod/matriculas-59b49869f8-vs6wk    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+11m         Normal    Created             pod/matriculas-59b49869f8-vs6wk    Container created
+11m         Normal    Started             pod/matriculas-59b49869f8-vs6wk    Container started
+11m         Normal    Created             pod/matriculas-59b49869f8-vs6wk    Container created
+11m         Normal    Pulled              pod/matriculas-59b49869f8-vs6wk    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+11m         Normal    Started             pod/matriculas-59b49869f8-vs6wk    Container started
+11m         Warning   Unhealthy           pod/matriculas-59b49869f8-vs6wk    Startup probe failed: Get "http://10.42.0.51:8000/health": dial tcp 10.42.0.51:8000: connect: connection refused
+11m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-59b49869f8 from 1 to 2
+11m         Normal    SuccessfulDelete    replicaset/matriculas-85f95cd65b   Deleted pod: matriculas-85f95cd65b-6fhdz
+11m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-85f95cd65b from 2 to 1
+11m         Normal    Killing             pod/matriculas-85f95cd65b-6fhdz    Stopping container api
+11m         Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-2chth" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+8m7s        Warning   FailedCreate        replicaset/matriculas-59b49869f8   (combined from similar events): Error creating: pods "matriculas-59b49869f8-fmxdl" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+11m         Normal    SuccessfulCreate    replicaset/matriculas-59b49869f8   Created pod: matriculas-59b49869f8-s59sb
+11m         Normal    Scheduled           pod/matriculas-59b49869f8-s59sb    Successfully assigned inudi/matriculas-59b49869f8-s59sb to k3d-inudi-server-0
+11m         Normal    Created             pod/matriculas-59b49869f8-s59sb    Container created
+11m         Normal    Started             pod/matriculas-59b49869f8-s59sb    Container started
+11m         Normal    Pulled              pod/matriculas-59b49869f8-s59sb    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+11m         Normal    Created             pod/matriculas-59b49869f8-s59sb    Container created
+11m         Normal    Pulled              pod/matriculas-59b49869f8-s59sb    Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+11m         Normal    Started             pod/matriculas-59b49869f8-s59sb    Container started
+11m         Normal    Pulled              pod/matriculas-59b49869f8-s59sb    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+11m         Normal    Created             pod/matriculas-59b49869f8-s59sb    Container created
+11m         Warning   Unhealthy           pod/matriculas-59b49869f8-s59sb    Startup probe failed: Get "http://10.42.0.52:8000/health": dial tcp 10.42.0.52:8000: connect: connection refused
+11m         Normal    Started             pod/matriculas-59b49869f8-s59sb    Container started
+11m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-85f95cd65b from 1 to 0
+11m         Normal    Killing             pod/matriculas-85f95cd65b-qf2xk    Stopping container api
+11m         Normal    SuccessfulDelete    replicaset/matriculas-85f95cd65b   Deleted pod: matriculas-85f95cd65b-qf2xk
+10m         Warning   Unhealthy           pod/matriculas-85f95cd65b-qf2xk    Readiness probe failed: Get "http://10.42.0.48:8000/ready": dial tcp 10.42.0.48:8000: connect: connection refused
+10m         Warning   Unhealthy           pod/matriculas-59b49869f8-s59sb    Readiness probe failed: Get "http://10.42.0.52:8000/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+8m9s        Normal    Killing             pod/matriculas-59b49869f8-s59sb    Stopping container api
+8m9s        Normal    SuccessfulCreate    replicaset/matriculas-59b49869f8   Created pod: matriculas-59b49869f8-wxgr7
+8m9s        Normal    Killing             pod/matriculas-59b49869f8-vs6wk    Stopping container api
+8m8s        Warning   FailedScheduling    pod/matriculas-59b49869f8-wxgr7    0/1 nodes are available: 1 node(s) were unschedulable. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+8m7s        Warning   Unhealthy           pod/matriculas-59b49869f8-s59sb    Readiness probe failed: HTTP probe failed with statuscode: 503
+5m36s       Warning   FailedScheduling    pod/matriculas-59b49869f8-wxgr7    0/1 nodes are available: 1 node(s) had untolerated taint(s). preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+5m35s       Normal    Pulled              pod/matriculas-59b49869f8-wxgr7    Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+5m35s       Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-c88tk" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+5m35s       Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-lz7x6" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+5m35s       Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-jff2c" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+5m35s       Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-gb7zj" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+5m35s       Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-qntzw" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+5m35s       Normal    Scheduled           pod/matriculas-59b49869f8-wxgr7    Successfully assigned inudi/matriculas-59b49869f8-wxgr7 to k3d-inudi-server-0
+5m35s       Normal    Created             pod/matriculas-59b49869f8-wxgr7    Container created
+5m35s       Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-bth9q" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+5m35s       Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-j4vcz" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+5m35s       Warning   FailedCreate        replicaset/matriculas-59b49869f8   Error creating: pods "matriculas-59b49869f8-fj9nf" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+5m34s       Normal    Started             pod/matriculas-59b49869f8-wxgr7    Container started
+5m33s       Normal    Scheduled           pod/matriculas-59b49869f8-fm9tx    Successfully assigned inudi/matriculas-59b49869f8-fm9tx to k3d-inudi-server-0
+5m34s       Normal    SuccessfulCreate    replicaset/matriculas-59b49869f8   Created pod: matriculas-59b49869f8-fm9tx
+5m33s       Normal    Pulled              pod/matriculas-59b49869f8-fm9tx    Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+5m17s       Normal    Pulled              pod/matriculas-59b49869f8-fm9tx    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+5m17s       Normal    Created             pod/matriculas-59b49869f8-fm9tx    Container created
+5m33s       Normal    Started             pod/matriculas-59b49869f8-fm9tx    Container started
+5m33s       Normal    Created             pod/matriculas-59b49869f8-fm9tx    Container created
+5m16s       Normal    Started             pod/matriculas-59b49869f8-fm9tx    Container started
+5m14s       Normal    Pulled              pod/matriculas-59b49869f8-wxgr7    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+5m14s       Normal    Created             pod/matriculas-59b49869f8-wxgr7    Container created
+5m13s       Normal    Started             pod/matriculas-59b49869f8-wxgr7    Container started
+5m29s       Warning   BackOff             pod/matriculas-59b49869f8-wxgr7    Back-off restarting failed container verificar-disco in pod matriculas-59b49869f8-wxgr7_inudi(0cc96a54-1b89-4ed1-ab3d-74801a38e0a3)
+5m29s       Warning   BackOff             pod/matriculas-59b49869f8-fm9tx    Back-off restarting failed container verificar-disco in pod matriculas-59b49869f8-fm9tx_inudi(657d0d95-c9cf-4436-a9c5-da547ac20fa9)
+5m14s       Normal    Pulled              pod/matriculas-59b49869f8-fm9tx    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+5m13s       Normal    Created             pod/matriculas-59b49869f8-fm9tx    Container created
+5m4s        Warning   Unhealthy           pod/matriculas-59b49869f8-fm9tx    Startup probe failed: Get "http://10.42.0.56:8000/health": dial tcp 10.42.0.56:8000: connect: connection refused
+5m13s       Normal    Started             pod/matriculas-59b49869f8-fm9tx    Container started
+5m10s       Normal    Pulled              pod/matriculas-59b49869f8-wxgr7    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+5m10s       Normal    Started             pod/matriculas-59b49869f8-wxgr7    Container started
+5m10s       Normal    Created             pod/matriculas-59b49869f8-wxgr7    Container created
+5m4s        Warning   Unhealthy           pod/matriculas-59b49869f8-wxgr7    Startup probe failed: Get "http://10.42.0.54:8000/health": dial tcp 10.42.0.54:8000: connect: connection refused
+5m          Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-f9548455c from 0 to 1
+5m          Normal    SuccessfulCreate    replicaset/matriculas-f9548455c    Created pod: matriculas-f9548455c-6rpcg
+4m59s       Normal    Scheduled           pod/matriculas-f9548455c-6rpcg     Successfully assigned inudi/matriculas-f9548455c-6rpcg to k3d-inudi-server-0
+4m59s       Normal    Started             pod/matriculas-f9548455c-6rpcg     Container started
+4m59s       Normal    Pulled              pod/matriculas-f9548455c-6rpcg     Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+4m59s       Normal    Created             pod/matriculas-f9548455c-6rpcg     Container created
+4m58s       Normal    Started             pod/matriculas-f9548455c-6rpcg     Container started
+4m58s       Normal    Created             pod/matriculas-f9548455c-6rpcg     Container created
+4m58s       Normal    Pulled              pod/matriculas-f9548455c-6rpcg     Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+4m56s       Normal    Started             pod/matriculas-f9548455c-6rpcg     Container started
+4m56s       Normal    Created             pod/matriculas-f9548455c-6rpcg     Container created
+4m56s       Normal    Pulled              pod/matriculas-f9548455c-6rpcg     Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+4m53s       Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-cgkn6" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+4m53s       Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-59b49869f8 from 2 to 1
+4m53s       Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-f9548455c from 1 to 2
+4m53s       Normal    Killing             pod/matriculas-59b49869f8-wxgr7    Stopping container api
+4m53s       Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-r8dht" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+4m53s       Normal    SuccessfulDelete    replicaset/matriculas-59b49869f8   Deleted pod: matriculas-59b49869f8-wxgr7
+4m53s       Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-6rwsh" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+4m53s       Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-bpxxm" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+4m53s       Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-7pwkr" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+4m53s       Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-7nhwc" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+4m53s       Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-4rhfz" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+4m52s       Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-8nh7k" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+4m52s       Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-gxnnt" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+3m29s       Warning   FailedCreate        replicaset/matriculas-f9548455c    (combined from similar events): Error creating: pods "matriculas-f9548455c-js8w9" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+4m48s       Normal    SuccessfulCreate    replicaset/matriculas-f9548455c    Created pod: matriculas-f9548455c-mqp5l
+4m47s       Normal    Scheduled           pod/matriculas-f9548455c-mqp5l     Successfully assigned inudi/matriculas-f9548455c-mqp5l to k3d-inudi-server-0
+4m47s       Normal    Created             pod/matriculas-f9548455c-mqp5l     Container created
+4m47s       Normal    Pulled              pod/matriculas-f9548455c-mqp5l     Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+4m47s       Normal    Started             pod/matriculas-f9548455c-mqp5l     Container started
+4m46s       Normal    Created             pod/matriculas-f9548455c-mqp5l     Container created
+4m46s       Normal    Pulled              pod/matriculas-f9548455c-mqp5l     Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+4m46s       Normal    Started             pod/matriculas-f9548455c-mqp5l     Container started
+4m45s       Normal    Pulled              pod/matriculas-f9548455c-mqp5l     Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+4m45s       Normal    Created             pod/matriculas-f9548455c-mqp5l     Container created
+4m45s       Normal    Started             pod/matriculas-f9548455c-mqp5l     Container started
+4m44s       Warning   Unhealthy           pod/matriculas-f9548455c-mqp5l     Startup probe failed: Get "http://10.42.0.58:8000/health": dial tcp 10.42.0.58:8000: connect: connection refused
+4m41s       Normal    Killing             pod/matriculas-59b49869f8-fm9tx    Stopping container api
+4m41s       Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-59b49869f8 from 1 to 0
+4m41s       Normal    SuccessfulDelete    replicaset/matriculas-59b49869f8   Deleted pod: matriculas-59b49869f8-fm9tx
+3m31s       Normal    SuccessfulCreate    replicaset/matriculas-f9548455c    Created pod: matriculas-f9548455c-trl7g
+3m30s       Warning   FailedScheduling    pod/matriculas-f9548455c-trl7g     0/1 nodes are available: 1 node(s) were unschedulable. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+3m31s       Normal    Killing             pod/matriculas-f9548455c-mqp5l     Stopping container api
+3m31s       Normal    Killing             pod/matriculas-f9548455c-6rpcg     Stopping container api
+3m28s       Warning   Unhealthy           pod/matriculas-f9548455c-6rpcg     Readiness probe failed: HTTP probe failed with statuscode: 503
+58s         Warning   FailedScheduling    pod/matriculas-f9548455c-trl7g     0/1 nodes are available: 1 node(s) had untolerated taint(s). preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+57s         Normal    Scheduled           pod/matriculas-f9548455c-trl7g     Successfully assigned inudi/matriculas-f9548455c-trl7g to k3d-inudi-server-0
+57s         Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-x5l5t" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+57s         Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-mk5m4" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+57s         Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-9pp7n" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+57s         Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-hmplk" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+57s         Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-m8f9m" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+57s         Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-nsvfp" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+56s         Normal    Pulled              pod/matriculas-f9548455c-trl7g     Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+55s         Normal    Scheduled           pod/matriculas-f9548455c-ldtv5     Successfully assigned inudi/matriculas-f9548455c-ldtv5 to k3d-inudi-server-0
+56s         Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-vp5tb" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+56s         Warning   FailedCreate        replicaset/matriculas-f9548455c    Error creating: pods "matriculas-f9548455c-r9zmt" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+56s         Normal    SuccessfulCreate    replicaset/matriculas-f9548455c    Created pod: matriculas-f9548455c-ldtv5
+56s         Normal    Started             pod/matriculas-f9548455c-trl7g     Container started
+56s         Normal    Created             pod/matriculas-f9548455c-trl7g     Container created
+55s         Normal    Started             pod/matriculas-f9548455c-ldtv5     Container started
+55s         Normal    Created             pod/matriculas-f9548455c-ldtv5     Container created
+55s         Normal    Pulled              pod/matriculas-f9548455c-ldtv5     Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+38s         Normal    Pulled              pod/matriculas-f9548455c-ldtv5     Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+38s         Normal    Created             pod/matriculas-f9548455c-ldtv5     Container created
+38s         Normal    Started             pod/matriculas-f9548455c-ldtv5     Container started
+40s         Normal    Created             pod/matriculas-f9548455c-trl7g     Container created
+40s         Normal    Started             pod/matriculas-f9548455c-trl7g     Container started
+40s         Normal    Pulled              pod/matriculas-f9548455c-trl7g     Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+50s         Warning   BackOff             pod/matriculas-f9548455c-trl7g     Back-off restarting failed container verificar-disco in pod matriculas-f9548455c-trl7g_inudi(40fb900b-b7aa-4b63-961b-5a36ee48d50c)
+50s         Warning   BackOff             pod/matriculas-f9548455c-ldtv5     Back-off restarting failed container verificar-disco in pod matriculas-f9548455c-ldtv5_inudi(c381d11b-1c90-4150-979a-b45315fa6e15)
+39s         Normal    Created             pod/matriculas-f9548455c-trl7g     Container created
+39s         Normal    Pulled              pod/matriculas-f9548455c-trl7g     Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+39s         Normal    Started             pod/matriculas-f9548455c-trl7g     Container started
+35s         Normal    Created             pod/matriculas-f9548455c-ldtv5     Container created
+35s         Normal    Started             pod/matriculas-f9548455c-ldtv5     Container started
+33s         Warning   Unhealthy           pod/matriculas-f9548455c-trl7g     Startup probe failed: Get "http://10.42.0.60:8000/health": dial tcp 10.42.0.60:8000: connect: connection refused
+35s         Normal    Pulled              pod/matriculas-f9548455c-ldtv5     Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+28s         Warning   Unhealthy           pod/matriculas-f9548455c-ldtv5     Startup probe failed: Get "http://10.42.0.61:8000/health": dial tcp 10.42.0.61:8000: connect: connection refused
+22s         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-5d89477976 from 0 to 1
+22s         Normal    SuccessfulCreate    replicaset/matriculas-5d89477976   Created pod: matriculas-5d89477976-wsc87
+21s         Normal    Created             pod/matriculas-5d89477976-wsc87    Container created
+21s         Normal    Pulled              pod/matriculas-5d89477976-wsc87    Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+21s         Normal    Started             pod/matriculas-5d89477976-wsc87    Container started
+21s         Normal    Scheduled           pod/matriculas-5d89477976-wsc87    Successfully assigned inudi/matriculas-5d89477976-wsc87 to k3d-inudi-server-0
+20s         Normal    Pulled              pod/matriculas-5d89477976-wsc87    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+20s         Normal    Created             pod/matriculas-5d89477976-wsc87    Container created
+20s         Normal    Started             pod/matriculas-5d89477976-wsc87    Container started
+18s         Normal    Created             pod/matriculas-5d89477976-wsc87    Container created
+18s         Normal    Pulled              pod/matriculas-5d89477976-wsc87    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+18s         Normal    Started             pod/matriculas-5d89477976-wsc87    Container started
+15s         Warning   FailedCreate        replicaset/matriculas-5d89477976   Error creating: pods "matriculas-5d89477976-9g8x8" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+15s         Normal    SuccessfulDelete    replicaset/matriculas-f9548455c    Deleted pod: matriculas-f9548455c-trl7g
+15s         Warning   FailedCreate        replicaset/matriculas-5d89477976   Error creating: pods "matriculas-5d89477976-9xnv4" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+15s         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-5d89477976 from 1 to 2
+15s         Warning   FailedCreate        replicaset/matriculas-5d89477976   Error creating: pods "matriculas-5d89477976-s86fk" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+15s         Warning   FailedCreate        replicaset/matriculas-5d89477976   Error creating: pods "matriculas-5d89477976-kx96n" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+15s         Warning   FailedCreate        replicaset/matriculas-5d89477976   Error creating: pods "matriculas-5d89477976-p457b" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+15s         Normal    Killing             pod/matriculas-f9548455c-trl7g     Stopping container api
+15s         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-f9548455c from 2 to 1
+15s         Warning   FailedCreate        replicaset/matriculas-5d89477976   Error creating: pods "matriculas-5d89477976-q4pfd" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+14s         Warning   FailedCreate        replicaset/matriculas-5d89477976   Error creating: pods "matriculas-5d89477976-nvn2r" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+14s         Warning   FailedCreate        replicaset/matriculas-5d89477976   Error creating: pods "matriculas-5d89477976-klmzg" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+14s         Warning   FailedCreate        replicaset/matriculas-5d89477976   Error creating: pods "matriculas-5d89477976-khscs" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+12s         Warning   FailedCreate        replicaset/matriculas-5d89477976   (combined from similar events): Error creating: pods "matriculas-5d89477976-f8vvr" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+10s         Normal    SuccessfulCreate    replicaset/matriculas-5d89477976   Created pod: matriculas-5d89477976-b7ppq
+9s          Normal    Scheduled           pod/matriculas-5d89477976-b7ppq    Successfully assigned inudi/matriculas-5d89477976-b7ppq to k3d-inudi-server-0
+9s          Normal    Created             pod/matriculas-5d89477976-b7ppq    Container created
+9s          Normal    Started             pod/matriculas-5d89477976-b7ppq    Container started
+9s          Normal    Pulled              pod/matriculas-5d89477976-b7ppq    Container image "inudi-cuotas:0.1.0" already present on machine and can be accessed by the pod
+8s          Normal    Started             pod/matriculas-5d89477976-b7ppq    Container started
+8s          Normal    Created             pod/matriculas-5d89477976-b7ppq    Container created
+8s          Normal    Pulled              pod/matriculas-5d89477976-b7ppq    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+7s          Normal    Pulled              pod/matriculas-5d89477976-b7ppq    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+7s          Normal    Created             pod/matriculas-5d89477976-b7ppq    Container created
+7s          Normal    Started             pod/matriculas-5d89477976-b7ppq    Container started
+6s          Warning   Unhealthy           pod/matriculas-5d89477976-b7ppq    Startup probe failed: Get "http://10.42.0.63:8000/health": dial tcp 10.42.0.63:8000: connect: connection refused
+3s          Normal    SuccessfulDelete    replicaset/matriculas-f9548455c    Deleted pod: matriculas-f9548455c-ldtv5
+3s          Normal    Killing             pod/matriculas-f9548455c-ldtv5     Stopping container api
+3s          Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-f9548455c from 1 to 0

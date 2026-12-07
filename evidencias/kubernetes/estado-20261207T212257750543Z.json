@@ -1,0 +1,3215 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "annotations": {
+          "deployment.kubernetes.io/revision": "18",
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"apps/v1\",\"kind\":\"Deployment\",\"metadata\":{\"annotations\":{},\"name\":\"matriculas\",\"namespace\":\"inudi\"},\"spec\":{\"replicas\":2,\"revisionHistoryLimit\":2,\"selector\":{\"matchLabels\":{\"app\":\"matriculas\"}},\"strategy\":{\"rollingUpdate\":{\"maxSurge\":1,\"maxUnavailable\":0}},\"template\":{\"metadata\":{\"annotations\":{\"kubernetes.io/egress-bandwidth\":\"5M\",\"kubernetes.io/ingress-bandwidth\":\"5M\"},\"labels\":{\"app\":\"matriculas\"}},\"spec\":{\"automountServiceAccountToken\":false,\"containers\":[{\"env\":[{\"name\":\"POD_NAME\",\"valueFrom\":{\"fieldRef\":{\"fieldPath\":\"metadata.name\"}}},{\"name\":\"POSTGRES_HOST\",\"value\":\"postgres\"},{\"name\":\"POSTGRES_PORT\",\"value\":\"5432\"},{\"name\":\"POSTGRES_DB\",\"valueFrom\":{\"secretKeyRef\":{\"key\":\"POSTGRES_DB\",\"name\":\"postgres-desarrollo\"}}},{\"name\":\"POSTGRES_USER\",\"valueFrom\":{\"secretKeyRef\":{\"key\":\"POSTGRES_USER\",\"name\":\"postgres-desarrollo\"}}},{\"name\":\"POSTGRES_PASSWORD\",\"valueFrom\":{\"secretKeyRef\":{\"key\":\"POSTGRES_PASSWORD\",\"name\":\"postgres-desarrollo\"}}},{\"name\":\"APP_LOG_FILE\",\"value\":\"/datos/logs/$(POD_NAME).jsonl\"}],\"image\":\"inudi-matriculas-api:0.6.1\",\"imagePullPolicy\":\"Never\",\"lifecycle\":{\"preStop\":{\"exec\":{\"command\":[\"python\",\"-c\",\"import time; time.sleep(3)\"]}}},\"livenessProbe\":{\"httpGet\":{\"path\":\"/health\",\"port\":\"http\"},\"periodSeconds\":15,\"timeoutSeconds\":4},\"name\":\"api\",\"ports\":[{\"containerPort\":8000,\"name\":\"http\"},{\"containerPort\":9000,\"name\":\"metricas\"}],\"readinessProbe\":{\"httpGet\":{\"path\":\"/ready\",\"port\":\"http\"},\"periodSeconds\":5,\"timeoutSeconds\":4},\"resources\":{\"limits\":{\"cpu\":\"400m\",\"ephemeral-storage\":\"48Mi\",\"memory\":\"192Mi\"},\"requests\":{\"cpu\":\"100m\",\"ephemeral-storage\":\"16Mi\",\"memory\":\"96Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"drop\":[\"ALL\"]},\"readOnlyRootFilesystem\":true},\"startupProbe\":{\"failureThreshold\":30,\"httpGet\":{\"path\":\"/health\",\"port\":\"http\"},\"periodSeconds\":3},\"volumeMounts\":[{\"mountPath\":\"/datos/logs\",\"name\":\"logs\",\"subPath\":\"data\"}]}],\"initContainers\":[{\"command\":[\"sh\",\"-ec\",\"ip link add ifbapi type ifb\\nip link set ifbapi up\\ntc qdisc replace dev eth0 root tbf rate 5mbit burst 32768 latency 400ms\\ntc qdisc replace dev ifbapi root tbf rate 5mbit burst 32768 latency 400ms\\ntc qdisc replace dev eth0 handle ffff: ingress\\ntc filter add dev eth0 parent ffff: protocol all pref 10 handle 1 matchall action mirred egress redirect dev ifbapi\\ntc -s qdisc show dev eth0\\ntc -s qdisc show dev ifbapi\\n\"],\"image\":\"inudi-cuotas:0.1.0\",\"imagePullPolicy\":\"Never\",\"name\":\"limitar-red\",\"resources\":{\"limits\":{\"cpu\":\"100m\",\"ephemeral-storage\":\"8Mi\",\"memory\":\"64Mi\"},\"requests\":{\"cpu\":\"20m\",\"ephemeral-storage\":\"1Mi\",\"memory\":\"24Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"add\":[\"NET_ADMIN\"],\"drop\":[\"ALL\"]},\"readOnlyRootFilesystem\":true,\"runAsGroup\":0,\"runAsNonRoot\":false,\"runAsUser\":0}},{\"command\":[\"python\",\"-c\",\"import json,os; p='/limite'; d=json.load(open(p+'/.inudi-cuota.json')); assert d['rol']=='api' and d['mib']==64 and os.major(os.stat(p).st_dev)==7 and os.minor(os.stat(p).st_dev)==303\"],\"image\":\"inudi-matriculas-api:0.6.1\",\"imagePullPolicy\":\"Never\",\"name\":\"verificar-disco\",\"resources\":{\"limits\":{\"cpu\":\"100m\",\"ephemeral-storage\":\"8Mi\",\"memory\":\"48Mi\"},\"requests\":{\"cpu\":\"20m\",\"ephemeral-storage\":\"1Mi\",\"memory\":\"24Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"drop\":[\"ALL\"]},\"readOnlyRootFilesystem\":true},\"volumeMounts\":[{\"mountPath\":\"/limite\",\"name\":\"logs\",\"readOnly\":true}]}],\"securityContext\":{\"runAsGroup\":1000,\"runAsNonRoot\":true,\"runAsUser\":1000,\"seccompProfile\":{\"type\":\"RuntimeDefault\"}},\"terminationGracePeriodSeconds\":15,\"volumes\":[{\"hostPath\":{\"path\":\"/var/inudi/cuotas/api\",\"type\":\"Directory\"},\"name\":\"logs\"}]}}}}\n"
+        },
+        "creationTimestamp": "2026-12-07T15:48:53Z",
+        "generation": 20,
+        "name": "matriculas",
+        "namespace": "inudi",
+        "resourceVersion": "11993",
+        "uid": "f5c9a1d1-18ad-4faa-8329-735615fc1cf4"
+      },
+      "spec": {
+        "progressDeadlineSeconds": 600,
+        "replicas": 2,
+        "revisionHistoryLimit": 2,
+        "selector": {
+          "matchLabels": {
+            "app": "matriculas"
+          }
+        },
+        "strategy": {
+          "rollingUpdate": {
+            "maxSurge": 1,
+            "maxUnavailable": 0
+          },
+          "type": "RollingUpdate"
+        },
+        "template": {
+          "metadata": {
+            "annotations": {
+              "inudi.local/image-id": "sha256:f1fe9954c8655817596f5b735239012554073b7dfe8fe24bc4962c03f32e1331",
+              "kubernetes.io/egress-bandwidth": "5M",
+              "kubernetes.io/ingress-bandwidth": "5M"
+            },
+            "labels": {
+              "app": "matriculas"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "containers": [
+              {
+                "env": [
+                  {
+                    "name": "POD_NAME",
+                    "valueFrom": {
+                      "fieldRef": {
+                        "apiVersion": "v1",
+                        "fieldPath": "metadata.name"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_HOST",
+                    "value": "postgres"
+                  },
+                  {
+                    "name": "POSTGRES_PORT",
+                    "value": "5432"
+                  },
+                  {
+                    "name": "POSTGRES_DB",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_DB",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_USER",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_USER",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_PASSWORD",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "APP_LOG_FILE",
+                    "value": "/datos/logs/$(POD_NAME).jsonl"
+                  }
+                ],
+                "image": "inudi-matriculas-api:0.6.1",
+                "imagePullPolicy": "Never",
+                "lifecycle": {
+                  "preStop": {
+                    "exec": {
+                      "command": [
+                        "python",
+                        "-c",
+                        "import time; time.sleep(3)"
+                      ]
+                    }
+                  }
+                },
+                "livenessProbe": {
+                  "failureThreshold": 3,
+                  "httpGet": {
+                    "path": "/health",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 15,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 4
+                },
+                "name": "api",
+                "ports": [
+                  {
+                    "containerPort": 8000,
+                    "name": "http",
+                    "protocol": "TCP"
+                  },
+                  {
+                    "containerPort": 9000,
+                    "name": "metricas",
+                    "protocol": "TCP"
+                  }
+                ],
+                "readinessProbe": {
+                  "failureThreshold": 3,
+                  "httpGet": {
+                    "path": "/ready",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 5,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 4
+                },
+                "resources": {
+                  "limits": {
+                    "cpu": "400m",
+                    "ephemeral-storage": "48Mi",
+                    "memory": "192Mi"
+                  },
+                  "requests": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "16Mi",
+                    "memory": "96Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true
+                },
+                "startupProbe": {
+                  "failureThreshold": 30,
+                  "httpGet": {
+                    "path": "/health",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 3,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 1
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                  {
+                    "mountPath": "/datos/logs",
+                    "name": "logs",
+                    "subPath": "data"
+                  }
+                ]
+              }
+            ],
+            "dnsPolicy": "ClusterFirst",
+            "initContainers": [
+              {
+                "command": [
+                  "sh",
+                  "-ec",
+                  "ip link add ifbapi type ifb\nip link set ifbapi up\ntc qdisc replace dev eth0 root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev ifbapi root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev eth0 handle ffff: ingress\ntc filter add dev eth0 parent ffff: protocol all pref 10 handle 1 matchall action mirred egress redirect dev ifbapi\ntc -s qdisc show dev eth0\ntc -s qdisc show dev ifbapi\n"
+                ],
+                "image": "inudi-cuotas:0.1.0",
+                "imagePullPolicy": "Never",
+                "name": "limitar-red",
+                "resources": {
+                  "limits": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "8Mi",
+                    "memory": "64Mi"
+                  },
+                  "requests": {
+                    "cpu": "20m",
+                    "ephemeral-storage": "1Mi",
+                    "memory": "24Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "add": [
+                      "NET_ADMIN"
+                    ],
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true,
+                  "runAsGroup": 0,
+                  "runAsNonRoot": false,
+                  "runAsUser": 0
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File"
+              },
+              {
+                "command": [
+                  "python",
+                  "-c",
+                  "import json,os; p='/limite'; d=json.load(open(p+'/.inudi-cuota.json')); assert d['rol']=='api' and d['mib']==64 and os.major(os.stat(p).st_dev)==7 and os.minor(os.stat(p).st_dev)==303"
+                ],
+                "image": "inudi-matriculas-api:0.6.1",
+                "imagePullPolicy": "Never",
+                "name": "verificar-disco",
+                "resources": {
+                  "limits": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "8Mi",
+                    "memory": "48Mi"
+                  },
+                  "requests": {
+                    "cpu": "20m",
+                    "ephemeral-storage": "1Mi",
+                    "memory": "24Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                  {
+                    "mountPath": "/limite",
+                    "name": "logs",
+                    "readOnly": true
+                  }
+                ]
+              }
+            ],
+            "restartPolicy": "Always",
+            "schedulerName": "default-scheduler",
+            "securityContext": {
+              "runAsGroup": 1000,
+              "runAsNonRoot": true,
+              "runAsUser": 1000,
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "terminationGracePeriodSeconds": 15,
+            "volumes": [
+              {
+                "hostPath": {
+                  "path": "/var/inudi/cuotas/api",
+                  "type": "Directory"
+                },
+                "name": "logs"
+              }
+            ]
+          }
+        }
+      },
+      "status": {
+        "availableReplicas": 2,
+        "conditions": [
+          {
+            "lastTransitionTime": "2026-12-07T21:26:17Z",
+            "lastUpdateTime": "2026-12-07T21:26:17Z",
+            "message": "Deployment has minimum availability.",
+            "reason": "MinimumReplicasAvailable",
+            "status": "True",
+            "type": "Available"
+          },
+          {
+            "lastTransitionTime": "2026-12-07T15:48:53Z",
+            "lastUpdateTime": "2026-12-07T21:26:39Z",
+            "message": "ReplicaSet \"matriculas-5d89477976\" has successfully progressed.",
+            "reason": "NewReplicaSetAvailable",
+            "status": "True",
+            "type": "Progressing"
+          }
+        ],
+        "observedGeneration": 20,
+        "readyReplicas": 2,
+        "replicas": 2,
+        "terminatingReplicas": 1,
+        "updatedReplicas": 2
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "ReplicaSet",
+      "metadata": {
+        "annotations": {
+          "deployment.kubernetes.io/desired-replicas": "2",
+          "deployment.kubernetes.io/max-replicas": "3",
+          "deployment.kubernetes.io/revision": "16"
+        },
+        "creationTimestamp": "2026-12-07T21:15:17Z",
+        "generation": 5,
+        "labels": {
+          "app": "matriculas",
+          "pod-template-hash": "59b49869f8"
+        },
+        "name": "matriculas-59b49869f8",
+        "namespace": "inudi",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "matriculas",
+            "uid": "f5c9a1d1-18ad-4faa-8329-735615fc1cf4"
+          }
+        ],
+        "resourceVersion": "11599",
+        "uid": "88a949a5-8756-4c2b-9759-4d9a2c2cc710"
+      },
+      "spec": {
+        "replicas": 0,
+        "selector": {
+          "matchLabels": {
+            "app": "matriculas",
+            "pod-template-hash": "59b49869f8"
+          }
+        },
+        "template": {
+          "metadata": {
+            "annotations": {
+              "inudi.local/image-id": "sha256:0b742c7767101eacd83482cd0594ff285b28613d39cd5927e9ec30d99c3f5771",
+              "kubernetes.io/egress-bandwidth": "5M",
+              "kubernetes.io/ingress-bandwidth": "5M"
+            },
+            "labels": {
+              "app": "matriculas",
+              "pod-template-hash": "59b49869f8"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "containers": [
+              {
+                "env": [
+                  {
+                    "name": "POD_NAME",
+                    "valueFrom": {
+                      "fieldRef": {
+                        "apiVersion": "v1",
+                        "fieldPath": "metadata.name"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_HOST",
+                    "value": "postgres"
+                  },
+                  {
+                    "name": "POSTGRES_PORT",
+                    "value": "5432"
+                  },
+                  {
+                    "name": "POSTGRES_DB",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_DB",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_USER",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_USER",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_PASSWORD",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "APP_LOG_FILE",
+                    "value": "/datos/logs/$(POD_NAME).jsonl"
+                  }
+                ],
+                "image": "inudi-matriculas-api:0.6.1",
+                "imagePullPolicy": "Never",
+                "lifecycle": {
+                  "preStop": {
+                    "exec": {
+                      "command": [
+                        "python",
+                        "-c",
+                        "import time; time.sleep(3)"
+                      ]
+                    }
+                  }
+                },
+                "livenessProbe": {
+                  "failureThreshold": 3,
+                  "httpGet": {
+                    "path": "/health",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 15,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 4
+                },
+                "name": "api",
+                "ports": [
+                  {
+                    "containerPort": 8000,
+                    "name": "http",
+                    "protocol": "TCP"
+                  },
+                  {
+                    "containerPort": 9000,
+                    "name": "metricas",
+                    "protocol": "TCP"
+                  }
+                ],
+                "readinessProbe": {
+                  "failureThreshold": 3,
+                  "httpGet": {
+                    "path": "/ready",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 5,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 4
+                },
+                "resources": {
+                  "limits": {
+                    "cpu": "400m",
+                    "ephemeral-storage": "48Mi",
+                    "memory": "192Mi"
+                  },
+                  "requests": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "16Mi",
+                    "memory": "96Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true
+                },
+                "startupProbe": {
+                  "failureThreshold": 30,
+                  "httpGet": {
+                    "path": "/health",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 3,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 1
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                  {
+                    "mountPath": "/datos/logs",
+                    "name": "logs",
+                    "subPath": "data"
+                  }
+                ]
+              }
+            ],
+            "dnsPolicy": "ClusterFirst",
+            "initContainers": [
+              {
+                "command": [
+                  "sh",
+                  "-ec",
+                  "ip link add ifbapi type ifb\nip link set ifbapi up\ntc qdisc replace dev eth0 root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev ifbapi root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev eth0 handle ffff: ingress\ntc filter add dev eth0 parent ffff: protocol all pref 10 handle 1 matchall action mirred egress redirect dev ifbapi\ntc -s qdisc show dev eth0\ntc -s qdisc show dev ifbapi\n"
+                ],
+                "image": "inudi-cuotas:0.1.0",
+                "imagePullPolicy": "Never",
+                "name": "limitar-red",
+                "resources": {
+                  "limits": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "8Mi",
+                    "memory": "64Mi"
+                  },
+                  "requests": {
+                    "cpu": "20m",
+                    "ephemeral-storage": "1Mi",
+                    "memory": "24Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "add": [
+                      "NET_ADMIN"
+                    ],
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true,
+                  "runAsGroup": 0,
+                  "runAsNonRoot": false,
+                  "runAsUser": 0
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File"
+              },
+              {
+                "command": [
+                  "python",
+                  "-c",
+                  "import json,os; p='/limite'; d=json.load(open(p+'/.inudi-cuota.json')); assert d['rol']=='api' and d['mib']==64 and os.major(os.stat(p).st_dev)==7 and os.minor(os.stat(p).st_dev)==303"
+                ],
+                "image": "inudi-matriculas-api:0.6.1",
+                "imagePullPolicy": "Never",
+                "name": "verificar-disco",
+                "resources": {
+                  "limits": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "8Mi",
+                    "memory": "48Mi"
+                  },
+                  "requests": {
+                    "cpu": "20m",
+                    "ephemeral-storage": "1Mi",
+                    "memory": "24Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                  {
+                    "mountPath": "/limite",
+                    "name": "logs",
+                    "readOnly": true
+                  }
+                ]
+              }
+            ],
+            "restartPolicy": "Always",
+            "schedulerName": "default-scheduler",
+            "securityContext": {
+              "runAsGroup": 1000,
+              "runAsNonRoot": true,
+              "runAsUser": 1000,
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "terminationGracePeriodSeconds": 15,
+            "volumes": [
+              {
+                "hostPath": {
+                  "path": "/var/inudi/cuotas/api",
+                  "type": "Directory"
+                },
+                "name": "logs"
+              }
+            ]
+          }
+        }
+      },
+      "status": {
+        "observedGeneration": 5,
+        "replicas": 0,
+        "terminatingReplicas": 0
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "ReplicaSet",
+      "metadata": {
+        "annotations": {
+          "deployment.kubernetes.io/desired-replicas": "2",
+          "deployment.kubernetes.io/max-replicas": "3",
+          "deployment.kubernetes.io/revision": "18"
+        },
+        "creationTimestamp": "2026-12-07T21:26:20Z",
+        "generation": 2,
+        "labels": {
+          "app": "matriculas",
+          "pod-template-hash": "5d89477976"
+        },
+        "name": "matriculas-5d89477976",
+        "namespace": "inudi",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "matriculas",
+            "uid": "f5c9a1d1-18ad-4faa-8329-735615fc1cf4"
+          }
+        ],
+        "resourceVersion": "11981",
+        "uid": "12d47e2b-3b76-48e2-a70b-dc464bbf0c45"
+      },
+      "spec": {
+        "replicas": 2,
+        "selector": {
+          "matchLabels": {
+            "app": "matriculas",
+            "pod-template-hash": "5d89477976"
+          }
+        },
+        "template": {
+          "metadata": {
+            "annotations": {
+              "inudi.local/image-id": "sha256:f1fe9954c8655817596f5b735239012554073b7dfe8fe24bc4962c03f32e1331",
+              "kubernetes.io/egress-bandwidth": "5M",
+              "kubernetes.io/ingress-bandwidth": "5M"
+            },
+            "labels": {
+              "app": "matriculas",
+              "pod-template-hash": "5d89477976"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "containers": [
+              {
+                "env": [
+                  {
+                    "name": "POD_NAME",
+                    "valueFrom": {
+                      "fieldRef": {
+                        "apiVersion": "v1",
+                        "fieldPath": "metadata.name"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_HOST",
+                    "value": "postgres"
+                  },
+                  {
+                    "name": "POSTGRES_PORT",
+                    "value": "5432"
+                  },
+                  {
+                    "name": "POSTGRES_DB",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_DB",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_USER",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_USER",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_PASSWORD",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "APP_LOG_FILE",
+                    "value": "/datos/logs/$(POD_NAME).jsonl"
+                  }
+                ],
+                "image": "inudi-matriculas-api:0.6.1",
+                "imagePullPolicy": "Never",
+                "lifecycle": {
+                  "preStop": {
+                    "exec": {
+                      "command": [
+                        "python",
+                        "-c",
+                        "import time; time.sleep(3)"
+                      ]
+                    }
+                  }
+                },
+                "livenessProbe": {
+                  "failureThreshold": 3,
+                  "httpGet": {
+                    "path": "/health",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 15,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 4
+                },
+                "name": "api",
+                "ports": [
+                  {
+                    "containerPort": 8000,
+                    "name": "http",
+                    "protocol": "TCP"
+                  },
+                  {
+                    "containerPort": 9000,
+                    "name": "metricas",
+                    "protocol": "TCP"
+                  }
+                ],
+                "readinessProbe": {
+                  "failureThreshold": 3,
+                  "httpGet": {
+                    "path": "/ready",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 5,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 4
+                },
+                "resources": {
+                  "limits": {
+                    "cpu": "400m",
+                    "ephemeral-storage": "48Mi",
+                    "memory": "192Mi"
+                  },
+                  "requests": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "16Mi",
+                    "memory": "96Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true
+                },
+                "startupProbe": {
+                  "failureThreshold": 30,
+                  "httpGet": {
+                    "path": "/health",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 3,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 1
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                  {
+                    "mountPath": "/datos/logs",
+                    "name": "logs",
+                    "subPath": "data"
+                  }
+                ]
+              }
+            ],
+            "dnsPolicy": "ClusterFirst",
+            "initContainers": [
+              {
+                "command": [
+                  "sh",
+                  "-ec",
+                  "ip link add ifbapi type ifb\nip link set ifbapi up\ntc qdisc replace dev eth0 root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev ifbapi root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev eth0 handle ffff: ingress\ntc filter add dev eth0 parent ffff: protocol all pref 10 handle 1 matchall action mirred egress redirect dev ifbapi\ntc -s qdisc show dev eth0\ntc -s qdisc show dev ifbapi\n"
+                ],
+                "image": "inudi-cuotas:0.1.0",
+                "imagePullPolicy": "Never",
+                "name": "limitar-red",
+                "resources": {
+                  "limits": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "8Mi",
+                    "memory": "64Mi"
+                  },
+                  "requests": {
+                    "cpu": "20m",
+                    "ephemeral-storage": "1Mi",
+                    "memory": "24Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "add": [
+                      "NET_ADMIN"
+                    ],
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true,
+                  "runAsGroup": 0,
+                  "runAsNonRoot": false,
+                  "runAsUser": 0
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File"
+              },
+              {
+                "command": [
+                  "python",
+                  "-c",
+                  "import json,os; p='/limite'; d=json.load(open(p+'/.inudi-cuota.json')); assert d['rol']=='api' and d['mib']==64 and os.major(os.stat(p).st_dev)==7 and os.minor(os.stat(p).st_dev)==303"
+                ],
+                "image": "inudi-matriculas-api:0.6.1",
+                "imagePullPolicy": "Never",
+                "name": "verificar-disco",
+                "resources": {
+                  "limits": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "8Mi",
+                    "memory": "48Mi"
+                  },
+                  "requests": {
+                    "cpu": "20m",
+                    "ephemeral-storage": "1Mi",
+                    "memory": "24Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                  {
+                    "mountPath": "/limite",
+                    "name": "logs",
+                    "readOnly": true
+                  }
+                ]
+              }
+            ],
+            "restartPolicy": "Always",
+            "schedulerName": "default-scheduler",
+            "securityContext": {
+              "runAsGroup": 1000,
+              "runAsNonRoot": true,
+              "runAsUser": 1000,
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "terminationGracePeriodSeconds": 15,
+            "volumes": [
+              {
+                "hostPath": {
+                  "path": "/var/inudi/cuotas/api",
+                  "type": "Directory"
+                },
+                "name": "logs"
+              }
+            ]
+          }
+        }
+      },
+      "status": {
+        "availableReplicas": 2,
+        "fullyLabeledReplicas": 2,
+        "observedGeneration": 2,
+        "readyReplicas": 2,
+        "replicas": 2,
+        "terminatingReplicas": 0
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "ReplicaSet",
+      "metadata": {
+        "annotations": {
+          "deployment.kubernetes.io/desired-replicas": "2",
+          "deployment.kubernetes.io/max-replicas": "3",
+          "deployment.kubernetes.io/revision": "17"
+        },
+        "creationTimestamp": "2026-12-07T21:21:42Z",
+        "generation": 4,
+        "labels": {
+          "app": "matriculas",
+          "pod-template-hash": "f9548455c"
+        },
+        "name": "matriculas-f9548455c",
+        "namespace": "inudi",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "matriculas",
+            "uid": "f5c9a1d1-18ad-4faa-8329-735615fc1cf4"
+          }
+        ],
+        "resourceVersion": "11991",
+        "uid": "91ae7bdb-14ba-4467-989e-5b15de63d377"
+      },
+      "spec": {
+        "replicas": 0,
+        "selector": {
+          "matchLabels": {
+            "app": "matriculas",
+            "pod-template-hash": "f9548455c"
+          }
+        },
+        "template": {
+          "metadata": {
+            "annotations": {
+              "inudi.local/image-id": "sha256:a43d067e63946a8e01cd6adbe835a9c5d0ddc40f63694fd9049f1dc2ed7abaf4",
+              "kubernetes.io/egress-bandwidth": "5M",
+              "kubernetes.io/ingress-bandwidth": "5M"
+            },
+            "labels": {
+              "app": "matriculas",
+              "pod-template-hash": "f9548455c"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "containers": [
+              {
+                "env": [
+                  {
+                    "name": "POD_NAME",
+                    "valueFrom": {
+                      "fieldRef": {
+                        "apiVersion": "v1",
+                        "fieldPath": "metadata.name"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_HOST",
+                    "value": "postgres"
+                  },
+                  {
+                    "name": "POSTGRES_PORT",
+                    "value": "5432"
+                  },
+                  {
+                    "name": "POSTGRES_DB",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_DB",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_USER",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_USER",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "POSTGRES_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "key": "POSTGRES_PASSWORD",
+                        "name": "postgres-desarrollo"
+                      }
+                    }
+                  },
+                  {
+                    "name": "APP_LOG_FILE",
+                    "value": "/datos/logs/$(POD_NAME).jsonl"
+                  }
+                ],
+                "image": "inudi-matriculas-api:0.6.1",
+                "imagePullPolicy": "Never",
+                "lifecycle": {
+                  "preStop": {
+                    "exec": {
+                      "command": [
+                        "python",
+                        "-c",
+                        "import time; time.sleep(3)"
+                      ]
+                    }
+                  }
+                },
+                "livenessProbe": {
+                  "failureThreshold": 3,
+                  "httpGet": {
+                    "path": "/health",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 15,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 4
+                },
+                "name": "api",
+                "ports": [
+                  {
+                    "containerPort": 8000,
+                    "name": "http",
+                    "protocol": "TCP"
+                  },
+                  {
+                    "containerPort": 9000,
+                    "name": "metricas",
+                    "protocol": "TCP"
+                  }
+                ],
+                "readinessProbe": {
+                  "failureThreshold": 3,
+                  "httpGet": {
+                    "path": "/ready",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 5,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 4
+                },
+                "resources": {
+                  "limits": {
+                    "cpu": "400m",
+                    "ephemeral-storage": "48Mi",
+                    "memory": "192Mi"
+                  },
+                  "requests": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "16Mi",
+                    "memory": "96Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true
+                },
+                "startupProbe": {
+                  "failureThreshold": 30,
+                  "httpGet": {
+                    "path": "/health",
+                    "port": "http",
+                    "scheme": "HTTP"
+                  },
+                  "periodSeconds": 3,
+                  "successThreshold": 1,
+                  "timeoutSeconds": 1
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                  {
+                    "mountPath": "/datos/logs",
+                    "name": "logs",
+                    "subPath": "data"
+                  }
+                ]
+              }
+            ],
+            "dnsPolicy": "ClusterFirst",
+            "initContainers": [
+              {
+                "command": [
+                  "sh",
+                  "-ec",
+                  "ip link add ifbapi type ifb\nip link set ifbapi up\ntc qdisc replace dev eth0 root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev ifbapi root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev eth0 handle ffff: ingress\ntc filter add dev eth0 parent ffff: protocol all pref 10 handle 1 matchall action mirred egress redirect dev ifbapi\ntc -s qdisc show dev eth0\ntc -s qdisc show dev ifbapi\n"
+                ],
+                "image": "inudi-cuotas:0.1.0",
+                "imagePullPolicy": "Never",
+                "name": "limitar-red",
+                "resources": {
+                  "limits": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "8Mi",
+                    "memory": "64Mi"
+                  },
+                  "requests": {
+                    "cpu": "20m",
+                    "ephemeral-storage": "1Mi",
+                    "memory": "24Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "add": [
+                      "NET_ADMIN"
+                    ],
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true,
+                  "runAsGroup": 0,
+                  "runAsNonRoot": false,
+                  "runAsUser": 0
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File"
+              },
+              {
+                "command": [
+                  "python",
+                  "-c",
+                  "import json,os; p='/limite'; d=json.load(open(p+'/.inudi-cuota.json')); assert d['rol']=='api' and d['mib']==64 and os.major(os.stat(p).st_dev)==7 and os.minor(os.stat(p).st_dev)==303"
+                ],
+                "image": "inudi-matriculas-api:0.6.1",
+                "imagePullPolicy": "Never",
+                "name": "verificar-disco",
+                "resources": {
+                  "limits": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "8Mi",
+                    "memory": "48Mi"
+                  },
+                  "requests": {
+                    "cpu": "20m",
+                    "ephemeral-storage": "1Mi",
+                    "memory": "24Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  },
+                  "readOnlyRootFilesystem": true
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                  {
+                    "mountPath": "/limite",
+                    "name": "logs",
+                    "readOnly": true
+                  }
+                ]
+              }
+            ],
+            "restartPolicy": "Always",
+            "schedulerName": "default-scheduler",
+            "securityContext": {
+              "runAsGroup": 1000,
+              "runAsNonRoot": true,
+              "runAsUser": 1000,
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "terminationGracePeriodSeconds": 15,
+            "volumes": [
+              {
+                "hostPath": {
+                  "path": "/var/inudi/cuotas/api",
+                  "type": "Directory"
+                },
+                "name": "logs"
+              }
+            ]
+          }
+        }
+      },
+      "status": {
+        "observedGeneration": 4,
+        "replicas": 0,
+        "terminatingReplicas": 1
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "annotations": {
+          "inudi.local/image-id": "sha256:f1fe9954c8655817596f5b735239012554073b7dfe8fe24bc4962c03f32e1331",
+          "kubernetes.io/egress-bandwidth": "5M",
+          "kubernetes.io/ingress-bandwidth": "5M"
+        },
+        "creationTimestamp": "2026-12-07T21:26:32Z",
+        "generateName": "matriculas-5d89477976-",
+        "generation": 1,
+        "labels": {
+          "app": "matriculas",
+          "pod-template-hash": "5d89477976"
+        },
+        "name": "matriculas-5d89477976-b7ppq",
+        "namespace": "inudi",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "ReplicaSet",
+            "name": "matriculas-5d89477976",
+            "uid": "12d47e2b-3b76-48e2-a70b-dc464bbf0c45"
+          }
+        ],
+        "resourceVersion": "11978",
+        "uid": "5f5d3bb8-3111-4683-ad07-98da0f05cccd"
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "env": [
+              {
+                "name": "POD_NAME",
+                "valueFrom": {
+                  "fieldRef": {
+                    "apiVersion": "v1",
+                    "fieldPath": "metadata.name"
+                  }
+                }
+              },
+              {
+                "name": "POSTGRES_HOST",
+                "value": "postgres"
+              },
+              {
+                "name": "POSTGRES_PORT",
+                "value": "5432"
+              },
+              {
+                "name": "POSTGRES_DB",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "POSTGRES_DB",
+                    "name": "postgres-desarrollo"
+                  }
+                }
+              },
+              {
+                "name": "POSTGRES_USER",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "POSTGRES_USER",
+                    "name": "postgres-desarrollo"
+                  }
+                }
+              },
+              {
+                "name": "POSTGRES_PASSWORD",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "POSTGRES_PASSWORD",
+                    "name": "postgres-desarrollo"
+                  }
+                }
+              },
+              {
+                "name": "APP_LOG_FILE",
+                "value": "/datos/logs/$(POD_NAME).jsonl"
+              }
+            ],
+            "image": "inudi-matriculas-api:0.6.1",
+            "imagePullPolicy": "Never",
+            "lifecycle": {
+              "preStop": {
+                "exec": {
+                  "command": [
+                    "python",
+                    "-c",
+                    "import time; time.sleep(3)"
+                  ]
+                }
+              }
+            },
+            "livenessProbe": {
+              "failureThreshold": 3,
+              "httpGet": {
+                "path": "/health",
+                "port": "http",
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 15,
+              "successThreshold": 1,
+              "timeoutSeconds": 4
+            },
+            "name": "api",
+            "ports": [
+              {
+                "containerPort": 8000,
+                "name": "http",
+                "protocol": "TCP"
+              },
+              {
+                "containerPort": 9000,
+                "name": "metricas",
+                "protocol": "TCP"
+              }
+            ],
+            "readinessProbe": {
+              "failureThreshold": 3,
+              "httpGet": {
+                "path": "/ready",
+                "port": "http",
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 5,
+              "successThreshold": 1,
+              "timeoutSeconds": 4
+            },
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "ephemeral-storage": "48Mi",
+                "memory": "192Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "ephemeral-storage": "16Mi",
+                "memory": "96Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "startupProbe": {
+              "failureThreshold": 30,
+              "httpGet": {
+                "path": "/health",
+                "port": "http",
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 3,
+              "successThreshold": 1,
+              "timeoutSeconds": 1
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/datos/logs",
+                "name": "logs",
+                "subPath": "data"
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "initContainers": [
+          {
+            "command": [
+              "sh",
+              "-ec",
+              "ip link add ifbapi type ifb\nip link set ifbapi up\ntc qdisc replace dev eth0 root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev ifbapi root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev eth0 handle ffff: ingress\ntc filter add dev eth0 parent ffff: protocol all pref 10 handle 1 matchall action mirred egress redirect dev ifbapi\ntc -s qdisc show dev eth0\ntc -s qdisc show dev ifbapi\n"
+            ],
+            "image": "inudi-cuotas:0.1.0",
+            "imagePullPolicy": "Never",
+            "name": "limitar-red",
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "64Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "add": [
+                  "NET_ADMIN"
+                ],
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true,
+              "runAsGroup": 0,
+              "runAsNonRoot": false,
+              "runAsUser": 0
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File"
+          },
+          {
+            "command": [
+              "python",
+              "-c",
+              "import json,os; p='/limite'; d=json.load(open(p+'/.inudi-cuota.json')); assert d['rol']=='api' and d['mib']==64 and os.major(os.stat(p).st_dev)==7 and os.minor(os.stat(p).st_dev)==303"
+            ],
+            "image": "inudi-matriculas-api:0.6.1",
+            "imagePullPolicy": "Never",
+            "name": "verificar-disco",
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "48Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/limite",
+                "name": "logs",
+                "readOnly": true
+              }
+            ]
+          }
+        ],
+        "nodeName": "k3d-inudi-server-0",
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Always",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+          "runAsGroup": 1000,
+          "runAsNonRoot": true,
+          "runAsUser": 1000,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "serviceAccount": "default",
+        "serviceAccountName": "default",
+        "terminationGracePeriodSeconds": 15,
+        "tolerations": [
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/not-ready",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          },
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/unreachable",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          }
+        ],
+        "volumes": [
+          {
+            "hostPath": {
+              "path": "/var/inudi/cuotas/api",
+              "type": "Directory"
+            },
+            "name": "logs"
+          }
+        ]
+      },
+      "status": {
+        "allocatedResources": {
+          "cpu": "100m",
+          "ephemeral-storage": "16Mi",
+          "memory": "96Mi"
+        },
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:33Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:35Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:39Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:39Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:32Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "containerStatuses": [
+          {
+            "allocatedResources": {
+              "cpu": "100m",
+              "ephemeral-storage": "16Mi",
+              "memory": "96Mi"
+            },
+            "containerID": "containerd://231e158e61d9c3aa52ef08aab2e60d334bbb1aada55f8614199290ef858f7b0a",
+            "image": "docker.io/library/inudi-matriculas-api:0.6.1",
+            "imageID": "sha256:0492e7c50927363fe4425ac2939716ecda146013fc85f3bcbc0e3c0bebdc48c3",
+            "lastState": {},
+            "name": "api",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "ephemeral-storage": "48Mi",
+                "memory": "192Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "ephemeral-storage": "16Mi",
+                "memory": "96Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": true,
+            "state": {
+              "running": {
+                "startedAt": "2026-12-07T21:26:35Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 1000,
+                "supplementalGroups": [
+                  1000
+                ],
+                "uid": 1000
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/datos/logs",
+                "name": "logs"
+              }
+            ]
+          }
+        ],
+        "hostIP": "172.22.0.2",
+        "hostIPs": [
+          {
+            "ip": "172.22.0.2"
+          }
+        ],
+        "initContainerStatuses": [
+          {
+            "allocatedResources": {
+              "cpu": "20m",
+              "ephemeral-storage": "1Mi",
+              "memory": "24Mi"
+            },
+            "containerID": "containerd://f50147d5c2543c157c62f23a488e39917c6713efccb53c840720bdb04f7b214a",
+            "image": "docker.io/library/inudi-cuotas:0.1.0",
+            "imageID": "sha256:1d0d62659e962e4ddd332553ae7578911e0fe43f0aed74cf51ad94b914bbc538",
+            "lastState": {},
+            "name": "limitar-red",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "64Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": false,
+            "state": {
+              "terminated": {
+                "containerID": "containerd://f50147d5c2543c157c62f23a488e39917c6713efccb53c840720bdb04f7b214a",
+                "exitCode": 0,
+                "finishedAt": "2026-12-07T21:26:33Z",
+                "reason": "Completed",
+                "startedAt": "2026-12-07T21:26:33Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 0,
+                "supplementalGroups": [
+                  0
+                ],
+                "uid": 0
+              }
+            }
+          },
+          {
+            "allocatedResources": {
+              "cpu": "20m",
+              "ephemeral-storage": "1Mi",
+              "memory": "24Mi"
+            },
+            "containerID": "containerd://6cea3cb372917a9f5d38ab114cfefa5a115370de35f6e2dbccf17b84e9d37fda",
+            "image": "docker.io/library/inudi-matriculas-api:0.6.1",
+            "imageID": "sha256:0492e7c50927363fe4425ac2939716ecda146013fc85f3bcbc0e3c0bebdc48c3",
+            "lastState": {},
+            "name": "verificar-disco",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "48Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": false,
+            "state": {
+              "terminated": {
+                "containerID": "containerd://6cea3cb372917a9f5d38ab114cfefa5a115370de35f6e2dbccf17b84e9d37fda",
+                "exitCode": 0,
+                "finishedAt": "2026-12-07T21:26:35Z",
+                "reason": "Completed",
+                "startedAt": "2026-12-07T21:26:34Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 1000,
+                "supplementalGroups": [
+                  1000
+                ],
+                "uid": 1000
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/limite",
+                "name": "logs",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          }
+        ],
+        "observedGeneration": 1,
+        "phase": "Running",
+        "podIP": "10.42.0.63",
+        "podIPs": [
+          {
+            "ip": "10.42.0.63"
+          }
+        ],
+        "qosClass": "Burstable",
+        "resources": {
+          "limits": {
+            "cpu": "400m",
+            "memory": "192Mi"
+          },
+          "requests": {
+            "cpu": "79m",
+            "memory": "96Mi"
+          }
+        },
+        "startTime": "2026-12-07T21:26:32Z"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "annotations": {
+          "inudi.local/image-id": "sha256:f1fe9954c8655817596f5b735239012554073b7dfe8fe24bc4962c03f32e1331",
+          "kubernetes.io/egress-bandwidth": "5M",
+          "kubernetes.io/ingress-bandwidth": "5M"
+        },
+        "creationTimestamp": "2026-12-07T21:26:20Z",
+        "generateName": "matriculas-5d89477976-",
+        "generation": 1,
+        "labels": {
+          "app": "matriculas",
+          "pod-template-hash": "5d89477976"
+        },
+        "name": "matriculas-5d89477976-wsc87",
+        "namespace": "inudi",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "ReplicaSet",
+            "name": "matriculas-5d89477976",
+            "uid": "12d47e2b-3b76-48e2-a70b-dc464bbf0c45"
+          }
+        ],
+        "resourceVersion": "11906",
+        "uid": "1ba4f40c-1fe8-44ec-a919-a5fae1457724"
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "env": [
+              {
+                "name": "POD_NAME",
+                "valueFrom": {
+                  "fieldRef": {
+                    "apiVersion": "v1",
+                    "fieldPath": "metadata.name"
+                  }
+                }
+              },
+              {
+                "name": "POSTGRES_HOST",
+                "value": "postgres"
+              },
+              {
+                "name": "POSTGRES_PORT",
+                "value": "5432"
+              },
+              {
+                "name": "POSTGRES_DB",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "POSTGRES_DB",
+                    "name": "postgres-desarrollo"
+                  }
+                }
+              },
+              {
+                "name": "POSTGRES_USER",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "POSTGRES_USER",
+                    "name": "postgres-desarrollo"
+                  }
+                }
+              },
+              {
+                "name": "POSTGRES_PASSWORD",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "POSTGRES_PASSWORD",
+                    "name": "postgres-desarrollo"
+                  }
+                }
+              },
+              {
+                "name": "APP_LOG_FILE",
+                "value": "/datos/logs/$(POD_NAME).jsonl"
+              }
+            ],
+            "image": "inudi-matriculas-api:0.6.1",
+            "imagePullPolicy": "Never",
+            "lifecycle": {
+              "preStop": {
+                "exec": {
+                  "command": [
+                    "python",
+                    "-c",
+                    "import time; time.sleep(3)"
+                  ]
+                }
+              }
+            },
+            "livenessProbe": {
+              "failureThreshold": 3,
+              "httpGet": {
+                "path": "/health",
+                "port": "http",
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 15,
+              "successThreshold": 1,
+              "timeoutSeconds": 4
+            },
+            "name": "api",
+            "ports": [
+              {
+                "containerPort": 8000,
+                "name": "http",
+                "protocol": "TCP"
+              },
+              {
+                "containerPort": 9000,
+                "name": "metricas",
+                "protocol": "TCP"
+              }
+            ],
+            "readinessProbe": {
+              "failureThreshold": 3,
+              "httpGet": {
+                "path": "/ready",
+                "port": "http",
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 5,
+              "successThreshold": 1,
+              "timeoutSeconds": 4
+            },
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "ephemeral-storage": "48Mi",
+                "memory": "192Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "ephemeral-storage": "16Mi",
+                "memory": "96Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "startupProbe": {
+              "failureThreshold": 30,
+              "httpGet": {
+                "path": "/health",
+                "port": "http",
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 3,
+              "successThreshold": 1,
+              "timeoutSeconds": 1
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/datos/logs",
+                "name": "logs",
+                "subPath": "data"
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "initContainers": [
+          {
+            "command": [
+              "sh",
+              "-ec",
+              "ip link add ifbapi type ifb\nip link set ifbapi up\ntc qdisc replace dev eth0 root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev ifbapi root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev eth0 handle ffff: ingress\ntc filter add dev eth0 parent ffff: protocol all pref 10 handle 1 matchall action mirred egress redirect dev ifbapi\ntc -s qdisc show dev eth0\ntc -s qdisc show dev ifbapi\n"
+            ],
+            "image": "inudi-cuotas:0.1.0",
+            "imagePullPolicy": "Never",
+            "name": "limitar-red",
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "64Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "add": [
+                  "NET_ADMIN"
+                ],
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true,
+              "runAsGroup": 0,
+              "runAsNonRoot": false,
+              "runAsUser": 0
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File"
+          },
+          {
+            "command": [
+              "python",
+              "-c",
+              "import json,os; p='/limite'; d=json.load(open(p+'/.inudi-cuota.json')); assert d['rol']=='api' and d['mib']==64 and os.major(os.stat(p).st_dev)==7 and os.minor(os.stat(p).st_dev)==303"
+            ],
+            "image": "inudi-matriculas-api:0.6.1",
+            "imagePullPolicy": "Never",
+            "name": "verificar-disco",
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "48Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/limite",
+                "name": "logs",
+                "readOnly": true
+              }
+            ]
+          }
+        ],
+        "nodeName": "k3d-inudi-server-0",
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Always",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+          "runAsGroup": 1000,
+          "runAsNonRoot": true,
+          "runAsUser": 1000,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "serviceAccount": "default",
+        "serviceAccountName": "default",
+        "terminationGracePeriodSeconds": 15,
+        "tolerations": [
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/not-ready",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          },
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/unreachable",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          }
+        ],
+        "volumes": [
+          {
+            "hostPath": {
+              "path": "/var/inudi/cuotas/api",
+              "type": "Directory"
+            },
+            "name": "logs"
+          }
+        ]
+      },
+      "status": {
+        "allocatedResources": {
+          "cpu": "100m",
+          "ephemeral-storage": "16Mi",
+          "memory": "96Mi"
+        },
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:21Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:24Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:27Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:27Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:20Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "containerStatuses": [
+          {
+            "allocatedResources": {
+              "cpu": "100m",
+              "ephemeral-storage": "16Mi",
+              "memory": "96Mi"
+            },
+            "containerID": "containerd://b48689d14bac1a5fbce9b975dda7d70f84f5b938213659989f1488ec76815ecb",
+            "image": "docker.io/library/inudi-matriculas-api:0.6.1",
+            "imageID": "sha256:0492e7c50927363fe4425ac2939716ecda146013fc85f3bcbc0e3c0bebdc48c3",
+            "lastState": {},
+            "name": "api",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "ephemeral-storage": "48Mi",
+                "memory": "192Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "ephemeral-storage": "16Mi",
+                "memory": "96Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": true,
+            "state": {
+              "running": {
+                "startedAt": "2026-12-07T21:26:24Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 1000,
+                "supplementalGroups": [
+                  1000
+                ],
+                "uid": 1000
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/datos/logs",
+                "name": "logs"
+              }
+            ]
+          }
+        ],
+        "hostIP": "172.22.0.2",
+        "hostIPs": [
+          {
+            "ip": "172.22.0.2"
+          }
+        ],
+        "initContainerStatuses": [
+          {
+            "allocatedResources": {
+              "cpu": "20m",
+              "ephemeral-storage": "1Mi",
+              "memory": "24Mi"
+            },
+            "containerID": "containerd://e04115d78f341b2d8d33bb2700731ee153a264e004a05f61cdac9e7ee0e55711",
+            "image": "docker.io/library/inudi-cuotas:0.1.0",
+            "imageID": "sha256:1d0d62659e962e4ddd332553ae7578911e0fe43f0aed74cf51ad94b914bbc538",
+            "lastState": {},
+            "name": "limitar-red",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "64Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": false,
+            "state": {
+              "terminated": {
+                "containerID": "containerd://e04115d78f341b2d8d33bb2700731ee153a264e004a05f61cdac9e7ee0e55711",
+                "exitCode": 0,
+                "finishedAt": "2026-12-07T21:26:21Z",
+                "reason": "Completed",
+                "startedAt": "2026-12-07T21:26:21Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 0,
+                "supplementalGroups": [
+                  0
+                ],
+                "uid": 0
+              }
+            }
+          },
+          {
+            "allocatedResources": {
+              "cpu": "20m",
+              "ephemeral-storage": "1Mi",
+              "memory": "24Mi"
+            },
+            "containerID": "containerd://d038ba1b4129f6c803488ce80ffb54377252ad8cd8cc087586b54960b767e134",
+            "image": "docker.io/library/inudi-matriculas-api:0.6.1",
+            "imageID": "sha256:0492e7c50927363fe4425ac2939716ecda146013fc85f3bcbc0e3c0bebdc48c3",
+            "lastState": {},
+            "name": "verificar-disco",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "48Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": false,
+            "state": {
+              "terminated": {
+                "containerID": "containerd://d038ba1b4129f6c803488ce80ffb54377252ad8cd8cc087586b54960b767e134",
+                "exitCode": 0,
+                "finishedAt": "2026-12-07T21:26:23Z",
+                "reason": "Completed",
+                "startedAt": "2026-12-07T21:26:22Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 1000,
+                "supplementalGroups": [
+                  1000
+                ],
+                "uid": 1000
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/limite",
+                "name": "logs",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          }
+        ],
+        "observedGeneration": 1,
+        "phase": "Running",
+        "podIP": "10.42.0.62",
+        "podIPs": [
+          {
+            "ip": "10.42.0.62"
+          }
+        ],
+        "qosClass": "Burstable",
+        "resources": {
+          "limits": {
+            "cpu": "400m",
+            "memory": "192Mi"
+          },
+          "requests": {
+            "cpu": "79m",
+            "memory": "96Mi"
+          }
+        },
+        "startTime": "2026-12-07T21:26:21Z"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "annotations": {
+          "inudi.local/image-id": "sha256:a43d067e63946a8e01cd6adbe835a9c5d0ddc40f63694fd9049f1dc2ed7abaf4",
+          "kubernetes.io/egress-bandwidth": "5M",
+          "kubernetes.io/ingress-bandwidth": "5M"
+        },
+        "creationTimestamp": "2026-12-07T21:25:46Z",
+        "deletionGracePeriodSeconds": 15,
+        "deletionTimestamp": "2026-12-07T21:26:54Z",
+        "generateName": "matriculas-f9548455c-",
+        "generation": 2,
+        "labels": {
+          "app": "matriculas",
+          "pod-template-hash": "f9548455c"
+        },
+        "name": "matriculas-f9548455c-ldtv5",
+        "namespace": "inudi",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "ReplicaSet",
+            "name": "matriculas-f9548455c",
+            "uid": "91ae7bdb-14ba-4467-989e-5b15de63d377"
+          }
+        ],
+        "resourceVersion": "11992",
+        "uid": "c381d11b-1c90-4150-979a-b45315fa6e15"
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "env": [
+              {
+                "name": "POD_NAME",
+                "valueFrom": {
+                  "fieldRef": {
+                    "apiVersion": "v1",
+                    "fieldPath": "metadata.name"
+                  }
+                }
+              },
+              {
+                "name": "POSTGRES_HOST",
+                "value": "postgres"
+              },
+              {
+                "name": "POSTGRES_PORT",
+                "value": "5432"
+              },
+              {
+                "name": "POSTGRES_DB",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "POSTGRES_DB",
+                    "name": "postgres-desarrollo"
+                  }
+                }
+              },
+              {
+                "name": "POSTGRES_USER",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "POSTGRES_USER",
+                    "name": "postgres-desarrollo"
+                  }
+                }
+              },
+              {
+                "name": "POSTGRES_PASSWORD",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "POSTGRES_PASSWORD",
+                    "name": "postgres-desarrollo"
+                  }
+                }
+              },
+              {
+                "name": "APP_LOG_FILE",
+                "value": "/datos/logs/$(POD_NAME).jsonl"
+              }
+            ],
+            "image": "inudi-matriculas-api:0.6.1",
+            "imagePullPolicy": "Never",
+            "lifecycle": {
+              "preStop": {
+                "exec": {
+                  "command": [
+                    "python",
+                    "-c",
+                    "import time; time.sleep(3)"
+                  ]
+                }
+              }
+            },
+            "livenessProbe": {
+              "failureThreshold": 3,
+              "httpGet": {
+                "path": "/health",
+                "port": "http",
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 15,
+              "successThreshold": 1,
+              "timeoutSeconds": 4
+            },
+            "name": "api",
+            "ports": [
+              {
+                "containerPort": 8000,
+                "name": "http",
+                "protocol": "TCP"
+              },
+              {
+                "containerPort": 9000,
+                "name": "metricas",
+                "protocol": "TCP"
+              }
+            ],
+            "readinessProbe": {
+              "failureThreshold": 3,
+              "httpGet": {
+                "path": "/ready",
+                "port": "http",
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 5,
+              "successThreshold": 1,
+              "timeoutSeconds": 4
+            },
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "ephemeral-storage": "48Mi",
+                "memory": "192Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "ephemeral-storage": "16Mi",
+                "memory": "96Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "startupProbe": {
+              "failureThreshold": 30,
+              "httpGet": {
+                "path": "/health",
+                "port": "http",
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 3,
+              "successThreshold": 1,
+              "timeoutSeconds": 1
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/datos/logs",
+                "name": "logs",
+                "subPath": "data"
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "initContainers": [
+          {
+            "command": [
+              "sh",
+              "-ec",
+              "ip link add ifbapi type ifb\nip link set ifbapi up\ntc qdisc replace dev eth0 root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev ifbapi root tbf rate 5mbit burst 32768 latency 400ms\ntc qdisc replace dev eth0 handle ffff: ingress\ntc filter add dev eth0 parent ffff: protocol all pref 10 handle 1 matchall action mirred egress redirect dev ifbapi\ntc -s qdisc show dev eth0\ntc -s qdisc show dev ifbapi\n"
+            ],
+            "image": "inudi-cuotas:0.1.0",
+            "imagePullPolicy": "Never",
+            "name": "limitar-red",
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "64Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "add": [
+                  "NET_ADMIN"
+                ],
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true,
+              "runAsGroup": 0,
+              "runAsNonRoot": false,
+              "runAsUser": 0
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File"
+          },
+          {
+            "command": [
+              "python",
+              "-c",
+              "import json,os; p='/limite'; d=json.load(open(p+'/.inudi-cuota.json')); assert d['rol']=='api' and d['mib']==64 and os.major(os.stat(p).st_dev)==7 and os.minor(os.stat(p).st_dev)==303"
+            ],
+            "image": "inudi-matriculas-api:0.6.1",
+            "imagePullPolicy": "Never",
+            "name": "verificar-disco",
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "48Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/limite",
+                "name": "logs",
+                "readOnly": true
+              }
+            ]
+          }
+        ],
+        "nodeName": "k3d-inudi-server-0",
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Always",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+          "runAsGroup": 1000,
+          "runAsNonRoot": true,
+          "runAsUser": 1000,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "serviceAccount": "default",
+        "serviceAccountName": "default",
+        "terminationGracePeriodSeconds": 15,
+        "tolerations": [
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/not-ready",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          },
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/unreachable",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          }
+        ],
+        "volumes": [
+          {
+            "hostPath": {
+              "path": "/var/inudi/cuotas/api",
+              "type": "Directory"
+            },
+            "name": "logs"
+          }
+        ]
+      },
+      "status": {
+        "allocatedResources": {
+          "cpu": "100m",
+          "ephemeral-storage": "16Mi",
+          "memory": "96Mi"
+        },
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:25:47Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:07Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:17Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:26:17Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-07T21:25:46Z",
+            "observedGeneration": 2,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "containerStatuses": [
+          {
+            "allocatedResources": {
+              "cpu": "100m",
+              "ephemeral-storage": "16Mi",
+              "memory": "96Mi"
+            },
+            "containerID": "containerd://82ce9e750971bcfa1cdd9d26625ef0eeadc40dbf96f0bfaefbe10d8993aa7cc3",
+            "image": "docker.io/library/inudi-matriculas-api:0.6.1",
+            "imageID": "sha256:0492e7c50927363fe4425ac2939716ecda146013fc85f3bcbc0e3c0bebdc48c3",
+            "lastState": {},
+            "name": "api",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "ephemeral-storage": "48Mi",
+                "memory": "192Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "ephemeral-storage": "16Mi",
+                "memory": "96Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": true,
+            "state": {
+              "running": {
+                "startedAt": "2026-12-07T21:26:07Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 1000,
+                "supplementalGroups": [
+                  1000
+                ],
+                "uid": 1000
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/datos/logs",
+                "name": "logs"
+              }
+            ]
+          }
+        ],
+        "hostIP": "172.22.0.2",
+        "hostIPs": [
+          {
+            "ip": "172.22.0.2"
+          }
+        ],
+        "initContainerStatuses": [
+          {
+            "allocatedResources": {
+              "cpu": "20m",
+              "ephemeral-storage": "1Mi",
+              "memory": "24Mi"
+            },
+            "containerID": "containerd://ae107d37c804118e1e7531c86d0907efccb7f2244d38fe45ba987e249d04a9f2",
+            "image": "docker.io/library/inudi-cuotas:0.1.0",
+            "imageID": "sha256:1d0d62659e962e4ddd332553ae7578911e0fe43f0aed74cf51ad94b914bbc538",
+            "lastState": {},
+            "name": "limitar-red",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "64Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": false,
+            "state": {
+              "terminated": {
+                "containerID": "containerd://ae107d37c804118e1e7531c86d0907efccb7f2244d38fe45ba987e249d04a9f2",
+                "exitCode": 0,
+                "finishedAt": "2026-12-07T21:25:48Z",
+                "reason": "Completed",
+                "startedAt": "2026-12-07T21:25:47Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 0,
+                "supplementalGroups": [
+                  0
+                ],
+                "uid": 0
+              }
+            }
+          },
+          {
+            "allocatedResources": {
+              "cpu": "20m",
+              "ephemeral-storage": "1Mi",
+              "memory": "24Mi"
+            },
+            "containerID": "containerd://f1ca4a0f5560388e2cf5df18861851505ab1a5c3ce662ee31aecd8b9e5d6240b",
+            "image": "docker.io/library/inudi-matriculas-api:0.6.1",
+            "imageID": "sha256:0492e7c50927363fe4425ac2939716ecda146013fc85f3bcbc0e3c0bebdc48c3",
+            "lastState": {
+              "terminated": {
+                "containerID": "containerd://b64730ff390f3d368a1c93b2c1b3231c4b17e6ac1e8b38db174a325202577217",
+                "exitCode": 1,
+                "finishedAt": "2026-12-07T21:25:51Z",
+                "reason": "Error",
+                "startedAt": "2026-12-07T21:25:50Z"
+              }
+            },
+            "name": "verificar-disco",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "100m",
+                "ephemeral-storage": "8Mi",
+                "memory": "48Mi"
+              },
+              "requests": {
+                "cpu": "20m",
+                "ephemeral-storage": "1Mi",
+                "memory": "24Mi"
+              }
+            },
+            "restartCount": 2,
+            "started": false,
+            "state": {
+              "terminated": {
+                "containerID": "containerd://f1ca4a0f5560388e2cf5df18861851505ab1a5c3ce662ee31aecd8b9e5d6240b",
+                "exitCode": 0,
+                "finishedAt": "2026-12-07T21:26:05Z",
+                "reason": "Completed",
+                "startedAt": "2026-12-07T21:26:04Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 1000,
+                "supplementalGroups": [
+                  1000
+                ],
+                "uid": 1000
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/limite",
+                "name": "logs",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          }
+        ],
+        "observedGeneration": 2,
+        "phase": "Running",
+        "podIP": "10.42.0.61",
+        "podIPs": [
+          {
+            "ip": "10.42.0.61"
+          }
+        ],
+        "qosClass": "Burstable",
+        "resources": {
+          "limits": {
+            "cpu": "400m",
+            "memory": "192Mi"
+          },
+          "requests": {
+            "cpu": "79m",
+            "memory": "96Mi"
+          }
+        },
+        "startTime": "2026-12-07T21:25:46Z"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Service\",\"metadata\":{\"annotations\":{},\"name\":\"matriculas\",\"namespace\":\"inudi\"},\"spec\":{\"ports\":[{\"name\":\"http\",\"nodePort\":30080,\"port\":80,\"targetPort\":8000}],\"selector\":{\"app\":\"matriculas\"},\"sessionAffinity\":\"None\",\"type\":\"NodePort\"}}\n"
+        },
+        "creationTimestamp": "2026-12-07T15:48:53Z",
+        "name": "matriculas",
+        "namespace": "inudi",
+        "resourceVersion": "405",
+        "uid": "3500b6d6-5d9d-447c-bc3f-a0416a4245f1"
+      },
+      "spec": {
+        "clusterIP": "10.43.219.97",
+        "clusterIPs": [
+          "10.43.219.97"
+        ],
+        "externalTrafficPolicy": "Cluster",
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "http",
+            "nodePort": 30080,
+            "port": 80,
+            "protocol": "TCP",
+            "targetPort": 8000
+          }
+        ],
+        "selector": {
+          "app": "matriculas"
+        },
+        "sessionAffinity": "None",
+        "type": "NodePort"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Service\",\"metadata\":{\"annotations\":{},\"name\":\"postgres\",\"namespace\":\"inudi\"},\"spec\":{\"ports\":[{\"name\":\"postgres\",\"port\":5432,\"targetPort\":5432}]}}\n"
+        },
+        "creationTimestamp": "2026-12-07T15:48:53Z",
+        "name": "postgres",
+        "namespace": "inudi",
+        "resourceVersion": "402",
+        "uid": "65030fb3-01bf-466d-b42e-61677ae9e407"
+      },
+      "spec": {
+        "clusterIP": "10.43.1.91",
+        "clusterIPs": [
+          "10.43.1.91"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "postgres",
+            "port": 5432,
+            "protocol": "TCP",
+            "targetPort": 5432
+          }
+        ],
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "addressType": "IPv4",
+      "apiVersion": "discovery.k8s.io/v1",
+      "endpoints": [
+        {
+          "addresses": [
+            "10.42.0.61"
+          ],
+          "conditions": {
+            "ready": false,
+            "serving": true,
+            "terminating": true
+          },
+          "nodeName": "k3d-inudi-server-0",
+          "targetRef": {
+            "kind": "Pod",
+            "name": "matriculas-f9548455c-ldtv5",
+            "namespace": "inudi",
+            "uid": "c381d11b-1c90-4150-979a-b45315fa6e15"
+          }
+        },
+        {
+          "addresses": [
+            "10.42.0.62"
+          ],
+          "conditions": {
+            "ready": true,
+            "serving": true,
+            "terminating": false
+          },
+          "nodeName": "k3d-inudi-server-0",
+          "targetRef": {
+            "kind": "Pod",
+            "name": "matriculas-5d89477976-wsc87",
+            "namespace": "inudi",
+            "uid": "1ba4f40c-1fe8-44ec-a919-a5fae1457724"
+          }
+        },
+        {
+          "addresses": [
+            "10.42.0.63"
+          ],
+          "conditions": {
+            "ready": true,
+            "serving": true,
+            "terminating": false
+          },
+          "nodeName": "k3d-inudi-server-0",
+          "targetRef": {
+            "kind": "Pod",
+            "name": "matriculas-5d89477976-b7ppq",
+            "namespace": "inudi",
+            "uid": "5f5d3bb8-3111-4683-ad07-98da0f05cccd"
+          }
+        }
+      ],
+      "kind": "EndpointSlice",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T15:48:53Z",
+        "generateName": "matriculas-",
+        "generation": 185,
+        "labels": {
+          "endpointslice.kubernetes.io/managed-by": "endpointslice-controller.k8s.io",
+          "kubernetes.io/service-name": "matriculas"
+        },
+        "name": "matriculas-lgw6d",
+        "namespace": "inudi",
+        "ownerReferences": [
+          {
+            "apiVersion": "v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Service",
+            "name": "matriculas",
+            "uid": "3500b6d6-5d9d-447c-bc3f-a0416a4245f1"
+          }
+        ],
+        "resourceVersion": "11990",
+        "uid": "e7192cca-49ba-4ff7-96d4-55ff3eeec633"
+      },
+      "ports": [
+        {
+          "name": "http",
+          "port": 8000,
+          "protocol": "TCP"
+        }
+      ]
+    },
+    {
+      "addressType": "IPv4",
+      "apiVersion": "discovery.k8s.io/v1",
+      "endpoints": [
+        {
+          "addresses": [
+            "172.18.0.2"
+          ],
+          "conditions": {
+            "ready": true
+          }
+        }
+      ],
+      "kind": "EndpointSlice",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"addressType\":\"IPv4\",\"apiVersion\":\"discovery.k8s.io/v1\",\"endpoints\":[{\"addresses\":[\"172.18.0.2\"],\"conditions\":{\"ready\":true}}],\"kind\":\"EndpointSlice\",\"metadata\":{\"annotations\":{},\"labels\":{\"endpointslice.kubernetes.io/managed-by\":\"inudi-local\",\"kubernetes.io/service-name\":\"postgres\"},\"name\":\"postgres-local\",\"namespace\":\"inudi\"},\"ports\":[{\"name\":\"postgres\",\"port\":5432,\"protocol\":\"TCP\"}]}\n"
+        },
+        "creationTimestamp": "2026-12-07T15:48:55Z",
+        "generation": 1,
+        "labels": {
+          "endpointslice.kubernetes.io/managed-by": "inudi-local",
+          "kubernetes.io/service-name": "postgres"
+        },
+        "name": "postgres-local",
+        "namespace": "inudi",
+        "resourceVersion": "443",
+        "uid": "68f8802c-0ee7-4903-9250-205f155d2d2e"
+      },
+      "ports": [
+        {
+          "name": "postgres",
+          "port": 5432,
+          "protocol": "TCP"
+        }
+      ]
+    },
+    {
+      "apiVersion": "networking.k8s.io/v1",
+      "kind": "NetworkPolicy",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"networking.k8s.io/v1\",\"kind\":\"NetworkPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"denegar-por-defecto\",\"namespace\":\"inudi\"},\"spec\":{\"podSelector\":{},\"policyTypes\":[\"Ingress\",\"Egress\"]}}\n"
+        },
+        "creationTimestamp": "2026-12-07T15:48:53Z",
+        "generation": 1,
+        "name": "denegar-por-defecto",
+        "namespace": "inudi",
+        "resourceVersion": "412",
+        "uid": "6c699e04-f980-407a-bdc6-0d606e63abc1"
+      },
+      "spec": {
+        "podSelector": {},
+        "policyTypes": [
+          "Ingress",
+          "Egress"
+        ]
+      }
+    },
+    {
+      "apiVersion": "networking.k8s.io/v1",
+      "kind": "NetworkPolicy",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"networking.k8s.io/v1\",\"kind\":\"NetworkPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"permitir-api\",\"namespace\":\"inudi\"},\"spec\":{\"egress\":[{\"ports\":[{\"port\":53,\"protocol\":\"UDP\"},{\"port\":53,\"protocol\":\"TCP\"}],\"to\":[{\"namespaceSelector\":{\"matchLabels\":{\"kubernetes.io/metadata.name\":\"kube-system\"}},\"podSelector\":{\"matchLabels\":{\"k8s-app\":\"kube-dns\"}}}]}],\"ingress\":[{\"ports\":[{\"port\":8000,\"protocol\":\"TCP\"}]}],\"podSelector\":{\"matchLabels\":{\"app\":\"matriculas\"}},\"policyTypes\":[\"Ingress\",\"Egress\"]}}\n"
+        },
+        "creationTimestamp": "2026-12-07T15:48:53Z",
+        "generation": 1,
+        "name": "permitir-api",
+        "namespace": "inudi",
+        "resourceVersion": "414",
+        "uid": "1cc74a18-5e03-490a-9857-ec0bd72067de"
+      },
+      "spec": {
+        "egress": [
+          {
+            "ports": [
+              {
+                "port": 53,
+                "protocol": "UDP"
+              },
+              {
+                "port": 53,
+                "protocol": "TCP"
+              }
+            ],
+            "to": [
+              {
+                "namespaceSelector": {
+                  "matchLabels": {
+                    "kubernetes.io/metadata.name": "kube-system"
+                  }
+                },
+                "podSelector": {
+                  "matchLabels": {
+                    "k8s-app": "kube-dns"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "ingress": [
+          {
+            "ports": [
+              {
+                "port": 8000,
+                "protocol": "TCP"
+              }
+            ]
+          }
+        ],
+        "podSelector": {
+          "matchLabels": {
+            "app": "matriculas"
+          }
+        },
+        "policyTypes": [
+          "Ingress",
+          "Egress"
+        ]
+      }
+    },
+    {
+      "apiVersion": "networking.k8s.io/v1",
+      "kind": "NetworkPolicy",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"networking.k8s.io/v1\",\"kind\":\"NetworkPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"permitir-postgres\",\"namespace\":\"inudi\"},\"spec\":{\"egress\":[{\"ports\":[{\"port\":5432,\"protocol\":\"TCP\"}],\"to\":[{\"ipBlock\":{\"cidr\":\"172.18.0.2/32\"}}]}],\"podSelector\":{\"matchLabels\":{\"app\":\"matriculas\"}},\"policyTypes\":[\"Egress\"]}}\n"
+        },
+        "creationTimestamp": "2026-12-07T15:48:55Z",
+        "generation": 1,
+        "name": "permitir-postgres",
+        "namespace": "inudi",
+        "resourceVersion": "444",
+        "uid": "427e45ae-7d64-4a7a-84cf-f0e661ddef27"
+      },
+      "spec": {
+        "egress": [
+          {
+            "ports": [
+              {
+                "port": 5432,
+                "protocol": "TCP"
+              }
+            ],
+            "to": [
+              {
+                "ipBlock": {
+                  "cidr": "172.18.0.2/32"
+                }
+              }
+            ]
+          }
+        ],
+        "podSelector": {
+          "matchLabels": {
+            "app": "matriculas"
+          }
+        },
+        "policyTypes": [
+          "Egress"
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "ResourceQuota",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"ResourceQuota\",\"metadata\":{\"annotations\":{},\"name\":\"presupuesto-local\",\"namespace\":\"inudi\"},\"spec\":{\"hard\":{\"limits.cpu\":\"1500m\",\"limits.ephemeral-storage\":\"192Mi\",\"limits.memory\":\"768Mi\",\"pods\":\"5\",\"requests.cpu\":\"600m\",\"requests.ephemeral-storage\":\"64Mi\",\"requests.memory\":\"384Mi\"}}}\n"
+        },
+        "creationTimestamp": "2026-12-07T15:48:53Z",
+        "name": "presupuesto-local",
+        "namespace": "inudi",
+        "resourceVersion": "11947",
+        "uid": "6dde32e6-2f57-4143-9e74-a6047dce9f32"
+      },
+      "spec": {
+        "hard": {
+          "limits.cpu": "1500m",
+          "limits.ephemeral-storage": "192Mi",
+          "limits.memory": "768Mi",
+          "pods": "5",
+          "requests.cpu": "600m",
+          "requests.ephemeral-storage": "64Mi",
+          "requests.memory": "384Mi"
+        }
+      },
+      "status": {
+        "hard": {
+          "limits.cpu": "1500m",
+          "limits.ephemeral-storage": "192Mi",
+          "limits.memory": "768Mi",
+          "pods": "5",
+          "requests.cpu": "600m",
+          "requests.ephemeral-storage": "64Mi",
+          "requests.memory": "384Mi"
+        },
+        "used": {
+          "limits.cpu": "1200m",
+          "limits.ephemeral-storage": "144Mi",
+          "limits.memory": "576Mi",
+          "pods": "3",
+          "requests.cpu": "300m",
+          "requests.ephemeral-storage": "48Mi",
+          "requests.memory": "288Mi"
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "data": {
+        "POSTGRES_DB": "aW51ZGlfbWF0cmljdWxhcw==",
+        "POSTGRES_PASSWORD": "aW51ZGlfc29sb19kZXNhcnJvbGxvXzIwMjY=",
+        "POSTGRES_USER": "aW51ZGlfbG9jYWw="
+      },
+      "kind": "Secret",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Secret\",\"metadata\":{\"annotations\":{},\"name\":\"postgres-desarrollo\",\"namespace\":\"inudi\"},\"stringData\":{\"POSTGRES_DB\":\"inudi_matriculas\",\"POSTGRES_PASSWORD\":\"inudi_solo_desarrollo_2026\",\"POSTGRES_USER\":\"inudi_local\"},\"type\":\"Opaque\"}\n"
+        },
+        "creationTimestamp": "2026-12-07T15:48:55Z",
+        "name": "postgres-desarrollo",
+        "namespace": "inudi",
+        "resourceVersion": "442",
+        "uid": "b00521f9-960d-44d0-944d-e9a0c12189e2"
+      },
+      "type": "Opaque"
+    }
+  ],
+  "kind": "List",
+  "metadata": {
+    "resourceVersion": ""
+  }
+}

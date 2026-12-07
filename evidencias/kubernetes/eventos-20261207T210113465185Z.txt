@@ -1,0 +1,20 @@
+LAST SEEN   TYPE      REASON              OBJECT                             MESSAGE
+60m         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   (combined from similar events): Error creating: pods "matriculas-85f95cd65b-qc4t4" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+60m         Normal    SuccessfulCreate    replicaset/matriculas-85f95cd65b   Created pod: matriculas-85f95cd65b-px629
+60m         Normal    Scheduled           pod/matriculas-85f95cd65b-px629    Successfully assigned inudi/matriculas-85f95cd65b-px629 to k3d-inudi-server-0
+60m         Normal    Started             pod/matriculas-85f95cd65b-px629    Container started
+60m         Normal    Pulled              pod/matriculas-85f95cd65b-px629    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+60m         Normal    Created             pod/matriculas-85f95cd65b-px629    Container created
+60m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-85f95cd65b from 1 to 2
+60m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-67c9f497b5 from 2 to 1
+60m         Normal    SuccessfulDelete    replicaset/matriculas-67c9f497b5   Deleted pod: matriculas-67c9f497b5-jt5fp
+60m         Normal    Killing             pod/matriculas-67c9f497b5-jt5fp    Stopping container api
+60m         Normal    SuccessfulCreate    replicaset/matriculas-85f95cd65b   Created pod: matriculas-85f95cd65b-2fb95
+60m         Normal    Scheduled           pod/matriculas-85f95cd65b-2fb95    Successfully assigned inudi/matriculas-85f95cd65b-2fb95 to k3d-inudi-server-0
+60m         Normal    Started             pod/matriculas-85f95cd65b-2fb95    Container started
+60m         Normal    Created             pod/matriculas-85f95cd65b-2fb95    Container created
+60m         Normal    Pulled              pod/matriculas-85f95cd65b-2fb95    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+60m         Normal    SuccessfulDelete    replicaset/matriculas-67c9f497b5   Deleted pod: matriculas-67c9f497b5-svbc5
+60m         Normal    Killing             pod/matriculas-67c9f497b5-svbc5    Stopping container api
+60m         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-67c9f497b5 from 1 to 0
+60m         Warning   Unhealthy           pod/matriculas-67c9f497b5-svbc5    Readiness probe failed: Get "http://10.42.0.40:8000/ready": dial tcp 10.42.0.40:8000: connect: connection refused

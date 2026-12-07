@@ -1,0 +1,323 @@
+{
+  "fecha_utc": "2026-12-07T21:36:45.289795+00:00",
+  "comprobaciones_ok": true,
+  "tipo": "Lecturas, validación y auditoría de evidencias; no repite carga/fallo/Spark",
+  "datos_y_secuencias_iguales_al_cierre_anterior": true,
+  "conteos": {
+    "cursos": 3,
+    "alumnos": 36,
+    "matriculas": 36,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "migraciones_aplicadas_sin_editar": 3,
+  "restricciones_y_datos_sin_duplicados": true,
+  "recursos_publicados_iguales_al_codigo_y_js_valido": true,
+  "presentacion_html_sin_notas_internas": true,
+  "balanceo_observado": {
+    "matriculas-5d89477976-svhf6": 22,
+    "matriculas-5d89477976-wpfbn": 19
+  },
+  "http": [
+    {
+      "metodo": "GET",
+      "ruta": "/health",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/ready",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/assets/app.js",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/assets/styles.css",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/assets/favicon.svg",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/docs",
+      "estado": 404,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/redoc",
+      "estado": 404,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/openapi.json",
+      "estado": 404,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/metrics",
+      "estado": 404,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/alumnos/9223372036854775807",
+      "estado": 404,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/alumnos?limite=0",
+      "estado": 422,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/matriculas?desde=2026-12-08&hasta=2026-12-07",
+      "estado": 422,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/alumnos/9223372036854775808",
+      "estado": 422,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/alumnos",
+      "estado": 422,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "POST",
+      "ruta": "/api/v1/matriculas",
+      "estado": 422,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/reportes",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/reportes",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/reportes",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/reportes",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/reportes",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/cursos",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-wpfbn"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/reportes",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    },
+    {
+      "metodo": "GET",
+      "ruta": "/api/v1/reportes",
+      "estado": 200,
+      "instancia": "matriculas-5d89477976-svhf6"
+    }
+  ],
+  "spark_archivos_referencias_cache_dag_y_reporte_coherentes": true,
+  "reporte": {
+    "corte": "2026-12-07T16:25:45.566348+00:00",
+    "matriculas_del_corte": 35,
+    "matriculas_actuales": 36,
+    "nota": "El reporte publicado conserva su corte previo; la prueba de cuotas reprocesó fuentes conservadas sin publicar otro reporte."
+  },
+  "prueba_historica_carga_fallo_integridad_verificada": {
+    "lecturas_http200": 2700,
+    "recuperacion_segundos": 16.668306350708008
+  },
+  "seis_objetivos_saludables": [
+    {
+      "job": "api",
+      "salud": "up"
+    },
+    {
+      "job": "api",
+      "salud": "up"
+    },
+    {
+      "job": "blackbox",
+      "salud": "up"
+    },
+    {
+      "job": "disponibilidad",
+      "salud": "up"
+    },
+    {
+      "job": "grafana",
+      "salud": "up"
+    },
+    {
+      "job": "prometheus",
+      "salud": "up"
+    }
+  ],
+  "diez_consultas_grafana_sin_error_y_configuracion_aplicada": true,
+  "paneles_sin_superposicion": true,
+  "datos_principales_sin_cambios": true,
+  "listo_para_redactar_con_salvedades": true,
+  "cuotas_disco_red_verificadas": true,
+  "capturas_revisadas": true,
+  "listo_para_entregar": false,
+  "pendientes": [
+    "Aceptación académica de la adaptación exclusivamente local sin confirmar",
+    "Informe técnico y diapositivas"
+  ]
+}

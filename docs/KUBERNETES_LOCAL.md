@@ -20,13 +20,13 @@ No se suman otra vez las memorias de los pods al límite del nodo: están dentro
 
 [Tres muestras](../evidencias/kubernetes/recursos.json), sin generador de carga adicional: nodo con sus pods 627.7–629.1 MiB; proxy 12.61 MiB; PostgreSQL 45.13–45.36 MiB. Suma simultánea mostrada por Docker: 685.44–687.07 MiB. Windows libre durante esas muestras: 765.4–786.1 MiB; Linux `MemAvailable`: aproximadamente 2.32 GiB. No son medidas de consumo máximo ni el total de Windows/WSL.
 
-El cgroup de una API confirmó `memory.max=201326592` y `cpu.max=40000 100000`. No se impuso límite de PIDs por pod, cuota de disco del hostPath ni tasa de red; `pids.max` era `max` e `io.max` estaba vacío. R03 sigue parcial.
+El cgroup de una API confirmó `memory.max=201326592` y `cpu.max=40000 100000`. En la medición original no había cuota de disco/red. La actualización usa disco API de 64 MiB, 48 MiB efímeros por pod y TBF/IFB a 5 Mb/s. No se impuso límite de PIDs por pod ni IOPS; `pids.max` era `max` e `io.max` estaba vacío. [Pruebas actuales](CUOTAS_DISCO_Y_RED.md).
 
 ## Entrada, red y persistencia
 
 El navegador llega a loopback:8010, el proxy de k3d lo envía al NodePort 30080 y el Service `matriculas` distribuye nuevas conexiones entre dos pods, sin afinidad de sesión. La API añade el encabezado `X-INUDI-Instancia` y el campo `instancia` en los logs para comprobar qué réplica atendió cada operación. La interfaz visual conserva sus pantallas.
 
-PostgreSQL sigue en `inudi-local-postgres`, fuera del nodo Kubernetes. El nodo se conecta a la red Docker interna `inudi-local_datos`. Un Service sin selector y un EndpointSlice apuntan a su IP actual; el inicio los genera de nuevo a partir de `docker inspect`, sin publicar 5432 en Windows. No se creó otra base de negocio ni se reinicializaron tablas/migraciones.
+PostgreSQL utiliza `inudi-cuota-postgres` (512 MiB), fuera del nodo Kubernetes; el volumen anterior `inudi-local-postgres` se conserva detenido. El nodo se conecta a la red Docker interna `inudi-local_datos`. Un Service sin selector y un EndpointSlice apuntan a su IP actual; el inicio los genera de nuevo a partir de `docker inspect`, sin publicar 5432 en Windows. No se creó otra base de negocio ni se reinicializaron tablas/migraciones.
 
 Las NetworkPolicy deniegan ingreso/egreso por defecto en `inudi`; a la API le permiten HTTP 8000 de entrada, DNS hacia CoreDNS y salida a la IP concreta de PostgreSQL en 5432. Se comprobó que una sonda sin la etiqueta de la API no puede conectar a PostgreSQL, mientras las API sí consultan y escriben. Son políticas del laboratorio; no equivalen a una VPC ni restringen a quien administra Docker/Kubernetes.
 
@@ -94,3 +94,7 @@ Incidencias resueltas: descarga Python con cadena TLS no reconocida, resuelta us
 Un solo nodo en una sola PC es un punto único de fallo físico. La sustitución de un pod demuestra reconciliación básica y continuidad en esa prueba; no completa el escalado, la carga ni las métricas del paso 8. R04 queda probado y R09 tiene evidencia parcial. El paso 6 comprobó [Spark/reportes](ANALITICA_Y_REPORTES.md) con Kubernetes pausado durante el cálculo y reanudado al terminar. Prometheus/Grafana funcionan junto a la aplicación con recursos medidos; Spark los pausa durante el cálculo. La pila simultánea completa no está probada; continúa el paso 8. Ver [Monitoreo](MONITOREO_LOCAL.md).
 
 Fuentes técnicas: [k3d 5.9.0](https://github.com/k3d-io/k3d/releases/tag/v5.9.0), [creación de clúster](https://k3d.io/stable/usage/commands/k3d_cluster_create/), [requisitos K3s](https://docs.k3s.io/installation/requirements), [servicios de red K3s](https://docs.k3s.io/networking/networking-services) y [limitación de puertos sin proxy](https://github.com/k3d-io/k3d/issues/1201). La elección y las cuotas son decisiones del proyecto, no marcas impuestas por el docente.
+
+## Actualización de cuotas y capturas
+
+Las menciones anteriores a capturas pendientes describen el estado histórico. Ahora están [capturadas y revisadas](../evidencias/capturas/README.md). Se usan [discos de capacidad fija y cuotas de red](CUOTAS_DISCO_Y_RED.md), con exportación de logs/artefactos y respaldo de imágenes consistente integrado en el sincronizador. Mantener operación por turnos; no ejecutar directamente Compose sin preparar los dispositivos.

@@ -1,0 +1,756 @@
+{
+  "aprobado": false,
+  "ejecucion": "20261207T212257750543Z",
+  "fuente_conservada": "datos/analitica/20261207T162536931468Z",
+  "publicacion_reporte": false,
+  "red": {
+    "discos_preparados": true,
+    "contenedores": {
+      "inudi-spark-historia": {
+        "pid": 84787,
+        "inicio": "2026-12-07T21:04:08.36866009Z",
+        "interfaces": [
+          {
+            "interfaz": "eth0",
+            "bps_por_sentido": 5000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "800f:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "8010:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          }
+        ]
+      },
+      "inudi-local-postgres-1": {
+        "pid": 85438,
+        "inicio": "2026-12-07T21:14:16.574711149Z",
+        "interfaces": [
+          {
+            "interfaz": "eth0",
+            "bps_por_sentido": 10000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "8011:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 1250000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "8012:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 1250000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          }
+        ]
+      },
+      "inudi-monitoreo-prometheus-1": {
+        "pid": 3544,
+        "inicio": "2026-12-07T21:22:14.906157791Z",
+        "interfaces": [
+          {
+            "interfaz": "eth0",
+            "bps_por_sentido": 5000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "8035:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "8036:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 74,
+                "packets": 1,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          },
+          {
+            "interfaz": "eth1",
+            "bps_por_sentido": 5000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "8037:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "8038:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          }
+        ]
+      },
+      "inudi-monitoreo-grafana-1": {
+        "pid": 3415,
+        "inicio": "2026-12-07T21:22:14.163687998Z",
+        "interfaces": [
+          {
+            "interfaz": "eth0",
+            "bps_por_sentido": 5000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "8039:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "803a:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          },
+          {
+            "interfaz": "eth1",
+            "bps_por_sentido": 5000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "803b:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "803c:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 625000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          }
+        ]
+      },
+      "inudi-monitoreo-blackbox-1": {
+        "pid": 3487,
+        "inicio": "2026-12-07T21:22:14.466488032Z",
+        "interfaces": [
+          {
+            "interfaz": "eth0",
+            "bps_por_sentido": 1000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "803d:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 125000,
+                  "burst": 32768,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "803e:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 125000,
+                  "burst": 32768,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          },
+          {
+            "interfaz": "eth1",
+            "bps_por_sentido": 1000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "803f:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 125000,
+                  "burst": 32768,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "8040:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 125000,
+                  "burst": 32768,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          }
+        ]
+      },
+      "inudi-analitica-worker-2-1": {
+        "pid": 5633,
+        "inicio": "2026-12-07T21:23:25.870818099Z",
+        "interfaces": [
+          {
+            "interfaz": "eth0",
+            "bps_por_sentido": 20000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "8043:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 2500000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "8044:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 2500000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          }
+        ]
+      },
+      "inudi-analitica-worker-1-1": {
+        "pid": 5692,
+        "inicio": "2026-12-07T21:23:26.075275553Z",
+        "interfaces": [
+          {
+            "interfaz": "eth0",
+            "bps_por_sentido": 20000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "8041:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 2500000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "8042:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 2500000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          }
+        ]
+      },
+      "inudi-analitica-master-1": {
+        "pid": 5578,
+        "inicio": "2026-12-07T21:23:25.508741882Z",
+        "interfaces": [
+          {
+            "interfaz": "eth0",
+            "bps_por_sentido": 20000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "8045:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 2500000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "8046:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 2500000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          }
+        ]
+      },
+      "inudi-analitica-driver-1": {
+        "pid": 6122,
+        "inicio": "2026-12-07T21:23:52.579331847Z",
+        "interfaces": [
+          {
+            "interfaz": "eth0",
+            "bps_por_sentido": 20000000,
+            "qdisc": [
+              {
+                "kind": "tbf",
+                "handle": "8047:",
+                "root": true,
+                "refcnt": 13,
+                "options": {
+                  "rate": 2500000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              },
+              {
+                "kind": "ingress",
+                "handle": "ffff:",
+                "parent": "ffff:fff1",
+                "options": {},
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ],
+            "ingreso_ifb": [
+              {
+                "kind": "tbf",
+                "handle": "8048:",
+                "root": true,
+                "refcnt": 2,
+                "options": {
+                  "rate": 2500000,
+                  "burst": 32767,
+                  "lat": 400000
+                },
+                "bytes": 0,
+                "packets": 0,
+                "drops": 0,
+                "overlimits": 0,
+                "requeues": 0,
+                "backlog": 0,
+                "qlen": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "errores": [
+      {
+        "contenedor": "inudi-monitoreo-grafana-1",
+        "error": "['nsenter', '-t', '0', '-n', '--', 'ip', '-j', 'link', 'show']: nsenter: neither filename nor target pid supplied for ns/net\n"
+      }
+    ]
+  },
+  "datos_secuencias_sin_cambios": true
+}

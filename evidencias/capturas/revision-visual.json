@@ -1,0 +1,18 @@
+{
+  "fecha_utc": "2026-12-07T21:22:50.796152+00:00",
+  "aprobado": true,
+  "inspeccion_directa_de_png": true,
+  "grafana": "Diez paneles entre dos capturas; textos, unidades, colores y gráficos visibles; no se observan errores de panel. Ventana anterior a migrar discos.",
+  "spark": "DAG del trabajo 31 real: etapas 104/105 omitidas, 106/107, Exchange, InMemoryTableScan y WriteFiles con relaciones visibles. Historial de la ejecución conservada, no trabajo en vivo.",
+  "restriccion_navegador": [
+    "http://127.0.0.1:3010",
+    "http://127.0.0.1:18080"
+  ],
+  "autorizacion": "Usuario autorizó expresamente Playwright solo en esas dos direcciones tras detenerse el control nativo.",
+  "sha256": {
+    "evidencias/capturas/grafana/01-panel-superior.png": "1fa09ac8a7cbad9254af499ed9ace811c632a45b0601b01de63f87eae717a8fe",
+    "evidencias/capturas/grafana/02-panel-inferior.png": "ea5c616b9c8e632fc0b7dfded616dc98e7b7b5d74c3548d313812b507d233433",
+    "evidencias/capturas/spark/03-dag.png": "c69b9be304e8287c3e0bc3e4076588ad897a8b8a34ddfc530e89590d34e73f34",
+    "evidencias/capturas/spark/04-detalle-trabajo.png": "c8eaa5ac2f775fe8d1633014a4581b94c5b35e029265850d9f99cd04506f4ec6"
+  }
+}

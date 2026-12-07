@@ -1,0 +1,21 @@
+{"contenedor": "inudi-spark-historia", "cuota_red_aplicada": true}
+{"contenedor": "inudi-local-postgres-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-prometheus-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-grafana-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-blackbox-1", "cuota_red_aplicada": true}
+['nsenter', '-t', '0', '-n', '--', 'ip', '-j', 'link', 'show']: nsenter: neither filename nor target pid supplied for ns/net
+
+{"contenedor": "inudi-analitica-worker-2-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-analitica-worker-1-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-analitica-master-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-analitica-driver-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-prometheus-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-grafana-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-blackbox-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-analitica-worker-1-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-analitica-worker-2-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-analitica-master-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-analitica-driver-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-prometheus-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-grafana-1", "cuota_red_aplicada": true}
+{"contenedor": "inudi-monitoreo-blackbox-1", "cuota_red_aplicada": true}

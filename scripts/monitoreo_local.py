@@ -35,7 +35,7 @@ def request(url, data=None):
 
 
 def wait_ready(port, path):
-    deadline = monotonic() + 100
+    deadline = monotonic() + 150
     while True:
         try:
             return request(f"http://127.0.0.1:{port}" + path)
@@ -68,26 +68,27 @@ def configure():
 def helper(action, directory, prometheus, grafana):
     identifier = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S%f")
     mount = "/fuentes" if action == "exportar" else "/destinos"
-    readonly = ":ro" if action == "exportar" else ""
+    readonly = ",readonly" if action == "exportar" else ""
     return k.run(["docker", "run", "--name", "inudi-copia-metricas-" + identifier, "--network", "none",
         "--cpus", "0.5", "--memory", "128m", "--pids-limit", "40", "--user", "0:0",
-        "-v", prometheus + ":" + mount + "/prometheus" + readonly,
-        "-v", grafana + ":" + mount + "/grafana" + readonly,
+        "--mount", "type=volume,source=" + prometheus + ",target=" + mount + "/prometheus,volume-subpath=data" + readonly,
+        "--mount", "type=volume,source=" + grafana + ",target=" + mount + "/grafana,volume-subpath=data" + readonly,
         "-v", directory.as_posix() + ":/respaldo",
         "-v", (ROOT / "scripts/archivo_monitoreo.py").as_posix() + ":/archivo.py:ro",
         k.CONFIG["api_image"], "python", "-B", "/archivo.py", action, "/respaldo"], timeout=180)
 
 
 def start():
+    import cuotas_local as q
+    q.preparar()
     configure()
     config = settings()
     # En un entorno sin volumen, restaurar el archivo portatil antes del primer arranque.
-    exists = [k.run(["docker", "volume", "inspect", config[key]], check=False).returncode == 0
-        for key in ("PROMETHEUS_VOLUME", "GRAFANA_VOLUME")]
-    if not any(exists) and POINTER.exists():
-        restore_files(ROOT / json.loads(POINTER.read_text())["directorio"], config["PROMETHEUS_VOLUME"], config["GRAFANA_VOLUME"])
-    elif any(exists) and not all(exists):
-        raise RuntimeError("Falta uno de los volumenes; revisar/restaurar sin sobrescribir el existente.")
+    empty = [q.vacio(role) for role in ("prometheus", "grafana")]
+    if all(empty) and POINTER.exists():
+        helper("restaurar", ROOT / json.loads(POINTER.read_text())["directorio"], config["PROMETHEUS_VOLUME"], config["GRAFANA_VOLUME"])
+    elif any(empty) and not all(empty):
+        raise RuntimeError("Solo un disco de monitoreo esta vacio; revisar sin sobrescribir datos.")
     k.run([*COMPOSE, "up", "-d"])
     credentials()
     wait_ready(config["PROMETHEUS_PORT"], "/-/ready")
@@ -99,6 +100,8 @@ def restore_files(directory, prometheus, grafana):
     for name in (prometheus, grafana):
         assert k.run(["docker", "volume", "inspect", name], check=False).returncode != 0, "El destino ya existe: " + name
         k.run(["docker", "volume", "create", name])
+        k.run(["docker", "run", "--name", "inudi-preparar-copia-"+name, "--network", "none", "--user", "0:0",
+               "-v", name+":/destino", k.CONFIG["api_image"], "python", "-c", "import pathlib; pathlib.Path('/destino/data').mkdir()"])
     return helper("restaurar", directory, prometheus, grafana)
 
 

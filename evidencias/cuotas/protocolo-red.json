@@ -1,0 +1,9 @@
+{
+  "bytes_por_sentido": 8388608,
+  "cuota_bps": 5000000,
+  "rango_aceptacion_bps": [
+    2500000,
+    6000000
+  ],
+  "criterio": "ambos sentidos entre 0.5 y 1.2 de la cuota; 8 MiB de ceros validados, una conexión, sin escrituras de negocio"
+}

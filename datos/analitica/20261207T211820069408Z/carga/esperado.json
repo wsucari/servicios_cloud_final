@@ -1,0 +1,165 @@
+{
+  "total_matriculas": 100000,
+  "total_solicitudes": 200000,
+  "total_errores": 20021,
+  "por_curso": [
+    {
+      "curso_id": 1,
+      "codigo": "INV-001",
+      "nombre": "Investigación científica",
+      "matriculas": 33276
+    },
+    {
+      "curso_id": 2,
+      "codigo": "GPR-001",
+      "nombre": "Gestión de proyectos",
+      "matriculas": 33543
+    },
+    {
+      "curso_id": 3,
+      "codigo": "ADT-001",
+      "nombre": "Análisis de datos",
+      "matriculas": 33181
+    }
+  ],
+  "por_hora": [
+    {
+      "hora": 0,
+      "solicitudes": 8428,
+      "errores": 830
+    },
+    {
+      "hora": 1,
+      "solicitudes": 8327,
+      "errores": 838
+    },
+    {
+      "hora": 2,
+      "solicitudes": 8336,
+      "errores": 813
+    },
+    {
+      "hora": 3,
+      "solicitudes": 8326,
+      "errores": 820
+    },
+    {
+      "hora": 4,
+      "solicitudes": 8238,
+      "errores": 872
+    },
+    {
+      "hora": 5,
+      "solicitudes": 8499,
+      "errores": 835
+    },
+    {
+      "hora": 6,
+      "solicitudes": 8434,
+      "errores": 867
+    },
+    {
+      "hora": 7,
+      "solicitudes": 8277,
+      "errores": 804
+    },
+    {
+      "hora": 8,
+      "solicitudes": 8345,
+      "errores": 813
+    },
+    {
+      "hora": 9,
+      "solicitudes": 8363,
+      "errores": 838
+    },
+    {
+      "hora": 10,
+      "solicitudes": 8334,
+      "errores": 859
+    },
+    {
+      "hora": 11,
+      "solicitudes": 8343,
+      "errores": 832
+    },
+    {
+      "hora": 12,
+      "solicitudes": 8362,
+      "errores": 816
+    },
+    {
+      "hora": 13,
+      "solicitudes": 8486,
+      "errores": 853
+    },
+    {
+      "hora": 14,
+      "solicitudes": 8186,
+      "errores": 812
+    },
+    {
+      "hora": 15,
+      "solicitudes": 8194,
+      "errores": 854
+    },
+    {
+      "hora": 16,
+      "solicitudes": 8341,
+      "errores": 828
+    },
+    {
+      "hora": 17,
+      "solicitudes": 8167,
+      "errores": 816
+    },
+    {
+      "hora": 18,
+      "solicitudes": 8361,
+      "errores": 865
+    },
+    {
+      "hora": 19,
+      "solicitudes": 8489,
+      "errores": 841
+    },
+    {
+      "hora": 20,
+      "solicitudes": 8337,
+      "errores": 857
+    },
+    {
+      "hora": 21,
+      "solicitudes": 8277,
+      "errores": 822
+    },
+    {
+      "hora": 22,
+      "solicitudes": 8257,
+      "errores": 818
+    },
+    {
+      "hora": 23,
+      "solicitudes": 8293,
+      "errores": 818
+    }
+  ],
+  "errores": [
+    {
+      "estado_http": 404,
+      "cantidad": 4015
+    },
+    {
+      "estado_http": 409,
+      "cantidad": 8146
+    },
+    {
+      "estado_http": 422,
+      "cantidad": 5974
+    },
+    {
+      "estado_http": 503,
+      "cantidad": 1886
+    }
+  ]
+}

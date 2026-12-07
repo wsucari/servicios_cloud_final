@@ -1,0 +1,2 @@
+{"restaurado": true, "archivos_sha256_iguales": 23}
+

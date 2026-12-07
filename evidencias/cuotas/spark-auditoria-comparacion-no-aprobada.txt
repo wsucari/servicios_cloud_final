@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\tmp\cuotas\auditar_spark_completado.py", line 39, in <module>
+    assert original==k.snapshot()
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

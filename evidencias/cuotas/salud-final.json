@@ -1,0 +1,9 @@
+{
+  "aprobado": true,
+  "datos_secuencias_sin_cambios": true,
+  "dos_pods_con_disco_acotado": true,
+  "objetivos_saludables": 6,
+  "grafana_reanudado": true,
+  "kubeconfig_sha256": "026ef3ce3b62233d2f908e061e935374543810ca2ed0e0d0185db9702775721a",
+  "restauracion_sql_exportada": "datos/respaldos/validacion-cuotas/inudi_cuotas_sql_ultimo.sql"
+}

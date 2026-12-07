@@ -7,18 +7,23 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Falta POSTGRES_PASSWORD}
     command: ["postgres", "-c", "max_connections=30", "-c", "shared_buffers=64MB"]
     volumes:
-      - postgres_data:/var/lib/postgresql/data
+      - type: volume
+        source: postgres_data
+        target: /var/lib/postgresql/data
+        volume: {subpath: data}
       - ./postgres/001_catalogo.sql:/docker-entrypoint-initdb.d/001_catalogo.sql:ro
     networks: [datos]
     cpus: 1.0
     mem_limit: 512m
     pids_limit: 100
+    read_only: true
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=8m", "/var/run/postgresql:rw,noexec,nosuid,size=1m,mode=1777"]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
       interval: 5s
       timeout: 3s
       retries: 20
-    restart: unless-stopped
+    restart: "no"
 
   api:
     image: inudi-matriculas-api:0.6.1
@@ -34,11 +39,16 @@ services:
     ports:
       - "127.0.0.1:${API_PORT:-8010}:8000"
     volumes:
-      - ../../datos/logs:/datos/logs
+      - type: volume
+        source: api_logs
+        target: /datos/logs
+        volume: {subpath: data}
     networks: [entrada, datos]
     cpus: 0.5
     mem_limit: 256m
     pids_limit: 100
+    read_only: true
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=8m"]
     depends_on:
       postgres:
         condition: service_healthy
@@ -47,11 +57,15 @@ services:
       interval: 10s
       timeout: 5s
       retries: 12
-    restart: unless-stopped
+    restart: "no"
 
 volumes:
   postgres_data:
-    name: inudi-local-postgres
+    external: true
+    name: inudi-cuota-postgres
+  api_logs:
+    external: true
+    name: inudi-cuota-api
 
 networks:
   entrada: {}

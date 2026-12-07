@@ -1,0 +1,9 @@
+{
+  "aprobado": true,
+  "origen": "datos/respaldos/monitoreo/20261207T213031498846Z",
+  "volumenes_independientes_conservados": true,
+  "resultado": {
+    "restaurado": true,
+    "archivos_sha256_iguales": 23
+  }
+}

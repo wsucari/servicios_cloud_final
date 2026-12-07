@@ -1,0 +1,20 @@
+{
+  "fecha_utc": "2026-12-07T20:53:31.664Z",
+  "mecanismo": "Playwright sobre las interfaces reales, con autorización explícita",
+  "solicitudes_bloqueadas": [],
+  "errores": [],
+  "capturas": [
+    {
+      "archivo": "01-panel-superior.png",
+      "url": "http://127.0.0.1:3010/d/inudi-servicios/inudi-peru-c2b7-seguimiento-de-servicios?kiosk=true&from=now-15m&to=now&timezone=America%2FLima&refresh=15s",
+      "descripcion": "Parte superior del panel real"
+    },
+    {
+      "archivo": "02-panel-inferior.png",
+      "url": "http://127.0.0.1:3010/d/inudi-servicios/inudi-peru-c2b7-seguimiento-de-servicios?kiosk=true&from=now-15m&to=now&timezone=America%2FLima&refresh=15s",
+      "descripcion": "Parte inferior del panel real"
+    }
+  ],
+  "url_final": "http://127.0.0.1:3010/d/inudi-servicios/inudi-peru-c2b7-seguimiento-de-servicios?kiosk=true&from=now-15m&to=now&timezone=America%2FLima&refresh=15s",
+  "captura_real": true
+}

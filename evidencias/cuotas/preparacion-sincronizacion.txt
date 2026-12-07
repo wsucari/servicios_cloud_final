@@ -1,0 +1,915 @@
+warning: in the working copy of 'AGENTS.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/monitoreo/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ANALITICA_Y_REPORTES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ARQUITECTURA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/BITACORA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/CONFIGURACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ESPECIFICACIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INDICE_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/KUBERNETES_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/MONITOREO_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PLAN_DE_TRABAJO.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/RECURSOS_Y_RECUPERACION_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REVISION_PREVIA_AL_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/SINCRONIZACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/TECNOLOGIA_Y_LINEAMIENTOS.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'scripts/revisar_preentrega.py', CRLF will be replaced by LF the next time Git touches it
+{"formato": 1, "fecha_utc": "2026-12-07T21:33:58.278872+00:00", "archivo": "datos/respaldos/inudi-20261207T213358278872Z.sql", "sha256": "02e46db3c7a697c685c82d811996c458ece22a3316ed59c17ecd258e4a622cd6", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-07T21:33:59.503049+00:00", "archivo": "datos/respaldos/inudi-20261207T213359503049Z.sql", "sha256": "e8404bea750373875a97354c623a4e9c4c725176beeba1534f5f83507f0c6ca8", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-07T21:34:02.657510+00:00", "archivo": "datos/respaldos/inudi-20261207T213402657510Z.sql", "sha256": "5cfefd1ecbabdb87b99189e5e237fa10331845de0d2b012721326d55a6575f84", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"fecha_utc": "2026-12-07T21:34:14.647795+00:00", "directorio": "datos/respaldos/monitoreo/20261207T213411050926Z", "resultado": {"archivos": 24, "bytes_comprimidos": 3111013, "sha256": "65571b353880ae54f14aa105d0de9fb51c95cddea1d9c7980e686948a98a4ddf"}, "consistente_servicios_detenidos": true}
+{"fecha_utc": "2026-12-07T21:34:51.558746+00:00", "directorio": "datos/respaldos/cuotas/20261207T213401245648Z", "archivos": {"postgres": {"archivo": "postgres.ext4.gz", "bytes_originales": 536870912, "sha256_original": "2e9059b4805cce7ba510e548dad279282ced4ca7d71f342b51e0413753eccf6a", "bytes_gz": 32300762, "sha256_gz": "57b83e07410f8ec1db9e90ac6e811983c1aa0f2936c8afb44bbacb90dff1074d"}, "prometheus": {"archivo": "prometheus.ext4.gz", "bytes_originales": 536870912, "sha256_original": "524db825b1552b78a9d555cd96c88c67ba9416c5f5ee4e67937a4acdae342062", "bytes_gz": 5450403, "sha256_gz": "cb8c07419511a7acf63ec605fefce6402aa4f25546de93877fb54abb664a8b3d"}, "grafana": {"archivo": "grafana.ext4.gz", "bytes_originales": 134217728, "sha256_original": "e0098f74722fdcf7c788e9d3bdaa7fb13c3578e5dba704ab6bd0853ed86b9b3e", "bytes_gz": 839496, "sha256_gz": "adea064306dac57d77a3c000ad54178c956576c739402621388ffcbbcae15307"}, "api": {"archivo": "api.ext4.gz", "bytes_originales": 67108864, "sha256_original": "efe4ab5c64ad4900d0fb09fd7196e723f90f38f2bfab1a24c022dd6fbf193cae", "bytes_gz": 369693, "sha256_gz": "add0641c28c2670192e3d1d8317d0560c8c8ff757d3f20d772cb492b19cc2563"}, "spark": {"archivo": "spark.ext4.gz", "bytes_originales": 1073741824, "sha256_original": "aeb4ea89d153a310572bce3555c7851a525dcab9e0f545bede711f69bede9d62", "bytes_gz": 19602898, "sha256_gz": "73115b61fb9cea03a81388472953269a9038bf1c7f96bf08065b71a12d4b2933"}, "prueba": {"archivo": "prueba.ext4.gz", "bytes_originales": 8388608, "sha256_original": "4c96d5903063d78e4757d8d898f5683976e12038f841202e0eb99c5240771d27", "bytes_gz": 58229, "sha256_gz": "640af5d5c50128ae1f02eaaf96895be55d215a22a792430910debfc3fe08e274"}}, "consistente_servicios_detenidos_y_discos_desmontados": true}
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk
+warning: in the working copy of 'AGENTS.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/monitoreo/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ANALITICA_Y_REPORTES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ARQUITECTURA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/BITACORA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/CONFIGURACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ESPECIFICACIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INDICE_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/KUBERNETES_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/MONITOREO_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PLAN_DE_TRABAJO.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/RECURSOS_Y_RECUPERACION_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REVISION_PREVIA_AL_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/SINCRONIZACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/TECNOLOGIA_Y_LINEAMIENTOS.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'scripts/revisar_preentrega.py', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T211820069408Z/recursos.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T211820069408Z/spark.env', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T212257750543Z/recursos.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/analitica/20261207T212257750543Z/spark.env', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/cuotas/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/capturas/revision-visual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/auditoria-archivos.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/captura-grafana.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/captura-spark-dag.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/captura-spark-detalle.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/captura-spark-inicial.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/cierre.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/cierre.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T204446701480Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T204646305642Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T204943000898Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T205159707351Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T210113469186Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T210353754390Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T211405399785Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T211609532763Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T211820024700Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T212257628998Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T213021625844Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T213148111540Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T213359713494Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T213401245648Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261207T213508732948Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/construccion-herramienta.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/control-antes-correccion-idempotencia.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/control-antes-corregir-pid-cero.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/control-antes-montaje-directorio.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/control-primer-inicio.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/control-reintentos-red.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/datos-antes.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/historial-spark.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/inicio-con-cuotas.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/manifiesto-prueba-red.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/migracion-volumenes.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/migracion.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/preparacion-sincronizacion.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/protocolo-red.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/prueba-red-y-discos.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/prueba-spark-corregida.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/prueba-spark.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/recursos-cierre.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/red-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/red-antes-corregir-pid-cero.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/respaldo-discos.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/restauracion-monitoreo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/restauracion-monitoreo.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/revision-sistema-final.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/revision-sistema-previa-no-aprobada.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/revision-sistema.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/revision-sistema/consultas-diez-paneles.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/revision-sistema/dashboard-servido.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/revision-sistema/restricciones-postgresql.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/revision-sistema/revision.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/spark-20261207T211820069408Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/spark-20261207T212257750543Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/spark-auditoria-20261207T212257750543Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/spark-auditoria-comparacion-no-aprobada.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/spark-auditoria.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/spark-con-cuotas.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/tmp-spark-primer-intento.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/verificacion.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T210113465185Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T211405399785Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T211543336520Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T211610030712Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T211820069408Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T212257750543Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T212843080608Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T212852985073Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T212950145198Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T212952833791Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T213019188623Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T213021675991Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T213303137163Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T213310484545Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T213338489177Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T213358892882Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T213401298156Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261207T211405399785Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261207T211820069408Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261207T212257750543Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T210113465185Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T211405399785Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T211820069408Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T212257750543Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T213358892882Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'scripts/restaurar_discos_copia.py', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'scripts/verificar_spark_cuotas.py', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/capturas/perfil-grafana/Default/BookmarkMergedSurfaceOrdering', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/capturas/perfil-spark/Default/BookmarkMergedSurfaceOrdering', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/cuotas/actualizar_documentacion.py', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/cuotas/alinear_configuracion.py', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/cuotas/alinear_operacion.py', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/cuotas/auditar_spark_completado.py', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/cuotas/verificar_archivos.py', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/cuotas/verificar_cierre.py', CRLF will be replaced by LF the next time Git touches it
+Archivos locales del proyecto: 1418
+Archivos incluidos en el indice Git: 1418
+Tamano local total: 364.48 MiB
+Correcto: todos los archivos locales estan incluidos en Git. Falta commit/push si hay cambios pendientes.
+M  AGENTS.md
+M  README.md
+A  config/cuotas/local.json
+A  config/monitoreo/grafana/provisioning/alerting/.gitkeep
+A  config/monitoreo/grafana/provisioning/plugins/.gitkeep
+M  config/monitoreo/local.env
+A  datos/analitica/20261207T211820069408Z/carga/actividad.csv
+A  datos/analitica/20261207T211820069408Z/carga/esperado.json
+A  datos/analitica/20261207T211820069408Z/carga/matriculas.csv
+A  datos/analitica/20261207T211820069408Z/contenedores.log
+A  datos/analitica/20261207T211820069408Z/eventos/app-20261207211917-0000
+A  datos/analitica/20261207T211820069408Z/operacion/actividad.csv
+A  datos/analitica/20261207T211820069408Z/operacion/esperado.json
+A  datos/analitica/20261207T211820069408Z/operacion/matriculas.csv
+A  datos/analitica/20261207T211820069408Z/recursos.json
+A  datos/analitica/20261207T211820069408Z/spark.env
+A  datos/analitica/20261207T211820069408Z/worker-1/app-20261207211917-0000/1/stderr
+A  datos/analitica/20261207T211820069408Z/worker-1/app-20261207211917-0000/1/stdout
+A  datos/analitica/20261207T211820069408Z/worker-2/app-20261207211917-0000/0/stderr
+A  datos/analitica/20261207T211820069408Z/worker-2/app-20261207211917-0000/0/stdout
+A  datos/analitica/20261207T212257750543Z/carga/actividad.csv
+A  datos/analitica/20261207T212257750543Z/carga/esperado.json
+A  datos/analitica/20261207T212257750543Z/carga/matriculas.csv
+A  datos/analitica/20261207T212257750543Z/contenedores.log
+A  datos/analitica/20261207T212257750543Z/eventos/app-20261207212401-0000
+A  datos/analitica/20261207T212257750543Z/operacion/actividad.csv
+A  datos/analitica/20261207T212257750543Z/operacion/esperado.json
+A  datos/analitica/20261207T212257750543Z/operacion/matriculas.csv
+A  datos/analitica/20261207T212257750543Z/recursos.json
+A  datos/analitica/20261207T212257750543Z/salidas/carga/errores/._SUCCESS.crc
+A  datos/analitica/20261207T212257750543Z/salidas/carga/errores/.part-00000-10ca8602-8cce-4bc0-9921-2d3d9e548fec-c000.json.crc
+A  datos/analitica/20261207T212257750543Z/salidas/carga/errores/_SUCCESS
+A  datos/analitica/20261207T212257750543Z/salidas/carga/errores/part-00000-10ca8602-8cce-4bc0-9921-2d3d9e548fec-c000.json
+A  datos/analitica/20261207T212257750543Z/salidas/carga/linaje.txt
+A  datos/analitica/20261207T212257750543Z/salidas/carga/plan.txt
+A  datos/analitica/20261207T212257750543Z/salidas/carga/por_curso/._SUCCESS.crc
+A  datos/analitica/20261207T212257750543Z/salidas/carga/por_curso/.part-00000-1e2bb122-8a85-4c94-af4c-d9be3ccc3e33-c000.json.crc
+A  datos/analitica/20261207T212257750543Z/salidas/carga/por_curso/_SUCCESS
+A  datos/analitica/20261207T212257750543Z/salidas/carga/por_curso/part-00000-1e2bb122-8a85-4c94-af4c-d9be3ccc3e33-c000.json
+A  datos/analitica/20261207T212257750543Z/salidas/carga/por_hora/._SUCCESS.crc
+A  datos/analitica/20261207T212257750543Z/salidas/carga/por_hora/.part-00000-10097f62-a216-4ce6-9b7c-9fd83fc408a7-c000.json.crc
+A  datos/analitica/20261207T212257750543Z/salidas/carga/por_hora/_SUCCESS
+A  datos/analitica/20261207T212257750543Z/salidas/carga/por_hora/part-00000-10097f62-a216-4ce6-9b7c-9fd83fc408a7-c000.json
+A  datos/analitica/20261207T212257750543Z/salidas/carga/resumen.json
+A  datos/analitica/20261207T212257750543Z/salidas/ejecucion.json
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/errores/._SUCCESS.crc
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/errores/.part-00000-1d2e9c11-eb4f-4b61-a7b9-ac8d92dbe3ff-c000.json.crc
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/errores/_SUCCESS
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/errores/part-00000-1d2e9c11-eb4f-4b61-a7b9-ac8d92dbe3ff-c000.json
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/linaje.txt
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/plan.txt
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/por_curso/._SUCCESS.crc
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/por_curso/.part-00000-7e5291d3-b297-4da7-a540-83318b892722-c000.json.crc
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/por_curso/_SUCCESS
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/por_curso/part-00000-7e5291d3-b297-4da7-a540-83318b892722-c000.json
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/por_hora/._SUCCESS.crc
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/por_hora/.part-00000-dcf7c362-cf68-4ec0-84ec-7a6466f411a6-c000.json.crc
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/por_hora/_SUCCESS
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/por_hora/part-00000-dcf7c362-cf68-4ec0-84ec-7a6466f411a6-c000.json
+A  datos/analitica/20261207T212257750543Z/salidas/operacion/resumen.json
+A  datos/analitica/20261207T212257750543Z/spark.env
+A  datos/analitica/20261207T212257750543Z/worker-1/app-20261207212401-0000/1/stderr
+A  datos/analitica/20261207T212257750543Z/worker-1/app-20261207212401-0000/1/stdout
+A  datos/analitica/20261207T212257750543Z/worker-2/app-20261207212401-0000/0/stderr
+A  datos/analitica/20261207T212257750543Z/worker-2/app-20261207212401-0000/0/stdout
+A  datos/logs/kubernetes/matriculas-59b49869f8-fm9tx.jsonl
+A  datos/logs/kubernetes/matriculas-59b49869f8-s59sb.jsonl
+A  datos/logs/kubernetes/matriculas-59b49869f8-vs6wk.jsonl
+A  datos/logs/kubernetes/matriculas-59b49869f8-wxgr7.jsonl
+A  datos/logs/kubernetes/matriculas-5d89477976-b7ppq.jsonl
+A  datos/logs/kubernetes/matriculas-5d89477976-c5xrg.jsonl
+A  datos/logs/kubernetes/matriculas-5d89477976-q6db8.jsonl
+A  datos/logs/kubernetes/matriculas-5d89477976-wsc87.jsonl
+M  datos/logs/kubernetes/matriculas-85f95cd65b-2fb95.jsonl
+A  datos/logs/kubernetes/matriculas-85f95cd65b-6fhdz.jsonl
+M  datos/logs/kubernetes/matriculas-85f95cd65b-px629.jsonl
+A  datos/logs/kubernetes/matriculas-85f95cd65b-qf2xk.jsonl
+A  datos/logs/kubernetes/matriculas-f9548455c-6rpcg.jsonl
+A  datos/logs/kubernetes/matriculas-f9548455c-ldtv5.jsonl
+A  datos/logs/kubernetes/matriculas-f9548455c-mqp5l.jsonl
+A  datos/logs/kubernetes/matriculas-f9548455c-trl7g.jsonl
+A  datos/respaldos/cuotas/20261207T213021625844Z/api.ext4.gz
+A  datos/respaldos/cuotas/20261207T213021625844Z/archivos.json
+A  datos/respaldos/cuotas/20261207T213021625844Z/grafana.ext4.gz
+A  datos/respaldos/cuotas/20261207T213021625844Z/postgres.ext4.gz
+A  datos/respaldos/cuotas/20261207T213021625844Z/prometheus.ext4.gz
+A  datos/respaldos/cuotas/20261207T213021625844Z/prueba.ext4.gz
+A  datos/respaldos/cuotas/20261207T213021625844Z/spark.ext4.gz
+A  datos/respaldos/cuotas/20261207T213401245648Z/api.ext4.gz
+A  datos/respaldos/cuotas/20261207T213401245648Z/archivos.json
+A  datos/respaldos/cuotas/20261207T213401245648Z/grafana.ext4.gz
+A  datos/respaldos/cuotas/20261207T213401245648Z/postgres.ext4.gz
+A  datos/respaldos/cuotas/20261207T213401245648Z/prometheus.ext4.gz
+A  datos/respaldos/cuotas/20261207T213401245648Z/prueba.ext4.gz
+A  datos/respaldos/cuotas/20261207T213401245648Z/spark.ext4.gz
+A  datos/respaldos/cuotas/ultimo.json
+A  datos/respaldos/inudi-20261207T210116950283Z.sql
+A  datos/respaldos/inudi-20261207T210123582436Z.sql
+A  datos/respaldos/inudi-20261207T211423453945Z.sql
+A  datos/respaldos/inudi-20261207T211430326924Z.sql
+A  datos/respaldos/inudi-20261207T211828299792Z.sql
+A  datos/respaldos/inudi-20261207T212051020049Z.sql
+A  datos/respaldos/inudi-20261207T212054860325Z.sql
+A  datos/respaldos/inudi-20261207T212304235091Z.sql
+A  datos/respaldos/inudi-20261207T212528227404Z.sql
+A  datos/respaldos/inudi-20261207T212532234256Z.sql
+A  datos/respaldos/inudi-20261207T213023035971Z.sql
+A  datos/respaldos/inudi-20261207T213358278872Z.sql
+A  datos/respaldos/inudi-20261207T213359503049Z.sql
+A  datos/respaldos/inudi-20261207T213402657510Z.sql
+A  datos/respaldos/monitoreo/20261207T210117587396Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T210117587396Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T210117587396Z/monitoreo.tar.gz
+A  datos/respaldos/monitoreo/20261207T211822957432Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T211822957432Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T211822957432Z/monitoreo.tar.gz
+A  datos/respaldos/monitoreo/20261207T212301056086Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T212301056086Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T212301056086Z/monitoreo.tar.gz
+A  datos/respaldos/monitoreo/20261207T213031498846Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T213031498846Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T213031498846Z/monitoreo.tar.gz
+A  datos/respaldos/monitoreo/20261207T213411050926Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T213411050926Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T213411050926Z/monitoreo.tar.gz
+M  datos/respaldos/monitoreo/ultimo.json
+M  datos/respaldos/ultimo.json
+M  docs/ANALITICA_Y_REPORTES.md
+M  docs/ARQUITECTURA.md
+M  docs/BITACORA.md
+M  docs/CONFIGURACION.md
+A  docs/CUOTAS_DISCO_Y_RED.md
+M  docs/DECISIONES.md
+M  docs/ESPECIFICACIONES.md
+M  docs/INDICE_INFORME.md
+M  docs/KUBERNETES_LOCAL.md
+M  docs/MONITOREO_LOCAL.md
+M  docs/PLAN_DE_TRABAJO.md
+M  docs/RECURSOS_Y_RECUPERACION_LOCAL.md
+M  docs/REQUISITOS_Y_RUBRICA.md
+M  docs/REVISION_PREVIA_AL_INFORME.md
+M  docs/SINCRONIZACION.md
+M  docs/TECNOLOGIA_Y_LINEAMIENTOS.md
+A  evidencias/capturas/README.md
+A  evidencias/capturas/grafana/01-panel-superior.png
+A  evidencias/capturas/grafana/02-panel-inferior.png
+A  evidencias/capturas/grafana/capturas.json
+A  evidencias/capturas/grafana/texto-pantalla.txt
+A  evidencias/capturas/revision-visual.json
+A  evidencias/capturas/spark/01-historial.png
+A  evidencias/capturas/spark/02-trabajos.png
+A  evidencias/capturas/spark/03-dag.png
+A  evidencias/capturas/spark/04-detalle-trabajo.png
+A  evidencias/capturas/spark/capturas.json
+A  evidencias/capturas/spark/historial.html
+A  evidencias/capturas/spark/texto-historial.txt
+A  evidencias/capturas/spark/texto-trabajo.txt
+A  evidencias/capturas/spark/texto-trabajos.txt
+A  evidencias/capturas/spark/trabajo.html
+A  evidencias/capturas/spark/trabajos.html
+A  evidencias/cuotas/auditoria-archivos.json
+A  evidencias/cuotas/captura-grafana.txt
+A  evidencias/cuotas/captura-spark-dag.txt
+A  evidencias/cuotas/captura-spark-detalle.txt
+A  evidencias/cuotas/captura-spark-inicial.txt
+A  evidencias/cuotas/cierre.json
+A  evidencias/cuotas/cierre.txt
+A  evidencias/cuotas/comandos-20261207T204446701480Z.jsonl
+A  evidencias/cuotas/comandos-20261207T204646305642Z.jsonl
+A  evidencias/cuotas/comandos-20261207T204943000898Z.jsonl
+A  evidencias/cuotas/comandos-20261207T205159707351Z.jsonl
+A  evidencias/cuotas/comandos-20261207T210113469186Z.jsonl
+A  evidencias/cuotas/comandos-20261207T210353754390Z.jsonl
+A  evidencias/cuotas/comandos-20261207T211405399785Z.jsonl
+A  evidencias/cuotas/comandos-20261207T211609532763Z.jsonl
+A  evidencias/cuotas/comandos-20261207T211820024700Z.jsonl
+A  evidencias/cuotas/comandos-20261207T212257628998Z.jsonl
+A  evidencias/cuotas/comandos-20261207T213021625844Z.jsonl
+A  evidencias/cuotas/comandos-20261207T213148111540Z.jsonl
+A  evidencias/cuotas/comandos-20261207T213359713494Z.jsonl
+A  evidencias/cuotas/comandos-20261207T213401245648Z.jsonl
+A  evidencias/cuotas/comandos-20261207T213508732948Z.jsonl
+A  evidencias/cuotas/construccion-herramienta.txt
+A  evidencias/cuotas/control-antes-correccion-idempotencia.log
+A  evidencias/cuotas/control-antes-corregir-pid-cero.log
+A  evidencias/cuotas/control-antes-montaje-directorio.log
+A  evidencias/cuotas/control-primer-inicio.log
+A  evidencias/cuotas/control-reintentos-red.log
+A  evidencias/cuotas/datos-antes.json
+A  evidencias/cuotas/historial-spark.log
+A  evidencias/cuotas/inicio-con-cuotas.txt
+A  evidencias/cuotas/manifiesto-prueba-red.json
+A  evidencias/cuotas/matriculas-59b49869f8-s59sb-red.txt
+A  evidencias/cuotas/matriculas-59b49869f8-vs6wk-red.txt
+A  evidencias/cuotas/migracion-volumenes.json
+A  evidencias/cuotas/migracion.txt
+A  evidencias/cuotas/preparacion-discos-actualizada.txt
+A  evidencias/cuotas/preparacion-discos.txt
+A  evidencias/cuotas/preparacion-final.txt
+AM evidencias/cuotas/preparacion-sincronizacion.txt
+A  evidencias/cuotas/protocolo-red.json
+A  evidencias/cuotas/prueba-disco.json
+A  evidencias/cuotas/prueba-red-y-discos.txt
+A  evidencias/cuotas/prueba-spark-corregida.txt
+A  evidencias/cuotas/prueba-spark.txt
+A  evidencias/cuotas/recursos-cierre.json
+A  evidencias/cuotas/red-20261207t211609532763z.log
+A  evidencias/cuotas/red-actual.json
+A  evidencias/cuotas/red-antes-corregir-pid-cero.json
+A  evidencias/cuotas/respaldo-discos.txt
+A  evidencias/cuotas/restauracion-monitoreo.json
+A  evidencias/cuotas/restauracion-monitoreo.txt
+A  evidencias/cuotas/revision-sistema-final.txt
+A  evidencias/cuotas/revision-sistema-previa-no-aprobada.txt
+A  evidencias/cuotas/revision-sistema.txt
+A  evidencias/cuotas/revision-sistema/consultas-diez-paneles.json
+A  evidencias/cuotas/revision-sistema/dashboard-servido.json
+A  evidencias/cuotas/revision-sistema/restricciones-postgresql.json
+A  evidencias/cuotas/revision-sistema/revision.json
+A  evidencias/cuotas/spark-20261207T211820069408Z.json
+A  evidencias/cuotas/spark-20261207T212257750543Z.json
+A  evidencias/cuotas/spark-auditoria-20261207T212257750543Z.json
+A  evidencias/cuotas/spark-auditoria-comparacion-no-aprobada.txt
+A  evidencias/cuotas/spark-auditoria.txt
+A  evidencias/cuotas/spark-con-cuotas.json
+A  evidencias/cuotas/tamano-postgresql-origen.txt
+A  evidencias/cuotas/tmp-spark-primer-intento.txt
+A  evidencias/cuotas/verificacion.json
+A  evidencias/kubernetes/comandos-20261207T210113465185Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T211405399785Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T211543336520Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T211610030712Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T211820069408Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T212257750543Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T212843080608Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T212852985073Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T212950145198Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T212952833791Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T213019188623Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T213021675991Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T213303137163Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T213310484545Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T213338489177Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T213358892882Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T213401298156Z.jsonl
+A  evidencias/kubernetes/datos-antes-inicio-20261207T211405399785Z.json
+A  evidencias/kubernetes/datos-antes-inicio-20261207T211820069408Z.json
+A  evidencias/kubernetes/datos-antes-inicio-20261207T212257750543Z.json
+A  evidencias/kubernetes/estado-20261207T210113465185Z.json
+A  evidencias/kubernetes/estado-20261207T211405399785Z.json
+A  evidencias/kubernetes/estado-20261207T211820069408Z.json
+A  evidencias/kubernetes/estado-20261207T212257750543Z.json
+A  evidencias/kubernetes/estado-20261207T213358892882Z.json
+M  evidencias/kubernetes/estado-actual.json
+A  evidencias/kubernetes/eventos-20261207T210113465185Z.txt
+A  evidencias/kubernetes/eventos-20261207T211405399785Z.txt
+A  evidencias/kubernetes/eventos-20261207T211820069408Z.txt
+A  evidencias/kubernetes/eventos-20261207T212257750543Z.txt
+A  evidencias/kubernetes/eventos-20261207T213358892882Z.txt
+M  evidencias/kubernetes/inicio.json
+A  infraestructura/cuotas/Dockerfile
+A  infraestructura/cuotas/agente.py
+M  infraestructura/kubernetes/aplicacion.yaml
+M  infraestructura/local/compose.yaml
+M  infraestructura/monitoreo/compose.yaml
+M  infraestructura/spark/compose.yaml
+A  infraestructura/spark/historial.yaml
+A  scripts/__pycache__/cuotas_local.cpython-311.pyc
+A  scripts/capturar_interfaces.cjs
+A  scripts/cuotas_local.py
+M  scripts/detener-local.ps1
+M  scripts/iniciar-local.ps1
+M  scripts/kubernetes_local.py
+M  scripts/monitoreo_local.py
+M  scripts/procesar_analitica.py
+A  scripts/prueba_disco_acotado.py
+A  scripts/restaurar_discos_copia.py
+M  scripts/revisar_preentrega.py
+M  scripts/sincronizar.ps1
+A  scripts/verificar_cuotas.py
+A  scripts/verificar_spark_cuotas.py
+A  tmp/capturas/perfil-grafana/Crashpad/metadata
+A  tmp/capturas/perfil-grafana/Crashpad/settings.dat
+A  tmp/capturas/perfil-grafana/CrashpadMetrics-active.pma
+A  "tmp/capturas/perfil-grafana/Default/Account Web Data"
+A  "tmp/capturas/perfil-grafana/Default/Account Web Data-journal"
+A  "tmp/capturas/perfil-grafana/Default/Affiliation Database"
+A  "tmp/capturas/perfil-grafana/Default/Affiliation Database-journal"
+A  tmp/capturas/perfil-grafana/Default/AutofillAiModelCache/LOCK
+A  tmp/capturas/perfil-grafana/Default/AutofillAiModelCache/LOG
+A  tmp/capturas/perfil-grafana/Default/AutofillStrikeDatabase/LOCK
+A  tmp/capturas/perfil-grafana/Default/AutofillStrikeDatabase/LOG
+A  tmp/capturas/perfil-grafana/Default/BookmarkMergedSurfaceOrdering
+A  tmp/capturas/perfil-grafana/Default/BudgetDatabase/LOCK
+A  tmp/capturas/perfil-grafana/Default/BudgetDatabase/LOG
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/data_0
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/data_1
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/data_2
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/data_3
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_000001
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_000002
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_000003
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_000004
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_000005
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_000006
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_000007
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_000008
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_000009
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_00000a
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/f_00000b
+A  tmp/capturas/perfil-grafana/Default/Cache/Cache_Data/index
+A  tmp/capturas/perfil-grafana/Default/Cache/No_Vary_Search/journal.baj
+A  tmp/capturas/perfil-grafana/Default/Cache/No_Vary_Search/snapshot.baf
+A  tmp/capturas/perfil-grafana/Default/ClientCertificates/LOCK
+A  tmp/capturas/perfil-grafana/Default/ClientCertificates/LOG
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/03164a42d0ab032b_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/0a2b847fd60af41b_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/0aab9d9d51bb3641_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/0cb69056794f91c3_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/159a76929278e821_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/1f5bd45c49804f50_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/296b3a60ce0b6913_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/2ded978e32074341_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/3104842b407dbd99_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/324be857c8916588_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/36a1ea1e9e143ed7_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/39159034e07d5efd_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/3b8b7935d2af556c_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/3c211d028b0e09bb_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/3f15fe6d621750fa_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/468db6299eba3346_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/48fcd1cf3bd762ce_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/52111e4dc4425cf7_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/53a82956ff08b690_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/53b3c8f45239208b_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/5978c1977faa6f24_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/5dcbb6eef9e621aa_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/671680fc8b88102b_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/6b1a7ab2ee162a62_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/779a39e9008ecb12_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/78a7a2d775752ec3_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/7a9a68bef3da62de_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/814a3b9d19daa3dc_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/83489d519ce6356f_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/938a510d47dd5686_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/93fab8f0b821cb42_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/96ee4e0a78816760_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/991375d8dafb0d8d_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/9aee80d4a567417d_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/9c7e1318e4a512f4_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/a772c49df9a04e32_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/abb5aaf689b96532_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/ac5d2be36db516b4_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/c008382636bc4b2b_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/e16b29913ec2ef5a_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/e4927e32317b7389_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/e6611884c0ba15da_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/e98427fd7ac5e337_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/f0a4e7f6b7de1423_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/fa68a495d5fa2e87_0"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/index"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/js/index-dir/the-real-index"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/wasm/index"
+A  "tmp/capturas/perfil-grafana/Default/Code Cache/wasm/index-dir/the-real-index"
+A  tmp/capturas/perfil-grafana/Default/DIPS
+A  tmp/capturas/perfil-grafana/Default/DawnGraphiteCache/data_0
+A  tmp/capturas/perfil-grafana/Default/DawnGraphiteCache/data_1
+A  tmp/capturas/perfil-grafana/Default/DawnGraphiteCache/data_2
+A  tmp/capturas/perfil-grafana/Default/DawnGraphiteCache/data_3
+A  tmp/capturas/perfil-grafana/Default/DawnGraphiteCache/index
+A  tmp/capturas/perfil-grafana/Default/DawnWebGPUCache/data_0
+A  tmp/capturas/perfil-grafana/Default/DawnWebGPUCache/data_1
+A  tmp/capturas/perfil-grafana/Default/DawnWebGPUCache/data_2
+A  tmp/capturas/perfil-grafana/Default/DawnWebGPUCache/data_3
+A  tmp/capturas/perfil-grafana/Default/DawnWebGPUCache/index
+A  "tmp/capturas/perfil-grafana/Default/Extension Rules/000003.log"
+A  "tmp/capturas/perfil-grafana/Default/Extension Rules/CURRENT"
+A  "tmp/capturas/perfil-grafana/Default/Extension Rules/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Extension Rules/LOG"
+A  "tmp/capturas/perfil-grafana/Default/Extension Rules/MANIFEST-000001"
+A  "tmp/capturas/perfil-grafana/Default/Extension Scripts/000003.log"
+A  "tmp/capturas/perfil-grafana/Default/Extension Scripts/CURRENT"
+A  "tmp/capturas/perfil-grafana/Default/Extension Scripts/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Extension Scripts/LOG"
+A  "tmp/capturas/perfil-grafana/Default/Extension Scripts/MANIFEST-000001"
+A  "tmp/capturas/perfil-grafana/Default/Extension State/000003.log"
+A  "tmp/capturas/perfil-grafana/Default/Extension State/CURRENT"
+A  "tmp/capturas/perfil-grafana/Default/Extension State/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Extension State/LOG"
+A  "tmp/capturas/perfil-grafana/Default/Extension State/MANIFEST-000001"
+A  tmp/capturas/perfil-grafana/Default/Favicons
+A  tmp/capturas/perfil-grafana/Default/Favicons-journal
+A  tmp/capturas/perfil-grafana/Default/GPUCache/data_0
+A  tmp/capturas/perfil-grafana/Default/GPUCache/data_1
+A  tmp/capturas/perfil-grafana/Default/GPUCache/data_2
+A  tmp/capturas/perfil-grafana/Default/GPUCache/data_3
+A  tmp/capturas/perfil-grafana/Default/GPUCache/index
+A  tmp/capturas/perfil-grafana/Default/History
+A  tmp/capturas/perfil-grafana/Default/History-journal
+A  tmp/capturas/perfil-grafana/Default/LOCK
+A  tmp/capturas/perfil-grafana/Default/LOG
+A  "tmp/capturas/perfil-grafana/Default/Local Storage/leveldb/000003.log"
+A  "tmp/capturas/perfil-grafana/Default/Local Storage/leveldb/CURRENT"
+A  "tmp/capturas/perfil-grafana/Default/Local Storage/leveldb/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Local Storage/leveldb/LOG"
+A  "tmp/capturas/perfil-grafana/Default/Local Storage/leveldb/MANIFEST-000001"
+A  "tmp/capturas/perfil-grafana/Default/Login Data"
+A  "tmp/capturas/perfil-grafana/Default/Login Data For Account"
+A  "tmp/capturas/perfil-grafana/Default/Login Data For Account-journal"
+A  "tmp/capturas/perfil-grafana/Default/Login Data-journal"
+A  "tmp/capturas/perfil-grafana/Default/Network Action Predictor"
+A  "tmp/capturas/perfil-grafana/Default/Network Action Predictor-journal"
+A  tmp/capturas/perfil-grafana/Default/Network/Cookies
+A  tmp/capturas/perfil-grafana/Default/Network/Cookies-journal
+A  "tmp/capturas/perfil-grafana/Default/Network/Device Bound Sessions"
+A  "tmp/capturas/perfil-grafana/Default/Network/Device Bound Sessions-journal"
+A  "tmp/capturas/perfil-grafana/Default/Network/Network Persistent State"
+A  tmp/capturas/perfil-grafana/Default/Network/NetworkDataMigrated
+A  "tmp/capturas/perfil-grafana/Default/Network/Reporting and NEL"
+A  "tmp/capturas/perfil-grafana/Default/Network/Reporting and NEL-journal"
+A  tmp/capturas/perfil-grafana/Default/Network/TransportSecurity
+A  "tmp/capturas/perfil-grafana/Default/Network/Trust Tokens"
+A  "tmp/capturas/perfil-grafana/Default/Network/Trust Tokens-journal"
+A  tmp/capturas/perfil-grafana/Default/PersistentOriginTrials/LOCK
+A  tmp/capturas/perfil-grafana/Default/PersistentOriginTrials/LOG
+A  tmp/capturas/perfil-grafana/Default/Preferences
+A  tmp/capturas/perfil-grafana/Default/PreferredApps
+A  tmp/capturas/perfil-grafana/Default/README
+A  "tmp/capturas/perfil-grafana/Default/Safe Browsing Network/NetworkDataMigrated"
+A  "tmp/capturas/perfil-grafana/Default/Secure Preferences"
+A  "tmp/capturas/perfil-grafana/Default/Segmentation Platform/SegmentInfoDB/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Segmentation Platform/SegmentInfoDB/LOG"
+A  "tmp/capturas/perfil-grafana/Default/Segmentation Platform/SignalDB/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Segmentation Platform/SignalDB/LOG"
+A  "tmp/capturas/perfil-grafana/Default/Segmentation Platform/SignalStorageConfigDB/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Segmentation Platform/SignalStorageConfigDB/LOG"
+A  tmp/capturas/perfil-grafana/Default/ServerCertificate
+A  tmp/capturas/perfil-grafana/Default/ServerCertificate-journal
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/4d9746fffa7194fc_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/504cbbac3c49d415_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/509d846580d49e91_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/57ab8d75c623ab4e_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/612312dc338c1190_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/98f334675fc0ef79_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/a565da4792881cd0_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/a6c84c517ed1167b_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/eb1ffa52ade3db78_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/f637af52233d81b2_0"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/index"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/4f6b9156-0892-44be-a185-bc51c0dd5e1d/index-dir/the-real-index"
+A  "tmp/capturas/perfil-grafana/Default/Service Worker/CacheStorage/7bd78685784baf6ff8d6f3391f7277c911d0ea5b/index.txt"
+A  "tmp/capturas/perfil-grafana/Default/Session Storage/000003.log"
+A  "tmp/capturas/perfil-grafana/Default/Session Storage/CURRENT"
+A  "tmp/capturas/perfil-grafana/Default/Session Storage/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Session Storage/LOG"
+A  "tmp/capturas/perfil-grafana/Default/Session Storage/MANIFEST-000001"
+A  tmp/capturas/perfil-grafana/Default/Sessions/Session_13441150415570747
+A  tmp/capturas/perfil-grafana/Default/Sessions/Tabs_13441150430327621
+A  tmp/capturas/perfil-grafana/Default/Sessions_Encrypted/Session_13441150415571818
+A  tmp/capturas/perfil-grafana/Default/Sessions_Encrypted/Tabs_13441150430329485
+A  "tmp/capturas/perfil-grafana/Default/Shared Dictionary/cache/index"
+A  "tmp/capturas/perfil-grafana/Default/Shared Dictionary/cache/index-dir/the-real-index"
+A  "tmp/capturas/perfil-grafana/Default/Shared Dictionary/db"
+A  "tmp/capturas/perfil-grafana/Default/Shared Dictionary/db-journal"
+A  tmp/capturas/perfil-grafana/Default/Shortcuts
+A  tmp/capturas/perfil-grafana/Default/Shortcuts-journal
+A  "tmp/capturas/perfil-grafana/Default/Site Characteristics Database/000003.log"
+A  "tmp/capturas/perfil-grafana/Default/Site Characteristics Database/CURRENT"
+A  "tmp/capturas/perfil-grafana/Default/Site Characteristics Database/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Site Characteristics Database/LOG"
+A  "tmp/capturas/perfil-grafana/Default/Site Characteristics Database/MANIFEST-000001"
+A  "tmp/capturas/perfil-grafana/Default/Sync Data/LevelDB/000003.log"
+A  "tmp/capturas/perfil-grafana/Default/Sync Data/LevelDB/CURRENT"
+A  "tmp/capturas/perfil-grafana/Default/Sync Data/LevelDB/LOCK"
+A  "tmp/capturas/perfil-grafana/Default/Sync Data/LevelDB/LOG"
+A  "tmp/capturas/perfil-grafana/Default/Sync Data/LevelDB/MANIFEST-000001"
+A  "tmp/capturas/perfil-grafana/Default/Top Sites"
+A  "tmp/capturas/perfil-grafana/Default/Top Sites-journal"
+A  "tmp/capturas/perfil-grafana/Default/Web Data"
+A  "tmp/capturas/perfil-grafana/Default/Web Data-journal"
+A  tmp/capturas/perfil-grafana/Default/WebStorage/QuotaManager
+A  tmp/capturas/perfil-grafana/Default/WebStorage/QuotaManager-journal
+A  tmp/capturas/perfil-grafana/Default/chrome_cart_db/LOCK
+A  tmp/capturas/perfil-grafana/Default/chrome_cart_db/LOG
+A  tmp/capturas/perfil-grafana/Default/commerce_subscription_db/LOCK
+A  tmp/capturas/perfil-grafana/Default/commerce_subscription_db/LOG
+A  tmp/capturas/perfil-grafana/Default/declarative_performance_observer.db
+A  tmp/capturas/perfil-grafana/Default/declarative_performance_observer.db-journal
+A  tmp/capturas/perfil-grafana/Default/discount_infos_db/LOCK
+A  tmp/capturas/perfil-grafana/Default/discount_infos_db/LOG
+A  tmp/capturas/perfil-grafana/Default/discounts_db/LOCK
+A  tmp/capturas/perfil-grafana/Default/discounts_db/LOG
+A  tmp/capturas/perfil-grafana/Default/heavy_ad_intervention_opt_out.db
+A  tmp/capturas/perfil-grafana/Default/heavy_ad_intervention_opt_out.db-journal
+A  tmp/capturas/perfil-grafana/Default/parcel_tracking_db/LOCK
+A  tmp/capturas/perfil-grafana/Default/parcel_tracking_db/LOG
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/000003.log
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/CURRENT
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/LOCK
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/LOG
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/MANIFEST-000001
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/metadata/000003.log
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/metadata/CURRENT
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/metadata/LOCK
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/metadata/LOG
+A  tmp/capturas/perfil-grafana/Default/shared_proto_db/metadata/MANIFEST-000001
+A  tmp/capturas/perfil-grafana/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.db
+A  tmp/capturas/perfil-grafana/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.db-wal
+A  tmp/capturas/perfil-grafana/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.journal
+A  tmp/capturas/perfil-grafana/GrShaderCache/data_0
+A  tmp/capturas/perfil-grafana/GrShaderCache/data_1
+A  tmp/capturas/perfil-grafana/GrShaderCache/data_2
+A  tmp/capturas/perfil-grafana/GrShaderCache/data_3
+A  tmp/capturas/perfil-grafana/GrShaderCache/index
+A  "tmp/capturas/perfil-grafana/Last Browser"
+A  "tmp/capturas/perfil-grafana/Last Version"
+A  "tmp/capturas/perfil-grafana/Local State"
+A  tmp/capturas/perfil-grafana/ShaderCache/data_0
+A  tmp/capturas/perfil-grafana/ShaderCache/data_1
+A  tmp/capturas/perfil-grafana/ShaderCache/data_2
+A  tmp/capturas/perfil-grafana/ShaderCache/data_3
+A  tmp/capturas/perfil-grafana/ShaderCache/index
+A  tmp/capturas/perfil-grafana/Variations
+A  tmp/capturas/perfil-grafana/VariationsSafeSeedV2
+A  tmp/capturas/perfil-grafana/VariationsSeedV2
+A  tmp/capturas/perfil-grafana/component_crx_cache/metadata.json
+A  tmp/capturas/perfil-grafana/extensions_crx_cache/metadata.json
+A  tmp/capturas/perfil-grafana/segmentation_platform/ukm_db
+A  tmp/capturas/perfil-spark/Crashpad/metadata
+A  tmp/capturas/perfil-spark/Crashpad/settings.dat
+A  tmp/capturas/perfil-spark/CrashpadMetrics-active.pma
+A  "tmp/capturas/perfil-spark/Default/Account Web Data"
+A  "tmp/capturas/perfil-spark/Default/Account Web Data-journal"
+A  "tmp/capturas/perfil-spark/Default/Affiliation Database"
+A  "tmp/capturas/perfil-spark/Default/Affiliation Database-journal"
+A  tmp/capturas/perfil-spark/Default/AutofillAiModelCache/LOCK
+A  tmp/capturas/perfil-spark/Default/AutofillAiModelCache/LOG
+A  tmp/capturas/perfil-spark/Default/AutofillAiModelCache/LOG.old
+A  tmp/capturas/perfil-spark/Default/AutofillStrikeDatabase/LOCK
+A  tmp/capturas/perfil-spark/Default/AutofillStrikeDatabase/LOG
+A  tmp/capturas/perfil-spark/Default/AutofillStrikeDatabase/LOG.old
+A  tmp/capturas/perfil-spark/Default/BookmarkMergedSurfaceOrdering
+A  tmp/capturas/perfil-spark/Default/BudgetDatabase/LOCK
+A  tmp/capturas/perfil-spark/Default/BudgetDatabase/LOG
+A  tmp/capturas/perfil-spark/Default/BudgetDatabase/LOG.old
+A  tmp/capturas/perfil-spark/Default/Cache/Cache_Data/data_0
+A  tmp/capturas/perfil-spark/Default/Cache/Cache_Data/data_1
+A  tmp/capturas/perfil-spark/Default/Cache/Cache_Data/data_2
+A  tmp/capturas/perfil-spark/Default/Cache/Cache_Data/data_3
+A  tmp/capturas/perfil-spark/Default/Cache/Cache_Data/index
+A  tmp/capturas/perfil-spark/Default/Cache/No_Vary_Search/journal.baj
+A  tmp/capturas/perfil-spark/Default/Cache/No_Vary_Search/snapshot.baf
+A  tmp/capturas/perfil-spark/Default/ClientCertificates/LOCK
+A  tmp/capturas/perfil-spark/Default/ClientCertificates/LOG
+A  tmp/capturas/perfil-spark/Default/ClientCertificates/LOG.old
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/0c938e39086ec52e_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/1a8f7ec88777a891_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/2df8b8cdd5fc1ecc_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/33754b7a4a109826_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/42c1f7f7f21d53f0_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/507012374cd77501_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/5587642e0fc6a3e0_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/5c4d19e9adf2ca3f_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/5cd8f007f6a3cebc_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/78f33c58b5a387d1_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/8f02ed4f9df493fb_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/ad528a4988b8491c_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/baec336cdd5b8f81_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/bb5a8ecda489b080_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/c4686d1cc2fdab6c_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/c80945afb90655ac_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/cec1433d5ccce756_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/dd8e3a886129c373_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/de2d90e5debababa_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/e106d993b5fac2ca_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/e5387b7fc2f79aff_0"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/index"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/js/index-dir/the-real-index"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/wasm/index"
+A  "tmp/capturas/perfil-spark/Default/Code Cache/wasm/index-dir/the-real-index"
+A  tmp/capturas/perfil-spark/Default/DIPS
+A  tmp/capturas/perfil-spark/Default/DawnGraphiteCache/data_0
+A  tmp/capturas/perfil-spark/Default/DawnGraphiteCache/data_1
+A  tmp/capturas/perfil-spark/Default/DawnGraphiteCache/data_2
+A  tmp/capturas/perfil-spark/Default/DawnGraphiteCache/data_3
+A  tmp/capturas/perfil-spark/Default/DawnGraphiteCache/index
+A  tmp/capturas/perfil-spark/Default/DawnWebGPUCache/data_0
+A  tmp/capturas/perfil-spark/Default/DawnWebGPUCache/data_1
+A  tmp/capturas/perfil-spark/Default/DawnWebGPUCache/data_2
+A  tmp/capturas/perfil-spark/Default/DawnWebGPUCache/data_3
+A  tmp/capturas/perfil-spark/Default/DawnWebGPUCache/index
+A  "tmp/capturas/perfil-spark/Default/Extension Rules/000003.log"
+A  "tmp/capturas/perfil-spark/Default/Extension Rules/CURRENT"
+A  "tmp/capturas/perfil-spark/Default/Extension Rules/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Extension Rules/LOG"
+A  "tmp/capturas/perfil-spark/Default/Extension Rules/MANIFEST-000001"
+A  "tmp/capturas/perfil-spark/Default/Extension Scripts/000003.log"
+A  "tmp/capturas/perfil-spark/Default/Extension Scripts/CURRENT"
+A  "tmp/capturas/perfil-spark/Default/Extension Scripts/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Extension Scripts/LOG"
+A  "tmp/capturas/perfil-spark/Default/Extension Scripts/MANIFEST-000001"
+A  "tmp/capturas/perfil-spark/Default/Extension State/000003.log"
+A  "tmp/capturas/perfil-spark/Default/Extension State/CURRENT"
+A  "tmp/capturas/perfil-spark/Default/Extension State/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Extension State/LOG"
+A  "tmp/capturas/perfil-spark/Default/Extension State/LOG.old"
+A  "tmp/capturas/perfil-spark/Default/Extension State/MANIFEST-000001"
+A  tmp/capturas/perfil-spark/Default/Favicons
+A  tmp/capturas/perfil-spark/Default/Favicons-journal
+A  tmp/capturas/perfil-spark/Default/GPUCache/data_0
+A  tmp/capturas/perfil-spark/Default/GPUCache/data_1
+A  tmp/capturas/perfil-spark/Default/GPUCache/data_2
+A  tmp/capturas/perfil-spark/Default/GPUCache/data_3
+A  tmp/capturas/perfil-spark/Default/GPUCache/index
+A  tmp/capturas/perfil-spark/Default/History
+A  tmp/capturas/perfil-spark/Default/History-journal
+A  tmp/capturas/perfil-spark/Default/LOCK
+A  tmp/capturas/perfil-spark/Default/LOG
+A  tmp/capturas/perfil-spark/Default/LOG.old
+A  "tmp/capturas/perfil-spark/Default/Local Storage/leveldb/000003.log"
+A  "tmp/capturas/perfil-spark/Default/Local Storage/leveldb/CURRENT"
+A  "tmp/capturas/perfil-spark/Default/Local Storage/leveldb/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Local Storage/leveldb/LOG"
+A  "tmp/capturas/perfil-spark/Default/Local Storage/leveldb/LOG.old"
+A  "tmp/capturas/perfil-spark/Default/Local Storage/leveldb/MANIFEST-000001"
+A  "tmp/capturas/perfil-spark/Default/Login Data"
+A  "tmp/capturas/perfil-spark/Default/Login Data For Account"
+A  "tmp/capturas/perfil-spark/Default/Login Data For Account-journal"
+A  "tmp/capturas/perfil-spark/Default/Login Data-journal"
+A  "tmp/capturas/perfil-spark/Default/Network Action Predictor"
+A  "tmp/capturas/perfil-spark/Default/Network Action Predictor-journal"
+A  tmp/capturas/perfil-spark/Default/Network/Cookies
+A  tmp/capturas/perfil-spark/Default/Network/Cookies-journal
+A  "tmp/capturas/perfil-spark/Default/Network/Device Bound Sessions"
+A  "tmp/capturas/perfil-spark/Default/Network/Device Bound Sessions-journal"
+A  "tmp/capturas/perfil-spark/Default/Network/Network Persistent State"
+A  tmp/capturas/perfil-spark/Default/Network/NetworkDataMigrated
+A  "tmp/capturas/perfil-spark/Default/Network/Reporting and NEL"
+A  "tmp/capturas/perfil-spark/Default/Network/Reporting and NEL-journal"
+A  tmp/capturas/perfil-spark/Default/Network/TransportSecurity
+A  "tmp/capturas/perfil-spark/Default/Network/Trust Tokens"
+A  "tmp/capturas/perfil-spark/Default/Network/Trust Tokens-journal"
+A  tmp/capturas/perfil-spark/Default/PersistentOriginTrials/LOCK
+A  tmp/capturas/perfil-spark/Default/PersistentOriginTrials/LOG
+A  tmp/capturas/perfil-spark/Default/PersistentOriginTrials/LOG.old
+A  tmp/capturas/perfil-spark/Default/Preferences
+A  tmp/capturas/perfil-spark/Default/PreferredApps
+A  tmp/capturas/perfil-spark/Default/README
+A  "tmp/capturas/perfil-spark/Default/Safe Browsing Network/NetworkDataMigrated"
+A  "tmp/capturas/perfil-spark/Default/Secure Preferences"
+A  "tmp/capturas/perfil-spark/Default/Segmentation Platform/SegmentInfoDB/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Segmentation Platform/SegmentInfoDB/LOG"
+A  "tmp/capturas/perfil-spark/Default/Segmentation Platform/SegmentInfoDB/LOG.old"
+A  "tmp/capturas/perfil-spark/Default/Segmentation Platform/SignalDB/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Segmentation Platform/SignalDB/LOG"
+A  "tmp/capturas/perfil-spark/Default/Segmentation Platform/SignalDB/LOG.old"
+A  "tmp/capturas/perfil-spark/Default/Segmentation Platform/SignalStorageConfigDB/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Segmentation Platform/SignalStorageConfigDB/LOG"
+A  "tmp/capturas/perfil-spark/Default/Segmentation Platform/SignalStorageConfigDB/LOG.old"
+A  tmp/capturas/perfil-spark/Default/ServerCertificate
+A  tmp/capturas/perfil-spark/Default/ServerCertificate-journal
+A  "tmp/capturas/perfil-spark/Default/Session Storage/000003.log"
+A  "tmp/capturas/perfil-spark/Default/Session Storage/CURRENT"
+A  "tmp/capturas/perfil-spark/Default/Session Storage/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Session Storage/LOG"
+A  "tmp/capturas/perfil-spark/Default/Session Storage/MANIFEST-000001"
+A  tmp/capturas/perfil-spark/Default/Sessions/Session_13441151515310727
+A  tmp/capturas/perfil-spark/Default/Sessions/Session_13441151601474250
+A  tmp/capturas/perfil-spark/Default/Sessions/Tabs_13441151515437000
+A  tmp/capturas/perfil-spark/Default/Sessions/Tabs_13441151602117890
+A  tmp/capturas/perfil-spark/Default/Sessions_Encrypted/Session_13441151515311665
+A  tmp/capturas/perfil-spark/Default/Sessions_Encrypted/Session_13441151601476643
+A  tmp/capturas/perfil-spark/Default/Sessions_Encrypted/Tabs_13441151515437808
+A  tmp/capturas/perfil-spark/Default/Sessions_Encrypted/Tabs_13441151602118721
+A  "tmp/capturas/perfil-spark/Default/Shared Dictionary/cache/index"
+A  "tmp/capturas/perfil-spark/Default/Shared Dictionary/cache/index-dir/the-real-index"
+A  "tmp/capturas/perfil-spark/Default/Shared Dictionary/db"
+A  "tmp/capturas/perfil-spark/Default/Shared Dictionary/db-journal"
+A  tmp/capturas/perfil-spark/Default/Shortcuts
+A  tmp/capturas/perfil-spark/Default/Shortcuts-journal
+A  "tmp/capturas/perfil-spark/Default/Site Characteristics Database/000003.log"
+A  "tmp/capturas/perfil-spark/Default/Site Characteristics Database/CURRENT"
+A  "tmp/capturas/perfil-spark/Default/Site Characteristics Database/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Site Characteristics Database/LOG"
+A  "tmp/capturas/perfil-spark/Default/Site Characteristics Database/LOG.old"
+A  "tmp/capturas/perfil-spark/Default/Site Characteristics Database/MANIFEST-000001"
+A  "tmp/capturas/perfil-spark/Default/Sync Data/LevelDB/000003.log"
+A  "tmp/capturas/perfil-spark/Default/Sync Data/LevelDB/CURRENT"
+A  "tmp/capturas/perfil-spark/Default/Sync Data/LevelDB/LOCK"
+A  "tmp/capturas/perfil-spark/Default/Sync Data/LevelDB/LOG"
+A  "tmp/capturas/perfil-spark/Default/Sync Data/LevelDB/LOG.old"
+A  "tmp/capturas/perfil-spark/Default/Sync Data/LevelDB/MANIFEST-000001"
+A  "tmp/capturas/perfil-spark/Default/Top Sites"
+A  "tmp/capturas/perfil-spark/Default/Top Sites-journal"
+A  "tmp/capturas/perfil-spark/Default/Web Data"
+A  "tmp/capturas/perfil-spark/Default/Web Data-journal"
+A  tmp/capturas/perfil-spark/Default/WebStorage/QuotaManager
+A  tmp/capturas/perfil-spark/Default/WebStorage/QuotaManager-journal
+A  tmp/capturas/perfil-spark/Default/chrome_cart_db/LOCK
+A  tmp/capturas/perfil-spark/Default/chrome_cart_db/LOG
+A  tmp/capturas/perfil-spark/Default/chrome_cart_db/LOG.old
+A  tmp/capturas/perfil-spark/Default/commerce_subscription_db/LOCK
+A  tmp/capturas/perfil-spark/Default/commerce_subscription_db/LOG
+A  tmp/capturas/perfil-spark/Default/commerce_subscription_db/LOG.old
+A  tmp/capturas/perfil-spark/Default/declarative_performance_observer.db
+A  tmp/capturas/perfil-spark/Default/declarative_performance_observer.db-journal
+A  tmp/capturas/perfil-spark/Default/discount_infos_db/LOCK
+A  tmp/capturas/perfil-spark/Default/discount_infos_db/LOG
+A  tmp/capturas/perfil-spark/Default/discount_infos_db/LOG.old
+A  tmp/capturas/perfil-spark/Default/discounts_db/LOCK
+A  tmp/capturas/perfil-spark/Default/discounts_db/LOG
+A  tmp/capturas/perfil-spark/Default/discounts_db/LOG.old
+A  tmp/capturas/perfil-spark/Default/heavy_ad_intervention_opt_out.db
+A  tmp/capturas/perfil-spark/Default/heavy_ad_intervention_opt_out.db-journal
+A  tmp/capturas/perfil-spark/Default/parcel_tracking_db/LOCK
+A  tmp/capturas/perfil-spark/Default/parcel_tracking_db/LOG
+A  tmp/capturas/perfil-spark/Default/parcel_tracking_db/LOG.old
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/000003.log
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/CURRENT
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/LOCK
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/LOG
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/LOG.old
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/MANIFEST-000001
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/metadata/000003.log
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/metadata/CURRENT
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/metadata/LOCK
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/metadata/LOG
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/metadata/LOG.old
+A  tmp/capturas/perfil-spark/Default/shared_proto_db/metadata/MANIFEST-000001
+A  tmp/capturas/perfil-spark/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.db
+A  tmp/capturas/perfil-spark/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.db-wal
+A  tmp/capturas/perfil-spark/GPUPersistentCache/DawnGraphiteCache/IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG/cache.journal
+A  tmp/capturas/perfil-spark/GrShaderCache/data_0
+A  tmp/capturas/perfil-spark/GrShaderCache/data_1
+A  tmp/capturas/perfil-spark/GrShaderCache/data_2
+A  tmp/capturas/perfil-spark/GrShaderCache/data_3
+A  tmp/capturas/perfil-spark/GrShaderCache/index
+A  "tmp/capturas/perfil-spark/Last Browser"
+A  "tmp/capturas/perfil-spark/Last Version"
+A  "tmp/capturas/perfil-spark/Local State"
+A  tmp/capturas/perfil-spark/ShaderCache/data_0
+A  tmp/capturas/perfil-spark/ShaderCache/data_1
+A  tmp/capturas/perfil-spark/ShaderCache/data_2
+A  tmp/capturas/perfil-spark/ShaderCache/data_3
+A  tmp/capturas/perfil-spark/ShaderCache/index
+A  tmp/capturas/perfil-spark/Variations
+A  tmp/capturas/perfil-spark/VariationsSafeSeedV2
+A  tmp/capturas/perfil-spark/VariationsSeedV2
+A  tmp/capturas/perfil-spark/component_crx_cache/metadata.json
+A  tmp/capturas/perfil-spark/extensions_crx_cache/metadata.json
+A  tmp/capturas/perfil-spark/segmentation_platform/ukm_db
+A  tmp/cuotas/actualizar_documentacion.py
+A  tmp/cuotas/alinear_configuracion.py
+A  tmp/cuotas/alinear_operacion.py
+A  tmp/cuotas/auditar_spark_completado.py
+A  tmp/cuotas/migrar_volumenes.py
+A  tmp/cuotas/monitoreo-extraido/grafana.db
+A  tmp/cuotas/verificar_archivos.py
+A  tmp/cuotas/verificar_cierre.py
+Preparacion terminada. No se creo commit ni se subieron cambios.

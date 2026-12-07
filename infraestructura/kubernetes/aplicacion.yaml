@@ -16,6 +16,8 @@ spec:
     requests.memory: 384Mi
     limits.cpu: "1500m"
     limits.memory: 768Mi
+    requests.ephemeral-storage: 64Mi
+    limits.ephemeral-storage: 192Mi
     pods: "5"
 ---
 apiVersion: v1
@@ -64,6 +66,9 @@ spec:
     metadata:
       labels:
         app: matriculas
+      annotations:
+        kubernetes.io/ingress-bandwidth: "5M"
+        kubernetes.io/egress-bandwidth: "5M"
     spec:
       automountServiceAccountToken: false
       terminationGracePeriodSeconds: 15
@@ -112,9 +117,11 @@ spec:
             requests:
               cpu: 100m
               memory: 96Mi
+              ephemeral-storage: 16Mi
             limits:
               cpu: 400m
               memory: 192Mi
+              ephemeral-storage: 48Mi
           startupProbe:
             httpGet:
               path: /health
@@ -145,10 +152,52 @@ spec:
           volumeMounts:
             - name: logs
               mountPath: /datos/logs
+              subPath: data
+      initContainers:
+        - name: limitar-red
+          image: inudi-cuotas:0.1.0
+          imagePullPolicy: Never
+          command:
+            - sh
+            - -ec
+            - |
+              ip link add ifbapi type ifb
+              ip link set ifbapi up
+              tc qdisc replace dev eth0 root tbf rate 5mbit burst 32768 latency 400ms
+              tc qdisc replace dev ifbapi root tbf rate 5mbit burst 32768 latency 400ms
+              tc qdisc replace dev eth0 handle ffff: ingress
+              tc filter add dev eth0 parent ffff: protocol all pref 10 handle 1 matchall action mirred egress redirect dev ifbapi
+              tc -s qdisc show dev eth0
+              tc -s qdisc show dev ifbapi
+          resources:
+            requests: {cpu: 20m, memory: 24Mi, ephemeral-storage: 1Mi}
+            limits: {cpu: 100m, memory: 64Mi, ephemeral-storage: 8Mi}
+          securityContext:
+            runAsNonRoot: false
+            runAsUser: 0
+            runAsGroup: 0
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL], add: [NET_ADMIN]}
+        - name: verificar-disco
+          image: inudi-matriculas-api:0.6.1
+          imagePullPolicy: Never
+          command: ["python", "-c", "import json,os; p='/limite'; d=json.load(open(p+'/.inudi-cuota.json')); assert d['rol']=='api' and d['mib']==64 and os.major(os.stat(p).st_dev)==7 and os.minor(os.stat(p).st_dev)==303"]
+          resources:
+            requests: {cpu: 20m, memory: 24Mi, ephemeral-storage: 1Mi}
+            limits: {cpu: 100m, memory: 48Mi, ephemeral-storage: 8Mi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          volumeMounts:
+            - name: logs
+              mountPath: /limite
+              readOnly: true
       volumes:
         - name: logs
           hostPath:
-            path: /var/inudi/logs
+            path: /var/inudi/cuotas/api
             type: Directory
 ---
 apiVersion: networking.k8s.io/v1

@@ -57,7 +57,7 @@ CPU/RAM continuas corresponden a los servicios indicados, no al total de Windows
 
 Prometheus: retención temporal 24 h y tamaño de bloques 128 MB, WAL con segmentos de 16 MB. La retención de tamaño no es una cuota dura sobre WAL/head, volúmenes o todo el disco. Los respaldos fechados se conservan sin eliminación automática.
 
-Volúmenes activos `inudi-monitoreo-prometheus` y `inudi-monitoreo-grafana`. Para exportar, el script detiene primero los tres servicios; un contenedor auxiliar sin red archiva **todos** los archivos de TSDB/WAL y Grafana/SQLite, con manifiesto de tamaño, SHA-256, propietario y modo. No se copia una base activa a ciegas. El auxiliar queda detenido y conservado.
+Volúmenes activos `inudi-cuota-prometheus` y `inudi-cuota-grafana`, 512/128 MiB y subdirectorio `data/`; los anteriores se conservan. Para exportar, el script detiene primero los tres servicios; un contenedor auxiliar sin red archiva **todos** los archivos de TSDB/WAL y Grafana/SQLite, con manifiesto de tamaño, SHA-256, propietario y modo. No se copia una base activa a ciegas. El auxiliar queda detenido y conservado.
 
 Cada `datos/respaldos/monitoreo/<fecha>/` contiene `monitoreo.tar.gz`, `archivos.json` y logs; `ultimo.json` identifica la copia. Gzip conserva los bytes completos, incluidos archivos binarios grandes, sin omitir WAL o SQLite. Se utilizan archivos comprimidos para conservar también segmentos preasignados sin superar límites de archivo de GitHub. No se agregan exclusiones ni `.gitignore`.
 
@@ -93,10 +93,14 @@ Referencias: [configuración de Prometheus](https://prometheus.io/docs/prometheu
 
 La [parada/reanudación integrada](../evidencias/local/etapa-07-cierre-reinicio.txt) terminó correctamente. La [revisión visual](../evidencias/monitoreo/revision-visual.json) quedó pendiente: navegador integrado no disponible y control nativo detenido al no poder determinar con certeza la URL de Chrome. No se realizaron acciones UI posteriores ni se afirma contar con capturas del panel.
 
-En el ensayo del paso 8 se pausó únicamente Grafana para disponer de memoria; Prometheus/Blackbox continuaron y Grafana se reanudó después. Su scrape inactivo durante la pausa es intencional. Hay capturas reales Docker y gráficos de mediciones; inspección visual/capturas Grafana siguen pendientes por la limitación de control del navegador.
+En el ensayo del paso 8 se pausó únicamente Grafana para disponer de memoria; Prometheus/Blackbox continuaron y Grafana se reanudó después. Su scrape inactivo durante la pausa es intencional. Hay capturas reales Docker y gráficos de mediciones; la inspección visual se completó posteriormente con autorización para Playwright; [capturas reales](../evidencias/capturas/README.md).
 
 ## Revisión previa al informe
 
-Se corrigieron las referencias de color de disponibilidad (0 rojo/1 verde), réplicas (0 rojo/1 amarillo/2 verde) y p95 (0.8/1 s), y se etiquetó la ausencia de muestras. CPU identifica porcentaje de un núcleo; esto no añade alertas ni cambia la política de escalado. El archivo aprovisionado coincide con la API y las diez consultas respondieron sin error; la geometría declarada no se solapa. Renderizado y capturas reales siguen pendientes. [Resultados](../evidencias/revision-previa/revision.json) y [revisión completa](REVISION_PREVIA_AL_INFORME.md).
+Se corrigieron las referencias de color de disponibilidad (0 rojo/1 verde), réplicas (0 rojo/1 amarillo/2 verde) y p95 (0.8/1 s), y se etiquetó la ausencia de muestras. CPU identifica porcentaje de un núcleo; esto no añade alertas ni cambia la política de escalado. El archivo aprovisionado coincide con la API y las diez consultas respondieron sin error; la geometría declarada no se solapa. Renderizado y capturas reales fueron comprobados posteriormente; [evidencias](../evidencias/capturas/README.md). [Resultados](../evidencias/revision-previa/revision.json) y [revisión completa](REVISION_PREVIA_AL_INFORME.md).
 
 El archivo íntegro de cierre se verificó por SHA y contiene el panel actualizado en el almacenamiento unificado `resource.spec` de SQLite. La tabla heredada `dashboard` está vacía en esta instalación; no se interpreta ese hecho como pérdida de paneles. La copia de SQLite revisada procede del archivo consistente con servicios detenidos, sin copiar archivos vivos. [Cierre y respaldos](../evidencias/revision-previa/cierre.json).
+
+## Actualización de cuotas y capturas
+
+Las menciones anteriores a capturas pendientes describen el estado histórico. Ahora están [capturadas y revisadas](../evidencias/capturas/README.md). Se usan [discos de capacidad fija y cuotas de red](CUOTAS_DISCO_Y_RED.md), con exportación de logs/artefactos y respaldo de imágenes consistente integrado en el sincronizador. Mantener operación por turnos; no ejecutar directamente Compose sin preparar los dispositivos.

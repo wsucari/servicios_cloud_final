@@ -20,7 +20,10 @@ services:
     volumes:
       - ../../config/monitoreo/prometheus.yml:/etc/prometheus/prometheus.yml:ro
       - ../../config/monitoreo/kubernetes-ca.crt:/etc/prometheus/kubernetes-ca.crt:ro
-      - prometheus:/prometheus
+      - type: volume
+        source: prometheus
+        target: /prometheus
+        volume: {subpath: data}
     ports: ["127.0.0.1:${PROMETHEUS_PORT}:9090"]
     networks: [metricas, kubernetes]
     restart: "no"
@@ -50,10 +53,15 @@ services:
     cpus: 0.50
     mem_limit: 256m
     pids_limit: 100
+    read_only: true
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=16m"]
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
     volumes:
-      - grafana:/var/lib/grafana
+      - type: volume
+        source: grafana
+        target: /var/lib/grafana
+        volume: {subpath: data}
       - ../../config/monitoreo/grafana/provisioning:/etc/grafana/provisioning:ro
       - ../../config/monitoreo/grafana/panel.json:/var/lib/inudi/panel.json:ro
     ports: ["127.0.0.1:${GRAFANA_PORT}:3000"]
@@ -77,5 +85,5 @@ networks:
   entrada: {}
   kubernetes: {external: true, name: k3d-inudi}
 volumes:
-  prometheus: {name: "${PROMETHEUS_VOLUME}"}
-  grafana: {name: "${GRAFANA_VOLUME}"}
+  prometheus: {external: true, name: "${PROMETHEUS_VOLUME}"}
+  grafana: {external: true, name: "${GRAFANA_VOLUME}"}

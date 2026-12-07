@@ -11,6 +11,7 @@ from time import monotonic, sleep
 sys.dont_write_bytecode = True
 import base_datos
 import kubernetes_local as k
+import cuotas_local as q
 sys.path.insert(0, str(k.ROOT / "sistema/analitica"))
 from preparar_datos import prepare
 
@@ -31,6 +32,8 @@ def main():
         print("Aplicacion pausada; exportando el corte y preparando datos reproducibles.", flush=True)
         manifest = prepare(run_id)
         (directory / "eventos").mkdir()
+        q.preparar()
+        q.stage_run(run_id)
         (k.ROOT / "tmp/spark").mkdir(parents=True, exist_ok=True)
         env_file = directory / "spark.env"
         env_file.write_text((k.ROOT / "config/spark.env").read_text(encoding="utf-8") + "\nSPARK_RUN=" + run_id + "\n", encoding="utf-8")
@@ -61,6 +64,7 @@ def main():
             sleep(2)
         k.write_json(directory / "recursos.json", samples)
         assert status["ExitCode"] == 0, status
+        q.export_run(run_id)
         execution = json.loads((directory / "salidas/ejecucion.json").read_text(encoding="utf-8"))
         assert execution["aprobado"]
         dags = []
@@ -98,6 +102,7 @@ def main():
                 logs = k.run([*compose, "logs", "--no-color"]).stdout
                 (directory / "contenedores.log").write_bytes(logs)
                 k.run([*compose, "stop"])
+                q.export_run(run_id)
             except Exception as caught: close_errors.append("Spark: " + repr(caught))
         try:
             if kube: k.start()

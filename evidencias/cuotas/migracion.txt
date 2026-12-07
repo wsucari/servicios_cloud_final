@@ -1,0 +1,8 @@
+{"formato": 1, "fecha_utc": "2026-12-07T21:01:16.950283+00:00", "archivo": "datos/respaldos/inudi-20261207T210116950283Z.sql", "sha256": "03297d9eafecfe319ea3916b376de4ccfc27a84983980058fef02deb38a49883", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"fecha_utc": "2026-12-07T21:01:23.030325+00:00", "directorio": "datos/respaldos/monitoreo/20261207T210117587396Z", "resultado": {"archivos": 17, "bytes_comprimidos": 2914008, "sha256": "b568c9a3c2c32910adc926bebc2a5f216737a6716e4ff474d7135572f700c8c6"}, "consistente_servicios_detenidos": true}
+{"formato": 1, "fecha_utc": "2026-12-07T21:01:23.582436+00:00", "archivo": "datos/respaldos/inudi-20261207T210123582436Z.sql", "sha256": "83a0dcba5fa463a2072fc5e2bb524e3b8f95b6749ed98eb05ff26f668b1d4d5e", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Kubernetes detenido; PostgreSQL, SQL, logs y nodo conservados. Para Compose: scripts/iniciar-local.ps1
+Copiado y conservado origen: postgres
+Copiado y conservado origen: prometheus
+Copiado y conservado origen: grafana
+Copia terminada; aplicar configuración antes de reanudar.

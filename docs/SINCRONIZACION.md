@@ -26,7 +26,7 @@ Después de clonar e iniciar Docker Desktop:
 .\scripts\iniciar-local.ps1
 ```
 
-Si no existe el volumen `inudi-local-postgres`, el arranque restaura el último SQL versionado. Si el volumen ya existe, se conservan sus datos. Luego se aplican migraciones pendientes antes de actualizar la API, sin reinicializar datos. Las pantallas quedan en `http://127.0.0.1:8010/`; el contrato técnico se conserva en [API](API_LOCAL.md), sin Swagger/OpenAPI público.
+Primero se preparan los discos acotados y se restauran sus imágenes desde `datos/respaldos/cuotas/ultimo.json` si faltan. Si el disco PostgreSQL aún está vacío, el arranque restaura el SQL versionado; si contiene datos, los conserva. Luego se aplican migraciones pendientes antes de actualizar la API, sin reinicializar datos. Las pantallas quedan en `http://127.0.0.1:8010/`; el contrato técnico se conserva en [API](API_LOCAL.md), sin Swagger/OpenAPI público.
 
 Las imágenes y programas son parte del entorno instalado y se reconstruyen/descargan desde referencias y dependencias fijadas. Los datos del proyecto se conservan mediante SQL consistentes y logs versionados; no se depende de copiar a ciegas archivos activos del volumen Docker. Otra carpeta de trabajo en esta PC puede compartir el mismo volumen Compose: clonar por sí solo no crea un entorno aislado. Las pruebas de recreación deberán preparar un entorno independiente y conservar intacto el volumen actual.
 
@@ -128,3 +128,5 @@ Si un archivo supera los límites del alojamiento, conservarlo y resolver su tra
 La metadata interna `.git` no se sube como contenido del proyecto: el clon la reconstruye mediante el protocolo Git.
 
 Desde el paso 7 el sincronizador también exporta TSDB/WAL y Grafana/SQLite completos mediante `monitoreo_local.py exportar`, con servicios detenidos y reanudación posterior. Versiona archivos comprimidos y manifiestos, sin ignorar archivos grandes ni depender solo de volúmenes. El respaldo y su restauración independiente están [comprobados](MONITOREO_LOCAL.md).
+
+El sincronizador también detiene escrituras, desmonta los discos acotados y comprime sus imágenes completas con SHA-256; después reanuda los servicios previamente activos. No debe ejecutarse con Spark/historial activos. [Cuotas y recuperación](CUOTAS_DISCO_Y_RED.md).

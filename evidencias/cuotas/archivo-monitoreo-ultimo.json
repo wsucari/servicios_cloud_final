@@ -1,0 +1,8 @@
+{
+  "aprobado": true,
+  "origen": "datos/respaldos/monitoreo/20261207T213411050926Z",
+  "archivos_sha256_verificados": 24,
+  "sha256_archivo": "65571b353880ae54f14aa105d0de9fb51c95cddea1d9c7980e686948a98a4ddf",
+  "sqlite_paneles_actuales": 10,
+  "consistente_servicios_detenidos": true
+}

@@ -18,7 +18,7 @@ import kubernetes_local as k
 import monitoreo_local as m
 
 ROOT = k.ROOT
-OUT = ROOT / "evidencias/revision-previa"
+OUT = ROOT / "evidencias/cuotas/revision-sistema"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
@@ -127,7 +127,7 @@ def main():
         assert json.loads((directory/"dag.json").read_text(encoding="utf-8")) and (directory/"dag.mmd").exists()
         report["spark_archivos_referencias_cache_dag_y_reporte_coherentes"] = True
         report["reporte"] = {"corte": cutoff, "matriculas_del_corte": published["total_matriculas"], "matriculas_actuales": len(original["tablas"]["matriculas"]),
-            "nota": "Corte fechado distinto del estado posterior; no es un total en tiempo real ni se recalculó Spark."}
+            "nota": "El reporte publicado conserva su corte previo; la prueba de cuotas reprocesó fuentes conservadas sin publicar otro reporte."}
 
         load = read("evidencias/carga/resultado-actual.json")
         assert load["aprobado"] and not load["errores_cierre"]
@@ -136,7 +136,7 @@ def main():
         samples = [json.loads(line) for line in (history/"http.jsonl").read_text(encoding="utf-8").splitlines()]
         assert len(samples) == 2700 and all(r["estado"] == 200 for r in samples)
         assert [d["destino"] for d in load["escalado"]] == [3, 2]
-        report["ensayo_historico_carga_fallo_integridad_verificado"] = {"lecturas_http200": len(samples), "recuperacion_segundos": load["fallo"]["segundos"]}
+        report["prueba_historica_carga_fallo_integridad_verificada"] = {"lecturas_http200": len(samples), "recuperacion_segundos": load["fallo"]["segundos"]}
 
         deploy = k.get("deployment/matriculas")
         assert deploy["spec"]["replicas"] == deploy["status"]["readyReplicas"] == 2
@@ -173,10 +173,16 @@ def main():
         report["paneles_sin_superposicion"] = all(not (a["gridPos"]["x"] < b["gridPos"]["x"]+b["gridPos"]["w"] and b["gridPos"]["x"] < a["gridPos"]["x"]+a["gridPos"]["w"] and a["gridPos"]["y"] < b["gridPos"]["y"]+b["gridPos"]["h"] and b["gridPos"]["y"] < a["gridPos"]["y"]+a["gridPos"]["h"]) for i,a in enumerate(actual["panels"]) for b in actual["panels"][i+1:])
         assert report["paneles_sin_superposicion"]
         assert original == k.snapshot(), "La revisión modificó datos o secuencias."
+        quotas = read("evidencias/cuotas/verificacion.json")
+        spark_quota = read("evidencias/cuotas/spark-con-cuotas.json")
+        visual = read("evidencias/capturas/revision-visual.json")
+        assert quotas["aprobado"] and spark_quota["aprobado"] and visual["aprobado"]
+        for filename, expected in visual["sha256"].items():
+            assert hashlib.sha256((ROOT/filename).read_bytes()).hexdigest() == expected
         report.update(comprobaciones_ok=True, datos_principales_sin_cambios=True, listo_para_redactar_con_salvedades=True,
-            listo_para_entregar=False, pendientes=["Cuotas de almacenamiento y velocidad de red parciales (R03)",
-              "Captura y revisión visual de Grafana", "Auditoría/captura del DAG en Spark UI", "Aceptación académica de la adaptación exclusivamente local sin confirmar",
-              "Integrantes, fecha, informe, diapositivas y ensayo de demostración"])
+            cuotas_disco_red_verificadas=True, capturas_revisadas=True,
+            listo_para_entregar=False, pendientes=["Aceptación académica de la adaptación exclusivamente local sin confirmar",
+              "Informe técnico y diapositivas"])
     except BaseException as error:
         report["error"] = repr(error)
         raise

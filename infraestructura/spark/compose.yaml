@@ -4,10 +4,18 @@ x-spark: &spark
   networks: [analitica]
   pids_limit: 320
   restart: "no"
+  read_only: true
+  tmpfs: ["/tmp:rw,exec,nosuid,size=16m,mode=1777"]
   volumes:
-    - ../../datos/analitica:/datos
+    - type: volume
+      source: trabajo
+      target: /datos
+      volume: {subpath: data}
     - ../../sistema/analitica:/opt/inudi:ro
-    - ../../tmp/spark:/tmp/spark
+    - type: volume
+      source: trabajo
+      target: /tmp/spark
+      volume: {subpath: data}
 
 services:
   master:
@@ -95,3 +103,6 @@ services:
 networks:
   analitica:
     internal: true
+
+volumes:
+  trabajo: {external: true, name: inudi-cuota-spark}

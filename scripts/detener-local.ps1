@@ -16,4 +16,6 @@ if ($kubernetesNode.Count -gt 0) {
 if ($LASTEXITCODE -ne 0) { throw 'No se detuvo el sistema porque no se pudo respaldar la base de datos.' }
 & docker compose --env-file (Join-Path $repositoryRoot 'config/local.env') -f (Join-Path $repositoryRoot 'infraestructura/local/compose.yaml') stop
 if ($LASTEXITCODE -ne 0) { throw 'No se pudo detener el sistema.' }
+& python -B (Join-Path $PSScriptRoot 'cuotas_local.py') respaldar
+if ($LASTEXITCODE -ne 0) { throw 'Servicios detenidos; falta completar el archivo de discos acotados.' }
 Write-Host 'Servicios detenidos; datos, respaldos y volumen conservados.'

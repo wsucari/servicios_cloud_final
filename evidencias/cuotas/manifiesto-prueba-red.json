@@ -1,0 +1,113 @@
+{
+  "politica": {
+    "apiVersion": "v1",
+    "kind": "List",
+    "items": [
+      {
+        "apiVersion": "v1",
+        "kind": "Namespace",
+        "metadata": {
+          "name": "inudi-pruebas-cuotas"
+        }
+      },
+      {
+        "apiVersion": "networking.k8s.io/v1",
+        "kind": "NetworkPolicy",
+        "metadata": {
+          "name": "prueba-cuota-tcp",
+          "namespace": "inudi"
+        },
+        "spec": {
+          "podSelector": {
+            "matchLabels": {
+              "app": "matriculas"
+            }
+          },
+          "policyTypes": [
+            "Ingress"
+          ],
+          "ingress": [
+            {
+              "from": [
+                {
+                  "namespaceSelector": {
+                    "matchLabels": {
+                      "kubernetes.io/metadata.name": "inudi-pruebas-cuotas"
+                    }
+                  },
+                  "podSelector": {
+                    "matchLabels": {
+                      "app": "prueba-cuota"
+                    }
+                  }
+                }
+              ],
+              "ports": [
+                {
+                  "protocol": "TCP",
+                  "port": 9001
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cliente": {
+    "apiVersion": "v1",
+    "kind": "Pod",
+    "metadata": {
+      "name": "red-20261207t211609532763z",
+      "namespace": "inudi-pruebas-cuotas",
+      "labels": {
+        "app": "prueba-cuota"
+      }
+    },
+    "spec": {
+      "restartPolicy": "Never",
+      "automountServiceAccountToken": false,
+      "securityContext": {
+        "runAsNonRoot": true,
+        "runAsUser": 1000,
+        "seccompProfile": {
+          "type": "RuntimeDefault"
+        }
+      },
+      "containers": [
+        {
+          "name": "cliente",
+          "image": "inudi-matriculas-api:0.6.1",
+          "imagePullPolicy": "Never",
+          "command": [
+            "python",
+            "-B",
+            "-c",
+            "import json,socket,time,sys\nn=8388608; block=bytes(65536); s=socket.create_connection((sys.argv[1],9001),timeout=60); s.settimeout(60)\nt=time.monotonic()\nfor _ in range(128): s.sendall(block)\nassert s.recv(1)==b'K'; ingreso=time.monotonic()-t\nt=time.monotonic(); left=n\nwhile left:\n b=s.recv(min(65536,left)); assert b and not any(b); left-=len(b)\nsalida=time.monotonic()-t; s.close()\nprint(json.dumps({'bytes_por_sentido':n,'ingreso_segundos':ingreso,'egreso_segundos':salida,'ingreso_bps':n*8/ingreso,'egreso_bps':n*8/salida,'contenido_validado':True}),flush=True)\n",
+            "10.42.0.52"
+          ],
+          "resources": {
+            "requests": {
+              "cpu": "20m",
+              "memory": "16Mi"
+            },
+            "limits": {
+              "cpu": "100m",
+              "memory": "64Mi"
+            }
+          },
+          "securityContext": {
+            "readOnlyRootFilesystem": true,
+            "allowPrivilegeEscalation": false,
+            "capabilities": {
+              "drop": [
+                "ALL"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "servidor_python": "import socket\ns=socket.socket(); s.setsockopt(socket.SOL_SOCKET,socket.SO_REUSEADDR,1); s.bind(('0.0.0.0',9001)); s.listen(1); s.settimeout(120)\nprint('READY',flush=True)\nc,_=s.accept(); c.settimeout(100); left=8388608\nwhile left:\n b=c.recv(min(65536,left)); assert b and not any(b); left-=len(b)\nc.sendall(b'K'); block=bytes(65536)\nfor _ in range(128): c.sendall(block)\nc.close(); s.close(); print('COMPLETE',flush=True)\n"
+}

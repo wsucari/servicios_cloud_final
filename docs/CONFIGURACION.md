@@ -30,7 +30,7 @@ Documento interno de mantenimiento. API 0.6.1 con cuatro pantallas, Kubernetes y
 | Orquestación | K3s 1.37.3+k3s1 / k3d 5.9.0 | Un nodo 2 CPU/2.5 GiB, dos API de 192 MiB, proxy 64 MiB; balanceo, aislamiento, sustitución y reinicio comprobados. |
 | Procesamiento | Apache Spark/PySpark 3.5.10, Java 17, Python 3 | Master + 2 Workers y driver; ocho particiones, caché MEMORY_ONLY y entradas/salidas compartidas. Perfil por turnos, detalles abajo. |
 | Métricas | Prometheus 3.16.0, Blackbox 0.30.0 y prometheus-client 0.26.0 | Scrape 15 s/timeout 5 s; seis objetivos, TSDB y restauración probados. |
-| Dashboards | Grafana OSS 13.3.2 | Diez paneles; consulta de dos series por API probada, revisión visual pendiente. |
+| Dashboards | Grafana OSS 13.3.2 | Diez paneles; consultas y capturas reales revisadas. Discos y tasas según [cuotas](CUOTAS_DISCO_Y_RED.md). |
 | Despliegue externo | Fuera del alcance vigente | No crear cuentas/créditos, hosting ni recursos cloud. |
 | Aprovisionamiento | Compose y YAML de Kubernetes local implementados | Archivos declarativos versionados; no aprovisionamiento en un proveedor. |
 
@@ -44,7 +44,7 @@ Documento interno de mantenimiento. API 0.6.1 con cuatro pantallas, Kubernetes y
 - PostgreSQL escucha solo en la red interna Docker, sin publicar 5432 al host.
 - Redes Compose: `entrada` y `datos`; `datos` tiene `internal: true`. Es aislamiento local, no una VPC de proveedor. La diferencia con la guía se registra en la matriz de requisitos.
 - Cuotas en modo Compose alternativo: API 0.5 CPU/256 MiB; en el modo Kubernetes activo, cada API 0.4 CPU/192 MiB (request 100m/96 MiB), dos réplicas. PostgreSQL conserva 1 CPU/512 MiB. Cuotas de almacenamiento/red siguen pendientes; la política de escalado acotada está definida en el paso 8.
-- Volumen: `inudi-local-postgres`; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`. Actualización sin reiniciar datos: `infraestructura/local/postgres/migraciones/002_alumnos_matriculas.sql`.
+- Volumen actual: `inudi-cuota-postgres`, subdirectorio `data/`; original `inudi-local-postgres` conservado; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`. Actualización sin reiniciar datos: `infraestructura/local/postgres/migraciones/002_alumnos_matriculas.sql`.
 - Imagen API: `inudi-matriculas-api:0.6.1`. Bases Python/PostgreSQL fijadas por digest; K3s y herramienta en `config/kubernetes/local.json`. Referencias históricas conservadas y estado actual en `evidencias/kubernetes/`.
 - Interfaz: 20 filas por página; consulta 21 para detectar página siguiente. Timeout HTTP de 15 segundos; sin reintento automático de escrituras. Fechas mostradas en America/Lima y filtros diarios UTC, etiquetados expresamente.
 - Dependencias directas: `sistema/api/requirements.txt`; dependencias resueltas: `requirements.lock.txt`, aplicado como restricciones durante la construcción.
@@ -77,7 +77,7 @@ python -B scripts/base_datos.py respaldar
 - Entrada localhost:8010 al NodePort 30080 y API Kubernetes localhost:6550. PostgreSQL conserva Compose y su volumen; API Compose detenida mientras el clúster atiende.
 - Cada API: requests 100m/96 MiB, limits 400m/192 MiB, raíz de solo lectura, usuario 1000 y sin token de ServiceAccount. Startup `/health`, readiness `/ready`, liveness `/health`; preStop 3 s y terminación 15 s.
 - ResourceQuota y NetworkPolicy en `infraestructura/kubernetes/aplicacion.yaml`; Secret ficticio, EndpointSlice y permiso de PostgreSQL se recalculan en `config/kubernetes/conexion-generada.json`.
-- Logs por pod en `datos/logs/kubernetes/`, montados en `/var/inudi/logs` del nodo. No hay cuota de espacio del hostPath, IOPS o tasa de red, ni límite de PIDs por pod configurado.
+- Logs por pod en disco ext4 de 64 MiB montado en `/var/inudi/cuotas/api`; exportación a `datos/logs/kubernetes/`. API limitada a 5 Mb/s por sentido y 48 MiB efímeros por pod. No se impuso cuota de IOPS ni PIDs por pod.
 - Medición de tres muestras: 685.44–687.07 MiB entre nodo (incluye pods), proxy y PostgreSQL; Windows libre 765.4–786.1 MiB. No implica capacidad para Spark/monitoreo simultáneos.
 
 ```powershell
@@ -172,6 +172,10 @@ Las capacidades, direcciones, puertos y equipos empresariales son propuestas; **
 
 API/imagen interna 0.6.1: `icon-refresh` identifica el símbolo SVG y `refresh` el botón; el evento ya no selecciona un identificador duplicado. Imagen reconstruida/importada y dos réplicas actualizadas, sin cambiar cuotas ni migraciones. El texto público no muestra esta referencia técnica. Compose de recuperación usa la misma imagen actual.
 
-Grafana aprovisiona cada 30 s: disponibilidad rojo 0/verde 1, réplicas rojo 0/amarillo 1/verde >=2, p95 verde <0.8 s/amarillo 0.8–<1 s/rojo >=1 s. Sin muestras se etiqueta expresamente; CPU es porcentaje de un núcleo. No hay notificación ni reglas de alerta por este ajuste. Diez consultas, archivo servido y geometría declarada comprobados por API; renderizado/capturas siguen pendientes.
+Grafana aprovisiona cada 30 s: disponibilidad rojo 0/verde 1, réplicas rojo 0/amarillo 1/verde >=2, p95 verde <0.8 s/amarillo 0.8–<1 s/rojo >=1 s. Sin muestras se etiqueta expresamente; CPU es porcentaje de un núcleo. No hay notificación ni reglas de alerta por este ajuste. Diez consultas, archivo servido y geometría declarada comprobados por API; renderizado y [capturas reales](../evidencias/capturas/README.md) comprobados posteriormente.
 
 `python -B scripts/revisar_preentrega.py` comprueba datos, código servido, rutas, entradas inválidas, archivos Spark/carga y diez consultas de Grafana sin crear datos de negocio. Conserva resultados en `evidencias/revision-previa/`. No sustituye la prueba de carga, fallo o inspección visual. [Revisión y pendientes](REVISION_PREVIA_AL_INFORME.md).
+
+## Actualización de cuotas y capturas
+
+Las menciones anteriores a capturas pendientes describen el estado histórico. Ahora están [capturadas y revisadas](../evidencias/capturas/README.md). Se usan [discos de capacidad fija y cuotas de red](CUOTAS_DISCO_Y_RED.md), con exportación de logs/artefactos y respaldo de imágenes consistente integrado en el sincronizador. Mantener operación por turnos; no ejecutar directamente Compose sin preparar los dispositivos.

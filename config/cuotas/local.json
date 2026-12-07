@@ -1,0 +1,30 @@
+{
+  "imagen": "inudi-cuotas:0.1.0",
+  "control": "inudi-cuotas-control",
+  "imagenes_volumen": "inudi-cuotas-imagenes",
+  "intervalo_segundos": 3,
+  "roles": {
+    "postgres": {"mib": 512, "loop": 300, "volumen": "inudi-cuota-postgres", "uid": 70, "gid": 70},
+    "prometheus": {"mib": 512, "loop": 301, "volumen": "inudi-cuota-prometheus", "uid": 65534, "gid": 65534},
+    "grafana": {"mib": 128, "loop": 302, "volumen": "inudi-cuota-grafana", "uid": 472, "gid": 0},
+    "api": {"mib": 64, "loop": 303, "volumen": "inudi-cuota-api", "uid": 1000, "gid": 1000},
+    "spark": {"mib": 1024, "loop": 304, "volumen": "inudi-cuota-spark", "uid": 185, "gid": 185},
+    "prueba": {"mib": 8, "loop": 305, "volumen": "inudi-cuota-prueba", "uid": 0, "gid": 0}
+  },
+  "red": {
+    "inudi-local-postgres-1": 10000000,
+    "inudi-local-api-1": 5000000,
+    "inudi-monitoreo-prometheus-1": 5000000,
+    "inudi-monitoreo-grafana-1": 5000000,
+    "inudi-monitoreo-blackbox-1": 1000000,
+    "inudi-analitica-master-1": 20000000,
+    "inudi-analitica-worker-1-1": 20000000,
+    "inudi-analitica-worker-2-1": 20000000,
+    "inudi-analitica-driver-1": 20000000,
+    "inudi-spark-historia": 5000000
+  },
+  "api_ingreso_bps": 5000000,
+  "api_salida_bps": 5000000,
+  "api_efimero_request_mib": 16,
+  "api_efimero_limit_mib": 48
+}

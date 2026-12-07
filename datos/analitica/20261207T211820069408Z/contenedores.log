@@ -1,0 +1,347 @@
+driver-1    | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+driver-1    | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+driver-1    | 26/12/07 21:19:15 INFO SparkContext: Running Spark version 3.5.10
+worker-2-1  | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+driver-1    | 26/12/07 21:19:15 INFO SparkContext: OS info Linux, 6.18.40.1-microsoft-standard-WSL2, amd64
+driver-1    | 26/12/07 21:19:15 INFO SparkContext: Java version 17.0.21.1
+worker-1-1  | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+worker-2-1  | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+driver-1    | 26/12/07 21:19:15 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+master-1    | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+driver-1    | 26/12/07 21:19:15 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+master-1    | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+worker-1-1  | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+worker-1-1  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+worker-1-1  | 26/12/07 21:18:50 INFO Worker: Started daemon with process name: 1@worker-1
+worker-1-1  | 26/12/07 21:18:50 INFO SignalUtils: Registering signal handler for TERM
+worker-1-1  | 26/12/07 21:18:50 INFO SignalUtils: Registering signal handler for HUP
+worker-1-1  | 26/12/07 21:18:50 INFO SignalUtils: Registering signal handler for INT
+worker-1-1  | 26/12/07 21:18:51 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+worker-1-1  | 26/12/07 21:18:51 INFO SecurityManager: Changing view acls to: spark
+worker-1-1  | 26/12/07 21:18:51 INFO SecurityManager: Changing modify acls to: spark
+worker-2-1  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+worker-2-1  | 26/12/07 21:18:50 INFO Worker: Started daemon with process name: 1@worker-2
+worker-2-1  | 26/12/07 21:18:50 INFO SignalUtils: Registering signal handler for TERM
+worker-1-1  | 26/12/07 21:18:51 INFO SecurityManager: Changing view acls groups to: 
+worker-1-1  | 26/12/07 21:18:51 INFO SecurityManager: Changing modify acls groups to: 
+worker-2-1  | 26/12/07 21:18:50 INFO SignalUtils: Registering signal handler for HUP
+driver-1    | 26/12/07 21:19:15 INFO ResourceUtils: ==============================================================
+worker-2-1  | 26/12/07 21:18:50 INFO SignalUtils: Registering signal handler for INT
+driver-1    | 26/12/07 21:19:15 INFO ResourceUtils: No custom resources configured for spark.driver.
+worker-2-1  | 26/12/07 21:18:51 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+master-1    | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+worker-2-1  | 26/12/07 21:18:51 INFO SecurityManager: Changing view acls to: spark
+worker-2-1  | 26/12/07 21:18:51 INFO SecurityManager: Changing modify acls to: spark
+worker-2-1  | 26/12/07 21:18:51 INFO SecurityManager: Changing view acls groups to: 
+worker-2-1  | 26/12/07 21:18:51 INFO SecurityManager: Changing modify acls groups to: 
+master-1    | 26/12/07 21:18:57 INFO Master: Started daemon with process name: 1@master
+master-1    | 26/12/07 21:18:58 INFO SignalUtils: Registering signal handler for TERM
+master-1    | 26/12/07 21:18:58 INFO SignalUtils: Registering signal handler for HUP
+master-1    | 26/12/07 21:18:58 INFO SignalUtils: Registering signal handler for INT
+master-1    | 26/12/07 21:19:00 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+worker-2-1  | 26/12/07 21:18:51 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-2-1  | 26/12/07 21:18:52 INFO Utils: Successfully started service 'sparkWorker' on port 34257.
+worker-2-1  | 26/12/07 21:18:52 INFO Worker: Worker decommissioning not enabled.
+worker-1-1  | 26/12/07 21:18:51 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-1-1  | 26/12/07 21:18:52 INFO Utils: Successfully started service 'sparkWorker' on port 40223.
+worker-2-1  | 26/12/07 21:18:53 INFO Worker: Starting Spark worker worker-2:34257 with 1 cores, 512.0 MiB RAM
+master-1    | 26/12/07 21:19:00 INFO SecurityManager: Changing view acls to: spark
+worker-2-1  | 26/12/07 21:18:53 INFO Worker: Running Spark version 3.5.10
+master-1    | 26/12/07 21:19:00 INFO SecurityManager: Changing modify acls to: spark
+driver-1    | 26/12/07 21:19:15 INFO ResourceUtils: ==============================================================
+worker-2-1  | 26/12/07 21:18:53 INFO Worker: Spark home: /opt/spark
+driver-1    | 26/12/07 21:19:15 INFO SparkContext: Submitted application: INUDI-Analisis
+driver-1    | 26/12/07 21:19:15 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+worker-1-1  | 26/12/07 21:18:52 INFO Worker: Worker decommissioning not enabled.
+worker-2-1  | 26/12/07 21:18:53 INFO ResourceUtils: ==============================================================
+worker-1-1  | 26/12/07 21:18:53 INFO Worker: Starting Spark worker worker-1:40223 with 1 cores, 512.0 MiB RAM
+worker-1-1  | 26/12/07 21:18:53 INFO Worker: Running Spark version 3.5.10
+master-1    | 26/12/07 21:19:00 INFO SecurityManager: Changing view acls groups to: 
+worker-2-1  | 26/12/07 21:18:53 INFO ResourceUtils: No custom resources configured for spark.worker.
+master-1    | 26/12/07 21:19:00 INFO SecurityManager: Changing modify acls groups to: 
+worker-2-1  | 26/12/07 21:18:53 INFO ResourceUtils: ==============================================================
+master-1    | 26/12/07 21:19:00 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+master-1    | 26/12/07 21:19:02 INFO Utils: Successfully started service 'sparkMaster' on port 7077.
+master-1    | 26/12/07 21:19:02 INFO Master: Starting Spark master at spark://master:7077
+master-1    | 26/12/07 21:19:02 INFO Master: Running Spark version 3.5.10
+driver-1    | 26/12/07 21:19:15 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+master-1    | 26/12/07 21:19:03 INFO JettyUtils: Start Jetty 0.0.0.0:8080 for MasterUI
+driver-1    | 26/12/07 21:19:15 INFO ResourceProfileManager: Added ResourceProfile id: 0
+worker-2-1  | 26/12/07 21:18:53 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+worker-2-1  | 26/12/07 21:18:53 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+worker-2-1  | 26/12/07 21:18:53 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://worker-2:8081
+worker-2-1  | 26/12/07 21:18:53 INFO Worker: Connecting to master master:7077...
+worker-2-1  | 26/12/07 21:18:53 WARN Worker: Failed to connect to master master:7077
+worker-2-1  | org.apache.spark.SparkException: Exception thrown in awaitResult: 
+worker-2-1  | 	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+worker-2-1  | 	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+worker-2-1  | 	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+worker-2-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+worker-2-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+worker-2-1  | 	at org.apache.spark.deploy.worker.Worker$$anon$1.run(Worker.scala:313)
+worker-2-1  | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+worker-2-1  | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+worker-2-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+worker-2-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+worker-2-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+worker-2-1  | Caused by: java.io.IOException: Failed to connect to master/172.23.0.2:7077
+worker-2-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:294)
+worker-2-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:214)
+worker-2-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:226)
+worker-2-1  | 	at org.apache.spark.rpc.netty.NettyRpcEnv.createClient(NettyRpcEnv.scala:204)
+worker-2-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:202)
+driver-1    | 26/12/07 21:19:15 INFO SecurityManager: Changing view acls to: spark
+worker-1-1  | 26/12/07 21:18:53 INFO Worker: Spark home: /opt/spark
+worker-1-1  | 26/12/07 21:18:53 INFO ResourceUtils: ==============================================================
+master-1    | 26/12/07 21:19:04 INFO Utils: Successfully started service 'MasterUI' on port 8080.
+worker-2-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:198)
+worker-1-1  | 26/12/07 21:18:53 INFO ResourceUtils: No custom resources configured for spark.worker.
+worker-2-1  | 	... 4 more
+worker-1-1  | 26/12/07 21:18:53 INFO ResourceUtils: ==============================================================
+master-1    | 26/12/07 21:19:04 INFO MasterWebUI: Bound MasterWebUI to 0.0.0.0, and started at http://master:8080
+worker-1-1  | 26/12/07 21:18:53 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+worker-2-1  | Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: master/172.23.0.2:7077
+driver-1    | 26/12/07 21:19:15 INFO SecurityManager: Changing modify acls to: spark
+driver-1    | 26/12/07 21:19:15 INFO SecurityManager: Changing view acls groups to: 
+driver-1    | 26/12/07 21:19:15 INFO SecurityManager: Changing modify acls groups to: 
+driver-1    | 26/12/07 21:19:15 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+driver-1    | 26/12/07 21:19:15 INFO Utils: Successfully started service 'sparkDriver' on port 41463.
+worker-2-1  | Caused by: java.net.ConnectException: Connection refused
+driver-1    | 26/12/07 21:19:16 INFO SparkEnv: Registering MapOutputTracker
+driver-1    | 26/12/07 21:19:16 INFO SparkEnv: Registering BlockManagerMaster
+driver-1    | 26/12/07 21:19:16 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+worker-2-1  | 	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+worker-2-1  | 	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684)
+worker-2-1  | 	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+worker-2-1  | 	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+driver-1    | 26/12/07 21:19:16 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+driver-1    | 26/12/07 21:19:16 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+driver-1    | 26/12/07 21:19:16 INFO DiskBlockManager: Created local directory at /tmp/spark/20261207T211820069408Z/driver/blockmgr-9f6d2bad-11ea-4e8e-9c8d-477884a275ab
+master-1    | 26/12/07 21:19:05 INFO Master: I have been elected leader! New state: ALIVE
+master-1    | 26/12/07 21:19:06 INFO Master: Registering worker worker-1:40223 with 1 cores, 512.0 MiB RAM
+master-1    | 26/12/07 21:19:07 INFO Master: Registering worker worker-2:34257 with 1 cores, 512.0 MiB RAM
+master-1    | 26/12/07 21:19:17 INFO Master: Registering app INUDI-Analisis
+master-1    | 26/12/07 21:19:18 INFO Master: Registered app INUDI-Analisis with ID app-20261207211917-0000
+master-1    | 26/12/07 21:19:18 INFO Master: Start scheduling for app app-20261207211917-0000 with rpId: 0
+master-1    | 26/12/07 21:19:18 INFO Master: Launching executor app-20261207211917-0000/0 on worker worker-20261207211852-worker-2-34257
+master-1    | 26/12/07 21:19:18 INFO Master: Launching executor app-20261207211917-0000/1 on worker worker-20261207211852-worker-1-40223
+master-1    | 26/12/07 21:19:18 INFO Master: Start scheduling for app app-20261207211917-0000 with rpId: 0
+master-1    | 26/12/07 21:19:18 INFO Master: Start scheduling for app app-20261207211917-0000 with rpId: 0
+master-1    | 26/12/07 21:20:29 INFO Master: Received unregister request from application app-20261207211917-0000
+master-1    | 26/12/07 21:20:30 INFO Master: Removing app app-20261207211917-0000
+master-1    | 26/12/07 21:20:30 WARN Master: Got status update for unknown executor app-20261207211917-0000/1
+master-1    | 26/12/07 21:20:30 WARN Master: Got status update for unknown executor app-20261207211917-0000/0
+master-1    | 26/12/07 21:20:30 INFO Master: 172.23.0.5:35540 got disassociated, removing it.
+master-1    | 26/12/07 21:20:30 INFO Master: driver:41463 got disassociated, removing it.
+worker-1-1  | 26/12/07 21:18:53 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+worker-1-1  | 26/12/07 21:18:53 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://worker-1:8081
+worker-1-1  | 26/12/07 21:18:53 INFO Worker: Connecting to master master:7077...
+worker-1-1  | 26/12/07 21:18:53 WARN Worker: Failed to connect to master master:7077
+worker-1-1  | org.apache.spark.SparkException: Exception thrown in awaitResult: 
+worker-1-1  | 	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+worker-1-1  | 	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+worker-1-1  | 	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+worker-1-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+worker-2-1  | 	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+worker-1-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+driver-1    | 26/12/07 21:19:16 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+driver-1    | 26/12/07 21:19:16 INFO SparkEnv: Registering OutputCommitCoordinator
+driver-1    | 26/12/07 21:19:16 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+worker-1-1  | 	at org.apache.spark.deploy.worker.Worker$$anon$1.run(Worker.scala:313)
+worker-1-1  | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+worker-1-1  | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+worker-1-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+worker-1-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+worker-1-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+worker-1-1  | Caused by: java.io.IOException: Failed to connect to master/172.23.0.2:7077
+worker-1-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:294)
+worker-1-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:214)
+worker-1-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:226)
+worker-1-1  | 	at org.apache.spark.rpc.netty.NettyRpcEnv.createClient(NettyRpcEnv.scala:204)
+worker-1-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:202)
+worker-1-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:198)
+worker-1-1  | 	... 4 more
+worker-1-1  | Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: master/172.23.0.2:7077
+worker-1-1  | Caused by: java.net.ConnectException: Connection refused
+worker-1-1  | 	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+worker-1-1  | 	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684)
+worker-1-1  | 	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+worker-1-1  | 	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+worker-1-1  | 	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+worker-1-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+worker-1-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+worker-1-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+worker-1-1  | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+worker-1-1  | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+worker-1-1  | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+worker-1-1  | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+worker-1-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | 26/12/07 21:19:16 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+driver-1    | 26/12/07 21:19:17 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://master:7077...
+driver-1    | 26/12/07 21:19:17 INFO TransportClientFactory: Successfully created connection to master/172.23.0.2:7077 after 89 ms (0 ms spent in bootstraps)
+driver-1    | 26/12/07 21:19:18 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261207211917-0000
+driver-1    | 26/12/07 21:19:18 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 32803.
+driver-1    | 26/12/07 21:19:18 INFO NettyBlockTransferService: Server created on driver 0.0.0.0:32803
+driver-1    | 26/12/07 21:19:18 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+driver-1    | 26/12/07 21:19:18 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, driver, 32803, None)
+driver-1    | 26/12/07 21:19:18 INFO BlockManagerMasterEndpoint: Registering block manager driver:32803 with 117.0 MiB RAM, BlockManagerId(driver, driver, 32803, None)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+worker-2-1  | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+driver-1    | 26/12/07 21:19:18 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, driver, 32803, None)
+driver-1    | 26/12/07 21:19:18 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, driver, 32803, None)
+driver-1    | 26/12/07 21:19:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261207211917-0000/0 on worker-20261207211852-worker-2-34257 (worker-2:34257) with 1 core(s)
+driver-1    | 26/12/07 21:19:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261207211917-0000/0 on hostPort worker-2:34257 with 1 core(s), 512.0 MiB RAM
+driver-1    | 26/12/07 21:19:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261207211917-0000/1 on worker-20261207211852-worker-1-40223 (worker-1:40223) with 1 core(s)
+driver-1    | 26/12/07 21:19:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261207211917-0000/1 on hostPort worker-1:40223 with 1 core(s), 512.0 MiB RAM
+driver-1    | 26/12/07 21:19:18 INFO SingleEventLogFileWriter: Logging events to file:/datos/20261207T211820069408Z/eventos/app-20261207211917-0000.inprogress
+driver-1    | 26/12/07 21:19:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261207211917-0000/1 is now RUNNING
+driver-1    | 26/12/07 21:19:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261207211917-0000/0 is now RUNNING
+driver-1    | 26/12/07 21:19:19 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+driver-1    | 26/12/07 21:19:34 ERROR MapOutputTrackerMaster: null
+driver-1    | java.lang.reflect.InvocationTargetException
+worker-2-1  | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+worker-2-1  | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+worker-2-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+worker-2-1  | 26/12/07 21:19:00 INFO Worker: Retrying connection to master (attempt # 1)
+worker-2-1  | 26/12/07 21:19:00 INFO Worker: Connecting to master master:7077...
+worker-2-1  | 26/12/07 21:19:00 WARN Worker: Failed to connect to master master:7077
+worker-2-1  | org.apache.spark.SparkException: Exception thrown in awaitResult: 
+worker-2-1  | 	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+worker-2-1  | 	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+worker-2-1  | 	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+worker-2-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+worker-2-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+worker-2-1  | 	at org.apache.spark.deploy.worker.Worker$$anon$1.run(Worker.scala:313)
+worker-2-1  | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+worker-1-1  | 26/12/07 21:19:05 INFO Worker: Retrying connection to master (attempt # 1)
+worker-1-1  | 26/12/07 21:19:05 INFO Worker: Connecting to master master:7077...
+driver-1    | 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+driver-1    | 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+worker-2-1  | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+worker-2-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+worker-1-1  | 26/12/07 21:19:05 INFO TransportClientFactory: Successfully created connection to master/172.23.0.2:7077 after 1 ms (0 ms spent in bootstraps)
+worker-1-1  | 26/12/07 21:19:06 INFO Worker: Successfully registered with master spark://master:7077
+worker-1-1  | 26/12/07 21:19:18 INFO Worker: Asked to launch executor app-20261207211917-0000/1 for INUDI-Analisis
+worker-1-1  | 26/12/07 21:19:18 INFO SecurityManager: Changing view acls to: spark
+worker-1-1  | 26/12/07 21:19:18 INFO SecurityManager: Changing modify acls to: spark
+worker-1-1  | 26/12/07 21:19:18 INFO SecurityManager: Changing view acls groups to: 
+driver-1    | 	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+driver-1    | 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+driver-1    | 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+worker-1-1  | 26/12/07 21:19:18 INFO SecurityManager: Changing modify acls groups to: 
+worker-1-1  | 26/12/07 21:19:18 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-1-1  | 26/12/07 21:19:18 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx512M" "-Dspark.driver.port=41463" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@driver:41463" "--executor-id" "1" "--hostname" "worker-1" "--cores" "1" "--app-id" "app-20261207211917-0000" "--worker-url" "spark://Worker@worker-1:40223" "--resourceProfileId" "0"
+worker-1-1  | 26/12/07 21:20:29 INFO Worker: Executor app-20261207211917-0000/1 finished with state EXITED message Command exited with code 0 exitStatus 0
+worker-1-1  | 26/12/07 21:20:29 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+worker-1-1  | 26/12/07 21:20:29 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261207211917-0000, execId=1)
+worker-1-1  | 26/12/07 21:20:30 INFO Worker: Asked to kill unknown executor app-20261207211917-0000/1
+worker-1-1  | 26/12/07 21:20:30 INFO ExternalShuffleBlockResolver: Application app-20261207211917-0000 removed, cleanupLocalDirs = true
+worker-1-1  | 26/12/07 21:20:30 INFO Worker: Cleaning up local directories for application app-20261207211917-0000
+worker-2-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+driver-1    | 	at org.apache.spark.io.CompressionCodec$.createCodec(CompressionCodec.scala:88)
+worker-2-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | 	at org.apache.spark.MapOutputTracker$.serializeOutputStatuses(MapOutputTracker.scala:1534)
+worker-2-1  | Caused by: java.io.IOException: Failed to connect to master/172.23.0.2:7077
+worker-2-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:294)
+worker-2-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:214)
+worker-2-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:226)
+worker-2-1  | 	at org.apache.spark.rpc.netty.NettyRpcEnv.createClient(NettyRpcEnv.scala:204)
+worker-2-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:202)
+worker-2-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:198)
+driver-1    | 	at org.apache.spark.ShuffleStatus.$anonfun$serializedMapStatus$2(MapOutputTracker.scala:366)
+driver-1    | 	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+driver-1    | 	at org.apache.spark.ShuffleStatus.withWriteLock(MapOutputTracker.scala:78)
+driver-1    | 	at org.apache.spark.ShuffleStatus.serializedMapStatus(MapOutputTracker.scala:363)
+driver-1    | 	at org.apache.spark.MapOutputTrackerMaster$MessageLoop.handleStatusMessage(MapOutputTracker.scala:759)
+driver-1    | 	at org.apache.spark.MapOutputTrackerMaster$MessageLoop.run(MapOutputTracker.scala:776)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | Caused by: java.lang.UnsatisfiedLinkError: /tmp/libzstd-jni-1.5.5-414982230387803899940.so: /tmp/libzstd-jni-1.5.5-414982230387803899940.so: failed to map segment from shared object
+driver-1    | no zstd-jni-1.5.5-4 in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+driver-1    | Unsupported OS/arch, cannot find /linux/amd64/libzstd-jni-1.5.5-4.so or load zstd-jni-1.5.5-4 from system libraries. Please try building from source the jar or providing libzstd-jni-1.5.5-4 in your system.
+driver-1    | 	at java.base/java.lang.ClassLoader.loadLibrary(ClassLoader.java:2434)
+driver-1    | 	at java.base/java.lang.Runtime.loadLibrary0(Runtime.java:818)
+driver-1    | 	at java.base/java.lang.System.loadLibrary(System.java:2006)
+driver-1    | 	at com.github.luben.zstd.util.Native$1.run(Native.java:69)
+driver-1    | 	at com.github.luben.zstd.util.Native$1.run(Native.java:67)
+driver-1    | 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+driver-1    | 	at com.github.luben.zstd.util.Native.loadLibrary(Native.java:67)
+driver-1    | 	at com.github.luben.zstd.util.Native.load(Native.java:154)
+driver-1    | 	at com.github.luben.zstd.util.Native.load(Native.java:85)
+driver-1    | 	at com.github.luben.zstd.ZstdOutputStreamNoFinalizer.<clinit>(ZstdOutputStreamNoFinalizer.java:18)
+worker-2-1  | 	... 4 more
+worker-2-1  | Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: master/172.23.0.2:7077
+worker-2-1  | Caused by: java.net.ConnectException: Connection refused
+worker-2-1  | 	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+worker-2-1  | 	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684)
+worker-2-1  | 	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+worker-2-1  | 	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+worker-2-1  | 	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+worker-2-1  | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+worker-2-1  | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+worker-2-1  | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+worker-2-1  | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+worker-2-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+worker-2-1  | 26/12/07 21:19:07 INFO Worker: Retrying connection to master (attempt # 2)
+worker-2-1  | 26/12/07 21:19:07 INFO Worker: Connecting to master master:7077...
+driver-1    | 	at com.github.luben.zstd.RecyclingBufferPool.<clinit>(RecyclingBufferPool.java:18)
+driver-1    | 	at org.apache.spark.io.ZStdCompressionCodec.<init>(CompressionCodec.scala:228)
+worker-2-1  | 26/12/07 21:19:07 INFO TransportClientFactory: Successfully created connection to master/172.23.0.2:7077 after 1 ms (0 ms spent in bootstraps)
+worker-2-1  | 26/12/07 21:19:07 INFO Worker: Successfully registered with master spark://master:7077
+worker-2-1  | 26/12/07 21:19:18 INFO Worker: Asked to launch executor app-20261207211917-0000/0 for INUDI-Analisis
+driver-1    | 	... 16 more
+driver-1    | 26/12/07 21:19:34 ERROR MapOutputTrackerMaster: null
+driver-1    | java.lang.reflect.InvocationTargetException
+driver-1    | 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+driver-1    | 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+driver-1    | 	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+driver-1    | 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+driver-1    | 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+driver-1    | 	at org.apache.spark.io.CompressionCodec$.createCodec(CompressionCodec.scala:88)
+driver-1    | 	at org.apache.spark.MapOutputTracker$.serializeOutputStatuses(MapOutputTracker.scala:1534)
+worker-2-1  | 26/12/07 21:19:18 INFO SecurityManager: Changing view acls to: spark
+worker-2-1  | 26/12/07 21:19:18 INFO SecurityManager: Changing modify acls to: spark
+worker-2-1  | 26/12/07 21:19:18 INFO SecurityManager: Changing view acls groups to: 
+worker-2-1  | 26/12/07 21:19:18 INFO SecurityManager: Changing modify acls groups to: 
+worker-2-1  | 26/12/07 21:19:18 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+worker-2-1  | 26/12/07 21:19:18 INFO ExecutorRunner: Launch command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx512M" "-Dspark.driver.port=41463" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@driver:41463" "--executor-id" "0" "--hostname" "worker-2" "--cores" "1" "--app-id" "app-20261207211917-0000" "--worker-url" "spark://Worker@worker-2:34257" "--resourceProfileId" "0"
+worker-2-1  | 26/12/07 21:20:30 INFO Worker: Executor app-20261207211917-0000/0 finished with state EXITED message Command exited with code 0 exitStatus 0
+worker-2-1  | 26/12/07 21:20:30 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+worker-2-1  | 26/12/07 21:20:30 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261207211917-0000, execId=0)
+worker-2-1  | 26/12/07 21:20:30 INFO Worker: Asked to kill unknown executor app-20261207211917-0000/0
+worker-2-1  | 26/12/07 21:20:30 INFO Worker: Cleaning up local directories for application app-20261207211917-0000
+worker-2-1  | 26/12/07 21:20:30 INFO ExternalShuffleBlockResolver: Application app-20261207211917-0000 removed, cleanupLocalDirs = true
+driver-1    | 	at org.apache.spark.ShuffleStatus.$anonfun$serializedMapStatus$2(MapOutputTracker.scala:366)
+driver-1    | 	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+driver-1    | 	at org.apache.spark.ShuffleStatus.withWriteLock(MapOutputTracker.scala:78)
+driver-1    | 	at org.apache.spark.ShuffleStatus.serializedMapStatus(MapOutputTracker.scala:363)
+driver-1    | 	at org.apache.spark.MapOutputTrackerMaster$MessageLoop.handleStatusMessage(MapOutputTracker.scala:759)
+driver-1    | 	at org.apache.spark.MapOutputTrackerMaster$MessageLoop.run(MapOutputTracker.scala:776)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+driver-1    | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+driver-1    | 	at java.base/java.lang.Thread.run(Thread.java:840)
+driver-1    | Caused by: java.lang.NoClassDefFoundError: Could not initialize class com.github.luben.zstd.RecyclingBufferPool
+driver-1    | 	at org.apache.spark.io.ZStdCompressionCodec.<init>(CompressionCodec.scala:228)
+driver-1    | 	... 16 more
+driver-1    | Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: /tmp/libzstd-jni-1.5.5-414982230387803899940.so: /tmp/libzstd-jni-1.5.5-414982230387803899940.so: failed to map segment from shared object
+driver-1    | no zstd-jni-1.5.5-4 in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+driver-1    | Unsupported OS/arch, cannot find /linux/amd64/libzstd-jni-1.5.5-4.so or load zstd-jni-1.5.5-4 from system libraries. Please try building from source the jar or providing libzstd-jni-1.5.5-4 in your system. [in thread "map-output-dispatcher-0"]
+driver-1    | 	at java.base/java.lang.ClassLoader.loadLibrary(ClassLoader.java:2434)
+driver-1    | 	at java.base/java.lang.Runtime.loadLibrary0(Runtime.java:818)
+driver-1    | 	at java.base/java.lang.System.loadLibrary(System.java:2006)
+driver-1    | 	at com.github.luben.zstd.util.Native$1.run(Native.java:69)
+driver-1    | 	at com.github.luben.zstd.util.Native$1.run(Native.java:67)
+driver-1    | 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+driver-1    | 	at com.github.luben.zstd.util.Native.loadLibrary(Native.java:67)
+driver-1    | 	at com.github.luben.zstd.util.Native.load(Native.java:154)
+driver-1    | 	at com.github.luben.zstd.util.Native.load(Native.java:85)
+driver-1    | 	at com.github.luben.zstd.ZstdOutputStreamNoFinalizer.<clinit>(ZstdOutputStreamNoFinalizer.java:18)
+driver-1    | 	at com.github.luben.zstd.RecyclingBufferPool.<clinit>(RecyclingBufferPool.java:18)
+driver-1    | 	... 17 more

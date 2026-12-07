@@ -1,8 +1,8 @@
 # Índice del informe técnico
 
-## 1. Carátula y resumen ejecutivo
+## 1. Resumen ejecutivo
 
-1.1. Título, autores y fecha.
+1.1. Título del sistema.
 
 1.2. Caso empresarial: plataforma de cursos y proceso de matrículas.
 
@@ -74,7 +74,7 @@
 
 4.10. Interfaz: cursos, alumnos, matrículas y reportes; validaciones, duplicados, paginación y evidencias de uso.
 
-4.11. Inventario de CPU/RAM/discos, muestras de consumo, cuotas, conectividad y modos secuenciales de operación.
+4.11. Inventario de CPU/RAM/discos, cuotas ext4/TBF, prueba ENOSPC, transferencia medida, respaldos consistentes y modos secuenciales de operación.
 
 4.12. Kubernetes: nodo, Deployment/Service, dos réplicas, sondas, cuotas/políticas, balanceo observado, sustitución del pod y conservación de datos.
 
@@ -110,4 +110,4 @@
 
 ## Control antes de completar los documentos
 
-Usar [Revisión previa](REVISION_PREVIA_AL_INFORME.md) para separar pruebas aprobadas de R03 parcial, inspección Grafana y DAG en Spark UI pendiente. Completar autores/fecha y ensayar la demostración. No insertar una captura de espera como medición, ni diagramas derivados como capturas de interfaces; identificar el corte de 35 matrículas frente a las 36 actuales.
+Usar las [cuotas verificadas](CUOTAS_DISCO_Y_RED.md), las [capturas reales revisadas](../evidencias/capturas/README.md) y la [revisión previa actualizada](REVISION_PREVIA_AL_INFORME.md). No insertar una captura de espera como medición, ni diagramas derivados como capturas de interfaces; identificar el corte de 35 matrículas frente a las 36 actuales.

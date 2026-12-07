@@ -1,0 +1,163 @@
+Spark Executor Command: "/opt/java/openjdk/bin/java" "-cp" "/opt/spark/conf:/opt/spark/jars/*" "-Xmx512M" "-Dspark.driver.port=41463" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@driver:41463" "--executor-id" "0" "--hostname" "worker-2" "--cores" "1" "--app-id" "app-20261207211917-0000" "--worker-url" "spark://Worker@worker-2:34257" "--resourceProfileId" "0"
+========================================
+
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/07 21:19:21 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 60@worker-2
+26/12/07 21:19:21 INFO SignalUtils: Registering signal handler for TERM
+26/12/07 21:19:21 INFO SignalUtils: Registering signal handler for HUP
+26/12/07 21:19:21 INFO SignalUtils: Registering signal handler for INT
+26/12/07 21:19:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/07 21:19:22 INFO SecurityManager: Changing view acls to: spark
+26/12/07 21:19:22 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 21:19:22 INFO SecurityManager: Changing view acls groups to: 
+26/12/07 21:19:22 INFO SecurityManager: Changing modify acls groups to: 
+26/12/07 21:19:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/07 21:19:23 INFO TransportClientFactory: Successfully created connection to driver/172.23.0.5:41463 after 169 ms (0 ms spent in bootstraps)
+26/12/07 21:19:23 INFO SecurityManager: Changing view acls to: spark
+26/12/07 21:19:23 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 21:19:23 INFO SecurityManager: Changing view acls groups to: 
+26/12/07 21:19:23 INFO SecurityManager: Changing modify acls groups to: 
+26/12/07 21:19:23 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/07 21:19:23 INFO TransportClientFactory: Successfully created connection to driver/172.23.0.5:41463 after 2 ms (0 ms spent in bootstraps)
+26/12/07 21:19:23 INFO DiskBlockManager: Created local directory at /tmp/spark/20261207T211820069408Z/worker-2-cache/spark-2626adac-a6e5-4b4f-9833-5f121b3ed4d2/executor-02e47466-a06c-48ce-9666-6ea3a43fd85d/blockmgr-c705a878-064b-4ff9-b24c-8521db8d9929
+26/12/07 21:19:23 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+26/12/07 21:19:24 INFO CoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@driver:41463
+26/12/07 21:19:24 INFO WorkerWatcher: Connecting to worker spark://Worker@worker-2:34257
+26/12/07 21:19:24 INFO TransportClientFactory: Successfully created connection to worker-2/172.23.0.3:34257 after 2 ms (0 ms spent in bootstraps)
+26/12/07 21:19:24 INFO WorkerWatcher: Successfully connected to spark://Worker@worker-2:34257
+26/12/07 21:19:24 INFO ResourceUtils: ==============================================================
+26/12/07 21:19:24 INFO ResourceUtils: No custom resources configured for spark.executor.
+26/12/07 21:19:24 INFO ResourceUtils: ==============================================================
+26/12/07 21:19:24 INFO CoarseGrainedExecutorBackend: Successfully registered with driver
+26/12/07 21:19:24 INFO Executor: Starting executor ID 0 on host worker-2
+26/12/07 21:19:24 INFO Executor: OS info Linux, 6.18.40.1-microsoft-standard-WSL2, amd64
+26/12/07 21:19:24 INFO Executor: Java version 17.0.21.1
+26/12/07 21:19:24 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43085.
+26/12/07 21:19:24 INFO NettyBlockTransferService: Server created on worker-2:43085
+26/12/07 21:19:24 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/07 21:19:24 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(0, worker-2, 43085, None)
+26/12/07 21:19:24 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(0, worker-2, 43085, None)
+26/12/07 21:19:24 INFO BlockManager: Initialized BlockManager: BlockManagerId(0, worker-2, 43085, None)
+26/12/07 21:19:24 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/07 21:19:24 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@971a71c for default.
+26/12/07 21:19:28 INFO CoarseGrainedExecutorBackend: Got assigned task 0
+26/12/07 21:19:28 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/12/07 21:19:28 INFO TorrentBroadcast: Started reading broadcast variable 1 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 21:19:28 INFO TransportClientFactory: Successfully created connection to driver/172.23.0.5:32803 after 2 ms (0 ms spent in bootstraps)
+26/12/07 21:19:28 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 7.9 KiB, free 117.0 MiB)
+26/12/07 21:19:28 INFO TorrentBroadcast: Reading broadcast variable 1 took 283 ms
+26/12/07 21:19:29 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 15.6 KiB, free 116.9 MiB)
+26/12/07 21:19:29 INFO FileScanRDD: Reading File path: file:///datos/20261207T211820069408Z/carga/matriculas.csv, range: 0-4194304, partition values: [empty row]
+26/12/07 21:19:30 INFO CodeGenerator: Code generated in 592.007104 ms
+26/12/07 21:19:30 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 21:19:30 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.7 KiB, free 116.8 MiB)
+26/12/07 21:19:30 INFO TorrentBroadcast: Reading broadcast variable 0 took 79 ms
+26/12/07 21:19:31 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 379.5 KiB, free 116.5 MiB)
+26/12/07 21:19:33 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 1799 bytes result sent to driver
+26/12/07 21:19:33 INFO CoarseGrainedExecutorBackend: Got assigned task 2
+26/12/07 21:19:33 INFO Executor: Running task 0.0 in stage 1.0 (TID 2)
+26/12/07 21:19:33 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+26/12/07 21:19:33 INFO TorrentBroadcast: Started reading broadcast variable 2 with 1 pieces (estimated total size 4.0 MiB)
+26/12/07 21:19:33 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 8.9 KiB, free 116.5 MiB)
+26/12/07 21:19:33 INFO TorrentBroadcast: Reading broadcast variable 2 took 13 ms
+26/12/07 21:19:33 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 19.2 KiB, free 116.5 MiB)
+26/12/07 21:19:34 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+26/12/07 21:19:34 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@driver:41463)
+26/12/07 21:20:29 INFO CoarseGrainedExecutorBackend: Driver commanded a shutdown
+26/12/07 21:20:29 INFO MemoryStore: MemoryStore cleared
+26/12/07 21:20:29 INFO BlockManager: BlockManager stopped
+26/12/07 21:20:29 ERROR TransportResponseHandler: Still have 1 requests outstanding when connection from driver/172.23.0.5:41463 is closed
+26/12/07 21:20:29 INFO ShutdownHookManager: Shutdown hook called
+26/12/07 21:20:29 ERROR MapOutputTrackerWorker: Error communicating with MapOutputTracker
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.MapOutputTracker.askTracker(MapOutputTracker.scala:547)
+	at org.apache.spark.MapOutputTrackerWorker.$anonfun$getStatuses$7(MapOutputTracker.scala:1466)
+	at org.apache.spark.util.KeyLock.withLock(KeyLock.scala:64)
+	at org.apache.spark.MapOutputTrackerWorker.getStatuses(MapOutputTracker.scala:1462)
+	at org.apache.spark.MapOutputTrackerWorker.getMapSizesByExecutorIdImpl(MapOutputTracker.scala:1327)
+	at org.apache.spark.MapOutputTrackerWorker.getMapSizesByExecutorId(MapOutputTracker.scala:1297)
+	at org.apache.spark.shuffle.sort.SortShuffleManager.getReader(SortShuffleManager.scala:141)
+	at org.apache.spark.shuffle.ShuffleManager.getReader(ShuffleManager.scala:63)
+	at org.apache.spark.shuffle.ShuffleManager.getReader$(ShuffleManager.scala:57)
+	at org.apache.spark.shuffle.sort.SortShuffleManager.getReader(SortShuffleManager.scala:73)
+	at org.apache.spark.sql.execution.ShuffledRowRDD.compute(ShuffledRowRDD.scala:200)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.$anonfun$getOrCompute$1(RDD.scala:381)
+	at org.apache.spark.storage.BlockManager.$anonfun$getOrElseUpdate$1(BlockManager.scala:1372)
+	at org.apache.spark.storage.BlockManager.$anonfun$doPutIterator$1(BlockManager.scala:1614)
+	at org.apache.spark.storage.BlockManager.org$apache$spark$storage$BlockManager$$doPut(BlockManager.scala:1524)
+	at org.apache.spark.storage.BlockManager.doPutIterator(BlockManager.scala:1588)
+	at org.apache.spark.storage.BlockManager.getOrElseUpdate(BlockManager.scala:1389)
+	at org.apache.spark.storage.BlockManager.getOrElseUpdateRDDBlock(BlockManager.scala:1343)
+	at org.apache.spark.rdd.RDD.getOrCompute(RDD.scala:379)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:329)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:621)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:624)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.IOException: Connection from driver/172.23.0.5:41463 closed
+	at org.apache.spark.network.client.TransportResponseHandler.channelInactive(TransportResponseHandler.java:147)
+	at org.apache.spark.network.server.TransportChannelHandler.channelInactive(TransportChannelHandler.java:117)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:305)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274)
+	at io.netty.channel.ChannelInboundHandlerAdapter.channelInactive(ChannelInboundHandlerAdapter.java:81)
+	at io.netty.handler.timeout.IdleStateHandler.channelInactive(IdleStateHandler.java:277)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:303)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274)
+	at io.netty.channel.ChannelInboundHandlerAdapter.channelInactive(ChannelInboundHandlerAdapter.java:81)
+	at org.apache.spark.network.util.TransportFrameDecoder.channelInactive(TransportFrameDecoder.java:225)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:305)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelInactive(DefaultChannelPipeline.java:1405)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:301)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelInactive(DefaultChannelPipeline.java:901)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe$7.run(AbstractChannel.java:813)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:174)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:167)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	... 1 more
+26/12/07 21:20:29 WARN BlockManager: Putting block rdd_6_0 failed due to exception org.apache.spark.SparkException: Error communicating with MapOutputTracker.

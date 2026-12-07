@@ -22,7 +22,7 @@ La guía también pide despliegue híbrido/cloud. La elección actual de laborat
 | Entorno local | Docker Compose | Conserva PostgreSQL y el modo alternativo de API única; Kubernetes utiliza la misma base principal. |
 | Orquestación local | K3s 1.37.3+k3s1 mediante k3d 5.9.0 | Un nodo y dos réplicas probados; PostgreSQL principal conservado en Compose. |
 | Procesamiento | Spark/PySpark Standalone | Master/dos Workers/driver probados en el paso 6; cálculo por turnos con API/Kubernetes pausados, reportes persistidos y recursos medidos. |
-| Monitoreo | Prometheus/Grafana/Blackbox | Paso 7 probado por API y recursos medidos; inspección visual/capturas pendientes. |
+| Monitoreo | Prometheus/Grafana/Blackbox | Paso 7 probado por API, recursos medidos y capturas reales revisadas. |
 
 Estas son decisiones de implementación del proyecto, no marcas impuestas por el docente. Se pueden revisar y registrar como nuevas decisiones si el usuario cambia la tecnología.
 

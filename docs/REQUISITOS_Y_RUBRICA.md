@@ -4,7 +4,7 @@ Fuente principal: [Guía y especificaciones del proyecto final](../Proyecto_Fina
 
 ## Matriz de cumplimiento
 
-Estado: pasos 0 a 8 probados en su alcance: pantallas, integridad, recuperación, Kubernetes, Spark/reportes, seguimiento por API y carga/escalado/fallo. Capturas Docker/figuras disponibles; inspección visual Grafana, auditoría/captura del DAG en Spark UI y entregables pendientes. Paso 9 documental preparado con dimensionamiento, comparación y fuentes; infraestructura empresarial sin implementar. La matriz distingue evidencias ejecutadas y pendientes; la aceptación académica de la adaptación local sigue sin comprobarse.
+Estado: pasos 0 a 8 probados en su alcance: pantallas, integridad, recuperación, Kubernetes, Spark/reportes, seguimiento por API y carga/escalado/fallo. Capturas Docker/figuras disponibles; capturas reales Grafana/Spark UI y cuotas verificadas; informe y diapositivas pendientes. Paso 9 documental preparado con dimensionamiento, comparación y fuentes; infraestructura empresarial sin implementar. La matriz distingue evidencias ejecutadas y pendientes; la aceptación académica de la adaptación local sigue sin comprobarse.
 
 ## Adaptación acordada el 2026-12-07
 
@@ -32,17 +32,17 @@ La matriz siguiente mantiene los requisitos originales y diferencia las brechas 
 | --- | --- | --- | --- |
 | R01 | Topología cloud con subredes públicas y privadas | Aislamiento local comprobado: API accede a PostgreSQL y sonda en entrada no; no se implementará una VPC de proveedor. | Brecha de alcance cloud; aislamiento local probado |
 | R02 | Justificar modelo público/híbrido, servicios IaaS/PaaS/CaaS y almacenamiento | [Comparación de modelos IaaS, objetos y contenedores autogestionados](COMPARACION_TECNICA_Y_ECONOMICA.md); sin servicios cloud contratados. | Justificación conceptual documentada; brecha de despliegue cloud conservada |
-| R03 | Contenedores Docker con cuotas explícitas de CPU, RAM, almacenamiento y red | CPU/RAM/PIDs inspeccionados y cgroup de API leído; muestras de consumo conservadas. No hay cuotas de espacio/IOPS/tasa de red configuradas. | Parcial |
+| R03 | Contenedores Docker con cuotas explícitas de CPU, RAM, almacenamiento y red | CPU/RAM/PIDs y almacenamiento efímero inspeccionados; [discos ext4 de capacidad fija y TBF/IFB](CUOTAS_DISCO_Y_RED.md), ENOSPC aislado y 8 MiB por sentido a 4.79 Mb/s. | Implementado y probado para datos/servicios locales; límites del runtime declarados |
 | R04 | Orquestación multicontenedor, Deployments, réplicas y balanceo | Deployment de dos API, Service/NodePort, namespace/ResourceQuota, sondas/políticas y 30 solicitudes repartidas 18/12; estados y pruebas conservados. | Probado en laboratorio local de un nodo |
 | R05 | Clúster de procesamiento distribuido para transacciones o logs | [Dos Workers con 240/159 tareas](ANALITICA_Y_REPORTES.md); corte operativo y carga generada separados; resultados iguales a referencia y reporte API/UI. | Probado en esta PC |
-| R06 | Evidenciar ejecución, DAG en interfaz de telemetría y cómputo in-memory | [REST, eventos, DAG y recursos](../evidencias/analitica/ejecucion-actual.json): 68 etapas enviadas, 32 trabajos, 32 particiones en caché MEMORY_ONLY, 4 685 086 bytes y cero caché en disco; planes/linaje guardados. | Ejecución/caché y datos del DAG probados; auditoría/captura del DAG en Spark UI pendiente |
-| R07 | Monitoreo mediante TSDB y dashboards de CPU, RAM, latencia y disponibilidad | [Seis objetivos y diez paneles](MONITOREO_LOCAL.md); CPU/RAM por réplica, p95, sonda, consulta Grafana y restauración histórica iguales. | Implementado y probado por API; inspección visual/capturas pendientes |
+| R06 | Evidenciar ejecución, DAG en interfaz de telemetría y cómputo in-memory | [REST, eventos, DAG y recursos](../evidencias/analitica/ejecucion-actual.json): 68 etapas enviadas, 32 trabajos, 32 particiones en caché MEMORY_ONLY, 4 685 086 bytes y cero caché en disco; planes/linaje guardados. | Ejecución/caché y [DAG real en Spark History revisado](../evidencias/capturas/spark/03-dag.png) |
+| R07 | Monitoreo mediante TSDB y dashboards de CPU, RAM, latencia y disponibilidad | [Seis objetivos y diez paneles](MONITOREO_LOCAL.md); CPU/RAM por réplica, p95, sonda, consulta Grafana y restauración histórica iguales. | Probado por API y [diez paneles revisados visualmente](../evidencias/capturas/README.md) |
 | R08 | Políticas de escalabilidad y demostración de escalado | [Controlador Prometheus 2→3→2](PRUEBAS_CARGA_Y_RECUPERACION.md), umbrales previos, recursos y métricas; no HPA, activo solo durante su ejecución. | Probado en esta PC; política acotada |
 | R09 | Fallo controlado de Worker o réplica con recuperación automática | [Pod eliminado y recuperado en 16.668 s](../evidencias/carga/resultado-actual.json), con 200 lecturas HTTP 200 durante la recuperación; snapshot intacto, SQL restaurado y métricas conservadas. | Probado para pod en un host; no pérdida física ni Worker Spark |
 | R10 | Dimensionar data center: red, energía/UPS, climatización, cómputo y almacenamiento | [Diseño físico](DISENO_DATA_CENTER.md), [cálculos reproducibles](../datos/diseno/dimensionamiento.json), capacidad normal/N+1, rack/red y energía/UPS/frío; [revisión](../evidencias/diseno/revision-final.json). | Diseño documental preparado; cotizaciones y validación física pendientes |
 | R11 | Comparación técnica y económica de solución física y nube | [Matriz técnica y económica](COMPARACION_TECNICA_Y_ECONOMICA.md), [36 flujos y sensibilidad](../datos/diseno/comparacion.json), [fuentes/precios](FUENTES_DISENO.md); sin despliegue externo. | Comparación documental preparada; diferencias de dominio de fallo y estimaciones declaradas |
 | R12 | Informe técnico completo | PDF o DOCX con la estructura indicada en [Índice del informe](INDICE_INFORME.md). | Pendiente |
-| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | API/interfaz de cursos, alumnos, matrículas y reportes; migraciones, configuración, datasets Spark, eventos, DAG, temporales, pruebas y SQL. Monitoreo, paneles y archivos completos del historial incorporados; diseño/comparación y fuentes versionados. Inspección visual Grafana/Spark UI y entregables finales pendientes. | Parcial |
+| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | API/interfaz de cursos, alumnos, matrículas y reportes; migraciones, configuración, datasets Spark, eventos, DAG, temporales, pruebas y SQL. Monitoreo, paneles y archivos completos del historial incorporados; diseño/comparación y fuentes versionados. Capturas Grafana/Spark UI y discos comprimidos incorporados; entregables finales pendientes. | Parcial |
 | R14 | Presentación ejecutiva y sustentación | Máximo 10 diapositivas de alto contraste, demo en vivo con fallo y preguntas individuales. | Pendiente |
 
 ## Puntajes
@@ -56,7 +56,7 @@ La matriz siguiente mantiene los requisitos originales y diferencia las brechas 
 | Informe técnico y sustentación oral | 4 |
 | Total | 20 |
 
-El proyecto equivale al 40 % del promedio final. Es grupal, de 3 a 4 integrantes, y se entrega antes del inicio de la sesión 35 de la semana 18. La guía no proporciona una fecha calendario.
+El proyecto equivale al 40 % del promedio final. Las condiciones originales se conservan en la guía, sin convertir detalles administrativos en tareas del sistema o del informe.
 
 ## Interpretación del alcance
 
@@ -87,4 +87,4 @@ Los PDF de semanas 17 y 18 son marcadores de contenido en elaboración. La carpe
 
 ## Resultado de revisión previa
 
-[Auditoría y pendientes concretos](REVISION_PREVIA_AL_INFORME.md). La guía original fue contrastada en sus cuatro páginas; R06 requiere la interfaz de telemetría y R03 conserva cuotas parciales de almacenamiento/red. La API corregida y las diez consultas del panel respondieron, sin cambios de filas/secuencias. Es posible redactar con salvedades; no se declara cumplimiento íntegro, nota esperada ni entrega terminada.
+[Auditoría y pendientes concretos](REVISION_PREVIA_AL_INFORME.md). La guía original fue contrastada en sus cuatro páginas; R06 se completa con la interfaz real de Spark History; R03 se complementa con capacidad ext4 y velocidad TBF efectivas, verificadas en esta PC. La API corregida y las diez consultas del panel respondieron, sin cambios de filas/secuencias. Es posible redactar con salvedades; no se declara cumplimiento íntegro, nota esperada ni entrega terminada.

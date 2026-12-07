@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\revisar_preentrega.py", line 195, in <module>
+    main()
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\revisar_preentrega.py", line 179, in main
+    assert quotas["aprobado"] and spark_quota["aprobado"] and visual["aprobado"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+{"fecha_utc": "2026-12-07T21:28:52.987640+00:00", "comprobaciones_ok": false, "tipo": "Lecturas, validaci�n y auditor�a de evidencias; no repite carga/fallo/Spark", "datos_y_secuencias_iguales_al_cierre_anterior": true, "conteos": {"cursos": 3, "alumnos": 36, "matriculas": 36, "esquema_migraciones": 3, "analisis_ejecuciones": 1}, "migraciones_aplicadas_sin_editar": 3, "restricciones_y_datos_sin_duplicados": true, "recursos_publicados_iguales_al_codigo_y_js_valido": true, "presentacion_html_sin_notas_internas": true, "balanceo_observado": {"matriculas-5d89477976-b7ppq": 20, "matriculas-5d89477976-wsc87": 21}, "spark_archivos_referencias_cache_dag_y_reporte_coherentes": true, "reporte": {"corte": "2026-12-07T16:25:45.566348+00:00", "matriculas_del_corte": 35, "matriculas_actuales": 36, "nota": "Corte fechado distinto del estado posterior; no es un total en tiempo real ni se recalcul� Spark."}, "ensayo_historico_carga_fallo_integridad_verificado": {"lecturas_http200": 2700, "recuperacion_segundos": 16.668306350708008}, "diez_consultas_grafana_sin_error_y_configuracion_aplicada": true, "paneles_sin_superposicion": true, "error": "AssertionError()"}

@@ -1,0 +1,51 @@
+Last 15 minutes
+PET
+Refresh
+Disponibilidad del servicio
+matriculas
+100%
+Réplicas atendiendo
+Value
+2
+Solicitudes por segundo
+Value
+0.0857 req/s
+Latencia p95
+Value
+77.5 ms
+CPU por réplica
+matriculas-85f95cd65b-2fb95
+matriculas-85f95cd65b-px629
+Memoria por réplica
+matriculas-85f95cd65b-2fb95
+matriculas-85f95cd65b-px629
+Solicitudes por respuesta
+Respuesta 200
+Respuesta 404
+Respuesta 422
+Latencia por operación
+/ · matriculas-85f95cd65b-2fb95
+/api/v1/alumnos · matriculas-85f95cd65b-2fb95
+/api/v1/alumnos/{alumno_id} · matriculas-85f95cd65b-2fb95
+/api/v1/cursos · matriculas-85f95cd65b-2fb95
+/api/v1/matriculas · matriculas-85f95cd65b-2fb95
+/api/v1/reportes · matriculas-85f95cd65b-2fb95
+sin_coincidencia · matriculas-85f95cd65b-2fb95
+/api/v1/alumnos · matriculas-85f95cd65b-2fb95
+/api/v1/matriculas · matriculas-85f95cd65b-2fb95
+/ · matriculas-85f95cd65b-px629
+/api/v1/alumnos · matriculas-85f95cd65b-px629
+/api/v1/alumnos/{alumno_id} · matriculas-85f95cd65b-px629
+/api/v1/cursos · matriculas-85f95cd65b-px629
+/api/v1/matriculas · matriculas-85f95cd65b-px629
+/api/v1/reportes · matriculas-85f95cd65b-px629
+sin_coincidencia · matriculas-85f95cd65b-px629
+/api/v1/alumnos · matriculas-85f95cd65b-px629
+/api/v1/matriculas · matriculas-85f95cd65b-px629
+Memoria de los servicios de seguimiento
+blackbox
+grafana
+prometheus
+Tiempo de comprobación del servicio
+Matrículas
+Powered by

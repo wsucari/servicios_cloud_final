@@ -1,0 +1,26 @@
+{
+  "copia_con_fuentes_detenidas": true,
+  "origenes_conservados": true,
+  "respaldo_previo": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T21:01:16.950283+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T210116950283Z.sql",
+    "sha256": "03297d9eafecfe319ea3916b376de4ccfc27a84983980058fef02deb38a49883",
+    "bytes": 15753,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "roles_copiados": [
+    "postgres",
+    "prometheus",
+    "grafana",
+    "api"
+  ],
+  "datos_antes": {
+    "cursos": 3,
+    "alumnos": 36,
+    "matriculas": 36,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  }
+}

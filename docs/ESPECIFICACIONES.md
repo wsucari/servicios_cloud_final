@@ -80,7 +80,6 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`. La matrícu
 2. Comprobar capacidad de la pila futura: medición actual 7.83 GiB físicos y 3.74 GiB en Docker, con memoria libre de Windows ajustada; ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 3. Dimensionar la integración futura sobre el piloto K3s/k3d ya probado; modos Kubernetes, Compose, recuperación y reposo documentados en [Kubernetes local](KUBERNETES_LOCAL.md).
 4. Integrar al informe el [diseño empresarial](DISENO_DATA_CENTER.md) y la [comparación a 36 meses](COMPARACION_TECNICA_Y_ECONOMICA.md), ya documentados; separar hipótesis, mediciones y precios. No se autoriza implementar ni comprar esa arquitectura.
-5. Definir integrantes y fecha calendario de entrega según la programación del curso.
 
 ## Seguimiento operativo
 
@@ -93,3 +92,7 @@ Solicitudes, respuesta, latencia, CPU/RAM por réplica y comprobación de dispon
 ## Escenario empresarial de referencia
 
 El paso 9 prepara un escenario distinto del volumen real de la PC: media inicial 2 solicitudes/s, pico 50/s, crecimiento anual 30 %, tres nodos lógicos 8 vCPU/32 GiB y objetivos de disponibilidad/recuperación sujetos a validación. [Diseño](DISENO_DATA_CENTER.md), [comparación](COMPARACION_TECNICA_Y_ECONOMICA.md) y [fuentes](FUENTES_DISENO.md). Es análisis documental; no cambia las funciones ni los límites de la aplicación ejecutada, no integra INUDI real ni añade servidores al proyecto.
+
+## Cuotas y evidencia visual comprobadas
+
+Capacidad de datos y tasas de red explícitas en [cuotas de disco/red](CUOTAS_DISCO_Y_RED.md). [Grafana y DAG de Spark](../evidencias/capturas/README.md) capturados y revisados. No cambian las funciones de negocio ni el alcance de una sola PC.

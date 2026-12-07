@@ -1,0 +1,1 @@
+{"aprobado": true, "cuota_mib": 8, "error": "ENOSPC", "errno": 28, "bytes_previos_conservados": 3145728, "bytes_archivo_conservado": 3145728, "capacidad_util_bytes": 3653632, "sha256": "bbd05cf6097ac9b1f89ea29d2542c1b7b67ee46848393895f5a9e43fa1f621e5", "limite_en_bloque_real": true, "datos_de_negocio_afectados": false}

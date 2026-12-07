@@ -1,0 +1,33 @@
+services:
+  historial:
+    image: ${SPARK_IMAGE:?}
+    container_name: inudi-spark-historia
+    user: "185:185"
+    entrypoint: [/opt/spark/bin/spark-class]
+    command: [org.apache.spark.deploy.history.HistoryServer]
+    environment:
+      JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+      SPARK_DAEMON_MEMORY: 256m
+      SPARK_HISTORY_OPTS: >-
+        -Dspark.history.fs.logDirectory=file:/eventos
+        -Dspark.history.ui.port=18080
+        -Dspark.history.retainedApplications=2
+        -Dspark.history.fs.numReplayThreads=1
+        -Dspark.ui.retainedJobs=50
+        -Dspark.ui.retainedStages=80
+    cpus: 0.50
+    mem_limit: 512m
+    pids_limit: 200
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - ../../datos/analitica/20261207T162536931468Z/eventos:/eventos:ro
+      - type: volume
+        source: trabajo
+        target: /tmp
+        volume: {subpath: data}
+    ports: ["127.0.0.1:18080:18080"]
+    restart: "no"
+volumes:
+  trabajo: {external: true, name: inudi-cuota-spark}

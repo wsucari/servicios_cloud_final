@@ -1,0 +1,1 @@
+{"fecha_utc":"2026-12-07T21:08:15.009Z","mecanismo":"Playwright sobre las interfaces reales, con autorización explícita","solicitudes_bloqueadas":[],"errores":[],"capturas":[{"archivo":"01-historial.png","url":"http://127.0.0.1:18080/","descripcion":"Historial real de Spark"}],"url_final":"http://127.0.0.1:18080/","captura_real":true}

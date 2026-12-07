@@ -46,9 +46,14 @@ if ($kubernetesNode.Count -gt 0) {
     if ($LASTEXITCODE -ne 0) { throw 'No se sincronizo: falta exportar el estado de Kubernetes.' }
 }
 
-if (Test-Path -LiteralPath (Join-Path $repositoryRoot 'config/monitoreo/local.env')) {
+if ((Test-Path -LiteralPath (Join-Path $repositoryRoot 'config/monitoreo/local.env')) -and -not (Test-Path -LiteralPath (Join-Path $repositoryRoot 'config/cuotas/local.json'))) {
     & python -B (Join-Path $PSScriptRoot 'monitoreo_local.py') exportar
     if ($LASTEXITCODE -ne 0) { throw 'No se sincronizo: falta respaldar el historial de metricas y Grafana.' }
+}
+
+if (Test-Path -LiteralPath (Join-Path $repositoryRoot 'config/cuotas/local.json')) {
+    & python -B (Join-Path $PSScriptRoot 'cuotas_local.py') respaldar
+    if ($LASTEXITCODE -ne 0) { throw 'No se sincronizo: falta archivar los discos con cuotas de forma consistente.' }
 }
 
 Invoke-ProjectGit -GitArguments @('add', '-f', '-A', '--', '.')

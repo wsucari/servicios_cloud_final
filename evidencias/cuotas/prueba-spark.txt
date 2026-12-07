@@ -1,0 +1,18 @@
+{"fecha_utc": "2026-12-07T21:18:27.580385+00:00", "directorio": "datos/respaldos/monitoreo/20261207T211822957432Z", "resultado": {"archivos": 19, "bytes_comprimidos": 2940635, "sha256": "9f2572916f1e6977ff605386dca15fafa6f40ad3c403e7753217f7e52842cf3f"}, "consistente_servicios_detenidos": true}
+{"formato": 1, "fecha_utc": "2026-12-07T21:18:28.299792+00:00", "archivo": "datos/respaldos/inudi-20261207T211828299792Z.sql", "sha256": "fbef2ffc297ec072a49f488a4e753d6a649d15767085920728e506c7ed17848e", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Kubernetes detenido; PostgreSQL, SQL, logs y nodo conservados. Para Compose: scripts/iniciar-local.ps1
+Spark procesa las dos fuentes sobre el disco de 1 GiB.
+{"formato": 1, "fecha_utc": "2026-12-07T21:20:51.020049+00:00", "archivo": "datos/respaldos/inudi-20261207T212051020049Z.sql", "sha256": "e317c13b1b1996eebbd160c8e385317e4a996240cde107e29840ca4ce95b722b", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Construyendo API; se conservara PostgreSQL y se pausara la API Compose.
+{"formato": 1, "fecha_utc": "2026-12-07T21:20:54.860325+00:00", "archivo": "datos/respaldos/inudi-20261207T212054860325Z.sql", "sha256": "4e6c4d83dadf7c41f6e127753096627be17d19ee95ff1b879cecc109eba34ef6", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Importando la imagen local y aplicando dos replicas con cuotas y aislamiento.
+Kubernetes preparado en http://127.0.0.1:8010/
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk
+{"aprobado": false, "ejecucion": "20261207T211820069408Z", "fuente_conservada": "datos/analitica/20261207T162536931468Z", "publicacion_reporte": false, "datos_secuencias_sin_cambios": true}
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\verificar_spark_cuotas.py", line 71, in <module>
+    
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\verificar_spark_cuotas.py", line 48, in main
+    assert state["ExitCode"]==0,state
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'Status': 'exited', 'Running': False, 'Paused': False, 'Restarting': False, 'OOMKilled': False, 'Dead': False, 'Pid': 0, 'ExitCode': 143, 'Error': '', 'StartedAt': '2026-12-07T21:19:10.771642023Z', 'FinishedAt': '2026-12-07T21:20:30.659367959Z'}

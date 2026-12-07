@@ -1,0 +1,65 @@
+{
+  "fecha_utc": "2026-12-07T21:26:23.6933544Z",
+  "memoria_total_bytes": 8406032384,
+  "memoria_libre_bytes": 361336832,
+  "discos": [
+    {
+      "Name": "C",
+      "Free": 5244403712,
+      "Used": 486282051584
+    },
+    {
+      "Name": "D",
+      "Free": 196315688960,
+      "Used": 166688735232
+    }
+  ],
+  "docker": [
+    {
+      "BlockIO": "114MB / 5.46MB",
+      "CPUPerc": "3.32%",
+      "Container": "bc1040b375248cec60acc411bfa0311f53630adcda7d8bd8e770646a1c0c1ac9",
+      "ID": "bc1040b37524",
+      "MemPerc": "10.88%",
+      "MemUsage": "55.72MiB / 512MiB",
+      "Name": "inudi-local-postgres-1",
+      "NetIO": "204kB / 233kB",
+      "PIDs": "6"
+    },
+    {
+      "BlockIO": "9.7MB / 143kB",
+      "CPUPerc": "0.00%",
+      "Container": "19fad0cb082322da05a90c62bc6ef9646be48ad790e9422ce25e9b12a41c649e",
+      "ID": "19fad0cb0823",
+      "MemPerc": "33.03%",
+      "MemUsage": "21.14MiB / 64MiB",
+      "Name": "inudi-cuotas-control",
+      "NetIO": "0B / 0B",
+      "PIDs": "1"
+    },
+    {
+      "BlockIO": "7.05MB / 16.4kB",
+      "CPUPerc": "0.00%",
+      "Container": "bd788367a51573954c92db2b7902cc64c703e2e5e5bb888ce6fb1ba22db2fc33",
+      "ID": "bd788367a515",
+      "MemPerc": "29.55%",
+      "MemUsage": "18.91MiB / 64MiB",
+      "Name": "k3d-inudi-serverlb",
+      "NetIO": "1.5kB / 426B",
+      "PIDs": "23"
+    },
+    {
+      "BlockIO": "62.7MB / 158MB",
+      "CPUPerc": "47.18%",
+      "Container": "75b063e551cd2c48681652b22f0dc9cbab6f316edb8752dc9816d6ec9b1e363c",
+      "ID": "75b063e551cd",
+      "MemPerc": "27.20%",
+      "MemUsage": "696.2MiB / 2.5GiB",
+      "Name": "k3d-inudi-server-0",
+      "NetIO": "10.5kB / 7.28kB",
+      "PIDs": "147"
+    }
+  ],
+  "sin_cambio_wsl": true,
+  "aplicaciones_cerradas_en_esta_sesion": []
+}

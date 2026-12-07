@@ -1,0 +1,87 @@
+{
+  "aprobado": true,
+  "origen": "datos/respaldos/cuotas/20261207T213401245648Z",
+  "volumen_independiente_conservado": "inudi-cuotas-restauradas-20261207t213808659325z",
+  "discos": {
+    "postgres": {
+      "sha256_original_igual": true,
+      "sha256_gz_igual": true,
+      "ext4_verificado_solo_lectura": true,
+      "marcador": {
+        "formato": 1,
+        "rol": "postgres",
+        "mib": 512,
+        "loop": 300
+      },
+      "bytes": 536870912,
+      "fsck": "Pass 1: Checking inodes, blocks, and sizes\nPass 2: Checking directory structure\nPass 3: Checking directory connectivity\nPass 4: Checking reference counts\nPass 5: Checking group summary information\nINUDI-postgres: 5524/32768 files (2.4% non-contiguous), 48551/131072 blocks"
+    },
+    "prometheus": {
+      "sha256_original_igual": true,
+      "sha256_gz_igual": true,
+      "ext4_verificado_solo_lectura": true,
+      "marcador": {
+        "formato": 1,
+        "rol": "prometheus",
+        "mib": 512,
+        "loop": 301
+      },
+      "bytes": 536870912,
+      "fsck": "Pass 1: Checking inodes, blocks, and sizes\nPass 2: Checking directory structure\nPass 3: Checking directory connectivity\nPass 4: Checking reference counts\nPass 5: Checking group summary information\nINUDI-prometheus: 42/32768 files (7.1% non-contiguous), 10708/131072 blocks"
+    },
+    "grafana": {
+      "sha256_original_igual": true,
+      "sha256_gz_igual": true,
+      "ext4_verificado_solo_lectura": true,
+      "marcador": {
+        "formato": 1,
+        "rol": "grafana",
+        "mib": 128,
+        "loop": 302
+      },
+      "bytes": 134217728,
+      "fsck": "Pass 1: Checking inodes, blocks, and sizes\nPass 2: Checking directory structure\nPass 3: Checking directory connectivity\nPass 4: Checking reference counts\nPass 5: Checking group summary information\nINUDI-grafana: 21/32768 files (4.8% non-contiguous), 6568/32768 blocks"
+    },
+    "api": {
+      "sha256_original_igual": true,
+      "sha256_gz_igual": true,
+      "ext4_verificado_solo_lectura": true,
+      "marcador": {
+        "formato": 1,
+        "rol": "api",
+        "mib": 64,
+        "loop": 303
+      },
+      "bytes": 67108864,
+      "fsck": "Pass 1: Checking inodes, blocks, and sizes\nPass 2: Checking directory structure\nPass 3: Checking directory connectivity\nPass 4: Checking reference counts\nPass 5: Checking group summary information\nINUDI-api: 63/16384 files (4.8% non-contiguous), 2245/16384 blocks"
+    },
+    "spark": {
+      "sha256_original_igual": true,
+      "sha256_gz_igual": true,
+      "ext4_verificado_solo_lectura": true,
+      "marcador": {
+        "formato": 1,
+        "rol": "spark",
+        "mib": 1024,
+        "loop": 304
+      },
+      "bytes": 1073741824,
+      "fsck": "Pass 1: Checking inodes, blocks, and sizes\nPass 2: Checking directory structure\nPass 3: Checking directory connectivity\nPass 4: Checking reference counts\nPass 5: Checking group summary information\nINUDI-spark: 107/65536 files (5.6% non-contiguous), 22444/262144 blocks"
+    },
+    "prueba": {
+      "sha256_original_igual": true,
+      "sha256_gz_igual": true,
+      "ext4_verificado_solo_lectura": true,
+      "marcador": {
+        "formato": 1,
+        "rol": "prueba",
+        "mib": 8,
+        "loop": 305
+      },
+      "bytes": 8388608,
+      "fsck": "Pass 1: Checking inodes, blocks, and sizes\nPass 2: Checking directory structure\nPass 3: Checking directory connectivity\nPass 4: Checking reference counts\nPass 5: Checking group summary information\nINUDI-prueba: 14/2048 files (14.3% non-contiguous), 1934/2048 blocks"
+    }
+  },
+  "origenes_sin_sobrescribir": true,
+  "servicios_principales_no_montan_copia": true
+}

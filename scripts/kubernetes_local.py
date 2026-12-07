@@ -70,6 +70,8 @@ def write_json(path, value):
 
 
 def export_state():
+    import cuotas_local as q
+    q.exportar_logs()
     state = get("deployments,replicasets,pods,services,endpointslices,networkpolicies,resourcequotas,secrets")
     write_json(EVIDENCE / ("estado-" + RUN_ID + ".json"), state)
     write_json(EVIDENCE / "estado-actual.json", state)
@@ -83,11 +85,16 @@ def node_running():
 
 
 def start():
+    import cuotas_local as q
+    q.preparar()
     assert hashlib.sha256(K3D.read_bytes()).hexdigest() == CONFIG["k3d_sha256"], "SHA-256 de k3d incorrecto."
     config = base_datos.settings()
     available = json.loads(run(["docker", "info", "--format", '{"memoria":{{.MemTotal}}}']).stdout)
     assert available["memoria"] >= 3.5 * 1024**3, "Este perfil requiere al menos 3.5 GiB visibles en Docker; no se cambia WSL automaticamente."
+    empty = q.vacio("postgres")
     run([*base_datos.COMPOSE, "up", "-d", "--wait", "postgres"])
+    if empty and base_datos.POINTER.exists():
+        base_datos.restore(config["POSTGRES_DB"], replace=True)
     base_datos.backup()
     run([sys.executable, "-B", str(ROOT / "scripts/migrar_base_datos.py")])
     print("Construyendo API; se conservara PostgreSQL y se pausara la API Compose.", flush=True)
@@ -106,13 +113,13 @@ def start():
                 "--image", CONFIG["k3s_image"], "--servers-memory", CONFIG["node_memory"],
                 "--api-port", "127.0.0.1:" + str(CONFIG["api_port"]),
                 "--port", f"127.0.0.1:{config['API_PORT']}:{CONFIG['node_port']}@server:0",
-                "--volume", logs.as_posix() + ":/var/inudi/logs@server:0",
                 "--kubeconfig-update-default=false", "--kubeconfig-switch-context=false",
                 "--k3s-arg", "--disable=traefik,servicelb,metrics-server,local-storage,gateway-api-crd@server:0",
                 "--k3s-arg", "--kubelet-arg=max-pods=30@server:0", "--timeout", "180s"], timeout=240)
         elif not node_running():
             run([K3D, "cluster", "start", CONFIG["cluster"]])
         run(["docker", "update", "--cpus", str(CONFIG["node_cpus"]), NODE])
+        q.montar_nodo()
         run(["docker", "update", "--cpus", "0.25", "--memory", "64m", "--memory-swap", "128m", "--pids-limit", "64", "k3d-inudi-serverlb"])
         node = json.loads(run(["docker", "inspect", NODE]).stdout)[0]
         pg_id = run([*base_datos.COMPOSE, "ps", "--quiet", "postgres"]).stdout.decode().strip()
@@ -123,6 +130,7 @@ def start():
         pg_ip = pg["NetworkSettings"]["Networks"][private]["IPAddress"]
         print("Importando la imagen local y aplicando dos replicas con cuotas y aislamiento.", flush=True)
         run([K3D, "image", "import", CONFIG["api_image"], "-c", CONFIG["cluster"]])
+        run([K3D, "image", "import", q.CONFIG["imagen"], "-c", CONFIG["cluster"]])
         kubectl("apply", "-f", "-", data=(ROOT / "infraestructura/kubernetes/aplicacion.yaml").read_bytes())
         dynamic = {"apiVersion": "v1", "kind": "List", "items": [
             {"apiVersion": "v1", "kind": "Secret", "metadata": {"name": "postgres-desarrollo", "namespace": "inudi"},
@@ -139,7 +147,8 @@ def start():
         kubectl("apply", "-f", "-", data=json.dumps(dynamic).encode())
         image = json.loads(run(["docker", "image", "inspect", CONFIG["api_image"]]).stdout)[0]
         kubectl("patch", "deployment", "matriculas", "-n", "inudi", "--type=merge", "-p",
-            json.dumps({"spec": {"template": {"metadata": {"annotations": {"inudi.local/image-id": image["Id"]}}}}}))
+            json.dumps({"spec": {"template": {"metadata": {"annotations": {
+                "inudi.local/image-id": image["Id"], "inudi.local/arranque-nodo": node["State"]["StartedAt"]}}}}}))
         kubectl("rollout", "status", "deployment/matriculas", "-n", "inudi", "--timeout=150s", timeout=180)
         deadline = monotonic() + 40
         while True:

@@ -1,6 +1,6 @@
 # Revisión previa al informe y presentación
 
-Documento interno de control. Fecha: **2026-12-07, America/Lima**. Esta revisión no genera todavía el informe ni las diapositivas y no acredita una entrega completa.
+Documento interno de control. Estado actualizado: cuotas y capturas completadas según [detalle](CUOTAS_DISCO_Y_RED.md) y [evidencias visuales](../evidencias/capturas/README.md). Registro de la revisión original: **2026-12-07, America/Lima**. Esta revisión no genera todavía el informe ni las diapositivas y no acredita una entrega completa.
 
 ## Resultado
 
@@ -33,13 +33,13 @@ Se conservan los intentos de auditoría: el primero detectó el ID duplicado; el
 
 | Prioridad | Pendiente | Acción concreta |
 | --- | --- | --- |
-| Alta | Cuotas de almacenamiento/red, R03 parcial | Definir e implementar límites de capacidad/tasa apropiados y verificarlos, o conservar expresamente la brecha. Retención, aislamiento, tamaños presupuestados y ResourceQuota de CPU/RAM no son una cuota efectiva de disco ni de velocidad de red. No se afirma una imposibilidad del runtime sin ensayarla. |
-| Alta | Grafana, R07 | Abrir el panel, revisar sus diez visualizaciones, unidades/colores y guardar capturas reales legibles. La API responde, pero no prueba la composición final de la pantalla. |
-| Alta | Spark UI, R06 | Abrir la interfaz de una ejecución/historial válido, auditar su DAG y guardar captura. Existen datos del DAG y tareas/caché, pero falta esa evidencia visual pedida expresamente en las páginas 2/3 de la guía. No publicar una figura creada a partir de JSON como si fuera Spark UI. |
+| Cerrado | Cuotas de almacenamiento/red | Discos ext4 fijos, ENOSPC de prueba y TBF/IFB comprobados; [detalles y límites](CUOTAS_DISCO_Y_RED.md). |
+| Cerrado | Grafana, R07 | Diez paneles inspeccionados en dos capturas reales; [origen y revisión](../evidencias/capturas/README.md). |
+| Cerrado | Spark UI, R06 | Historial real de la ejecución conservada, trabajo 31 y [DAG revisado](../evidencias/capturas/spark/03-dag.png). |
 | Alta | Adaptación exclusivamente local, R01/R02 | Mantener la diferencia frente al despliegue híbrido/cloud. No hay conformidad del docente registrada. No contratar ni desplegar nube para intentar cerrar esta brecha sin una nueva decisión del usuario. |
-| De cierre | Autores, fecha y entregables | Completar integrantes/fecha; redactar informe, preparar máximo diez diapositivas, guion y ensayo de demostración. No inventar datos de carátula. |
+| Pendiente | Entregables | Redactar informe y preparar máximo diez diapositivas con evidencias y límites. |
 
-El control visual volvió a fallar: no había navegador conectado; el acceso nativo no proporcionó geometría de entrada válida y su imagen no correspondía a la ventana seleccionada. Se detuvo ese recorrido, sin usar coordenadas ajenas ni guardar contenido de otras aplicaciones. [Registro](../evidencias/revision-previa/acceso-visual.json). No se fabrican capturas ni se marca esa inspección como aprobada.
+En la revisión anterior el control visual volvió a fallar: no había navegador conectado; el acceso nativo no proporcionó geometría de entrada válida y su imagen no correspondía a la ventana seleccionada. Se detuvo ese recorrido, sin usar coordenadas ajenas ni guardar contenido de otras aplicaciones. [Registro](../evidencias/revision-previa/acceso-visual.json). No se fabrican capturas ni se marca esa inspección como aprobada.
 
 ## Evidencias utilizables y límites
 
@@ -50,4 +50,4 @@ El control visual volvió a fallar: no había navegador conectado; el acceso nat
 - La PC tiene 7.83 GiB físicos y Docker 3.74 GiB. Se mantiene Spark por turnos; no se demuestra toda la pila simultánea ni continuidad ante pérdida del equipo. No se cambió WSL ni se cerraron aplicaciones del usuario en esta sesión.
 - El diseño empresarial de tres hosts, sus objetivos RTO/RPO y sus costos siguen siendo propuestas. La corrección de interfaz no los implementa.
 
-La redacción puede avanzar con lo probado y las salvedades. Para declarar la entrega lista deben cerrarse las evidencias y decisiones pendientes, revisar los documentos finales y ensayar los cambios de modo y el fallo controlado.
+La redacción puede avanzar con lo probado y las salvedades. Para declarar la entrega lista deben cerrarse las evidencias y decisiones pendientes, revisar los documentos finales y conservar las evidencias de los cambios de modo y el fallo controlado.

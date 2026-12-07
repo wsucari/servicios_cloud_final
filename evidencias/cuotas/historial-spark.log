@@ -1,0 +1,32 @@
+inudi-spark-historia  | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+inudi-spark-historia  | Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2
+inudi-spark-historia  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+inudi-spark-historia  | 26/12/07 21:04:17 INFO HistoryServer: Started daemon with process name: 1@853b18fd9288
+inudi-spark-historia  | 26/12/07 21:04:17 INFO SignalUtils: Registering signal handler for TERM
+inudi-spark-historia  | 26/12/07 21:04:17 INFO SignalUtils: Registering signal handler for HUP
+inudi-spark-historia  | 26/12/07 21:04:17 INFO SignalUtils: Registering signal handler for INT
+inudi-spark-historia  | 26/12/07 21:04:19 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+inudi-spark-historia  | 26/12/07 21:04:19 INFO SecurityManager: Changing view acls to: spark
+inudi-spark-historia  | 26/12/07 21:04:19 INFO SecurityManager: Changing modify acls to: spark
+inudi-spark-historia  | 26/12/07 21:04:19 INFO SecurityManager: Changing view acls groups to: 
+inudi-spark-historia  | 26/12/07 21:04:19 INFO SecurityManager: Changing modify acls groups to: 
+inudi-spark-historia  | 26/12/07 21:04:19 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+inudi-spark-historia  | 26/12/07 21:04:19 INFO FsHistoryProvider: History server ui acls disabled; users with admin permissions: ; groups with admin permissions: 
+inudi-spark-historia  | 26/12/07 21:04:20 INFO JettyUtils: Start Jetty 0.0.0.0:18080 for HistoryServerUI
+inudi-spark-historia  | 26/12/07 21:04:21 INFO Utils: Successfully started service 'HistoryServerUI' on port 18080.
+inudi-spark-historia  | 26/12/07 21:04:21 INFO HistoryServer: Bound HistoryServer to 0.0.0.0, and started at http://853b18fd9288:18080
+inudi-spark-historia  | 26/12/07 21:04:21 INFO FsHistoryProvider: Parsing file:/eventos/app-20261207162627-0000 for listing data...
+inudi-spark-historia  | 26/12/07 21:04:23 INFO FsHistoryProvider: Looking for end event; skipping 3084714 bytes from file:/eventos/app-20261207162627-0000...
+inudi-spark-historia  | 26/12/07 21:04:24 INFO FsHistoryProvider: Finished parsing file:/eventos/app-20261207162627-0000
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: Changing view acls to: spark
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: Changing modify acls to: spark
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: Changing view acls groups to: 
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: Changing modify acls groups to: 
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: Changing acls enabled to: false
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: Changing admin acls to: 
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: Changing view acls to: spark
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: Changing admin acls groups to: 
+inudi-spark-historia  | 26/12/07 21:11:54 INFO SecurityManager: Changing view acls groups to: 
+inudi-spark-historia  | 26/12/07 21:11:54 INFO FsHistoryProvider: Parsing file:/eventos/app-20261207162627-0000 to re-build UI...
+inudi-spark-historia  | 26/12/07 21:11:59 INFO FsHistoryProvider: Finished parsing file:/eventos/app-20261207162627-0000

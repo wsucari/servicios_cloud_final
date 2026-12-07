@@ -1,0 +1,36 @@
+id,alumno_id,curso_id,codigo,nombre,fecha,estado
+1,1,1,INV-001,Investigación científica,2026-12-04 21:05:46,ACTIVA
+3,1,2,GPR-001,Gestión de proyectos,2026-12-04 21:05:46,ACTIVA
+4,4,1,INV-001,Investigación científica,2026-12-04 21:05:46,ACTIVA
+13,13,3,ADT-001,Análisis de datos,2026-12-07 15:09:27,ACTIVA
+15,15,1,INV-001,Investigación científica,2026-12-07 15:12:09,ACTIVA
+17,15,2,GPR-001,Gestión de proyectos,2026-12-07 15:12:10,ACTIVA
+18,17,1,INV-001,Investigación científica,2026-12-07 15:12:10,ACTIVA
+27,27,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+28,28,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+29,29,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+30,30,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+31,31,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+32,32,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+33,33,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+34,34,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+35,35,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+36,36,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+37,37,1,INV-001,Investigación científica,2026-12-07 15:12:17,ACTIVA
+38,38,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+39,39,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+40,40,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+41,41,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+42,42,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+43,43,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+44,44,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+45,45,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+46,46,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+47,47,1,INV-001,Investigación científica,2026-12-07 15:12:18,ACTIVA
+48,48,1,INV-001,Investigación científica,2026-12-07 15:53:04,ACTIVA
+50,49,1,INV-001,Investigación científica,2026-12-07 15:53:21,ACTIVA
+52,49,2,GPR-001,Gestión de proyectos,2026-12-07 15:53:22,ACTIVA
+53,51,1,INV-001,Investigación científica,2026-12-07 15:53:22,ACTIVA
+62,61,1,INV-001,Investigación científica,2026-12-07 16:20:36,ACTIVA
+64,61,2,GPR-001,Gestión de proyectos,2026-12-07 16:20:36,ACTIVA
+65,63,1,INV-001,Investigación científica,2026-12-07 16:20:36,ACTIVA

@@ -43,7 +43,7 @@ La [prueba real de conectividad](../evidencias/local/etapa-04-recuperacion.json)
 
 Los nombres de servicio son los destinos configurados; las IP dinámicas inspeccionadas solo se usaron para la prueba negativa. Son redes locales Docker, sin VPC ni subred cloud contratada. El host y quien administra Docker conservan privilegios sobre los contenedores; el aislamiento probado corresponde al cliente de la red de entrada.
 
-CPU/RAM/PIDs tienen cuotas observadas. **No hay cuota de espacio por volumen, IOPS ni ancho de banda por servicio.** `io.max` de la API estaba vacío y no se configuró control de tasa de red. Se registra esa ausencia; no se afirma haber demostrado incompatibilidad del runtime. R03 de la rúbrica sigue parcial. El espacio libre del disco es capacidad disponible, no una cuota impuesta a PostgreSQL.
+Estado histórico del paso 4: CPU/RAM/PIDs tenían cuotas observadas y faltaban límites de disco/red. Ahora se implementaron [capacidad ext4 y velocidad TBF verificadas](CUOTAS_DISCO_Y_RED.md). No se configuró cuota de IOPS. En aquella medición, `io.max` de la API estaba vacío y no se configuró control de tasa de red. Se registra esa ausencia; no se afirma haber demostrado incompatibilidad del runtime. Esa brecha de capacidad/tasa fue abordada en la actualización de cuotas. El espacio libre del disco es capacidad disponible, no una cuota impuesta a PostgreSQL.
 
 Referencias de implementación: [recursos de contenedores](https://docs.docker.com/engine/containers/resource_constraints/), [redes Compose](https://docs.docker.com/reference/compose-file/networks/) y [volúmenes Compose](https://docs.docker.com/reference/compose-file/volumes/).
 

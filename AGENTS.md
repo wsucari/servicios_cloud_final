@@ -10,6 +10,7 @@
 - Responder al usuario en español, de forma breve y concreta. Los detalles extensos deben guardarse en los documentos del repositorio.
 - Decisión de presentación, 2026-12-07: las pantallas, textos del proceso, informe, diapositivas y capturas nuevas usarán identidad y lenguaje de INUDI Perú. No imprimir etiquetas de trabajo como «laboratorio local», «prototipo académico», nombre del curso Servicios Cloud, etapas, versiones del trabajo ni referencias a IA/asistentes o instrucciones entre nosotros. «Gestión académica» sí describe el dominio del sistema.
 - Esas anotaciones, versiones técnicas, comandos y trazabilidad se conservan en documentación interna/configuración/bitácora, sin copiarlas a los entregables. Preservar materiales y evidencias históricas; no reutilizar capturas antiguas con esas etiquetas en los documentos de entrega. El informe debe describir con términos técnicos neutros el entorno realmente ejecutado, el origen de los datos y las limitaciones; no fingir producción, datos reales de INUDI o despliegue cloud.
+- Aclaración vigente del usuario, 2026-12-07: no realizar tareas de integrantes, fecha de entrega ni ensayo de demostración, ni mostrarlas como pendientes del sistema, pruebas o informe. No confundirlas con las marcas horarias técnicas necesarias para identificar mediciones y respaldos. Conservar la guía original y los registros históricos; registrar esta decisión solo en documentos internos y aplicar su alcance a las nuevas salidas.
 - Distinguir siempre requisitos de la guía, propuestas, decisiones confirmadas y elementos pendientes. No presentar una propuesta de arquitectura o proveedor como obligación del docente.
 - No generar sistemas adicionales ni infraestructura de pago sin una tarea que lo autorice. La documentación inicial no implica que la aplicación ya esté implementada.
 
@@ -55,3 +56,10 @@
 - Guardar capturas, mediciones, logs y comandos de prueba en `evidencias/`; enlazarlos desde la bitácora y la matriz de requisitos.
 - No marcar como implementado, probado, respaldado, gratuito o desplegado lo que todavía no se haya comprobado. No fabricar resultados o evidencias.
 - Ejecutar verificaciones proporcionales al cambio. Para documentación, revisar enlaces, coherencia, estado de Git y cobertura de archivos; no crear pruebas que simplemente repitan la documentación.
+
+## Discos y red acotados
+
+- Preparar `scripts/cuotas_local.py preparar` antes de iniciar los servicios. Discos ext4 fijos en Docker; abortar si un loop reservado está ocupado por otro origen. Conservar volúmenes anteriores. No iniciar el nodo con logs sobre una carpeta ordinaria: verificar marcador y dispositivo real.
+- El sincronizador archiva imágenes completas con todos los consumidores detenidos y discos desmontados, además de SQL, logs y monitoreo. Nunca comprimir una imagen de PostgreSQL montada/activa. Mantener `datos/respaldos/cuotas/ultimo.json` y verificar las huellas de compresión/original.
+- Spark usa el disco de 1 GiB; preparar y exportar cada ejecución al repositorio, incluidos temporales. Su tmpfs requiere `exec` para bibliotecas JNI; no atribuir esa excepción a los servicios web.
+- Capturas: usuario autorizó Playwright sin interfaz únicamente en Grafana `http://127.0.0.1:3010` y Spark UI `http://127.0.0.1:18080`. No extender esa autorización a otras direcciones.

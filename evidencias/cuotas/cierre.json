@@ -1,0 +1,46 @@
+{
+  "fecha_utc": "2026-12-07T21:33:10.257995+00:00",
+  "aprobado": true,
+  "negocio_sin_cambios": true,
+  "tablas_restauradas_iguales": {
+    "cursos": 3,
+    "alumnos": 36,
+    "matriculas": 36,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "secuencias_iguales": 4,
+  "restauracion": {
+    "destino": "inudi_cuotas_20261207t213305028142z",
+    "archivo": "datos/respaldos/inudi-20261207T213023035971Z.sql",
+    "sha256": "90a2948e550ac54e3d131b60404a0bf3e1b4cd915a2d67d30c8fef5e6b24f307"
+  },
+  "respaldo_postgresql": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T21:30:23.035971+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T213023035971Z.sql",
+    "sha256": "90a2948e550ac54e3d131b60404a0bf3e1b4cd915a2d67d30c8fef5e6b24f307",
+    "bytes": 15753,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "respaldo_monitoreo": {
+    "fecha_utc": "2026-12-07T21:30:34.648321+00:00",
+    "directorio": "datos/respaldos/monitoreo/20261207T213031498846Z",
+    "resultado": {
+      "archivos": 23,
+      "bytes_comprimidos": 3072835,
+      "sha256": "7372f8ee54fffaee4fff5fc073120a0780accc49e3155ac2f2b62dfa81a2838a"
+    },
+    "consistente_servicios_detenidos": true
+  },
+  "archivos_monitoreo_sha256_verificados": 23,
+  "sqlite_respaldado_contiene_panel_actual": true,
+  "almacen_dashboard_en_sqlite": "resource.spec",
+  "dos_api_actualizadas_listas": true,
+  "grafana_reanudado_seis_objetivos_saludables": true,
+  "kubeconfig_global_conservado": true,
+  "sin_despliegue_externo": true,
+  "entrega_completa": false,
+  "motivo": "Informe y diapositivas pendientes; adaptación exclusivamente local sin aceptación académica comprobada"
+}

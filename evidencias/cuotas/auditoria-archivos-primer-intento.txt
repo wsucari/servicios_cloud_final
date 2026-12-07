@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\tmp\cuotas\verificar_archivos.py", line 35, in <module>
+    assert set(physical) == set(index), {"fuera_del_indice": sorted(set(physical)-set(index)), "solo_indice": sorted(set(index)-set(physical))}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'fuera_del_indice': ['evidencias/cuotas/auditoria-archivos.txt'], 'solo_indice': []}

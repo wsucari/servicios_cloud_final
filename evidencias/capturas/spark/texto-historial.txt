@@ -1,0 +1,12 @@
+ 3.5.10 History Server
+Event log directory: file:/eventos
+
+Last updated: 2026-12-07 16:13:11
+
+Client local time zone: America/Lima
+
+Search:
+Version	App ID	App Name	Started	Completed	Duration	Spark User	Last Updated	Event Log
+3.5.10	app-20261207162627-0000	INUDI-Analisis	2026-12-07 11:26:24	2026-12-07 11:27:49	1.4 min	spark	2026-12-07 11:27:49	Download
+Showing 1 to 1 of 1 entries
+Show incomplete applications

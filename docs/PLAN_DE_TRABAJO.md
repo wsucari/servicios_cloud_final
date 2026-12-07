@@ -10,7 +10,7 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 
 ## En qué paso vamos
 
-**Pasos 0 a 8 probados en su alcance y paso 9 documental preparado; siguiente: paso 10, informe y presentación.** [Diseño físico](DISENO_DATA_CENTER.md) y [comparación](COMPARACION_TECNICA_Y_ECONOMICA.md) con cálculos a 36 meses, fuentes y cuatro figuras. El diseño empresarial no se ha implementado. [Ensayo de carga y recuperación](PRUEBAS_CARGA_Y_RECUPERACION.md): 2700 lecturas, 2→3→2 automático, pod recuperado en 16.668 s y SQL restaurado. Capturas Docker y figuras guardadas; inspección visual Grafana y auditoría/captura del DAG Spark UI pendientes. [Revisión previa](REVISION_PREVIA_AL_INFORME.md): aplicación corregida y comprobaciones aprobadas, sin entrega final todavía. [Seguimiento](MONITOREO_LOCAL.md): seis objetivos, diez paneles y restauración comprobados. Inspección visual/capturas pendientes por interrupción del acceso al navegador. El paso 6 comprobó [dos Workers con tareas, referencias independientes, caché, DAG, reporte y restauración](ANALITICA_Y_REPORTES.md). Spark opera con aplicación pausada por los recursos de esta PC. El paso 5 comprobó [dos réplicas, balanceo, aislamiento y sustitución de pod](../evidencias/kubernetes/verificacion-actual.json), restauración y 34 casos de API a través de Kubernetes. Se conserva la evidencia anterior. La sustitución básica del paso 5 fue ampliada por el ensayo del paso 8; no demuestra viabilidad de toda la pila simultánea ni pérdida del host.
+**Pasos 0 a 8 probados en su alcance y paso 9 documental preparado; siguiente: paso 10, informe y presentación.** Se completaron las [cuotas de disco/red](CUOTAS_DISCO_Y_RED.md) y las [capturas reales de Grafana y Spark UI/DAG](../evidencias/capturas/README.md). Se conservan las pruebas históricas de carga, escalado y recuperación, diferenciadas de las nuevas verificaciones. Spark y el sistema normal funcionan por turnos por los recursos de esta PC. El diseño empresarial sigue siendo documental y la brecha respecto del despliegue cloud original permanece declarada.
 
 | Paso | Trabajo | Estado | Resultado de salida |
 | --- | --- | --- | --- |
@@ -20,13 +20,13 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 | 3 | Interfaz web | Hecho | Cursos, alumnos y matrículas desde pantallas; flujo y duplicados comprobados. |
 | 4 | Recursos, red y recuperación local | Hecho | Capacidad medida, aislamiento probado y restauración con volumen nuevo, sin alterar el principal. |
 | 5 | Kubernetes local | Hecho | K3s/k3d, dos réplicas, balanceo 18/12, aislamiento, datos conservados y pod repuesto automáticamente. |
-| 6 | Dataset, Spark y reportes | Cálculo probado; evidencia Spark UI pendiente | Dos ejecutores con 240/159 tareas, 32 particiones en caché, referencias iguales, reporte, respaldo y restauración. |
-| 7 | Prometheus y Grafana locales | Implementado y probado por API | CPU/RAM, latencia, sonda e historial recuperado. Revisión visual/capturas pendientes. |
+| 6 | Dataset, Spark y reportes | Cálculo y DAG en Spark UI comprobados | Dos ejecutores con 240/159 tareas, 32 particiones en caché, referencias iguales, reporte, respaldo y restauración. |
+| 7 | Prometheus y Grafana locales | Implementado y revisado visualmente | Seis objetivos, diez paneles, capturas y recuperación del historial. |
 | 8 | Escalabilidad y recuperación | Probado con alcance local acotado | 12 solicitudes/s, 2700 lecturas, controlador Prometheus 2→3→2, fallo de pod y recuperación; SQL y capturas conservados. |
 | 9 | Diseño del data center y comparación | Documentado y cálculos verificados | Carga, capacidad N+1, rack/red, energía/UPS/frío, TCO 36 meses y fuentes; sin compra ni despliegue. |
 | 10 | Informe, presentación y sustentación | Pendiente | Entregables y demostración integrados. |
 
-Los pasos 0 a 8 probados no cubren toda la rúbrica: faltan inspección visual Grafana, auditoría/captura del DAG Spark UI, cuotas de almacenamiento/red y entregables finales; diseño/comparación empresarial documentados con supuestos y cotizaciones pendientes, además de la brecha cloud declarada. No se asigna un porcentaje de avance sin un criterio acordado.
+La ejecución local está probada dentro de sus límites; faltan el informe y las diapositivas. La adaptación exclusivamente local no acredita aceptación académica ni cumplimiento del despliegue cloud. No se asigna un porcentaje global.
 
 ## Paso 0. Preparación y documentación - hecho
 
@@ -75,7 +75,7 @@ Criterio de salida: completar una matrícula desde las pantallas y comprobar que
 - [x] Medir consumo y definir recuperación/pruebas secuenciales, pausando el principal; la holgura futura es un criterio de planificación, no RAM ya reservada.
 - [x] Recrear contenedores/redes/volumen independientes; restaurar SQL y comparar todas las filas/secuencias sin sobrescribir el volumen de trabajo.
 - [x] Verificar loopback 8010, DNS/TCP API/PostgreSQL, base sin puerto host y denegación desde la red de entrada.
-- [x] Documentar cuotas CPU/RAM/PIDs y ausencia actual de cuotas de disco/IOPS/ancho de banda; no se afirma incompatibilidad del runtime sin probarla. R03 sigue parcial.
+- [x] Documentar CPU/RAM/PIDs y completar límites efectivos de capacidad de disco y velocidad de red; ver [cuotas verificadas](CUOTAS_DISCO_Y_RED.md).
 - [x] Definir modos normal, recuperación y reposo, con comandos que exportan datos y conservan volúmenes/artefactos.
 
 Detalle en [Recursos y recuperación local](RECURSOS_Y_RECUPERACION_LOCAL.md). Se recuperaron 3 cursos, 28 alumnos, 28 matrículas, migración y secuencias; API saludable en la copia a los 23.405 segundos medidos. Se probaron nuevas altas/duplicados solo en la copia, se exportó y se dejó detenida; el principal volvió saludable con el mismo volumen y contenido.
@@ -117,7 +117,7 @@ Criterio de salida verificado: trabajo distribuido y resultados contrastados con
 - [x] Verificar que las métricas corresponden a los servicios ejecutados.
 - [x] Conservar configuración de paneles, datos/evidencias y comandos de recuperación.
 
-TSDB con muestras, seis objetivos y diez paneles aprovisionados. Consulta real desde Grafana y recuperación del historial/panel comprobadas. [Evidencias y límites](MONITOREO_LOCAL.md). Inspección visual y capturas pendientes: la herramienta de navegador detuvo el acceso.
+TSDB con muestras, seis objetivos y diez paneles aprovisionados. Consulta real, recuperación e [inspección visual con capturas](../evidencias/capturas/README.md) comprobadas. [Evidencias y límites](MONITOREO_LOCAL.md).
 
 ## Paso 8. Carga, escalabilidad y fallo controlado - probado
 
@@ -143,12 +143,12 @@ La primera prueba propuesta es sobre una réplica de aplicación; la caída de u
 
 ## Antes del cierre del paso 10
 
-- [ ] Resolver las cuotas parciales de almacenamiento/red (R03), o declarar la brecha sin marcarla cumplida.
-- [ ] Completar inspección/capturas reales de Grafana.
-- [ ] Auditar y capturar el DAG en Spark UI o un historial válido de la ejecución (R06).
+- [x] Implementar y verificar cuotas de disco/red de R03 en el alcance local disponible.
+- [x] Completar inspección/capturas reales de Grafana.
+- [x] Auditar y capturar el DAG real en Spark History de una ejecución conservada (R06).
 - [ ] Conservar explícita la adaptación sin nube y su aceptación académica no confirmada.
 
-El código puede alimentar el borrador; no presentar estos pendientes como resueltos. [Revisión previa](REVISION_PREVIA_AL_INFORME.md).
+Las cuotas y evidencias visuales ya pueden alimentar el informe; conservar los límites de cada medición. [Revisión previa](REVISION_PREVIA_AL_INFORME.md).
 
 ## Paso 10. Informe y sustentación
 
@@ -157,10 +157,8 @@ El código puede alimentar el borrador; no presentar estos pendientes como resue
 - [ ] Auditar la [matriz de requisitos](REQUISITOS_Y_RUBRICA.md), separando lo probado, lo adaptado y lo pendiente.
 - [ ] Aplicar [Normas de presentación](NORMAS_PRESENTACION.md): sin etiquetas internas, nombre de nuestra asignatura, versiones editoriales ni referencias a IA/asistentes en sistema, informe, diapositivas y capturas.
 - [ ] Generar el informe PDF o DOCX final.
-- [ ] Preparar máximo 10 diapositivas de alto contraste y guion de demostración.
-- [ ] Ensayar matrícula, procesamiento distribuido, dashboards, escalado y fallo controlado.
-- [ ] Comprobar que los integrantes pueden explicar sus decisiones y resultados.
-- [ ] Revisar repositorio/respaldos y entregar en la plataforma educativa según el calendario del curso.
+- [ ] Preparar máximo 10 diapositivas de alto contraste.
+- [ ] Revisar integridad del repositorio y respaldos junto con los documentos finales.
 
 ## Forma de trabajo en todos los pasos
 
@@ -170,11 +168,10 @@ El código puede alimentar el borrador; no presentar estos pendientes como resue
 - No marcar tareas terminadas por tener archivos de configuración sin haberlas ejecutado y probado.
 - Documentar límites del laboratorio sobre esta única PC sin atribuirle disponibilidad de producción.
 
-No se fijan fechas ni horas de trabajo por paso: falta confirmar la fecha de entrega y la disponibilidad del equipo. Las tareas de diseño físico e informe pueden avanzar en paralelo, pero las conclusiones de rendimiento deben basarse en pruebas reales.
+Las conclusiones del informe deben basarse en pruebas reales y distinguir los resultados históricos de las verificaciones posteriores.
 
-## Pendientes administrativos
+## Diferencia de alcance por declarar
 
-- [ ] Completar integrantes y fecha calendario de entrega; la guía solo indica sesión 35, semana 18.
 - [ ] Registrar expresamente cualquier indicación académica sobre la adaptación local que se reciba, sin suponerla de antemano.
 
 ## Fuera del alcance mínimo actual
