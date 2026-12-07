@@ -1,0 +1,56 @@
+{
+  "fecha_utc": "2026-12-07T18:54:04.313888+00:00",
+  "ensayo": "20261207T183318730499Z",
+  "http_200": 2700,
+  "p95_recalculados_iguales": true,
+  "lecturas_en_recuperacion": 200,
+  "recuperacion_segundos": 16.668306350708008,
+  "escalado_automatico": [
+    3,
+    2
+  ],
+  "muestras": 76,
+  "margenes_respetados": true,
+  "protocolo_guardado_sha256": true,
+  "tablas_restauradas_iguales": {
+    "cursos": 3,
+    "alumnos": 36,
+    "matriculas": 36,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "secuencias_iguales": 4,
+  "dos_replicas_finales_listas": true,
+  "grafana_reanudado_seis_objetivos_saludables": true,
+  "respaldo_actual": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T18:52:27.462038+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T185227462038Z.sql",
+    "sha256": "8ee53cc4b93637dccd3fb34909d300a0aee16b4a8185b6732c939053843913c9",
+    "bytes": 15753,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "historial_monitoreo_completo_integro": {
+    "fecha_utc": "2026-12-07T18:52:35.273942+00:00",
+    "directorio": "datos/respaldos/monitoreo/20261207T185229923358Z",
+    "resultado": {
+      "archivos": 8,
+      "bytes_comprimidos": 2129437,
+      "sha256": "47b07bf9ade92098f4eafcc0882acd9b09a021a1a211d3e400bd3d4b5824277f"
+    },
+    "consistente_servicios_detenidos": true
+  },
+  "capturas_jpeg_validas": 6,
+  "figuras_png_svg": 3,
+  "grafana_visual_pendiente": true,
+  "sintaxis_python": true,
+  "enlaces_locales_validos": 273,
+  "sin_gitignore": true,
+  "sin_archivos_mayores_100_mib": true,
+  "aprobado": true,
+  "archivos_locales": 585,
+  "archivos_git": 585,
+  "archivos_binarios_sql_csv_capturas_figuras_archivos_comprimidos_identicos_indice": 141,
+  "formato_codigo_documentacion": true
+}

@@ -10,10 +10,10 @@
           "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"apps/v1\",\"kind\":\"Deployment\",\"metadata\":{\"annotations\":{},\"name\":\"matriculas\",\"namespace\":\"inudi\"},\"spec\":{\"replicas\":2,\"revisionHistoryLimit\":2,\"selector\":{\"matchLabels\":{\"app\":\"matriculas\"}},\"strategy\":{\"rollingUpdate\":{\"maxSurge\":1,\"maxUnavailable\":0}},\"template\":{\"metadata\":{\"labels\":{\"app\":\"matriculas\"}},\"spec\":{\"automountServiceAccountToken\":false,\"containers\":[{\"env\":[{\"name\":\"POD_NAME\",\"valueFrom\":{\"fieldRef\":{\"fieldPath\":\"metadata.name\"}}},{\"name\":\"POSTGRES_HOST\",\"value\":\"postgres\"},{\"name\":\"POSTGRES_PORT\",\"value\":\"5432\"},{\"name\":\"POSTGRES_DB\",\"valueFrom\":{\"secretKeyRef\":{\"key\":\"POSTGRES_DB\",\"name\":\"postgres-desarrollo\"}}},{\"name\":\"POSTGRES_USER\",\"valueFrom\":{\"secretKeyRef\":{\"key\":\"POSTGRES_USER\",\"name\":\"postgres-desarrollo\"}}},{\"name\":\"POSTGRES_PASSWORD\",\"valueFrom\":{\"secretKeyRef\":{\"key\":\"POSTGRES_PASSWORD\",\"name\":\"postgres-desarrollo\"}}},{\"name\":\"APP_LOG_FILE\",\"value\":\"/datos/logs/$(POD_NAME).jsonl\"}],\"image\":\"inudi-matriculas-api:0.6.0\",\"imagePullPolicy\":\"Never\",\"lifecycle\":{\"preStop\":{\"exec\":{\"command\":[\"python\",\"-c\",\"import time; time.sleep(3)\"]}}},\"livenessProbe\":{\"httpGet\":{\"path\":\"/health\",\"port\":\"http\"},\"periodSeconds\":15,\"timeoutSeconds\":4},\"name\":\"api\",\"ports\":[{\"containerPort\":8000,\"name\":\"http\"},{\"containerPort\":9000,\"name\":\"metricas\"}],\"readinessProbe\":{\"httpGet\":{\"path\":\"/ready\",\"port\":\"http\"},\"periodSeconds\":5,\"timeoutSeconds\":4},\"resources\":{\"limits\":{\"cpu\":\"400m\",\"memory\":\"192Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"96Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"drop\":[\"ALL\"]},\"readOnlyRootFilesystem\":true},\"startupProbe\":{\"failureThreshold\":30,\"httpGet\":{\"path\":\"/health\",\"port\":\"http\"},\"periodSeconds\":3},\"volumeMounts\":[{\"mountPath\":\"/datos/logs\",\"name\":\"logs\"}]}],\"securityContext\":{\"runAsGroup\":1000,\"runAsNonRoot\":true,\"runAsUser\":1000,\"seccompProfile\":{\"type\":\"RuntimeDefault\"}},\"terminationGracePeriodSeconds\":15,\"volumes\":[{\"hostPath\":{\"path\":\"/var/inudi/logs\",\"type\":\"Directory\"},\"name\":\"logs\"}]}}}}\n"
         },
         "creationTimestamp": "2026-12-07T15:48:53Z",
-        "generation": 12,
+        "generation": 14,
         "name": "matriculas",
         "namespace": "inudi",
-        "resourceVersion": "4376",
+        "resourceVersion": "7109",
         "uid": "f5c9a1d1-18ad-4faa-8329-735615fc1cf4"
       },
       "spec": {
@@ -211,23 +211,23 @@
         "availableReplicas": 2,
         "conditions": [
           {
-            "lastTransitionTime": "2026-12-07T17:14:34Z",
-            "lastUpdateTime": "2026-12-07T17:14:34Z",
-            "message": "Deployment has minimum availability.",
-            "reason": "MinimumReplicasAvailable",
-            "status": "True",
-            "type": "Available"
-          },
-          {
             "lastTransitionTime": "2026-12-07T15:48:53Z",
             "lastUpdateTime": "2026-12-07T17:15:18Z",
             "message": "ReplicaSet \"matriculas-67c9f497b5\" has successfully progressed.",
             "reason": "NewReplicaSetAvailable",
             "status": "True",
             "type": "Progressing"
+          },
+          {
+            "lastTransitionTime": "2026-12-07T18:36:40Z",
+            "lastUpdateTime": "2026-12-07T18:36:40Z",
+            "message": "Deployment has minimum availability.",
+            "reason": "MinimumReplicasAvailable",
+            "status": "True",
+            "type": "Available"
           }
         ],
-        "observedGeneration": 12,
+        "observedGeneration": 14,
         "readyReplicas": 2,
         "replicas": 2,
         "terminatingReplicas": 0,
@@ -464,7 +464,7 @@
           "deployment.kubernetes.io/revision": "12"
         },
         "creationTimestamp": "2026-12-07T17:15:03Z",
-        "generation": 2,
+        "generation": 4,
         "labels": {
           "app": "matriculas",
           "pod-template-hash": "67c9f497b5"
@@ -481,7 +481,7 @@
             "uid": "f5c9a1d1-18ad-4faa-8329-735615fc1cf4"
           }
         ],
-        "resourceVersion": "4357",
+        "resourceVersion": "7107",
         "uid": "dc337363-6efb-41b8-add1-941cc706c549"
       },
       "spec": {
@@ -671,7 +671,7 @@
       "status": {
         "availableReplicas": 2,
         "fullyLabeledReplicas": 2,
-        "observedGeneration": 2,
+        "observedGeneration": 4,
         "readyReplicas": 2,
         "replicas": 2,
         "terminatingReplicas": 0
@@ -1678,11 +1678,11 @@
       "kind": "EndpointSlice",
       "metadata": {
         "annotations": {
-          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T17:15:22Z"
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T18:39:16Z"
         },
         "creationTimestamp": "2026-12-07T15:48:53Z",
         "generateName": "matriculas-",
-        "generation": 121,
+        "generation": 129,
         "labels": {
           "endpointslice.kubernetes.io/managed-by": "endpointslice-controller.k8s.io",
           "kubernetes.io/service-name": "matriculas"
@@ -1699,7 +1699,7 @@
             "uid": "3500b6d6-5d9d-447c-bc3f-a0416a4245f1"
           }
         ],
-        "resourceVersion": "4373",
+        "resourceVersion": "7108",
         "uid": "e7192cca-49ba-4ff7-96d4-55ff3eeec633"
       },
       "ports": [
@@ -1885,7 +1885,7 @@
         "creationTimestamp": "2026-12-07T15:48:53Z",
         "name": "presupuesto-local",
         "namespace": "inudi",
-        "resourceVersion": "4375",
+        "resourceVersion": "7106",
         "uid": "6dde32e6-2f57-4143-9e74-a6047dce9f32"
       },
       "spec": {

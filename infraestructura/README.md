@@ -17,3 +17,5 @@ La [Arquitectura](../docs/ARQUITECTURA.md) describe el objetivo completo. Cada c
 `spark/compose.yaml` y `config/spark.env`: imagen Apache Spark fijada por digest, Master/dos Workers/driver con cuotas, red interna sin puertos host y directorios del repositorio montados para entradas, resultados, eventos y temporales. [Operación y evidencia](../docs/ANALITICA_Y_REPORTES.md). El ejecutor pausa y reanuda la aplicación; los contenedores Spark quedan conservados y detenidos.
 
 `monitoreo/compose.yaml` y `acceso-kubernetes.yaml`: Prometheus/Grafana/Blackbox con cuotas y RBAC de lectura. TLS y recogida individual de API; puertos host loopback 9090/3010. [Operación, recuperación y recursos](../docs/MONITOREO_LOCAL.md). No hay socket Docker montado en servicios de seguimiento.
+
+Paso 8: no se añadieron servicios ni HPA. La política temporal ajusta el Deployment existente de dos a tres; Grafana se pausa durante carga y se reanuda al terminar, manteniendo Prometheus/Blackbox. Límites existentes conservados. [Ensayo comprobado](../docs/PRUEBAS_CARGA_Y_RECUPERACION.md).

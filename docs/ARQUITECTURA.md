@@ -1,6 +1,6 @@
 # Arquitectura propuesta
 
-Documento interno. Pasos 0 a 7 implementados en esta única PC: API con dos réplicas Kubernetes, PostgreSQL principal y analítica Spark por turnos. Aplicación más monitoreo medidos; Spark por turnos y pila simultánea completa no probada. Ver [Analítica](ANALITICA_Y_REPORTES.md), [Kubernetes](KUBERNETES_LOCAL.md) y [Plan](PLAN_DE_TRABAJO.md).
+Documento interno. Pasos 0 a 8 probados en esta única PC: API con dos réplicas Kubernetes, PostgreSQL principal y analítica Spark por turnos. Aplicación más monitoreo medidos; Spark por turnos y pila simultánea completa no probada. Ver [Analítica](ANALITICA_Y_REPORTES.md), [Kubernetes](KUBERNETES_LOCAL.md) y [Plan](PLAN_DE_TRABAJO.md).
 
 ## Base local implementada
 
@@ -75,4 +75,8 @@ Se verificó la restauración de cursos, alumnos, matrículas, registro de migra
 
 Prometheus/Grafana/Blackbox en Compose con cuotas, junto a Kubernetes/PostgreSQL. Descubrimiento de pods por RBAC de lectura y recolección individual vía proxy Kubernetes/TLS del puerto 9000; no se usa una dirección balanceada como única réplica. API expone contadores/histogramas y cgroup sin alumnos/correos/IDs de URL. Blackbox comprueba NodePort `/ready` y conexión SQL; Grafana consulta Prometheus. Solo entradas loopback 9090/3010.
 
-TSDB/WAL y SQLite se archivan completos con servicios detenidos; copia nueva con historial y panel iguales, exportada y detenida. Inicio/cierre Kubernetes y sincronizador integran respaldo; Spark pausa seguimiento. Fallar el inicio del seguimiento no detiene una aplicación Kubernetes saludable. [Pruebas y límites](MONITOREO_LOCAL.md). No se instrumentó continuamente Windows/PostgreSQL/Spark ni se implementó alertado/escalado en este paso.
+TSDB/WAL y SQLite se archivan completos con servicios detenidos; copia nueva con historial y panel iguales, exportada y detenida. Inicio/cierre Kubernetes y sincronizador integran respaldo; Spark pausa seguimiento. Fallar el inicio del seguimiento no detiene una aplicación Kubernetes saludable. [Pruebas y límites](MONITOREO_LOCAL.md). El paso 7 no instrumentó continuamente Windows/PostgreSQL/Spark ni implementó alertado; el paso 8 añade política de escalado acotada.
+
+## Escalado y fallo controlado
+
+Controlador local iniciado por comando consulta Prometheus y ajusta el Deployment 2–3; no es HPA ni proceso residente. Respeta frescura, enfriamiento y margen de Windows; réplicas conservan cuotas. En ensayo, Grafana se pausa para liberar memoria mientras Prometheus/Blackbox siguen capturando; al terminar vuelve a iniciarse. Se elimina un pod sin estado y Kubernetes lo reconcilia con otro UID; PostgreSQL permanece como única fuente. [Carga, métricas, datos y límites comprobados](PRUEBAS_CARGA_Y_RECUPERACION.md).

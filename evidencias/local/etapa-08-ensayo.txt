@@ -1,0 +1,11 @@
+{"formato": 1, "fecha_utc": "2026-12-07T18:31:31.047304+00:00", "archivo": "datos/respaldos/inudi-20261207T183131047304Z.sql", "sha256": "676891f0af690e6761c919b655b6be595511a6d7c645181ed83d8360a13ce85e", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-07T18:31:35.619672+00:00", "archivo": "datos/respaldos/inudi-20261207T183135619672Z.sql", "sha256": "cddfd9d3edf47c5fd74027547030aff5d84834d1bc7572345a7f906d74c3213b", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"aprobado": false, "ejecucion": "20261207T183128422204Z", "fases": [], "error": "AssertionError('Sin margen inicial para tres replicas.')"}
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\probar_carga_local.py", line 250, in <module>
+    if __name__ == "__main__": main()
+                               ^^^^^^
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\probar_carga_local.py", line 242, in main
+    if not evidence["aprobado"]: raise RuntimeError("Ensayo no aprobado; revisar archivos conservados: " + repr(pending_error))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Ensayo no aprobado; revisar archivos conservados: AssertionError('Sin margen inicial para tres replicas.')

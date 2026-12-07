@@ -30,3 +30,11 @@ Usar desde la raíz según [Sincronización](../docs/SINCRONIZACION.md). Los scr
 - `verificar_monitoreo.py`: 60 lecturas, seis objetivos, diez paneles, consulta Grafana y recuperación de historial/panel, exportando también la copia final. No crea alumnos/matrículas.
 
 El sincronizador incluye el respaldo de seguimiento y el cierre general lo detiene. [Detalle](../docs/MONITOREO_LOCAL.md).
+
+## Pruebas de carga y política acotada
+
+- `probar_carga_local.py`: protocolo/parámetros guardados, 12 solicitudes/s, 2→3→2 automático, pod eliminado, integridad/duplicados y restauración SQL; conserva resultados fallidos y reanuda Grafana.
+- `escalado_local.py --segundos 300`: política temporal basada en Prometheus con márgenes de memoria, sin HPA ni daemon.
+- `graficar_pruebas.py`: tres figuras PNG/SVG desde registros reales y un índice de capturas; no genera capturas ficticias de interfaces.
+
+El ensayo añade y conserva un alumno/matrícula por ejecución; no ejecutarlo simultáneamente con otro controlador. [Detalle](../docs/PRUEBAS_CARGA_Y_RECUPERACION.md).

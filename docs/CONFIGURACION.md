@@ -43,7 +43,7 @@ Documento interno de mantenimiento. API 0.6.0 con cuatro pantallas, Kubernetes y
 - Base: `inudi_matriculas`; usuario local de prueba: `inudi_local`. La contraseña ficticia está en `config/local.env`.
 - PostgreSQL escucha solo en la red interna Docker, sin publicar 5432 al host.
 - Redes Compose: `entrada` y `datos`; `datos` tiene `internal: true`. Es aislamiento local, no una VPC de proveedor. La diferencia con la guía se registra en la matriz de requisitos.
-- Cuotas locales: API 0.5 CPU y 256 MiB; PostgreSQL 1 CPU y 512 MiB. Cuotas de almacenamiento/red y escalado se desarrollarán en etapas posteriores.
+- Cuotas locales: API 0.5 CPU y 256 MiB; PostgreSQL 1 CPU y 512 MiB. Cuotas de almacenamiento/red siguen pendientes; la política de escalado acotada está definida en el paso 8.
 - Volumen: `inudi-local-postgres`; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`. Actualización sin reiniciar datos: `infraestructura/local/postgres/migraciones/002_alumnos_matriculas.sql`.
 - Imagen API: `inudi-matriculas-api:0.6.0`. Bases Python/PostgreSQL fijadas por digest; K3s y herramienta en `config/kubernetes/local.json`. Referencias históricas conservadas y estado actual en `evidencias/kubernetes/`.
 - Interfaz: 20 filas por página; consulta 21 para detectar página siguiente. Timeout HTTP de 15 segundos; sin reintento automático de escrituras. Fechas mostradas en America/Lima y filtros diarios UTC, etiquetados expresamente.
@@ -148,3 +148,9 @@ Los cambios de configuración deben enlazarse desde [Bitácora](BITACORA.md) y, 
 ## Monitoreo desde el paso 7
 
 Configuración e imágenes fijadas en `config/monitoreo/`, Compose/RBAC en `infraestructura/monitoreo/`. Prometheus 0.30 CPU/192 MiB/80 PIDs; Grafana 0.50 CPU/256 MiB/100 PIDs; Blackbox 0.10 CPU/32 MiB/40 PIDs. APIs conservan cuotas. Entradas loopback 9090/3010; métricas API 9000 interno. Scrape 15 s/timeout 5 s, retención 24 h/128 MB de bloques y WAL 16 MB; no es cuota dura de disco. TLS verificado y RBAC de lectura; token regenerable en tmpfs, sin archivo host. Viewer en loopback, versiones ocultas, credenciales ficticias en local.env. Inicio/cierre Kubernetes y sincronizador exportan TSDB/WAL y SQLite con servicios detenidos; Spark pausa seguimiento. [Comandos, recursos, pruebas y límites](MONITOREO_LOCAL.md).
+
+## Perfil de carga y escalado del paso 8
+
+`config/pruebas/carga.json`: 12 solicitudes/s, concurrencia máxima 8, timeout 3 s; fases 20/60/90/75/135 s. Política Prometheus GET [1m]: subir sobre 6/s durante 15 s, bajar bajo 1/s durante 45 s, enfriamiento 60 s; mínimo 2/máximo 3. Windows mínimo 512 MiB para crecer y 384 MiB para continuar; nodo máximo observado permitido 2048 MiB. Criterios: <=1 % errores, p95 <=1000 ms, >=90 % de envíos y recuperación <=60 s.
+
+`scripts/probar_carga_local.py` pausa Grafana, prueba una matrícula concurrente, lee, escala, elimina un pod, compara datos y restaura SQL; reanuda Grafana y deja dos réplicas al cerrar. `escalado_local.py --segundos 300` ejecuta solo política acotada; no lanzar simultáneamente. `graficar_pruebas.py` usa Matplotlib fijado en `config/pruebas/requirements-graficos.txt`, caché local en `tmp/graficos/`; exporta PNG/SVG sin versiones editoriales. [Resultados, capturas y límites](PRUEBAS_CARGA_Y_RECUPERACION.md).

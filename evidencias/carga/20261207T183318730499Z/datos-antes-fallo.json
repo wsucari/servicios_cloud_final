@@ -1,0 +1,675 @@
+{
+  "tablas": {
+    "cursos": [
+      {
+        "id": 1,
+        "codigo": "INV-001",
+        "nombre": "Investigación científica",
+        "descripcion": "Métodos y herramientas para desarrollar proyectos de investigación.",
+        "activo": true
+      },
+      {
+        "id": 2,
+        "codigo": "GPR-001",
+        "nombre": "Gestión de proyectos",
+        "descripcion": "Planificación, seguimiento y evaluación de proyectos.",
+        "activo": true
+      },
+      {
+        "id": 3,
+        "codigo": "ADT-001",
+        "nombre": "Análisis de datos",
+        "descripcion": "Preparación, análisis e interpretación de información para la toma de decisiones.",
+        "activo": true
+      }
+    ],
+    "alumnos": [
+      {
+        "id": 1,
+        "nombres": "Lucía",
+        "apellidos": "Salas Ramos",
+        "email": "alumno.1@example.com",
+        "fecha_registro": "2026-12-04T21:05:46.050061+00:00",
+        "activo": true
+      },
+      {
+        "id": 4,
+        "nombres": "Javier",
+        "apellidos": "Vargas León",
+        "email": "alumno.4@example.com",
+        "fecha_registro": "2026-12-04T21:05:46.33256+00:00",
+        "activo": true
+      },
+      {
+        "id": 11,
+        "nombres": "Andrés",
+        "apellidos": "Ríos Castro",
+        "email": "alumno.11@example.com",
+        "fecha_registro": "2026-12-04T21:05:48.107228+00:00",
+        "activo": false
+      },
+      {
+        "id": 13,
+        "nombres": "Lucía",
+        "apellidos": "Ortega Ruiz",
+        "email": "alumno.13@example.com",
+        "fecha_registro": "2026-12-07T15:09:01.481496+00:00",
+        "activo": true
+      },
+      {
+        "id": 15,
+        "nombres": "Camila",
+        "apellidos": "Quispe Ramos",
+        "email": "alumno.15@example.com",
+        "fecha_registro": "2026-12-07T15:12:09.539889+00:00",
+        "activo": true
+      },
+      {
+        "id": 17,
+        "nombres": "Marcos",
+        "apellidos": "Salas Ramos",
+        "email": "alumno.17@example.com",
+        "fecha_registro": "2026-12-07T15:12:09.753238+00:00",
+        "activo": true
+      },
+      {
+        "id": 25,
+        "nombres": "Lucía",
+        "apellidos": "Salas Ramos",
+        "email": "alumno.25@example.com",
+        "fecha_registro": "2026-12-07T15:12:11.021962+00:00",
+        "activo": false
+      },
+      {
+        "id": 27,
+        "nombres": "Camila",
+        "apellidos": "Ríos Castro",
+        "email": "alumno.27@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.019443+00:00",
+        "activo": true
+      },
+      {
+        "id": 28,
+        "nombres": "Javier",
+        "apellidos": "Vargas León",
+        "email": "alumno.28@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.086211+00:00",
+        "activo": true
+      },
+      {
+        "id": 29,
+        "nombres": "Marcos",
+        "apellidos": "Ortega Ruiz",
+        "email": "alumno.29@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.129715+00:00",
+        "activo": true
+      },
+      {
+        "id": 30,
+        "nombres": "Daniela",
+        "apellidos": "Mendoza Soto",
+        "email": "alumno.30@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.198266+00:00",
+        "activo": true
+      },
+      {
+        "id": 31,
+        "nombres": "Mateo",
+        "apellidos": "Quispe Ramos",
+        "email": "alumno.31@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.266395+00:00",
+        "activo": true
+      },
+      {
+        "id": 32,
+        "nombres": "Sofía",
+        "apellidos": "Pérez Torres",
+        "email": "alumno.32@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.337352+00:00",
+        "activo": true
+      },
+      {
+        "id": 33,
+        "nombres": "Diego",
+        "apellidos": "Salas Ramos",
+        "email": "alumno.33@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.406819+00:00",
+        "activo": true
+      },
+      {
+        "id": 34,
+        "nombres": "Paola",
+        "apellidos": "Luna Flores",
+        "email": "alumno.34@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.480404+00:00",
+        "activo": true
+      },
+      {
+        "id": 35,
+        "nombres": "Andrés",
+        "apellidos": "Ríos Castro",
+        "email": "alumno.35@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.550271+00:00",
+        "activo": true
+      },
+      {
+        "id": 36,
+        "nombres": "Ana María",
+        "apellidos": "Vargas León",
+        "email": "alumno.36@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.742752+00:00",
+        "activo": true
+      },
+      {
+        "id": 37,
+        "nombres": "Lucía",
+        "apellidos": "Ortega Ruiz",
+        "email": "alumno.37@example.com",
+        "fecha_registro": "2026-12-07T15:12:17.852829+00:00",
+        "activo": true
+      },
+      {
+        "id": 38,
+        "nombres": "Valeria",
+        "apellidos": "Mendoza Soto",
+        "email": "alumno.38@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.042628+00:00",
+        "activo": true
+      },
+      {
+        "id": 39,
+        "nombres": "Camila",
+        "apellidos": "Quispe Ramos",
+        "email": "alumno.39@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.156475+00:00",
+        "activo": true
+      },
+      {
+        "id": 40,
+        "nombres": "Javier",
+        "apellidos": "Pérez Torres",
+        "email": "alumno.40@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.342534+00:00",
+        "activo": true
+      },
+      {
+        "id": 41,
+        "nombres": "Marcos",
+        "apellidos": "Salas Ramos",
+        "email": "alumno.41@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.42681+00:00",
+        "activo": true
+      },
+      {
+        "id": 42,
+        "nombres": "Daniela",
+        "apellidos": "Luna Flores",
+        "email": "alumno.42@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.514879+00:00",
+        "activo": true
+      },
+      {
+        "id": 43,
+        "nombres": "Mateo",
+        "apellidos": "Ríos Castro",
+        "email": "alumno.43@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.574636+00:00",
+        "activo": true
+      },
+      {
+        "id": 44,
+        "nombres": "Sofía",
+        "apellidos": "Vargas León",
+        "email": "alumno.44@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.662421+00:00",
+        "activo": true
+      },
+      {
+        "id": 45,
+        "nombres": "Diego",
+        "apellidos": "Ortega Ruiz",
+        "email": "alumno.45@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.723614+00:00",
+        "activo": true
+      },
+      {
+        "id": 46,
+        "nombres": "Paola",
+        "apellidos": "Mendoza Soto",
+        "email": "alumno.46@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.781349+00:00",
+        "activo": true
+      },
+      {
+        "id": 47,
+        "nombres": "Andrés",
+        "apellidos": "Quispe Ramos",
+        "email": "alumno.47@example.com",
+        "fecha_registro": "2026-12-07T15:12:18.834802+00:00",
+        "activo": true
+      },
+      {
+        "id": 48,
+        "nombres": "Ana María",
+        "apellidos": "Pérez Torres",
+        "email": "alumno.48@example.com",
+        "fecha_registro": "2026-12-07T15:53:04.307923+00:00",
+        "activo": true
+      },
+      {
+        "id": 49,
+        "nombres": "Lucía",
+        "apellidos": "Salas Ramos",
+        "email": "alumno.49@example.com",
+        "fecha_registro": "2026-12-07T15:53:21.574685+00:00",
+        "activo": true
+      },
+      {
+        "id": 51,
+        "nombres": "Camila",
+        "apellidos": "Ríos Castro",
+        "email": "alumno.51@example.com",
+        "fecha_registro": "2026-12-07T15:53:21.759303+00:00",
+        "activo": true
+      },
+      {
+        "id": 59,
+        "nombres": "Andrés",
+        "apellidos": "Ríos Castro",
+        "email": "alumno.59@example.com",
+        "fecha_registro": "2026-12-07T15:53:23.6603+00:00",
+        "activo": false
+      },
+      {
+        "id": 61,
+        "nombres": "Ana María",
+        "apellidos": "Pérez Torres",
+        "email": "ana.20261207162035678883@example.com",
+        "fecha_registro": "2026-12-07T16:20:35.786839+00:00",
+        "activo": true
+      },
+      {
+        "id": 63,
+        "nombres": "Valeria",
+        "apellidos": "Luna Flores",
+        "email": "valeria.20261207162035678883@example.com",
+        "fecha_registro": "2026-12-07T16:20:36.01122+00:00",
+        "activo": true
+      },
+      {
+        "id": 71,
+        "nombres": "Marcos",
+        "apellidos": "Ramos Soto",
+        "email": "marcos.20261207162035678883@example.com",
+        "fecha_registro": "2026-12-07T16:20:37.16263+00:00",
+        "activo": false
+      },
+      {
+        "id": 73,
+        "nombres": "Elena",
+        "apellidos": "Rojas Salazar",
+        "email": "elena.20261207t183318730499z@example.com",
+        "fecha_registro": "2026-12-07T18:33:25.099981+00:00",
+        "activo": true
+      }
+    ],
+    "matriculas": [
+      {
+        "id": 1,
+        "alumno_id": 1,
+        "curso_id": 1,
+        "fecha": "2026-12-04T21:05:46.541133+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 3,
+        "alumno_id": 1,
+        "curso_id": 2,
+        "fecha": "2026-12-04T21:05:46.668024+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 4,
+        "alumno_id": 4,
+        "curso_id": 1,
+        "fecha": "2026-12-04T21:05:46.926217+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 13,
+        "alumno_id": 13,
+        "curso_id": 3,
+        "fecha": "2026-12-07T15:09:27.213036+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 15,
+        "alumno_id": 15,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:09.979839+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 17,
+        "alumno_id": 15,
+        "curso_id": 2,
+        "fecha": "2026-12-07T15:12:10.077542+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 18,
+        "alumno_id": 17,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:10.344976+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 27,
+        "alumno_id": 27,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.048327+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 28,
+        "alumno_id": 28,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.10673+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 29,
+        "alumno_id": 29,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.148318+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 30,
+        "alumno_id": 30,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.226982+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 31,
+        "alumno_id": 31,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.312196+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 32,
+        "alumno_id": 32,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.380641+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 33,
+        "alumno_id": 33,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.444884+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 34,
+        "alumno_id": 34,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.500466+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 35,
+        "alumno_id": 35,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.652612+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 36,
+        "alumno_id": 36,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.767995+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 37,
+        "alumno_id": 37,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:17.948869+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 38,
+        "alumno_id": 38,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.065289+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 39,
+        "alumno_id": 39,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.252182+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 40,
+        "alumno_id": 40,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.369713+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 41,
+        "alumno_id": 41,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.463517+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 42,
+        "alumno_id": 42,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.546695+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 43,
+        "alumno_id": 43,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.613668+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 44,
+        "alumno_id": 44,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.681333+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 45,
+        "alumno_id": 45,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.741666+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 46,
+        "alumno_id": 46,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.813193+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 47,
+        "alumno_id": 47,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:12:18.851893+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 48,
+        "alumno_id": 48,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:53:04.408988+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 50,
+        "alumno_id": 49,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:53:21.873516+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 52,
+        "alumno_id": 49,
+        "curso_id": 2,
+        "fecha": "2026-12-07T15:53:22.00899+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 53,
+        "alumno_id": 51,
+        "curso_id": 1,
+        "fecha": "2026-12-07T15:53:22.135464+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 62,
+        "alumno_id": 61,
+        "curso_id": 1,
+        "fecha": "2026-12-07T16:20:36.208383+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 64,
+        "alumno_id": 61,
+        "curso_id": 2,
+        "fecha": "2026-12-07T16:20:36.282105+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 65,
+        "alumno_id": 63,
+        "curso_id": 1,
+        "fecha": "2026-12-07T16:20:36.438285+00:00",
+        "estado": "ACTIVA"
+      },
+      {
+        "id": 74,
+        "alumno_id": 73,
+        "curso_id": 1,
+        "fecha": "2026-12-07T18:33:25.972722+00:00",
+        "estado": "ACTIVA"
+      }
+    ],
+    "esquema_migraciones": [
+      {
+        "archivo": "002_alumnos_matriculas.sql",
+        "sha256": "567b34a274f52ab7d26829f43ee04bb0f4a3eabb3d2c040b322f5a38dc406261",
+        "fecha": "2026-12-04T21:00:45.541432+00:00"
+      },
+      {
+        "archivo": "003_presentacion_catalogo.sql",
+        "sha256": "218b2cb980405a17b180ffc070f9974738c85f552f863d1baf756f83ab04f7ce",
+        "fecha": "2026-12-07T16:19:30.12747+00:00"
+      },
+      {
+        "archivo": "004_reportes_analiticos.sql",
+        "sha256": "80bc54237b5096260e3997cafa7e82afde68711f0a31b19c7afd6c9ce1cb3e0c",
+        "fecha": "2026-12-07T16:19:30.385258+00:00"
+      }
+    ],
+    "analisis_ejecuciones": [
+      {
+        "id": 1,
+        "referencia": "20261207T162536931468Z",
+        "fecha_corte": "2026-12-07T16:25:45.566348+00:00",
+        "publicado_en": "2026-12-07T16:27:52.475074+00:00",
+        "resumen": {
+          "errores": [
+            {
+              "cantidad": 16,
+              "estado_http": 404
+            },
+            {
+              "cantidad": 71,
+              "estado_http": 409
+            },
+            {
+              "cantidad": 44,
+              "estado_http": 422
+            },
+            {
+              "cantidad": 4,
+              "estado_http": 503
+            }
+          ],
+          "por_hora": [
+            {
+              "hora": 10,
+              "errores": 71,
+              "solicitudes": 220
+            },
+            {
+              "hora": 11,
+              "errores": 32,
+              "solicitudes": 44
+            },
+            {
+              "hora": 15,
+              "errores": 0,
+              "solicitudes": 2
+            },
+            {
+              "hora": 16,
+              "errores": 32,
+              "solicitudes": 44
+            }
+          ],
+          "por_curso": [
+            {
+              "codigo": "INV-001",
+              "nombre": "Investigación científica",
+              "curso_id": 1,
+              "matriculas": 30
+            },
+            {
+              "codigo": "GPR-001",
+              "nombre": "Gestión de proyectos",
+              "curso_id": 2,
+              "matriculas": 4
+            },
+            {
+              "codigo": "ADT-001",
+              "nombre": "Análisis de datos",
+              "curso_id": 3,
+              "matriculas": 1
+            }
+          ],
+          "total_errores": 135,
+          "total_matriculas": 35,
+          "total_solicitudes": 310
+        },
+        "entradas": {
+          "sha256": {
+            "actividad.csv": "264d74ffa73fd0a92c28512a476a80ba7506d616cc490f58af7d4be049be8a98",
+            "matriculas.csv": "90550267e7a58e00bc0c7899b79e20b3aca0b3a9cb371c1e1c680c340df22d1d"
+          },
+          "actividad": 310,
+          "matriculas": 35
+        }
+      }
+    ]
+  },
+  "secuencias": {
+    "cursos_id_seq": "3|t",
+    "alumnos_id_seq": "73|t",
+    "matriculas_id_seq": "81|t",
+    "analisis_ejecuciones_id_seq": "1|t"
+  }
+}

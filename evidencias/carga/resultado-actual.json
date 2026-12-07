@@ -1,0 +1,349 @@
+{
+  "ejecucion": "20261207T183318730499Z",
+  "fecha_utc": "2026-12-07T18:33:18.733170+00:00",
+  "aprobado": true,
+  "directorio": "evidencias/carga/20261207T183318730499Z",
+  "protocolo_sha256": "64fa012c758fb8075692e90f4be05d966cece14e7b2605e3a378eea2a20082cd",
+  "fases": [
+    {
+      "nombre": "reposo",
+      "inicio": 1796668406.7316236,
+      "fin": 1796668426.8480499,
+      "duracion_programada": 20,
+      "rps_objetivo": 0,
+      "solicitudes": 0,
+      "errores": 0,
+      "errores_porcentaje": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null,
+      "instancias": {}
+    },
+    {
+      "nombre": "dos_replicas",
+      "inicio": 1796668426.8480499,
+      "fin": 1796668486.8401456,
+      "duracion_programada": 60,
+      "rps_objetivo": 12,
+      "solicitudes": 720,
+      "errores": 0,
+      "errores_porcentaje": 0.0,
+      "p50_ms": 30.999999959021807,
+      "p95_ms": 47.0000000204891,
+      "p99_ms": 61.99999991804361,
+      "instancias": {
+        "matriculas-67c9f497b5-svbc5": 369,
+        "matriculas-67c9f497b5-jt5fp": 351
+      }
+    },
+    {
+      "nombre": "escalado",
+      "inicio": 1796668486.8411505,
+      "fin": 1796668576.943689,
+      "duracion_programada": 90,
+      "rps_objetivo": 12,
+      "solicitudes": 1080,
+      "errores": 0,
+      "errores_porcentaje": 0.0,
+      "p50_ms": 30.999999959021807,
+      "p95_ms": 47.0000000204891,
+      "p99_ms": 62.999999965541065,
+      "instancias": {
+        "matriculas-67c9f497b5-jt5fp": 422,
+        "matriculas-67c9f497b5-svbc5": 414,
+        "matriculas-67c9f497b5-6kgc4": 244
+      }
+    },
+    {
+      "nombre": "fallo",
+      "inicio": 1796668576.9447243,
+      "fin": 1796668652.7968078,
+      "duracion_programada": 75,
+      "rps_objetivo": 12,
+      "solicitudes": 900,
+      "errores": 0,
+      "errores_porcentaje": 0.0,
+      "p50_ms": 30.999999959021807,
+      "p95_ms": 62.999999965541065,
+      "p99_ms": 265.00000001396984,
+      "instancias": {
+        "matriculas-67c9f497b5-jt5fp": 322,
+        "matriculas-67c9f497b5-svbc5": 306,
+        "matriculas-67c9f497b5-6kgc4": 53,
+        "matriculas-67c9f497b5-ws5jx": 219
+      }
+    },
+    {
+      "nombre": "descenso",
+      "inicio": 1796668652.799822,
+      "fin": 1796668787.8347805,
+      "duracion_programada": 135,
+      "rps_objetivo": 0,
+      "solicitudes": 0,
+      "errores": 0,
+      "errores_porcentaje": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "p99_ms": null,
+      "instancias": {}
+    }
+  ],
+  "eventos": [
+    {
+      "fase": "reposo",
+      "inicio": 1796668406.7316236
+    },
+    {
+      "fase": "dos_replicas",
+      "inicio": 1796668426.8480499
+    },
+    {
+      "fase": "escalado",
+      "inicio": 1796668486.8411505
+    },
+    {
+      "fase": "fallo",
+      "inicio": 1796668576.9447243
+    },
+    {
+      "fase": "descenso",
+      "inicio": 1796668652.799822
+    }
+  ],
+  "respaldo_previo": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T18:33:21.273851+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T183321273851Z.sql",
+    "sha256": "219f41c2128d78c21b63b856548f493bfeb19d9d475b1fef1234f6c0a09ca4ce",
+    "bytes": 15612,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "matricula": {
+    "id": 74,
+    "alumno_id": 73,
+    "curso_id": 1,
+    "fecha": "2026-12-07T18:33:25.972722Z",
+    "estado": "ACTIVA",
+    "alumno_nombre": "Elena Rojas Salazar",
+    "alumno_email": "elena.20261207t183318730499z@example.com",
+    "curso_codigo": "INV-001",
+    "curso_nombre": "Investigación científica"
+  },
+  "duplicados_iniciales": {
+    "creada": 1,
+    "rechazadas": 7
+  },
+  "fallo": {
+    "pod": "matriculas-67c9f497b5-6kgc4",
+    "uid": "a2de992f-32be-4f1a-bf4f-ccd154caae79",
+    "inicio": 1796668590.8962963,
+    "tipo": "eliminacion_forzada_pod_sin_estado",
+    "fin": 1796668607.5646026,
+    "segundos": 16.668306350708008,
+    "pods_finales": [
+      {
+        "nombre": "matriculas-67c9f497b5-jt5fp",
+        "uid": "1baec7f2-2707-4d92-901e-92775ce0dc81",
+        "listo": true,
+        "contenedores": [
+          {
+            "allocatedResources": {
+              "cpu": "100m",
+              "memory": "96Mi"
+            },
+            "containerID": "containerd://c6ee0e3e3fbe50cbb08fb35630604d25e79c30af1b7b5ecc1b705007378e907c",
+            "image": "docker.io/library/inudi-matriculas-api:0.6.0",
+            "imageID": "sha256:09c6b3954efbcf0d4a7f7fae8129f25e7b4fcd37f8e8988b2ee51e9da219b5af",
+            "lastState": {},
+            "name": "api",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "memory": "192Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "96Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": true,
+            "state": {
+              "running": {
+                "startedAt": "2026-12-07T17:15:15Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 1000,
+                "supplementalGroups": [
+                  1000
+                ],
+                "uid": 1000
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/datos/logs",
+                "name": "logs"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nombre": "matriculas-67c9f497b5-svbc5",
+        "uid": "463859cc-0bb6-4dc3-9068-29d2f4d3d8cb",
+        "listo": true,
+        "contenedores": [
+          {
+            "allocatedResources": {
+              "cpu": "100m",
+              "memory": "96Mi"
+            },
+            "containerID": "containerd://29593c5e088a98452e1b7593669b13aea1e35ac0549dc43d22ea806474cdcc82",
+            "image": "docker.io/library/inudi-matriculas-api:0.6.0",
+            "imageID": "sha256:09c6b3954efbcf0d4a7f7fae8129f25e7b4fcd37f8e8988b2ee51e9da219b5af",
+            "lastState": {},
+            "name": "api",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "memory": "192Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "96Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": true,
+            "state": {
+              "running": {
+                "startedAt": "2026-12-07T17:15:03Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 1000,
+                "supplementalGroups": [
+                  1000
+                ],
+                "uid": 1000
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/datos/logs",
+                "name": "logs"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nombre": "matriculas-67c9f497b5-ws5jx",
+        "uid": "3609f1cd-e898-463d-a306-9ed54682ce8c",
+        "listo": true,
+        "contenedores": [
+          {
+            "allocatedResources": {
+              "cpu": "100m",
+              "memory": "96Mi"
+            },
+            "containerID": "containerd://98af73b9a67d312db847f5d090236fe6bdda95ac5087961fa6c084b794d39bb6",
+            "image": "docker.io/library/inudi-matriculas-api:0.6.0",
+            "imageID": "sha256:09c6b3954efbcf0d4a7f7fae8129f25e7b4fcd37f8e8988b2ee51e9da219b5af",
+            "lastState": {},
+            "name": "api",
+            "ready": true,
+            "resources": {
+              "limits": {
+                "cpu": "400m",
+                "memory": "192Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "96Mi"
+              }
+            },
+            "restartCount": 0,
+            "started": true,
+            "state": {
+              "running": {
+                "startedAt": "2026-12-07T18:36:33Z"
+              }
+            },
+            "user": {
+              "linux": {
+                "gid": 1000,
+                "supplementalGroups": [
+                  1000
+                ],
+                "uid": 1000
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/datos/logs",
+                "name": "logs"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "datos_secuencias_iguales": true
+  },
+  "escalado": [
+    {
+      "fecha_utc": "2026-12-07T18:35:04.628995+00:00",
+      "replicas": 2,
+      "windows_libre_mib": 1429.38,
+      "nodo_mib": 558.1,
+      "accion": "escalar",
+      "solicitudes_por_segundo": 12.134142276151744,
+      "destino": 3,
+      "motivo": "trafico_alto"
+    },
+    {
+      "fecha_utc": "2026-12-07T18:39:10.632614+00:00",
+      "replicas": 3,
+      "windows_libre_mib": 1415.16,
+      "nodo_mib": 644.7,
+      "accion": "escalar",
+      "solicitudes_por_segundo": 0.0,
+      "destino": 2,
+      "motivo": "trafico_bajo"
+    }
+  ],
+  "respaldo": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T18:39:51.326644+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T183951326644Z.sql",
+    "sha256": "3aca5bdf62d82a9664f7998202abdd21afe9c00b854bba8071ff6316724cbd5f",
+    "bytes": 15753,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "restauracion": {
+    "destino": "inudi_carga_20261207t183318730499z",
+    "archivo": "datos/respaldos/inudi-20261207T183951326644Z.sql",
+    "sha256": "3aca5bdf62d82a9664f7998202abdd21afe9c00b854bba8071ff6316724cbd5f"
+  },
+  "cinco_tablas_cuatro_secuencias_restauradas": true,
+  "duplicados_finales": 8,
+  "filas_finales": {
+    "cursos": 3,
+    "alumnos": 36,
+    "matriculas": 36,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "windows_libre_minima_mib": 448.32,
+  "nodo_maximo_mib": 646.4,
+  "errores_cierre": []
+}

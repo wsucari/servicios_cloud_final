@@ -10,7 +10,7 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 
 ## En qué paso vamos
 
-**Pasos 0 a 7 implementados y probados funcionalmente; siguiente: paso 8, carga/escalado/fallo.** [Seguimiento](MONITOREO_LOCAL.md): seis objetivos, diez paneles y restauración comprobados. Inspección visual/capturas pendientes por interrupción del acceso al navegador. El paso 6 comprobó [dos Workers con tareas, referencias independientes, caché, DAG, reporte y restauración](ANALITICA_Y_REPORTES.md). Spark opera con aplicación pausada por los recursos de esta PC. El paso 5 comprobó [dos réplicas, balanceo, aislamiento y sustitución de pod](../evidencias/kubernetes/verificacion-actual.json), restauración y 34 casos de API a través de Kubernetes. Se conserva la evidencia anterior. La sustitución básica no completa escalado/carga/dashboards del paso 8 ni demuestra viabilidad de toda la pila simultánea.
+**Pasos 0 a 8 probados en su alcance; siguiente: paso 9, diseño/comparación de infraestructura.** [Ensayo de carga y recuperación](PRUEBAS_CARGA_Y_RECUPERACION.md): 2700 lecturas, 2→3→2 automático, pod recuperado en 16.668 s y SQL restaurado. Capturas Docker y figuras guardadas; inspección visual Grafana pendiente. [Seguimiento](MONITOREO_LOCAL.md): seis objetivos, diez paneles y restauración comprobados. Inspección visual/capturas pendientes por interrupción del acceso al navegador. El paso 6 comprobó [dos Workers con tareas, referencias independientes, caché, DAG, reporte y restauración](ANALITICA_Y_REPORTES.md). Spark opera con aplicación pausada por los recursos de esta PC. El paso 5 comprobó [dos réplicas, balanceo, aislamiento y sustitución de pod](../evidencias/kubernetes/verificacion-actual.json), restauración y 34 casos de API a través de Kubernetes. Se conserva la evidencia anterior. La sustitución básica del paso 5 fue ampliada por el ensayo del paso 8; no demuestra viabilidad de toda la pila simultánea ni pérdida del host.
 
 | Paso | Trabajo | Estado | Resultado de salida |
 | --- | --- | --- | --- |
@@ -22,11 +22,11 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 | 5 | Kubernetes local | Hecho | K3s/k3d, dos réplicas, balanceo 18/12, aislamiento, datos conservados y pod repuesto automáticamente. |
 | 6 | Dataset, Spark y reportes | Hecho | Dos ejecutores con 240/159 tareas, 32 particiones en caché, referencias iguales, reporte, respaldo y restauración. |
 | 7 | Prometheus y Grafana locales | Implementado y probado por API | CPU/RAM, latencia, sonda e historial recuperado. Revisión visual/capturas pendientes. |
-| 8 | Escalabilidad y recuperación | Pendiente | Prueba de carga y recuperación automática documentadas. |
+| 8 | Escalabilidad y recuperación | Probado con alcance local acotado | 12 solicitudes/s, 2700 lecturas, controlador Prometheus 2→3→2, fallo de pod y recuperación; SQL y capturas conservados. |
 | 9 | Diseño del data center y comparación | Pendiente | Cálculos físicos y comparación teórica con nube. |
 | 10 | Informe, presentación y sustentación | Pendiente | Entregables y demostración integrados. |
 
-Los pasos 0 a 7 implementados no significan que toda la rúbrica esté cubierta: faltan revisión visual/capturas de seguimiento, escalado, pruebas integradas y entregables. No se asigna un porcentaje de avance sin un criterio acordado.
+Los pasos 0 a 8 probados no cubren toda la rúbrica: faltan inspección visual Grafana, diseño/comparación empresarial y entregables, además de la brecha cloud declarada. No se asigna un porcentaje de avance sin un criterio acordado.
 
 ## Paso 0. Preparación y documentación - hecho
 
@@ -94,7 +94,7 @@ No está comprobado que Kubernetes, Spark y monitoreo quepan simultáneamente. W
 
 Criterio de salida: réplicas atendiendo detrás de una entrada estable en local. Varios nodos contenedorizados en una sola PC comparten el mismo punto de fallo físico; no demuestran continuidad ante la pérdida de esa PC.
 
-Uso y límites en [Kubernetes local](KUBERNETES_LOCAL.md). No hay todavía HPA, Prometheus/Grafana o carga dimensionada; R09 queda parcial y el paso 8 sigue pendiente como conjunto.
+Uso y límites en [Kubernetes local](KUBERNETES_LOCAL.md). No se instaló HPA. Prometheus/Grafana y carga/escalado/fallo están probados después en los pasos 7/8; consultar sus alcances y límites.
 
 ## Paso 6. Datos, Spark y reportes - hecho
 
@@ -119,14 +119,14 @@ Criterio de salida verificado: trabajo distribuido y resultados contrastados con
 
 TSDB con muestras, seis objetivos y diez paneles aprovisionados. Consulta real desde Grafana y recuperación del historial/panel comprobadas. [Evidencias y límites](MONITOREO_LOCAL.md). Inspección visual y capturas pendientes: la herramienta de navegador detuvo el acceso.
 
-## Paso 8. Carga, escalabilidad y fallo controlado
+## Paso 8. Carga, escalabilidad y fallo controlado - probado
 
-- [ ] Definir carga, duración, métricas, umbrales y criterios de éxito antes de ensayar.
-- [ ] Implementar la política de escalado elegida según la capacidad disponible y observar su actuación.
-- [ ] Registrar comportamiento sin carga y con carga: réplicas, latencia, errores y recursos.
-- [ ] Detener una réplica de aplicación o un Worker y observar recuperación automática.
-- [ ] Medir el tiempo de recuperación y verificar integridad de matrículas/resultados.
-- [ ] Guardar evidencia antes/durante/después y documentar fallos, correcciones y límites.
+- [x] Definir carga, duración, métricas, umbrales y criterios de éxito antes de ensayar.
+- [x] Implementar la política de escalado elegida según la capacidad disponible y observar su actuación.
+- [x] Registrar comportamiento sin carga y con carga: réplicas, latencia, errores y recursos.
+- [x] Detener una réplica de aplicación o un Worker y observar recuperación automática.
+- [x] Medir el tiempo de recuperación y verificar integridad de matrículas/resultados.
+- [x] Guardar evidencia antes/durante/después y documentar fallos, correcciones y límites.
 
 La primera prueba propuesta es sobre una réplica de aplicación; la caída de un Worker también puede ensayarse dentro de esta PC. Todos comparten el mismo equipo físico: no se demostrará continuidad ante el apagado de la PC ni se atribuirá ese resultado a las pruebas de procesos o contenedores.
 

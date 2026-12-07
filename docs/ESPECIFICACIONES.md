@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Documento interno de alcance. Pasos 0 a 7: pantallas/API con dos réplicas Kubernetes, base principal conservada y analítica por lotes con reportes. El estado probado se detalla en [Analítica y reportes](ANALITICA_Y_REPORTES.md). Actualización: 2026-12-07, America/Lima; todo en esta única PC.
+Documento interno de alcance. Pasos 0 a 8: pantallas/API con dos réplicas Kubernetes, base principal conservada y analítica por lotes con reportes. El estado probado se detalla en [Analítica y reportes](ANALITICA_Y_REPORTES.md). Actualización: 2026-12-07, America/Lima; todo en esta única PC.
 
 ## Caso empresarial
 
@@ -79,9 +79,13 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`. La matrícu
 1. Completar revisión visual/capturas de seguimiento; monitoreo ya está implementado y probado por API, con recursos medidos.
 2. Comprobar capacidad de la pila futura: medición actual 7.83 GiB físicos y 3.74 GiB en Docker, con memoria libre de Windows ajustada; ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 3. Dimensionar la integración futura sobre el piloto K3s/k3d ya probado; modos Kubernetes, Compose, recuperación y reposo documentados en [Kubernetes local](KUBERNETES_LOCAL.md).
-4. Fijar métricas de éxito y alcance del ensayo integrado de carga, escalado y fallo controlado; el escenario analítico no sustituye esa prueba.
+4. Preparar diseño/comparación empresarial con fuentes y supuestos; carga/escalado/fallo ya cuentan con protocolo y resultados verificables.
 5. Definir integrantes y fecha calendario de entrega según la programación del curso.
 
 ## Seguimiento operativo
 
-Solicitudes, respuesta, latencia, CPU/RAM por réplica y comprobación de disponibilidad. Prometheus conserva series y Grafana tiene diez paneles con consulta validada por API. Exportación íntegra y recuperación independiente del historial/panel comprobadas. [Alcance y límites](MONITOREO_LOCAL.md); no completa carga/escalado/fallo del paso 8.
+Solicitudes, respuesta, latencia, CPU/RAM por réplica y comprobación de disponibilidad. Prometheus conserva series y Grafana tiene diez paneles con consulta validada por API. Exportación íntegra y recuperación independiente del historial/panel comprobadas. [Alcance y límites](MONITOREO_LOCAL.md); el paso 8 posterior comprobó carga/escalado/fallo dentro de los límites de esta PC.
+
+## Carga y recuperación comprobadas
+
+[Protocolo y resultados](PRUEBAS_CARGA_Y_RECUPERACION.md): 2700 lecturas a 12/s, sin errores, p95 47/47/63 ms; controlador temporal Prometheus entre dos y tres réplicas, pod repuesto en 16.668 s, datos/secuencias preservados y SQL restaurado. Un alumno/matrícula ficticios añadidos y conservados: 36 de cada uno. Reporte analítico mantiene su corte anterior. No implica HPA permanente ni continuidad ante pérdida del host.

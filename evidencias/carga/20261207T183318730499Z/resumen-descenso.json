@@ -1,0 +1,14 @@
+{
+  "nombre": "descenso",
+  "inicio": 1796668652.799822,
+  "fin": 1796668787.8347805,
+  "duracion_programada": 135,
+  "rps_objetivo": 0,
+  "solicitudes": 0,
+  "errores": 0,
+  "errores_porcentaje": 0,
+  "p50_ms": null,
+  "p95_ms": null,
+  "p99_ms": null,
+  "instancias": {}
+}

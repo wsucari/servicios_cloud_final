@@ -1,0 +1,34 @@
+{
+  "FechaUtc": "2026-12-07T18:35:00.9468839Z",
+  "Aplicacion": "Brave",
+  "ProcesosCerrados": [
+    2596,
+    3068,
+    3940,
+    4920,
+    6024,
+    6532,
+    6936,
+    11668,
+    12604,
+    13644,
+    17444,
+    19872,
+    22268,
+    22516,
+    24256,
+    26680,
+    26916
+  ],
+  "WindowsLibreAntesMiB": 574.18,
+  "WindowsLibreDespuesMiB": 1100.41,
+  "Autorizacion": "Solicitud del usuario de cerrar aplicaciones/procesos no usados en el proyecto",
+  "EstadoEnsayo": {
+    "fecha_utc": "2026-12-07T13:34:59.493214-05:00",
+    "fase": "escalado",
+    "deseadas": 2,
+    "listas": 2,
+    "windows_libre_mib": 651.21,
+    "nodo_mib": 558.6
+  }
+}

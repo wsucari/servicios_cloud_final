@@ -82,6 +82,8 @@
 
 4.14. Seguimiento de servicios: indicadores, alcance de CPU/RAM, retención, consumo observado, consultas y restauración del historial.
 
+4.15. Carga y adaptación de réplicas: protocolo, solicitudes, latencia, errores, recursos, fallo controlado, recuperación de pods e integridad/restauración de datos.
+
 ## 5. Conclusiones y recomendaciones técnicas
 
 5.1. Cumplimiento comprobado de objetivos/requisitos, adaptaciones y brechas de alcance.

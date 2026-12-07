@@ -1,0 +1,158 @@
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+{"formato": 1, "fecha_utc": "2026-12-07T18:52:25.921954+00:00", "archivo": "datos/respaldos/inudi-20261207T185225921954Z.sql", "sha256": "b138a50571a69270c3fecb1d08cbf8323bfd43cda3f13d5ca9266b3d383f94a0", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-07T18:52:27.462038+00:00", "archivo": "datos/respaldos/inudi-20261207T185227462038Z.sql", "sha256": "8ee53cc4b93637dccd3fb34909d300a0aee16b4a8185b6732c939053843913c9", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"fecha_utc": "2026-12-07T18:52:35.273942+00:00", "directorio": "datos/respaldos/monitoreo/20261207T185229923358Z", "resultado": {"archivos": 8, "bytes_comprimidos": 2129437, "sha256": "47b07bf9ade92098f4eafcc0882acd9b09a021a1a211d3e400bd3d4b5824277f"}, "consistente_servicios_detenidos": true}
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk
+warning: in the working copy of 'datos/respaldos/monitoreo/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/datasets/prueba-carga-20261207T183318730499Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183128422204Z/datos-originales.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183128422204Z/parametros.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183128422204Z/resultado.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/controlador.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/datos-antes-fallo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/datos-finales.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/datos-originales.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/figuras/comportamiento-servicios.svg', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/figuras/cpu-del-nodo.svg', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/figuras/respuestas-y-latencia.svg', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/http.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/muestras.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/parametros.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/prometheus-cpu.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/prometheus-p95.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/prometheus-ram.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/prometheus-replicas.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/prometheus-sonda.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/prometheus-trafico.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/resultado.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/resumen-descenso.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/resumen-dos_replicas.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/resumen-escalado.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/resumen-fallo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/20261207T183318730499Z/resumen-reposo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/estado-ensayo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/liberacion-memoria.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/carga/resultado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T183128412761Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T183318720318Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T185226598060Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T185229378077Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T183128412761Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T183318720318Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T185226598060Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-08-ensayo-perfil-reducido.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-08-ensayo.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-08-figuras-config-portable.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-08-figuras.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-08-preparacion-git.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/graficos/matplotlib/fontlist-v390.json', CRLF will be replaced by LF the next time Git touches it
+Archivos locales del proyecto: 581
+Archivos incluidos en el indice Git: 581
+Tamano local total: 160.54 MiB
+Correcto: todos los archivos locales estan incluidos en Git. Falta commit/push si hay cambios pendientes.
+M  AGENTS.md
+M  README.md
+A  config/pruebas/carga.json
+A  config/pruebas/requirements-graficos.txt
+M  datos/README.md
+A  datos/datasets/prueba-carga-20261207T183318730499Z.json
+A  datos/logs/kubernetes/matriculas-67c9f497b5-6kgc4.jsonl
+M  datos/logs/kubernetes/matriculas-67c9f497b5-jt5fp.jsonl
+M  datos/logs/kubernetes/matriculas-67c9f497b5-svbc5.jsonl
+A  datos/logs/kubernetes/matriculas-67c9f497b5-ws5jx.jsonl
+A  datos/respaldos/inudi-20261207T183131047304Z.sql
+A  datos/respaldos/inudi-20261207T183135619672Z.sql
+A  datos/respaldos/inudi-20261207T183321273851Z.sql
+A  datos/respaldos/inudi-20261207T183951326644Z.sql
+A  datos/respaldos/inudi-20261207T183958174139Z.sql
+A  datos/respaldos/inudi-20261207T185225921954Z.sql
+A  datos/respaldos/inudi-20261207T185227462038Z.sql
+A  datos/respaldos/monitoreo/20261207T185229923358Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T185229923358Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T185229923358Z/monitoreo.tar.gz
+M  datos/respaldos/monitoreo/ultimo.json
+M  datos/respaldos/ultimo.json
+M  docs/ARQUITECTURA.md
+M  docs/BITACORA.md
+M  docs/CONFIGURACION.md
+M  docs/DECISIONES.md
+M  docs/ESPECIFICACIONES.md
+M  docs/INDICE_INFORME.md
+M  docs/MONITOREO_LOCAL.md
+M  docs/PLAN_DE_TRABAJO.md
+A  docs/PROTOCOLO_CARGA_Y_FALLO.md
+A  docs/PRUEBAS_CARGA_Y_RECUPERACION.md
+M  docs/REQUISITOS_Y_RUBRICA.md
+M  evidencias/README.md
+A  evidencias/carga/20261207T183128422204Z/datos-originales.json
+A  evidencias/carga/20261207T183128422204Z/parametros.json
+A  evidencias/carga/20261207T183128422204Z/protocolo.md
+A  evidencias/carga/20261207T183128422204Z/resultado.json
+A  evidencias/carga/20261207T183318730499Z/controlador.jsonl
+A  evidencias/carga/20261207T183318730499Z/datos-antes-fallo.json
+A  evidencias/carga/20261207T183318730499Z/datos-finales.json
+A  evidencias/carga/20261207T183318730499Z/datos-originales.json
+A  evidencias/carga/20261207T183318730499Z/figuras/comportamiento-servicios.png
+A  evidencias/carga/20261207T183318730499Z/figuras/comportamiento-servicios.svg
+A  evidencias/carga/20261207T183318730499Z/figuras/cpu-del-nodo.png
+A  evidencias/carga/20261207T183318730499Z/figuras/cpu-del-nodo.svg
+A  evidencias/carga/20261207T183318730499Z/figuras/respuestas-y-latencia.png
+A  evidencias/carga/20261207T183318730499Z/figuras/respuestas-y-latencia.svg
+A  evidencias/carga/20261207T183318730499Z/http.jsonl
+A  evidencias/carga/20261207T183318730499Z/log-antes-escalar-matriculas-67c9f497b5-jt5fp.txt
+A  evidencias/carga/20261207T183318730499Z/log-antes-escalar-matriculas-67c9f497b5-svbc5.txt
+A  evidencias/carga/20261207T183318730499Z/log-antes-escalar-matriculas-67c9f497b5-ws5jx.txt
+A  evidencias/carga/20261207T183318730499Z/log-pod-interrumpido-matriculas-67c9f497b5-6kgc4.txt
+A  evidencias/carga/20261207T183318730499Z/muestras.jsonl
+A  evidencias/carga/20261207T183318730499Z/parametros.json
+A  evidencias/carga/20261207T183318730499Z/prometheus-cpu.json
+A  evidencias/carga/20261207T183318730499Z/prometheus-p95.json
+A  evidencias/carga/20261207T183318730499Z/prometheus-ram.json
+A  evidencias/carga/20261207T183318730499Z/prometheus-replicas.json
+A  evidencias/carga/20261207T183318730499Z/prometheus-sonda.json
+A  evidencias/carga/20261207T183318730499Z/prometheus-trafico.json
+A  evidencias/carga/20261207T183318730499Z/protocolo.md
+A  evidencias/carga/20261207T183318730499Z/resultado.json
+A  evidencias/carga/20261207T183318730499Z/resumen-descenso.json
+A  evidencias/carga/20261207T183318730499Z/resumen-dos_replicas.json
+A  evidencias/carga/20261207T183318730499Z/resumen-escalado.json
+A  evidencias/carga/20261207T183318730499Z/resumen-fallo.json
+A  evidencias/carga/20261207T183318730499Z/resumen-reposo.json
+A  evidencias/carga/20261207T183318730499Z/resumen-tecnico.json
+A  evidencias/carga/capturas/01-estado-inicial.jpg
+A  evidencias/carga/capturas/02-carga-escalado.jpg
+A  evidencias/carga/capturas/03-trafico-y-recuperacion.jpg
+A  evidencias/carga/capturas/04-estadisticas-del-nodo.jpg
+A  evidencias/carga/capturas/05-estadisticas-verificadas-del-nodo.jpg
+A  evidencias/carga/capturas/06-recursos-despues-de-la-prueba.jpg
+A  evidencias/carga/estado-ensayo.json
+A  evidencias/carga/indice-figuras.json
+A  evidencias/carga/liberacion-memoria.json
+A  evidencias/carga/resultado-actual.json
+A  evidencias/kubernetes/comandos-20261207T183128412761Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T183318720318Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T185226598060Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T185229378077Z.jsonl
+A  evidencias/kubernetes/estado-20261207T183128412761Z.json
+A  evidencias/kubernetes/estado-20261207T183318720318Z.json
+A  evidencias/kubernetes/estado-20261207T185226598060Z.json
+M  evidencias/kubernetes/estado-actual.json
+A  evidencias/kubernetes/eventos-20261207T183128412761Z.txt
+A  evidencias/kubernetes/eventos-20261207T183318720318Z.txt
+A  evidencias/kubernetes/eventos-20261207T185226598060Z.txt
+A  evidencias/local/etapa-08-ensayo-perfil-reducido.txt
+A  evidencias/local/etapa-08-ensayo.txt
+A  evidencias/local/etapa-08-figuras-config-portable.txt
+A  evidencias/local/etapa-08-figuras.txt
+AM evidencias/local/etapa-08-preparacion-git.txt
+M  infraestructura/README.md
+M  scripts/README.md
+A  scripts/escalado_local.py
+A  scripts/graficar_pruebas.py
+A  scripts/probar_carga_local.py
+M  sistema/README.md
+A  tmp/graficos/matplotlib/fontlist-v390.json
+Preparacion terminada. No se creo commit ni se subieron cambios.

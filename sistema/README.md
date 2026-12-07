@@ -2,7 +2,7 @@
 
 El prototipo de [Especificaciones](../docs/ESPECIFICACIONES.md) se construye por etapas. La base actual es Python/FastAPI y PostgreSQL en Docker Compose; las pantallas son HTML/CSS/JavaScript locales. La guía no obliga a usar un framework web particular: ver [Tecnología y lineamientos](../docs/TECNOLOGIA_Y_LINEAMIENTOS.md).
 
-Decisión del 2026-12-07: todo en esta PC, sin hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. Pasos 0 a 7 probados funcionalmente; sigue carga/escalado/fallo. Ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
+Decisión del 2026-12-07: todo en esta PC, sin hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. Pasos 0 a 8 probados en su alcance; siguen diseño/comparación y entregables. Ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
 
 ## Qué funciona ahora
 
@@ -38,8 +38,10 @@ El verificador conserva datos ficticios y prueba duplicados secuenciales/concurr
 
 ## Siguiente etapa
 
-Continúa el paso 8: carga/escalado/fallo; seguimiento probado por API y revisión visual pendiente. [Spark y reportes](../docs/ANALITICA_Y_REPORTES.md) ya están probados con aplicación pausada durante el cálculo. La pila simultánea de Kubernetes, Spark y monitoreo todavía no está validada. Operación, comandos para volver a Compose y pruebas en [Kubernetes local](../docs/KUBERNETES_LOCAL.md).
+Paso 8 probado: carga/escalado/fallo; seguimiento probado por API y revisión visual pendiente. [Spark y reportes](../docs/ANALITICA_Y_REPORTES.md) ya están probados con aplicación pausada durante el cálculo. La pila simultánea de Kubernetes, Spark y monitoreo todavía no está validada. Operación, comandos para volver a Compose y pruebas en [Kubernetes local](../docs/KUBERNETES_LOCAL.md).
 
 Para recalcular reportes: `python -B scripts/procesar_analitica.py`; después `python -B scripts/verificar_analitica.py`. Código de exportación/PySpark en `analitica/`; entradas/salidas/eventos en `datos/analitica/`. Las notas del desarrollo se conservan en documentación interna: [presentación](../docs/NORMAS_PRESENTACION.md).
 
-Paso 7: instrumentación Prometheus en puerto interno 9000 por API, sin añadir notas/metadatos a las pantallas. [Seguimiento](../docs/MONITOREO_LOCAL.md) de seis objetivos y diez paneles, consulta real y recuperación verificadas por API; inspección visual pendiente. Continúa paso 8. No hubo cambios de datos de negocio.
+Paso 7: instrumentación Prometheus en puerto interno 9000 por API, sin añadir notas/metadatos a las pantallas. [Seguimiento](../docs/MONITOREO_LOCAL.md) de seis objetivos y diez paneles, consulta real y recuperación verificadas por API; inspección visual pendiente. El paso 7 no cambió datos de negocio. En el paso 8 se conservó un alumno/matrícula adicional y se probaron carga/escalado/fallo.
+
+[Carga, escalado y recuperación](../docs/PRUEBAS_CARGA_Y_RECUPERACION.md): `python -B scripts/probar_carga_local.py`. Conserva un alumno/matrícula nuevos y elimina de forma controlada un pod, con restauración SQL y evidencias. El modo normal queda en dos réplicas; el controlador no permanece residente. Figuras y capturas disponibles para el informe.

@@ -4,11 +4,11 @@ Fuente principal: [Guía y especificaciones del proyecto final](../Proyecto_Fina
 
 ## Matriz de cumplimiento
 
-Estado: pasos 0 a 7 implementados: pantallas, integridad, recuperación, Kubernetes, Spark/reportes y monitoreo probado por API. Faltan revisión visual/capturas de seguimiento, escalado, pruebas integradas y entregables. La matriz distingue evidencias ejecutadas y pendientes; la aceptación académica de la adaptación local sigue sin comprobarse.
+Estado: pasos 0 a 8 probados en su alcance: pantallas, integridad, recuperación, Kubernetes, Spark/reportes, seguimiento por API y carga/escalado/fallo. Capturas Docker/figuras disponibles; inspección visual Grafana, diseño/comparación y entregables pendientes. La matriz distingue evidencias ejecutadas y pendientes; la aceptación académica de la adaptación local sigue sin comprobarse.
 
 ## Adaptación acordada el 2026-12-07
 
-El paso 5 añadió [Kubernetes probado](../evidencias/kubernetes/verificacion-actual.json): dos réplicas, balanceo 18/12 en 30 consultas, políticas de red, sondas y reposición automática de un pod, con datos/SQL conservados. Se midieron [recursos](../evidencias/kubernetes/recursos.json). Esto cubre R04; R09 queda parcial hasta integrar las pruebas completas, métricas y condiciones del paso 8.
+El paso 5 añadió [Kubernetes probado](../evidencias/kubernetes/verificacion-actual.json): dos réplicas, balanceo 18/12 en 30 consultas, políticas de red, sondas y reposición automática de un pod, con datos/SQL conservados. Se midieron [recursos](../evidencias/kubernetes/recursos.json). Esto cubre R04; posteriormente el [paso 8](PRUEBAS_CARGA_Y_RECUPERACION.md) comprobó carga, escalado y fallo con métricas para R08/R09.
 
 El paso 4 comprobó [recursos](../evidencias/local/etapa-04-recursos.json), aislamiento y [recuperación manual en contenedores/volumen nuevos](../evidencias/local/etapa-04-recuperacion.json). Se conservó intacto el principal. No completa R09 de recuperación automática ni demuestra que la pila futura quepa simultáneamente; ver [alcance y límites del ensayo](RECURSOS_Y_RECUPERACION_LOCAL.md).
 
@@ -37,8 +37,8 @@ La matriz siguiente mantiene los requisitos originales y diferencia las brechas 
 | R05 | Clúster de procesamiento distribuido para transacciones o logs | [Dos Workers con 240/159 tareas](ANALITICA_Y_REPORTES.md); corte operativo y carga generada separados; resultados iguales a referencia y reporte API/UI. | Probado en esta PC |
 | R06 | Evidenciar ejecución, DAG y cómputo in-memory | [REST, eventos, DAG y recursos](../evidencias/analitica/ejecucion-actual.json): 68 etapas enviadas, 32 trabajos, 32 particiones en caché MEMORY_ONLY, 4 685 086 bytes y cero caché en disco; planes/linaje guardados. | Probado; interfaces técnicas no publicadas en el producto |
 | R07 | Monitoreo mediante TSDB y dashboards de CPU, RAM, latencia y disponibilidad | [Seis objetivos y diez paneles](MONITOREO_LOCAL.md); CPU/RAM por réplica, p95, sonda, consulta Grafana y restauración histórica iguales. | Implementado y probado por API; inspección visual/capturas pendientes |
-| R08 | Políticas de escalabilidad y demostración de escalado | Política elegida, carga aplicada y registro de adaptación de recursos. | Pendiente |
-| R09 | Fallo controlado de Worker o réplica con recuperación automática | Pod sin estado eliminado y repuesto en 8.622 s observados; diez lecturas HTTP 200 y filas/secuencias iguales. Faltan integración con monitoreo, carga y escenario final del paso 8. | Parcial |
+| R08 | Políticas de escalabilidad y demostración de escalado | [Controlador Prometheus 2→3→2](PRUEBAS_CARGA_Y_RECUPERACION.md), umbrales previos, recursos y métricas; no HPA, activo solo durante su ejecución. | Probado en esta PC; política acotada |
+| R09 | Fallo controlado de Worker o réplica con recuperación automática | [Pod eliminado y recuperado en 16.668 s](../evidencias/carga/resultado-actual.json), con 200 lecturas HTTP 200 durante la recuperación; snapshot intacto, SQL restaurado y métricas conservadas. | Probado para pod en un host; no pérdida física ni Worker Spark |
 | R10 | Dimensionar data center: red, energía/UPS, climatización, cómputo y almacenamiento | Cálculos, supuestos, capacidades, equipos y esquema físico. | Pendiente |
 | R11 | Comparación técnica y económica de solución física y nube | Matriz teórica con capacidades comparables, costos, periodo y fuentes; sin despliegue externo. | Pendiente |
 | R12 | Informe técnico completo | PDF o DOCX con la estructura indicada en [Índice del informe](INDICE_INFORME.md). | Pendiente |

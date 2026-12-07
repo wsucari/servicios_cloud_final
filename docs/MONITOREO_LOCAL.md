@@ -87,8 +87,10 @@ Respaldo probado: `20261207T171229868148Z`, SHA-256 `a6a56552088f747aef1bb2ffa7b
 
 ## Alcance y siguiente trabajo
 
-R07 comprobado dentro de esta PC. Continúa paso 8: carga con criterios previos, escalado y fallo controlado con métricas. Las 60 consultas solo validan instrumentación; no son una prueba de capacidad. No hay alertas, escalado automático ni continuidad ante pérdida física de la PC implementados por este paso. La diferencia frente al despliegue cloud original sigue declarada en la [matriz](REQUISITOS_Y_RUBRICA.md).
+R07 comprobado dentro de esta PC. El [paso 8](PRUEBAS_CARGA_Y_RECUPERACION.md) comprobó después carga, escalado y fallo con criterios previos y métricas. Las 60 consultas solo validan instrumentación; no son una prueba de capacidad. No hay alertas, escalado automático ni continuidad ante pérdida física de la PC implementados por este paso. La diferencia frente al despliegue cloud original sigue declarada en la [matriz](REQUISITOS_Y_RUBRICA.md).
 
 Referencias: [configuración de Prometheus](https://prometheus.io/docs/prometheus/latest/configuration/configuration/), [almacenamiento](https://prometheus.io/docs/prometheus/latest/storage/), [configuración Grafana](https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/), [respaldo Grafana](https://grafana.com/docs/grafana/latest/administration/back-up-grafana/) y [acceso de lectura/versiones](https://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/).
 
 La [parada/reanudación integrada](../evidencias/local/etapa-07-cierre-reinicio.txt) terminó correctamente. La [revisión visual](../evidencias/monitoreo/revision-visual.json) quedó pendiente: navegador integrado no disponible y control nativo detenido al no poder determinar con certeza la URL de Chrome. No se realizaron acciones UI posteriores ni se afirma contar con capturas del panel.
+
+En el ensayo del paso 8 se pausó únicamente Grafana para disponer de memoria; Prometheus/Blackbox continuaron y Grafana se reanudó después. Su scrape inactivo durante la pausa es intencional. Hay capturas reales Docker y gráficos de mediciones; inspección visual/capturas Grafana siguen pendientes por la limitación de control del navegador.

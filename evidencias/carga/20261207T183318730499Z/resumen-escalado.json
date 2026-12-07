@@ -1,0 +1,18 @@
+{
+  "nombre": "escalado",
+  "inicio": 1796668486.8411505,
+  "fin": 1796668576.943689,
+  "duracion_programada": 90,
+  "rps_objetivo": 12,
+  "solicitudes": 1080,
+  "errores": 0,
+  "errores_porcentaje": 0.0,
+  "p50_ms": 30.999999959021807,
+  "p95_ms": 47.0000000204891,
+  "p99_ms": 62.999999965541065,
+  "instancias": {
+    "matriculas-67c9f497b5-jt5fp": 422,
+    "matriculas-67c9f497b5-svbc5": 414,
+    "matriculas-67c9f497b5-6kgc4": 244
+  }
+}

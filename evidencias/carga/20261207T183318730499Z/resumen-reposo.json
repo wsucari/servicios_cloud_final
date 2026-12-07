@@ -1,0 +1,14 @@
+{
+  "nombre": "reposo",
+  "inicio": 1796668406.7316236,
+  "fin": 1796668426.8480499,
+  "duracion_programada": 20,
+  "rps_objetivo": 0,
+  "solicitudes": 0,
+  "errores": 0,
+  "errores_porcentaje": 0,
+  "p50_ms": null,
+  "p95_ms": null,
+  "p99_ms": null,
+  "instancias": {}
+}

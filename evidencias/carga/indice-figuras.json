@@ -1,0 +1,63 @@
+{
+  "figuras": [
+    "evidencias/carga/20261207T183318730499Z/figuras/comportamiento-servicios.png",
+    "evidencias/carga/20261207T183318730499Z/figuras/comportamiento-servicios.svg",
+    "evidencias/carga/20261207T183318730499Z/figuras/cpu-del-nodo.png",
+    "evidencias/carga/20261207T183318730499Z/figuras/cpu-del-nodo.svg",
+    "evidencias/carga/20261207T183318730499Z/figuras/respuestas-y-latencia.png",
+    "evidencias/carga/20261207T183318730499Z/figuras/respuestas-y-latencia.svg"
+  ],
+  "matplotlib": "3.10.3",
+  "origen": "evidencias/carga/20261207T183318730499Z",
+  "capturas_reales": [
+    {
+      "archivo": "evidencias/carga/capturas/01-estado-inicial.jpg",
+      "epoch_archivo": 1796667995.2060063,
+      "periodo_coincidente": [],
+      "nota": "Pantalla de Docker Desktop; no muestra directamente el numero de pods ni sustituye el registro de eventos."
+    },
+    {
+      "archivo": "evidencias/carga/capturas/02-carga-escalado.jpg",
+      "epoch_archivo": 1796668533.385517,
+      "periodo_coincidente": [
+        "Escalado"
+      ],
+      "nota": "Pantalla de Docker Desktop; no muestra directamente el numero de pods ni sustituye el registro de eventos."
+    },
+    {
+      "archivo": "evidencias/carga/capturas/03-trafico-y-recuperacion.jpg",
+      "epoch_archivo": 1796668607.2502038,
+      "periodo_coincidente": [
+        "Interrupción"
+      ],
+      "nota": "Pantalla de Docker Desktop; no muestra directamente el numero de pods ni sustituye el registro de eventos."
+    },
+    {
+      "archivo": "evidencias/carga/capturas/04-estadisticas-del-nodo.jpg",
+      "epoch_archivo": 1796668629.5232177,
+      "periodo_coincidente": [
+        "Interrupción"
+      ],
+      "nota": "Pantalla de Docker Desktop; no muestra directamente el numero de pods ni sustituye el registro de eventos."
+    },
+    {
+      "archivo": "evidencias/carga/capturas/05-estadisticas-verificadas-del-nodo.jpg",
+      "epoch_archivo": 1796668641.8184936,
+      "periodo_coincidente": [
+        "Interrupción"
+      ],
+      "nota": "Pantalla de Docker Desktop; no muestra directamente el numero de pods ni sustituye el registro de eventos."
+    },
+    {
+      "archivo": "evidencias/carga/capturas/06-recursos-despues-de-la-prueba.jpg",
+      "epoch_archivo": 1796668844.8711662,
+      "periodo_coincidente": [],
+      "nota": "Pantalla de Docker Desktop; no muestra directamente el numero de pods ni sustituye el registro de eventos."
+    }
+  ],
+  "limites": [
+    "Figuras generadas desde JSONL y resultados observados; no son capturas de Grafana.",
+    "La aplicacion Brave fue cerrada durante escalado por instruccion del usuario; no atribuir diferencias de latencia solamente al numero de replicas.",
+    "La captura 04 conserva el estado inicial de carga de las estadisticas; usar 05 para mostrar valores completos."
+  ]
+}

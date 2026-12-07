@@ -1,0 +1,11 @@
+{
+  "ejecucion": "20261207T183128422204Z",
+  "fecha_utc": "2026-12-07T18:31:28.424202+00:00",
+  "aprobado": false,
+  "directorio": "evidencias/carga/20261207T183128422204Z",
+  "protocolo_sha256": "e7f9372dcb630fff298b970d477b21ba3cc6bc027aeee59830ff178d87ed2886",
+  "fases": [],
+  "eventos": [],
+  "error": "AssertionError('Sin margen inicial para tres replicas.')",
+  "errores_cierre": []
+}

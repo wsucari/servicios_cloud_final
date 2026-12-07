@@ -1,0 +1,17 @@
+{
+  "nombre": "dos_replicas",
+  "inicio": 1796668426.8480499,
+  "fin": 1796668486.8401456,
+  "duracion_programada": 60,
+  "rps_objetivo": 12,
+  "solicitudes": 720,
+  "errores": 0,
+  "errores_porcentaje": 0.0,
+  "p50_ms": 30.999999959021807,
+  "p95_ms": 47.0000000204891,
+  "p99_ms": 61.99999991804361,
+  "instancias": {
+    "matriculas-67c9f497b5-svbc5": 369,
+    "matriculas-67c9f497b5-jt5fp": 351
+  }
+}

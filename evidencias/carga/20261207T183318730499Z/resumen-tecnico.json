@@ -1,0 +1,46 @@
+{
+  "ejecucion": "20261207T183318730499Z",
+  "solicitudes_carga": 2700,
+  "errores_carga": 0,
+  "lecturas_durante_recuperacion": 200,
+  "errores_durante_recuperacion": 0,
+  "muestras": 76,
+  "contenedores_min_mib": 690.486,
+  "contenedores_max_mib": 794.5139999999999,
+  "cpu_nodo_max_porcentaje": 132.09,
+  "apps_cerradas": {
+    "FechaUtc": "2026-12-07T18:35:00.9468839Z",
+    "Aplicacion": "Brave",
+    "ProcesosCerrados": [
+      2596,
+      3068,
+      3940,
+      4920,
+      6024,
+      6532,
+      6936,
+      11668,
+      12604,
+      13644,
+      17444,
+      19872,
+      22268,
+      22516,
+      24256,
+      26680,
+      26916
+    ],
+    "WindowsLibreAntesMiB": 574.18,
+    "WindowsLibreDespuesMiB": 1100.41,
+    "Autorizacion": "Solicitud del usuario de cerrar aplicaciones/procesos no usados en el proyecto",
+    "EstadoEnsayo": {
+      "fecha_utc": "2026-12-07T13:34:59.493214-05:00",
+      "fase": "escalado",
+      "deseadas": 2,
+      "listas": 2,
+      "windows_libre_mib": 651.21,
+      "nodo_mib": 558.6
+    }
+  },
+  "limite_causal": "Brave se cerro durante escalado; las diferencias de latencia entre periodos no se atribuyen exclusivamente al numero de replicas."
+}

@@ -1,0 +1,159 @@
+{
+  "alumno": {
+    "id": 73,
+    "nombres": "Elena",
+    "apellidos": "Rojas Salazar",
+    "email": "elena.20261207t183318730499z@example.com",
+    "fecha_registro": "2026-12-07T18:33:25.099981Z",
+    "activo": true
+  },
+  "matricula": {
+    "id": 74,
+    "alumno_id": 73,
+    "curso_id": 1,
+    "fecha": "2026-12-07T18:33:25.972722Z",
+    "estado": "ACTIVA",
+    "alumno_nombre": "Elena Rojas Salazar",
+    "alumno_email": "elena.20261207t183318730499z@example.com",
+    "curso_codigo": "INV-001",
+    "curso_nombre": "Investigación científica"
+  },
+  "registro_concurrente": [
+    [
+      {
+        "epoch": 1796668405.3859506,
+        "fecha_utc": "2026-12-07T18:33:25.385951+00:00",
+        "ruta": "/api/v1/matriculas",
+        "metodo": "POST",
+        "estado": 409,
+        "ms": 1344.0000000409782,
+        "instancia": "matriculas-67c9f497b5-jt5fp",
+        "error": null,
+        "bytes": 57
+      },
+      {
+        "detail": "El alumno ya está matriculado en este curso"
+      }
+    ],
+    [
+      {
+        "epoch": 1796668405.3864734,
+        "fecha_utc": "2026-12-07T18:33:25.386473+00:00",
+        "ruta": "/api/v1/matriculas",
+        "metodo": "POST",
+        "estado": 409,
+        "ms": 1327.999999979511,
+        "instancia": "matriculas-67c9f497b5-jt5fp",
+        "error": null,
+        "bytes": 57
+      },
+      {
+        "detail": "El alumno ya está matriculado en este curso"
+      }
+    ],
+    [
+      {
+        "epoch": 1796668405.386996,
+        "fecha_utc": "2026-12-07T18:33:25.386996+00:00",
+        "ruta": "/api/v1/matriculas",
+        "metodo": "POST",
+        "estado": 409,
+        "ms": 1297.000000020489,
+        "instancia": "matriculas-67c9f497b5-jt5fp",
+        "error": null,
+        "bytes": 57
+      },
+      {
+        "detail": "El alumno ya está matriculado en este curso"
+      }
+    ],
+    [
+      {
+        "epoch": 1796668405.386996,
+        "fecha_utc": "2026-12-07T18:33:25.386996+00:00",
+        "ruta": "/api/v1/matriculas",
+        "metodo": "POST",
+        "estado": 409,
+        "ms": 1327.999999979511,
+        "instancia": "matriculas-67c9f497b5-jt5fp",
+        "error": null,
+        "bytes": 57
+      },
+      {
+        "detail": "El alumno ya está matriculado en este curso"
+      }
+    ],
+    [
+      {
+        "epoch": 1796668405.3886116,
+        "fecha_utc": "2026-12-07T18:33:25.388612+00:00",
+        "ruta": "/api/v1/matriculas",
+        "metodo": "POST",
+        "estado": 409,
+        "ms": 1327.999999979511,
+        "instancia": "matriculas-67c9f497b5-jt5fp",
+        "error": null,
+        "bytes": 57
+      },
+      {
+        "detail": "El alumno ya está matriculado en este curso"
+      }
+    ],
+    [
+      {
+        "epoch": 1796668405.3897102,
+        "fecha_utc": "2026-12-07T18:33:25.389710+00:00",
+        "ruta": "/api/v1/matriculas",
+        "metodo": "POST",
+        "estado": 409,
+        "ms": 844.0000000409782,
+        "instancia": "matriculas-67c9f497b5-svbc5",
+        "error": null,
+        "bytes": 57
+      },
+      {
+        "detail": "El alumno ya está matriculado en este curso"
+      }
+    ],
+    [
+      {
+        "epoch": 1796668405.3902423,
+        "fecha_utc": "2026-12-07T18:33:25.390242+00:00",
+        "ruta": "/api/v1/matriculas",
+        "metodo": "POST",
+        "estado": 201,
+        "ms": 655.9999999590218,
+        "instancia": "matriculas-67c9f497b5-svbc5",
+        "error": null,
+        "bytes": 258
+      },
+      {
+        "id": 74,
+        "alumno_id": 73,
+        "curso_id": 1,
+        "fecha": "2026-12-07T18:33:25.972722Z",
+        "estado": "ACTIVA",
+        "alumno_nombre": "Elena Rojas Salazar",
+        "alumno_email": "elena.20261207t183318730499z@example.com",
+        "curso_codigo": "INV-001",
+        "curso_nombre": "Investigación científica"
+      }
+    ],
+    [
+      {
+        "epoch": 1796668405.3907902,
+        "fecha_utc": "2026-12-07T18:33:25.390790+00:00",
+        "ruta": "/api/v1/matriculas",
+        "metodo": "POST",
+        "estado": 409,
+        "ms": 1327.999999979511,
+        "instancia": "matriculas-67c9f497b5-jt5fp",
+        "error": null,
+        "bytes": 57
+      },
+      {
+        "detail": "El alumno ya está matriculado en este curso"
+      }
+    ]
+  ]
+}

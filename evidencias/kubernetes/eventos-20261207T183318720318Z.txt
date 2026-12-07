@@ -1,0 +1,20 @@
+LAST SEEN   TYPE      REASON              OBJECT                             MESSAGE
+4m52s       Normal    SuccessfulCreate    replicaset/matriculas-67c9f497b5   Created pod: matriculas-67c9f497b5-6kgc4
+4m52s       Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-67c9f497b5 from 2 to 3
+4m51s       Normal    Scheduled           pod/matriculas-67c9f497b5-6kgc4    Successfully assigned inudi/matriculas-67c9f497b5-6kgc4 to k3d-inudi-server-0
+4m50s       Normal    Pulled              pod/matriculas-67c9f497b5-6kgc4    Container image "inudi-matriculas-api:0.6.0" already present on machine and can be accessed by the pod
+4m50s       Normal    Created             pod/matriculas-67c9f497b5-6kgc4    Container created
+4m50s       Normal    Started             pod/matriculas-67c9f497b5-6kgc4    Container started
+4m45s       Warning   Unhealthy           pod/matriculas-67c9f497b5-6kgc4    Startup probe failed: Get "http://10.42.0.42:8000/health": dial tcp 10.42.0.42:8000: connect: connection refused
+3m26s       Normal    Killing             pod/matriculas-67c9f497b5-6kgc4    Stopping container api
+3m25s       Normal    Scheduled           pod/matriculas-67c9f497b5-ws5jx    Successfully assigned inudi/matriculas-67c9f497b5-ws5jx to k3d-inudi-server-0
+3m26s       Normal    SuccessfulCreate    replicaset/matriculas-67c9f497b5   Created pod: matriculas-67c9f497b5-ws5jx
+3m25s       Normal    Pulled              pod/matriculas-67c9f497b5-ws5jx    Container image "inudi-matriculas-api:0.6.0" already present on machine and can be accessed by the pod
+3m25s       Normal    Created             pod/matriculas-67c9f497b5-ws5jx    Container created
+3m24s       Normal    Started             pod/matriculas-67c9f497b5-ws5jx    Container started
+3m20s       Warning   Unhealthy           pod/matriculas-67c9f497b5-ws5jx    Startup probe failed: Get "http://10.42.0.43:8000/health": dial tcp 10.42.0.43:8000: connect: connection refused
+3m23s       Warning   FailedPreStopHook   pod/matriculas-67c9f497b5-6kgc4    PreStopHook failed
+46s         Normal    Killing             pod/matriculas-67c9f497b5-ws5jx    Stopping container api
+46s         Normal    SuccessfulDelete    replicaset/matriculas-67c9f497b5   Deleted pod: matriculas-67c9f497b5-ws5jx
+46s         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-67c9f497b5 from 3 to 2
+42s         Warning   Unhealthy           pod/matriculas-67c9f497b5-ws5jx    Readiness probe failed: Get "http://10.42.0.43:8000/ready": dial tcp 10.42.0.43:8000: connect: connection refused
