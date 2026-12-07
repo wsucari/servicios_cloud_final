@@ -4,7 +4,7 @@ Fuente principal: [Guía y especificaciones del proyecto final](../Proyecto_Fina
 
 ## Matriz de cumplimiento
 
-Estado: pasos 0 a 6 implementados: pantallas, integridad, recuperación, Kubernetes y Spark/reportes probados. Faltan monitoreo, escalado, pruebas integradas y entregables. La matriz distingue evidencias ejecutadas y pendientes; la aceptación académica de la adaptación local sigue sin comprobarse.
+Estado: pasos 0 a 7 implementados: pantallas, integridad, recuperación, Kubernetes, Spark/reportes y monitoreo probado por API. Faltan revisión visual/capturas de seguimiento, escalado, pruebas integradas y entregables. La matriz distingue evidencias ejecutadas y pendientes; la aceptación académica de la adaptación local sigue sin comprobarse.
 
 ## Adaptación acordada el 2026-12-07
 
@@ -36,13 +36,13 @@ La matriz siguiente mantiene los requisitos originales y diferencia las brechas 
 | R04 | Orquestación multicontenedor, Deployments, réplicas y balanceo | Deployment de dos API, Service/NodePort, namespace/ResourceQuota, sondas/políticas y 30 solicitudes repartidas 18/12; estados y pruebas conservados. | Probado en laboratorio local de un nodo |
 | R05 | Clúster de procesamiento distribuido para transacciones o logs | [Dos Workers con 240/159 tareas](ANALITICA_Y_REPORTES.md); corte operativo y carga generada separados; resultados iguales a referencia y reporte API/UI. | Probado en esta PC |
 | R06 | Evidenciar ejecución, DAG y cómputo in-memory | [REST, eventos, DAG y recursos](../evidencias/analitica/ejecucion-actual.json): 68 etapas enviadas, 32 trabajos, 32 particiones en caché MEMORY_ONLY, 4 685 086 bytes y cero caché en disco; planes/linaje guardados. | Probado; interfaces técnicas no publicadas en el producto |
-| R07 | Monitoreo mediante TSDB y dashboards de CPU, RAM, latencia y disponibilidad | Configuraciones y capturas de métricas reales del prototipo. | Pendiente |
+| R07 | Monitoreo mediante TSDB y dashboards de CPU, RAM, latencia y disponibilidad | [Seis objetivos y diez paneles](MONITOREO_LOCAL.md); CPU/RAM por réplica, p95, sonda, consulta Grafana y restauración histórica iguales. | Implementado y probado por API; inspección visual/capturas pendientes |
 | R08 | Políticas de escalabilidad y demostración de escalado | Política elegida, carga aplicada y registro de adaptación de recursos. | Pendiente |
 | R09 | Fallo controlado de Worker o réplica con recuperación automática | Pod sin estado eliminado y repuesto en 8.622 s observados; diez lecturas HTTP 200 y filas/secuencias iguales. Faltan integración con monitoreo, carga y escenario final del paso 8. | Parcial |
 | R10 | Dimensionar data center: red, energía/UPS, climatización, cómputo y almacenamiento | Cálculos, supuestos, capacidades, equipos y esquema físico. | Pendiente |
 | R11 | Comparación técnica y económica de solución física y nube | Matriz teórica con capacidades comparables, costos, periodo y fuentes; sin despliegue externo. | Pendiente |
 | R12 | Informe técnico completo | PDF o DOCX con la estructura indicada en [Índice del informe](INDICE_INFORME.md). | Pendiente |
-| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | API/interfaz de cursos, alumnos, matrículas y reportes; migraciones, configuración, datasets Spark, eventos, DAG, temporales, pruebas y SQL. Monitoreo y entregables finales pendientes. | Parcial |
+| R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | API/interfaz de cursos, alumnos, matrículas y reportes; migraciones, configuración, datasets Spark, eventos, DAG, temporales, pruebas y SQL. Monitoreo, paneles y archivos completos del historial incorporados; inspección visual y entregables finales pendientes. | Parcial |
 | R14 | Presentación ejecutiva y sustentación | Máximo 10 diapositivas de alto contraste, demo en vivo con fallo y preguntas individuales. | Pendiente |
 
 ## Puntajes

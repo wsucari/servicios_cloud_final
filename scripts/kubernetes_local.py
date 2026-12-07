@@ -163,9 +163,15 @@ def start():
         run([K3D, "cluster", "stop", CONFIG["cluster"]], check=False)
         run([*base_datos.COMPOSE, "up", "-d", "--wait", "api"], check=False)
         raise
+    if (ROOT / "config/monitoreo/local.env").exists():
+        import monitoreo_local
+        monitoreo_local.start()
 
 
 def stop():
+    if (ROOT / "config/monitoreo/local.env").exists():
+        import monitoreo_local
+        monitoreo_local.stop()
     base_datos.backup()
     if node_running():
         export_state()

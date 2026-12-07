@@ -1,0 +1,56 @@
+canvas
+cloudwatch
+elasticsearch
+grafana-postgresql-datasource
+grafana-pyroscope-datasource
+influxdb
+jaeger
+loki
+mssql
+mysql
+opentsdb
+prometheus
+stackdriver
+tempo
+zipkin
+    "id": "prometheus",
+    "id": "canvas",
+    "id": "jaeger",
+    "id": "mssql",
+    "id": "grafana-postgresql-datasource",
+    "id": "grafana-pyroscope-datasource",
+    "id": "cloudwatch",
+    "id": "tempo",
+    "id": "mysql",
+    "id": "opentsdb",
+    "id": "zipkin",
+    "id": "loki",
+    "id": "influxdb",
+    "id": "stackdriver",
+    "id": "elasticsearch",
+  "id": "logs",
+  "id": "candlestick",
+  "id": "dashlist",
+  "id": "canvas",
+  "id": "live",
+  "id": "xychart",
+  "id": "histogram",
+  "id": "logstable",
+  "id": "text",
+  "id": "debug",
+  "id": "stat",
+  "id": "flamegraph",
+  "id": "annolist",
+  "id": "piechart",
+  "id": "bargauge",
+  "id": "news",
+  "id": "state-timeline",
+  "id": "status-history",
+  "id": "table",
+  "id": "nodeGraph",
+  "id": "barchart",
+  "id": "traces",
+  "id": "heatmap",
+  "id": "alertlist",
+  "id": "gauge",
+xargs: 'grep' terminated by signal 13

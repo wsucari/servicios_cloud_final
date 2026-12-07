@@ -17,12 +17,14 @@ from .alumnos import router as alumnos_router
 from .database import database_connection
 from .matriculas import router as matriculas_router
 from .reportes import router as reportes_router
+from .metricas import DATABASE, lifespan, record
 
 
 app = FastAPI(
     title="INUDI Perú - Matrículas",
     description="Gestión de cursos, alumnos, matrículas y reportes.",
-    version="0.5.0",
+    version="0.6.0",
+    lifespan=lifespan,
     docs_url=None,
     redoc_url=None,
     openapi_url=None,
@@ -68,6 +70,7 @@ async def registrar_actividad(request: Request, call_next):
         response.headers["X-INUDI-Instancia"] = INSTANCE
         return response
     finally:
+        record(request, status_code, perf_counter() - started)
         logger.info(json.dumps({
             "timestamp": datetime.now(timezone.utc).isoformat(),
             "servicio": "matriculas-api",
@@ -109,7 +112,9 @@ def disponibilidad():
             connection.execute("SELECT 1 FROM matriculas LIMIT 0")
             connection.execute("SELECT 1 FROM analisis_ejecuciones LIMIT 0")
     except psycopg.Error:
+        DATABASE.set(0)
         raise HTTPException(status_code=503, detail="Base de datos no disponible") from None
+    DATABASE.set(1)
     return {"status": "ready", "database": "connected"}
 
 

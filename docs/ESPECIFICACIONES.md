@@ -1,6 +1,6 @@
 # Especificaciones del prototipo INUDI
 
-Documento interno de alcance. Pasos 0 a 6: pantallas/API con dos réplicas Kubernetes, base principal conservada y analítica por lotes con reportes. El estado probado se detalla en [Analítica y reportes](ANALITICA_Y_REPORTES.md). Actualización: 2026-12-07, America/Lima; todo en esta única PC.
+Documento interno de alcance. Pasos 0 a 7: pantallas/API con dos réplicas Kubernetes, base principal conservada y analítica por lotes con reportes. El estado probado se detalla en [Analítica y reportes](ANALITICA_Y_REPORTES.md). Actualización: 2026-12-07, America/Lima; todo en esta única PC.
 
 ## Caso empresarial
 
@@ -76,8 +76,12 @@ El catálogo usa `id`, `codigo`, `nombre`, `descripcion` y `activo`. La matrícu
 
 ## Pendientes de definición
 
-1. Integrar monitoreo con capacidad medida; el procesamiento analítico actual pausa temporalmente la aplicación para respetar recursos.
+1. Completar revisión visual/capturas de seguimiento; monitoreo ya está implementado y probado por API, con recursos medidos.
 2. Comprobar capacidad de la pila futura: medición actual 7.83 GiB físicos y 3.74 GiB en Docker, con memoria libre de Windows ajustada; ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 3. Dimensionar la integración futura sobre el piloto K3s/k3d ya probado; modos Kubernetes, Compose, recuperación y reposo documentados en [Kubernetes local](KUBERNETES_LOCAL.md).
 4. Fijar métricas de éxito y alcance del ensayo integrado de carga, escalado y fallo controlado; el escenario analítico no sustituye esa prueba.
 5. Definir integrantes y fecha calendario de entrega según la programación del curso.
+
+## Seguimiento operativo
+
+Solicitudes, respuesta, latencia, CPU/RAM por réplica y comprobación de disponibilidad. Prometheus conserva series y Grafana tiene diez paneles con consulta validada por API. Exportación íntegra y recuperación independiente del historial/panel comprobadas. [Alcance y límites](MONITOREO_LOCAL.md); no completa carga/escalado/fallo del paso 8.

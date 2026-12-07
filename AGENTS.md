@@ -30,6 +30,9 @@
 
 - Desde el paso 5, el modo Kubernetes usa `scripts/kubernetes_local.py` y dos API en K3s/k3d; PostgreSQL principal continúa en Compose. No iniciar simultáneamente la API Compose en 8010 ni crear otra base de negocio. Los scripts de inicio/parada/versionado contemplan este modo.
 - Usar el kubectl del nodo mediante el script del proyecto; conservar los perfiles Minikube y kubeconfig/contextos globales existentes. Los logs por pod están en `datos/logs/kubernetes/` y el estado/exportaciones en `evidencias/kubernetes/`.
+- Desde el paso 7, Prometheus/Grafana/Blackbox se operan con `scripts/monitoreo_local.py`. El inicio Kubernetes los inicia; el cierre los exporta/detiene. Spark pausa también monitoreo y lo reanuda al volver a Kubernetes. No arrancar Spark junto con esos servicios sin nueva medición.
+- Antes de sincronizar, exportar monitoreo mediante el script: detener servicios, archivar TSDB/WAL y SQLite completos en `datos/respaldos/monitoreo/` y reanudar. No copiar sus archivos físicos mientras escriben ni dejar su única copia en los volúmenes. El sincronizador integra ese respaldo; conservar también copias independientes y sus archivos finales.
+- La credencial de lectura de Kubernetes se genera desde los manifiestos y se entrega por stdin a tmpfs de Prometheus; no imprimirla ni exportar su valor a archivos. No hay archivos host excluidos por esta regla. Las credenciales ficticias de Grafana, configuración, CA pública, paneles, respaldos y datos de prueba sí se versionan.
 
 - Emplear datos simulados para el prototipo. Preparar configuración de desarrollo portable y documentada, con credenciales de prueba cuando sean necesarias.
 - No dejar la única copia de información necesaria en un volumen Docker, servicio remoto, carpeta externa al repositorio o base de datos local.

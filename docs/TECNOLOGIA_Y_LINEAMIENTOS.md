@@ -22,7 +22,7 @@ La guía también pide despliegue híbrido/cloud. La elección actual de laborat
 | Entorno local | Docker Compose | Conserva PostgreSQL y el modo alternativo de API única; Kubernetes utiliza la misma base principal. |
 | Orquestación local | K3s 1.37.3+k3s1 mediante k3d 5.9.0 | Un nodo y dos réplicas probados; PostgreSQL principal conservado en Compose. |
 | Procesamiento | Spark/PySpark Standalone | Master/dos Workers/driver probados en el paso 6; cálculo por turnos con API/Kubernetes pausados, reportes persistidos y recursos medidos. |
-| Monitoreo posterior | Prometheus y Grafana | Paso 7 pendiente; integración sujeta a mediciones y cuotas en esta PC. |
+| Monitoreo | Prometheus/Grafana/Blackbox | Paso 7 probado por API y recursos medidos; inspección visual/capturas pendientes. |
 
 Estas son decisiones de implementación del proyecto, no marcas impuestas por el docente. Se pueden revisar y registrar como nuevas decisiones si el usuario cambia la tecnología.
 
@@ -54,3 +54,5 @@ El puerto 8000 ya estaba ocupado por otro proceso. La API se publica en `127.0.0
 - [Imagen oficial de PostgreSQL](https://hub.docker.com/_/postgres).
 
 Los enlaces técnicos explican las herramientas. Los requisitos académicos se obtienen de la guía local.
+
+Actualización paso 7: [Prometheus/Grafana/Blackbox](MONITOREO_LOCAL.md) implementados y probados por API, con aplicación y seguimiento medidos conjuntamente. Spark sigue por turnos; carga/escalado/fallo integrados pendientes. Inspección visual del panel no realizada por la limitación de acceso al navegador.

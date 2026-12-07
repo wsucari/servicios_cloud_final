@@ -1,0 +1,42 @@
+{
+  "archivos": {
+    "prometheus/queries.active": {
+      "sha256": "57f7576f8054542df94fa6416a839371add033cce342350cb6eeb5eb4c06a948",
+      "bytes": 2001,
+      "uid": 65534,
+      "gid": 65534,
+      "modo": 420
+    },
+    "prometheus/wal/00000000": {
+      "sha256": "ebfaf4d09bd06532719e1547fc4d541469af933bc760d0f81c3c49fdf0ec22b6",
+      "bytes": 98304,
+      "uid": 65534,
+      "gid": 65534,
+      "modo": 420
+    },
+    "prometheus/wal/00000001": {
+      "sha256": "8c882835e73d1de1786ed54660c76a657c1a8f5f349d8bc2cfeb5792f62e9b47",
+      "bytes": 327680,
+      "uid": 65534,
+      "gid": 65534,
+      "modo": 420
+    },
+    "prometheus/wal/00000002": {
+      "sha256": "e3f11a43d4914a1ed3d624184a994323a5bab45840c73e0712cccf7aabc6688b",
+      "bytes": 98304,
+      "uid": 65534,
+      "gid": 65534,
+      "modo": 420
+    },
+    "grafana/grafana.db": {
+      "sha256": "d42aedbf6098c26dffddfa606dac2a40a96724335e7c1d2914067156016f3ef3",
+      "bytes": 1589248,
+      "uid": 472,
+      "gid": 0,
+      "modo": 416
+    }
+  },
+  "sha256_tar_gz": "5c1daecacbf478d4dfb9b1f0d7527c2c9542a4c2f043f1bd1d6917add8b35710",
+  "bytes_tar_gz": 264595,
+  "consistencia": "Prometheus y Grafana detenidos antes de copiar; incluye TSDB/WAL y SQLite completos."
+}

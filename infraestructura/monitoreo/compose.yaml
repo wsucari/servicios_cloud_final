@@ -1,0 +1,81 @@
+services:
+  prometheus:
+    image: ${PROMETHEUS_IMAGE:?}
+    entrypoint: [/bin/sh, -c]
+    command:
+      - >-
+        until test -s /run/kubernetes/token; do sleep 1; done;
+        exec /bin/prometheus --config.file=/etc/prometheus/prometheus.yml
+        --storage.tsdb.path=/prometheus --storage.tsdb.retention.time=24h
+        --storage.tsdb.retention.size=128MB --storage.tsdb.wal-segment-size=16MB
+        --query.max-concurrency=2 --query.max-samples=100000 --query.timeout=15s
+    environment: {GOMAXPROCS: "2", GOMEMLIMIT: 144MiB}
+    cpus: 0.30
+    mem_limit: 192m
+    pids_limit: 80
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs: ["/run/kubernetes:rw,noexec,nosuid,size=1m,mode=1777", "/tmp:rw,noexec,nosuid,size=8m"]
+    volumes:
+      - ../../config/monitoreo/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ../../config/monitoreo/kubernetes-ca.crt:/etc/prometheus/kubernetes-ca.crt:ro
+      - prometheus:/prometheus
+    ports: ["127.0.0.1:${PROMETHEUS_PORT}:9090"]
+    networks: [metricas, kubernetes]
+    restart: "no"
+  grafana:
+    image: ${GRAFANA_IMAGE:?}
+    environment:
+      GOMAXPROCS: "2"
+      GOMEMLIMIT: 200MiB
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_USERS_DEFAULT_THEME: light
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_AUTH_ANONYMOUS_HIDE_VERSION: "true"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES: "false"
+      GF_NEWS_NEWS_FEED_ENABLED: "false"
+      GF_PLUGINS_PREINSTALL_DISABLED: "true"
+      GF_PLUGINS_DISABLE_PLUGINS: cloudwatch,elasticsearch,grafana-postgresql-datasource,grafana-pyroscope-datasource,influxdb,jaeger,loki,mssql,mysql,opentsdb,stackdriver,tempo,zipkin
+      GF_LIVE_MAX_CONNECTIONS: "0"
+      GF_UNIFIED_ALERTING_ENABLED: "false"
+      GF_METRICS_ENABLED: "true"
+      GF_DASHBOARDS_MIN_REFRESH_INTERVAL: 15s
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/inudi/panel.json
+    cpus: 0.50
+    mem_limit: 256m
+    pids_limit: 100
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - grafana:/var/lib/grafana
+      - ../../config/monitoreo/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ../../config/monitoreo/grafana/panel.json:/var/lib/inudi/panel.json:ro
+    ports: ["127.0.0.1:${GRAFANA_PORT}:3000"]
+    networks: [metricas, entrada]
+    restart: "no"
+  blackbox:
+    image: ${BLACKBOX_IMAGE:?}
+    command: [--config.file=/etc/blackbox/config.yml]
+    environment: {GOMAXPROCS: "1", GOMEMLIMIT: 24MiB}
+    cpus: 0.10
+    mem_limit: 32m
+    pids_limit: 40
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes: [../../config/monitoreo/blackbox.yml:/etc/blackbox/config.yml:ro]
+    networks: [metricas, kubernetes]
+    restart: "no"
+networks:
+  metricas: {internal: true}
+  entrada: {}
+  kubernetes: {external: true, name: k3d-inudi}
+volumes:
+  prometheus: {name: "${PROMETHEUS_VOLUME}"}
+  grafana: {name: "${GRAFANA_VOLUME}"}

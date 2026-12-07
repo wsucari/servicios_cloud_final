@@ -1,0 +1,219 @@
+prometheus-1  | time=2026-12-07T17:12:36.116Z level=INFO source=main.go:1793 msg="updated GOGC" old=100 new=75
+grafana-1     | logger=settings t=2026-12-07T17:12:35.769326547Z level=info msg="Starting Grafana" version=13.3.2 commit=bd754986872f554d30a147ebd605a7fe15881a28 branch=release-13.3.2#patched compiled=2026-11-19T15:31:59Z
+blackbox-1    | time=2026-12-07T17:12:35.241Z level=INFO source=main.go:106 msg="Starting blackbox_exporter" version="(version=0.30.0, branch=HEAD, revision=7e14eb2dbd65c994e7246622061ff61a33f942d2)"
+blackbox-1    | time=2026-12-07T17:12:35.242Z level=INFO source=main.go:107 msg="(go=go1.27.4, platform=linux/amd64, user=root@648c18f3c9ac, date=20261205-19:31:08, tags=unknown)"
+blackbox-1    | time=2026-12-07T17:12:35.244Z level=INFO source=config.go:144 msg="Configuration file change detected, reloading the configuration."
+grafana-1     | logger=settings t=2026-12-07T17:12:35.769599661Z level=warn msg="Deprecation Notice: The [security]x_xss_protection setting is enabled, but it will be removed in a future major version. Support for it has been removed by browsers. Consider disabling it in the meantime and using [security]content_security_policy instead."
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770641516Z level=info msg="Unified migration configs enforced" storage_type=unified target=[all]
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770693018Z level=info msg="Enforcing mode 5 for resource in unified storage" resource=playlists.playlist.grafana.app
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770700419Z level=info msg="Enforcing mode 5 for resource in unified storage" resource=folders.folder.grafana.app
+blackbox-1    | time=2026-12-07T17:12:35.246Z level=INFO source=main.go:119 msg="Loaded config file"
+blackbox-1    | time=2026-12-07T17:12:35.249Z level=INFO source=tls_config.go:487 msg="Listening on" address=[::]:9115
+blackbox-1    | time=2026-12-07T17:12:35.250Z level=INFO source=tls_config.go:489 msg="TLS is disabled." http2=false address=[::]:9115
+prometheus-1  | time=2026-12-07T17:12:36.116Z level=INFO source=main.go:830 msg="Honoring GOMAXPROCS=\"2\" as set in environment" component=automaxprocs
+prometheus-1  | time=2026-12-07T17:12:36.116Z level=INFO source=memlimit.go:126 msg="GOMEMLIMIT is already set, skipping" component=automemlimit package=github.com/KimMachineGun/automemlimit/memlimit GOMEMLIMIT=144MiB
+prometheus-1  | time=2026-12-07T17:12:36.116Z level=INFO source=main.go:939 msg="Starting Prometheus Server" mode=server version="(version=3.16.0, branch=HEAD, revision=e2e28adeee2c5883d000fc82aca6008cfbf7e96d)"
+prometheus-1  | time=2026-12-07T17:12:36.116Z level=INFO source=main.go:944 msg="operational information" build_context="(go=go1.27.3, platform=linux/amd64, user=root@880187fc0808, date=20261105-15:13:16, tags=netgo,builtinassets)" host_details="(Linux 6.18.40.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Fri Jul 31 22:12:15 UTC 2026 x86_64 0dbf561a3627 localdomain)" fd_limits="(soft=1048576, hard=1048576)" vm_limits="(soft=unlimited, hard=unlimited)"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770702919Z level=info msg="Enforcing mode 5 for resource in unified storage" resource=dashboards.dashboard.grafana.app
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770705519Z level=info msg="Enforcing mode 5 for resource in unified storage" resource=shorturls.shorturl.grafana.app
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770707719Z level=info msg="Enforcing mode 5 for resource in unified storage" resource=preferences.preferences.grafana.app
+prometheus-1  | time=2026-12-07T17:12:36.510Z level=INFO source=web.go:731 msg="Start listening for connections" component=web address=0.0.0.0:9090
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770931931Z level=info msg="Config loaded from" file=/usr/share/grafana/conf/defaults.ini
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770962732Z level=info msg="Config loaded from" file=/etc/grafana/grafana.ini
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770968133Z level=info msg="Config overridden from command line" arg="default.paths.data=/var/lib/grafana"
+prometheus-1  | time=2026-12-07T17:12:36.513Z level=INFO source=main.go:1521 msg="Starting TSDB ..."
+prometheus-1  | time=2026-12-07T17:12:36.514Z level=INFO source=tls_config.go:395 msg="Listening on" component=web address=[::]:9090
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770971533Z level=info msg="Config overridden from command line" arg="default.paths.logs=/var/log/grafana"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770974433Z level=info msg="Config overridden from command line" arg="default.paths.plugins=/var/lib/grafana/plugins"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770977133Z level=info msg="Config overridden from command line" arg="default.paths.provisioning=/etc/grafana/provisioning"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770979233Z level=info msg="Config overridden from command line" arg="default.log.mode=console"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770982133Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_DATA=/var/lib/grafana"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770984333Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_LOGS=/var/log/grafana"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770986534Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PLUGINS=/var/lib/grafana/plugins"
+prometheus-1  | time=2026-12-07T17:12:36.514Z level=INFO source=tls_config.go:398 msg="TLS is disabled." component=web http2=false address=[::]:9090
+prometheus-1  | time=2026-12-07T17:12:36.516Z level=INFO source=head.go:762 msg="Replaying on-disk memory mappable chunks if any" component=tsdb
+prometheus-1  | time=2026-12-07T17:12:36.516Z level=INFO source=head.go:847 msg="On-disk memory mappable chunks replay completed" component=tsdb duration=1.6µs
+prometheus-1  | time=2026-12-07T17:12:36.516Z level=INFO source=head.go:855 msg="Replaying WAL, this may take a while" component=tsdb
+prometheus-1  | time=2026-12-07T17:12:36.599Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=0 maxSegment=2 duration=82.838016ms
+prometheus-1  | time=2026-12-07T17:12:36.697Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=1 maxSegment=2 duration=98.307722ms
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770988934Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PROVISIONING=/etc/grafana/provisioning"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770990934Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_REPORTING_ENABLED=false"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770993234Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_CHECK_FOR_UPDATES=false"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770996334Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES=false"
+prometheus-1  | time=2026-12-07T17:12:36.698Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=2 maxSegment=2 duration=279.015µs
+prometheus-1  | time=2026-12-07T17:12:36.698Z level=INFO source=head.go:987 msg="WAL replay completed" component=tsdb checkpoint_replay_duration=22.501µs wal_replay_duration=181.673665ms wbl_replay_duration=200ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=1.6µs total_replay_duration=181.717767ms
+prometheus-1  | time=2026-12-07T17:12:36.705Z level=INFO source=main.go:1542 msg="filesystem information" fs_type=EXT4_SUPER_MAGIC
+prometheus-1  | time=2026-12-07T17:12:36.705Z level=INFO source=main.go:1545 msg="TSDB started"
+prometheus-1  | time=2026-12-07T17:12:36.705Z level=INFO source=main.go:1744 msg="Loading configuration file" filename=/etc/prometheus/prometheus.yml
+prometheus-1  | time=2026-12-07T17:12:36.708Z level=INFO source=main.go:1148 msg="TSDB retention updated" duration=1d size=128MiB percentage=0
+prometheus-1  | time=2026-12-07T17:12:36.712Z level=INFO source=main.go:1786 msg="Completed loading of configuration file" db_storage=118.107µs remote_storage=4.5µs web_handler=1.6µs query_engine=2.901µs scrape=612.232µs scrape_sd=3.622789ms notify=9.501µs notify_sd=2.1µs rules=5.301µs tracing=12.1µs filename=/etc/prometheus/prometheus.yml totalDuration=7.209675ms
+prometheus-1  | time=2026-12-07T17:12:36.713Z level=INFO source=main.go:1506 msg="Server is ready to receive web requests."
+grafana-1     | logger=settings t=2026-12-07T17:12:35.770998934Z level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_USER=observador"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771001434Z level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_PASSWORD=*********"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771003434Z level=info msg="Config overridden from Environment variable" var="GF_DASHBOARDS_MIN_REFRESH_INTERVAL=15s"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771005535Z level=info msg="Config overridden from Environment variable" var="GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH=/var/lib/inudi/panel.json"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771018435Z level=info msg="Config overridden from Environment variable" var="GF_USERS_ALLOW_SIGN_UP=false"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771021235Z level=info msg="Config overridden from Environment variable" var="GF_USERS_DEFAULT_THEME=light"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771023736Z level=info msg="Config overridden from Environment variable" var="GF_AUTH_ANONYMOUS_ENABLED=true"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771037236Z level=info msg="Config overridden from Environment variable" var="GF_AUTH_ANONYMOUS_ORG_ROLE=Viewer"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771039736Z level=info msg="Config overridden from Environment variable" var="GF_AUTH_ANONYMOUS_HIDE_VERSION=true"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771041936Z level=info msg="Config overridden from Environment variable" var="GF_UNIFIED_ALERTING_ENABLED=false"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771045437Z level=info msg="Config overridden from Environment variable" var="GF_NEWS_NEWS_FEED_ENABLED=false"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771047637Z level=info msg="Config overridden from Environment variable" var="GF_METRICS_ENABLED=true"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771049737Z level=info msg="Config overridden from Environment variable" var="GF_PLUGINS_DISABLE_PLUGINS=cloudwatch,elasticsearch,grafana-postgresql-datasource,grafana-pyroscope-datasource,influxdb,jaeger,loki,mssql,mysql,opentsdb,stackdriver,tempo,zipkin"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771052037Z level=info msg="Config overridden from Environment variable" var="GF_PLUGINS_PREINSTALL_DISABLED=true"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771054437Z level=info msg="Config overridden from Environment variable" var="GF_LIVE_MAX_CONNECTIONS=0"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771056637Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_HOME=/usr/share/grafana"
+prometheus-1  | time=2026-12-07T17:12:36.713Z level=INFO source=manager.go:235 msg="Starting rule manager..." component="rule manager"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771058737Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_CONFIG=/etc/grafana/grafana.ini"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771062238Z level=info msg=Target target=[all]
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771072438Z level=info msg="Path Home" path=/usr/share/grafana
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771076638Z level=info msg="Path Data" path=/var/lib/grafana
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771079838Z level=info msg="Path Logs" path=/var/log/grafana
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771083039Z level=info msg="Path Plugins" path="[/var/lib/grafana/plugins /usr/share/grafana/data/plugins-bundled]"
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771088439Z level=info msg="Path Provisioning" path=/etc/grafana/provisioning
+grafana-1     | logger=settings t=2026-12-07T17:12:35.771097239Z level=info msg="App mode production"
+grafana-1     | logger=featuremgmt t=2026-12-07T17:12:35.773015439Z level=info msg=FeatureToggles alertRuleRestore=true alertingListViewV2=true alertingNavigationV2=true alertingNotificationHistory=true alertingRuleRecoverDeleted=true alertingTriage=true alertingUIUseBackendFilters=true alertingUIUseFullyCompatBackendFilters=true alertingUseNewSimplifiedRoutingHashAlgorithm=true annotationPermissionUpdate=true auditLoggingAppPlatform=true awsAsyncQueryCaching=true awsDatasourcesTempCredentials=true azureMonitorEnableUserAuth=true azureMonitorPrometheusExemplars=true azureResourcePickerUpdates=true cloudWatchCrossAccountQuerying=true cloudWatchNewLabelParsing=true cloudWatchRoundUpEndTime=true dashboard.recentlyDeletedViaTrash=true dashboardNewLayouts=true datasources.azureMonitorBatchAPI=true datetime.useLuxon=true disableScriptedDashboards=true enableSCIM=true feedbackButton=true foldersAppPlatformAPI=true grafana.announcementBannerDismissible=true grafana.dashboardAutoGridDefault=true grafana.dashboardSettingsRedesign=true grafana.filterablePanels=true grafana.newPanelQueryErrorsUI=true grafana.queryVarEditorRedesign=true grafana.recordedQueriesDisableCreate=true grafana.scenesFlickeringFix=true grafana.thresholdsInterpolation=true grafana.unifiedDataSourcePicker=true grafana.viewPanelPane=true grafanaAssistantInProfilesDrilldown=true inlineLogDetailsNoScrolls=true kubernetesAuthzTeamLBACRuleApi=true logsTablePanelNG=true lokiAlignedQuerySplitting=true lokiLabelNamesQueryApi=true lokiQuerySplitting=true newClickhouseConfigPageDesign=true newSavedQueriesExperience=true onlyStoreActionSets=true otelLogsFormatting=true panelTimeSettings=true profilesHeatmap=true prometheusAzureOverrideAudience=true prometheusTypeMigration=true provisioningFolderMetadata=true pyroscopeUTF8LabelNames=true queryLibrary=true rememberUserOrgForSso=true renderAuthJWT=true savedQueriesRBAC=true sqlExpressions=true timeComparison=true useKubernetesShortURLsAPI=true useSessionStorageForRedirection=true
+grafana-1     | logger=sqlstore t=2026-12-07T17:12:35.773126845Z level=info msg="Connecting to DB" dbtype=sqlite3
+grafana-1     | logger=sqlstore t=2026-12-07T17:12:35.773153946Z level=info msg="Using SQLite driver" driver=modernc.org/sqlite
+grafana-1     | logger=migrator t=2026-12-07T17:12:35.774525018Z level=info msg="Starting DB migrations"
+grafana-1     | logger=migrator t=2026-12-07T17:12:35.787469792Z level=info msg="migrations completed" performed=0 skipped=728 duration=1.166661ms
+grafana-1     | logger=secrets t=2026-12-07T17:12:35.789635905Z level=info msg="Envelope encryption state" currentprovider=secretKey.v1
+grafana-1     | logger=plugin.angulardetectorsprovider.dynamic t=2026-12-07T17:12:36.062619827Z level=info msg="Restored cache from database" duration=293.416µs
+grafana-1     | logger=resource-db t=2026-12-07T17:12:36.063336664Z level=info msg="Using database section" db_type=sqlite3
+grafana-1     | logger=accesscontrol.service t=2026-12-07T17:12:36.063513673Z level=info msg="Starting migration to remove deprecated permissions" migration=removeDeprecatedPermissions
+grafana-1     | logger=accesscontrol.service t=2026-12-07T17:12:36.063825889Z level=info msg="Completed migration to remove deprecated permissions" migration=removeDeprecatedPermissions totalRemoved=0 duration=312.316µs
+grafana-1     | logger=plugin.store t=2026-12-07T17:12:36.254549425Z level=info msg="Loading plugins..."
+grafana-1     | logger=plugins.registration t=2026-12-07T17:12:36.66215096Z level=info msg="Plugin registered" pluginId=canvas pluginVersion=13.4.1
+grafana-1     | logger=plugins.registration t=2026-12-07T17:12:37.253574771Z level=info msg="Plugin registered" pluginId=prometheus pluginVersion=13.2.7
+grafana-1     | logger=plugin.store t=2026-12-07T17:12:37.25855073Z level=info msg="Plugins loaded" count=36 duration=1.004002105s
+grafana-1     | logger=secret-migrator t=2026-12-07T17:12:37.259099459Z level=info msg="Starting DB migrations"
+grafana-1     | logger=secret-migrator t=2026-12-07T17:12:37.25968989Z level=info msg="migrations completed" performed=0 skipped=37 duration=35.501µs
+grafana-1     | logger=resource-db t=2026-12-07T17:12:37.260781446Z level=info msg="Initializing Resource DB" db_type=sqlite3 open_conn=0 in_use_conn=0 idle_conn=0 max_open_conn=0
+grafana-1     | logger=resource-migrator t=2026-12-07T17:12:37.260928354Z level=info msg="Starting DB migrations"
+grafana-1     | logger=resource-migrator t=2026-12-07T17:12:37.263514889Z level=info msg="migrations completed" performed=0 skipped=57 duration=56.503µs
+grafana-1     | t=2026-12-07T17:12:37.263882308Z level=info caller=logger.go:218 time=2026-12-07T17:12:37.263868907Z msg="Using channel notifier" logger=sql-resource-server
+grafana-1     | t=2026-12-07T17:12:37.263972213Z level=info caller=logger.go:218 time=2026-12-07T17:12:37.263966512Z msg="starting garbage collection loop" logger=sql-resource-server dry_run=false
+grafana-1     | logger=search-manifest-watcher t=2026-12-07T17:12:37.264859359Z level=warn msg="manifest watcher: source listed zero manifests" source=discovery
+grafana-1     | logger=search-manifest-watcher t=2026-12-07T17:12:37.264892961Z level=warn msg="manifest watcher poll cycle: zero manifests, keeping previous set"
+grafana-1     | logger=bleve-backend namespace=default group=advisor.grafana.app resource=checktypes reason=init t=2026-12-07T17:12:37.265739105Z level=info msg="Building index using memory"
+grafana-1     | logger=resource-search namespace=default group=advisor.grafana.app resource=checktypes t=2026-12-07T17:12:37.267867816Z level=info msg="Listed documents for index" documents=map[advisor.grafana.app/checktypes:5]
+grafana-1     | logger=bleve-backend namespace=default group=advisor.grafana.app resource=checktypes reason=init t=2026-12-07T17:12:37.268704459Z level=info msg="Finished building index" elapsed=2.88275ms listRV=1796663298631991
+grafana-1     | logger=bleve-backend namespace=default group=advisor.grafana.app resource=checktypes reason=init t=2026-12-07T17:12:37.268741461Z level=info msg="Storing index in cache" key="{Namespace:default Group:advisor.grafana.app Resource:checktypes}" expiration=2026-12-07T17:22:37.268740261Z
+grafana-1     | logger=resource-search t=2026-12-07T17:12:37.268817765Z level=info msg="search index initialized" duration_secs=0 total_docs=5
+grafana-1     | logger=storage.unified.migrations t=2026-12-07T17:12:37.275773627Z level=info msg="Running migrations for unified storage"
+grafana-1     | logger=storage.unified.migrations t=2026-12-07T17:12:37.275886933Z level=info msg="Migration is disabled in config, skipping" migration=librarypanels
+grafana-1     | logger=storage.unified.migrations t=2026-12-07T17:12:37.275913935Z level=info msg="Migration is disabled in config, skipping" migration=snapshots
+grafana-1     | logger=storage.unified.migrations t=2026-12-07T17:12:37.275919035Z level=info msg="Migration is disabled in config, skipping" migration=datasource
+grafana-1     | logger=storage.unified.migrations t=2026-12-07T17:12:37.275922635Z level=info msg="Migration is disabled in config, skipping" migration=stars
+grafana-1     | logger=storage.unified.migrations t=2026-12-07T17:12:37.275926735Z level=info msg="Migration is disabled in config, skipping" migration=querycacheconfigs
+grafana-1     | logger=unifiedstorage-migrator t=2026-12-07T17:12:37.275937736Z level=info msg="Starting DB migrations"
+grafana-1     | logger=unifiedstorage-migrator t=2026-12-07T17:12:37.276161748Z level=info msg="migrations completed" performed=0 skipped=5 duration=12.801µs
+grafana-1     | logger=storage.unified.migrations t=2026-12-07T17:12:37.276327156Z level=info msg="Unified storage migrations completed successfully"
+grafana-1     | logger=live.push_http t=2026-12-07T17:12:37.284800698Z level=info msg="Live Push Gateway initialization"
+grafana-1     | logger=query_data t=2026-12-07T17:12:37.285755447Z level=info msg="Query Service initialization"
+grafana-1     | logger=app-registry t=2026-12-07T17:12:37.287167421Z level=info msg="Skipping Kubernetes Alerting Rules apiserver (rules.alerting.grafana.app): Unified Alerting is disabled"
+grafana-1     | logger=app-registry t=2026-12-07T17:12:37.287252725Z level=info msg="Skipping Kubernetes Alerting Notifications API server (notifications.alerting.grafana.app): Unified Alerting is disabled"
+grafana-1     | logger=annotation.app t=2026-12-07T17:12:37.287458936Z level=info msg="Annotation cleanup disabled (no retention TTL configured)"
+grafana-1     | logger=app-registry t=2026-12-07T17:12:37.287548041Z level=info msg="Skipping Kubernetes Alerting Historian apiserver (historian.alerting.grafana.app): Unified Alerting is disabled"
+grafana-1     | logger=infra.usagestats.collector t=2026-12-07T17:12:37.291973571Z level=info msg="registering usage stat providers" usageStatsProvidersLen=2
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:37.400839043Z level=info msg=starting module=*sqlstore.SQLStore
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:37.400906746Z level=info msg=starting module=tracing
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:37.400946548Z level=info msg=starting module=grafana-apiserver
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.472465871Z level=info msg="Adding GroupVersion provisioning.grafana.app v0alpha1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.475184712Z level=info msg="Adding GroupVersion provisioning.grafana.app v1beta1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.557231487Z level=info msg="Adding GroupVersion dashboard.grafana.app v2 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.558105732Z level=info msg="Adding GroupVersion dashboard.grafana.app v2beta1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.558286642Z level=info msg="Adding GroupVersion dashboard.grafana.app v2alpha1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.558734265Z level=info msg="Adding GroupVersion dashboard.grafana.app v0alpha1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.558980778Z level=info msg="Adding GroupVersion dashboard.grafana.app v1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.559192889Z level=info msg="Adding GroupVersion dashboard.grafana.app v1beta1 to ResourceManager"
+grafana-1     | t=2026-12-07T17:12:38.559356897Z level=info caller=logger.go:218 time=2026-12-07T17:12:38.559348497Z msg="Zanzana is not enabled; skipping folder propagation hooks"
+grafana-1     | t=2026-12-07T17:12:38.5593989Z level=info caller=logger.go:218 time=2026-12-07T17:12:38.559395299Z msg="Zanzana is not enabled; skipping folder propagation hooks"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.560019932Z level=info msg="Adding GroupVersion folder.grafana.app v1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.560241543Z level=info msg="Adding GroupVersion folder.grafana.app v1beta1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.560839375Z level=info msg="Adding GroupVersion iam.grafana.app v0alpha1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.561306499Z level=info msg="Adding GroupVersion userstorage.grafana.app v0alpha1 to ResourceManager"
+grafana-1     | logger=storage.unified.migrations t=2026-12-07T17:12:38.561588814Z level=info msg="Resolved storage mode from migration log" resource=preferences.preferences.grafana.app mode=unified
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.561948632Z level=info msg="Adding GroupVersion preferences.grafana.app v1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.562116641Z level=info msg="Adding GroupVersion preferences.grafana.app v1alpha1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.562725373Z level=info msg="Adding GroupVersion collections.grafana.app v1alpha1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.563339705Z level=info msg="Adding GroupVersion playlist.grafana.app v1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.563602519Z level=info msg="Adding GroupVersion playlist.grafana.app v0alpha1 to ResourceManager"
+grafana-1     | t=2026-12-07T17:12:38.563677822Z level=info caller=logger.go:218 time=2026-12-07T17:12:38.563669322Z msg="Installed APIs for app" app=playlist
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.564530667Z level=info msg="Adding GroupVersion plugins.grafana.app v0alpha1 to ResourceManager"
+grafana-1     | t=2026-12-07T17:12:38.564601271Z level=info caller=logger.go:218 time=2026-12-07T17:12:38.56459637Z msg="Installed APIs for app" app=plugins
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.565282506Z level=info msg="Adding GroupVersion example.grafana.app v1alpha1 to ResourceManager"
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.56554582Z level=info msg="Adding GroupVersion example.grafana.app v0alpha1 to ResourceManager"
+grafana-1     | t=2026-12-07T17:12:38.565646725Z level=info caller=logger.go:218 time=2026-12-07T17:12:38.565641825Z msg="Installed APIs for app" app=example
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.565702628Z level=info msg="Skipping API quotas.grafana.app/v0alpha1 because it has no resources."
+grafana-1     | t=2026-12-07T17:12:38.565801033Z level=info caller=logger.go:218 time=2026-12-07T17:12:38.565796733Z msg="Installed APIs for app" app=quotas
+grafana-1     | logger=storage.unified.migrations t=2026-12-07T17:12:38.565961241Z level=info msg="Resolved storage mode from migration log" resource=shorturls.shorturl.grafana.app mode=unified
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.566476668Z level=info msg="Adding GroupVersion shorturl.grafana.app v1beta1 to ResourceManager"
+grafana-1     | t=2026-12-07T17:12:38.566545972Z level=info caller=logger.go:218 time=2026-12-07T17:12:38.566541372Z msg="Installed APIs for app" app=shorturl
+grafana-1     | logger=grafana-apiserver t=2026-12-07T17:12:38.567340913Z level=info msg="Adding GroupVersion advisor.grafana.app v0alpha1 to ResourceManager"
+grafana-1     | t=2026-12-07T17:12:38.567442619Z level=info caller=logger.go:218 time=2026-12-07T17:12:38.567437718Z msg="Installed APIs for app" app=advisor
+grafana-1     | t=2026-12-07T17:12:40.249798582Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.249786681Z msg="App initialized" app=advisor
+grafana-1     | t=2026-12-07T17:12:40.251455068Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.251443767Z msg="App initialized" app=playlist
+grafana-1     | t=2026-12-07T17:12:40.251547473Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.251541773Z msg="App initialized" app=plugins
+grafana-1     | t=2026-12-07T17:12:40.251568474Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.251562574Z msg="App initialized" app=quotas
+grafana-1     | t=2026-12-07T17:12:40.251611576Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.251605776Z msg="App initialized" app=shorturl
+grafana-1     | t=2026-12-07T17:12:40.251956394Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.251947194Z msg="start concurrent job driver" logger=concurrent-job-driver num_drivers=3 job_timeout=20m0s lease_renewal_interval=20s
+grafana-1     | t=2026-12-07T17:12:40.252024298Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.252013497Z msg="starting job cleanup controller" logger=job-cleanup-controller cleanup_interval=3m0s expiry=1m0s
+grafana-1     | t=2026-12-07T17:12:40.252616228Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.252607528Z msg="App initialized" app=example
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.253935097Z level=info msg=starting module=plugins.store
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.2539886Z level=info msg=starting module=router
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.254014201Z level=info msg=starting module=provisioning
+grafana-1     | t=2026-12-07T17:12:40.370754271Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.370737871Z msg="Starting ConnectionController" logger=provisioning-connection-controller
+grafana-1     | t=2026-12-07T17:12:40.370800974Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.370792673Z msg="Starting workers" logger=provisioning-connection-controller count=1
+grafana-1     | t=2026-12-07T17:12:40.370819775Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.370817375Z msg="Started workers" logger=provisioning-connection-controller
+grafana-1     | t=2026-12-07T17:12:40.370850276Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.370838176Z msg="Starting RepositoryController" logger=provisioning-repository-controller
+grafana-1     | t=2026-12-07T17:12:40.370865977Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.370861677Z msg="Starting workers" logger=provisioning-repository-controller count=1
+grafana-1     | t=2026-12-07T17:12:40.370874478Z level=info caller=logger.go:218 time=2026-12-07T17:12:40.370872278Z msg="Started workers" logger=provisioning-repository-controller
+grafana-1     | logger=provisioning.plugins t=2026-12-07T17:12:40.374250253Z level=error msg="Failed to read plugin provisioning files from directory" path=/etc/grafana/provisioning/plugins error="open /etc/grafana/provisioning/plugins: no such file or directory"
+grafana-1     | logger=provisioning.alerting t=2026-12-07T17:12:40.374609672Z level=error msg="can't read alerting provisioning files from directory" path=/etc/grafana/provisioning/alerting error="open /etc/grafana/provisioning/alerting: no such file or directory"
+grafana-1     | logger=provisioning.alerting t=2026-12-07T17:12:40.374643574Z level=info msg="starting to provision alerting"
+grafana-1     | logger=provisioning.alerting t=2026-12-07T17:12:40.374657374Z level=info msg="finished to provision alerting"
+grafana-1     | logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards reason=search t=2026-12-07T17:12:40.398590619Z level=info msg="Building index using memory"
+grafana-1     | logger=resource-search namespace=default group=dashboard.grafana.app resource=dashboards t=2026-12-07T17:12:40.451291659Z level=info msg="Listed documents for index" documents=map[dashboard.grafana.app/dashboards:1]
+grafana-1     | logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards reason=search t=2026-12-07T17:12:40.452225408Z level=info msg="Finished building index" elapsed=53.46498ms listRV=1796663298973007
+grafana-1     | logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards reason=search t=2026-12-07T17:12:40.45226591Z level=info msg="Storing index in cache" key="{Namespace:default Group:dashboard.grafana.app Resource:dashboards}" expiration=2026-12-07T17:22:40.45226231Z
+grafana-1     | logger=provisioning.dashboard t=2026-12-07T17:12:40.464328637Z level=info msg="starting to provision dashboards"
+grafana-1     | logger=bleve-backend namespace=default group=folder.grafana.app resource=folders reason=search t=2026-12-07T17:12:40.466531452Z level=info msg="Building index using memory"
+grafana-1     | logger=resource-search namespace=default group=folder.grafana.app resource=folders t=2026-12-07T17:12:40.467826519Z level=info msg="Listed documents for index" documents=map[folder.grafana.app/folders:1]
+grafana-1     | logger=bleve-backend namespace=default group=folder.grafana.app resource=folders reason=search t=2026-12-07T17:12:40.468520855Z level=info msg="Finished building index" elapsed=1.9261ms listRV=1796663298254000
+grafana-1     | logger=bleve-backend namespace=default group=folder.grafana.app resource=folders reason=search t=2026-12-07T17:12:40.468554957Z level=info msg="Storing index in cache" key="{Namespace:default Group:folder.grafana.app Resource:folders}" expiration=2026-12-07T17:22:40.468553357Z
+grafana-1     | logger=provisioning.dashboard t=2026-12-07T17:12:40.473767228Z level=info msg="finished to provision dashboards"
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482238669Z level=info msg=starting module=*manager.SecretsService
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.48227267Z level=info msg=starting module=*api.HTTPServer
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482335874Z level=info msg=starting module=*notifications.NotificationService
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482361875Z level=info msg=starting module=*rendering.RenderingService
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482405477Z level=info msg=starting module=*pluginexternal.Service
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.48245168Z level=info msg=starting module=*statscollector.Service
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482474881Z level=info msg=starting module=*appregistry.Service
+grafana-1     | logger=app-registry t=2026-12-07T17:12:40.482514083Z level=info msg="app registry initialized"
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482541384Z level=info msg=starting module=*remotecache.RemoteCache
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482555285Z level=info msg=starting module=*authz.EmbeddedZanzanaService
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482563585Z level=info msg=starting module=*dualwrite.ZanzanaReconciler
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482601187Z level=info msg=starting module=*metricsservice.InternalMetricsService
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.48265099Z level=info msg=starting module=*loginattemptimpl.Service
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482691692Z level=info msg=starting module=*service.DashboardServiceImpl
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482732994Z level=info msg=starting module=*garbagecollectionworker.Worker
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482745395Z level=info msg=starting module=*supportbundlesimpl.Service
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.482251269Z level=info msg=starting module=*service.DashboardUpdater
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.483537136Z level=info msg=starting module=*manager.ServiceAccountsService
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.483921156Z level=info msg=starting module=*migrations.SecretMigrationProviderImpl
+grafana-1     | logger=secret.migration t=2026-12-07T17:12:40.484094465Z level=error msg="Server lock for secret migration already exists"
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.484129367Z level=info msg=starting module=*ssosettingsimpl.Service
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.484144968Z level=info msg=starting module=*live.GrafanaLive
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.484161669Z level=info msg=starting module=*store.standardStorageService
+grafana-1     | logger=grafanaStorageLogger t=2026-12-07T17:12:40.484168469Z level=info msg="Storage starting"
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.48419947Z level=info msg=starting module=*service.UsageStats
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.484327377Z level=info msg=starting module=*authimpl.UserAuthTokenService
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.484478985Z level=info msg=starting module=*cleanup.CleanUpService
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.48226397Z level=info msg=starting module=*anonimpl.AnonDeviceService
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.486102369Z level=info msg=starting module=*pushhttp.Gateway
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.486125071Z level=info msg=starting module=*dynamic.KeyRetriever
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.486398585Z level=info msg=starting module=*metric.Service
+grafana-1     | logger=backgroundsvcs.managerAdapter t=2026-12-07T17:12:40.48688211Z level=info msg="All modules healthy"
+grafana-1     | logger=http.server t=2026-12-07T17:12:40.501639377Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=

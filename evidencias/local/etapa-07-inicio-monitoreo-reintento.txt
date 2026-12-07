@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\monitoreo_local.py", line 147, in <module>
+    if __name__ == "__main__": main()
+                               ^^^^^^
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\monitoreo_local.py", line 138, in main
+    if args.accion == "iniciar": start()
+                                 ^^^^^^^
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\monitoreo_local.py", line 94, in start
+    wait_ready(config["GRAFANA_PORT"], "/api/health")
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\monitoreo_local.py", line 43, in wait_ready
+    if monotonic() >= deadline: raise RuntimeError("Servicio no disponible: " + str(port)) from None
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Servicio no disponible: 3010

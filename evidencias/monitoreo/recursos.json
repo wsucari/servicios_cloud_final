@@ -1,0 +1,221 @@
+[
+  {
+    "FechaUtc": "2026-12-07T17:13:44.1200821Z",
+    "WindowsLibreMiB": 1058.5,
+    "WindowsTotalMiB": 8016.62,
+    "Contenedores": [
+      {
+        "BlockIO": "2.45MB / 188kB",
+        "CPUPerc": "0.52%",
+        "Container": "6671d241f0acbf7450589c8ae1c81542b9f9de3ed4a0fc73fb7905dec34b9caf",
+        "ID": "6671d241f0ac",
+        "MemPerc": "63.04%",
+        "MemUsage": "161.4MiB / 256MiB",
+        "Name": "inudi-monitoreo-grafana-1",
+        "NetIO": "7.66kB / 164kB",
+        "PIDs": "15"
+      },
+      {
+        "BlockIO": "2.73MB / 41kB",
+        "CPUPerc": "0.34%",
+        "Container": "1670d2f86a00f2a1fab16e550d64e441de16c62abea61b7b7782c261189edb11",
+        "ID": "1670d2f86a00",
+        "MemPerc": "23.77%",
+        "MemUsage": "45.63MiB / 192MiB",
+        "Name": "inudi-monitoreo-prometheus-1",
+        "NetIO": "211kB / 17.9kB",
+        "PIDs": "7"
+      },
+      {
+        "BlockIO": "594kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "165486b10f0fbdd03b59568a79495b3fe22b4d974811fac02bba02e0d44ee1ce",
+        "ID": "165486b10f0f",
+        "MemPerc": "17.37%",
+        "MemUsage": "5.559MiB / 32MiB",
+        "Name": "inudi-monitoreo-blackbox-1",
+        "NetIO": "7.92kB / 13.9kB",
+        "PIDs": "6"
+      },
+      {
+        "BlockIO": "6.86MB / 32.8kB",
+        "CPUPerc": "0.00%",
+        "Container": "bd788367a51573954c92db2b7902cc64c703e2e5e5bb888ce6fb1ba22db2fc33",
+        "ID": "bd788367a515",
+        "MemPerc": "25.67%",
+        "MemUsage": "16.43MiB / 64MiB",
+        "Name": "k3d-inudi-serverlb",
+        "NetIO": "238kB / 235kB",
+        "PIDs": "23"
+      },
+      {
+        "BlockIO": "137MB / 284MB",
+        "CPUPerc": "8.34%",
+        "Container": "75b063e551cd2c48681652b22f0dc9cbab6f316edb8752dc9816d6ec9b1e363c",
+        "ID": "75b063e551cd",
+        "MemPerc": "24.01%",
+        "MemUsage": "614.8MiB / 2.5GiB",
+        "Name": "k3d-inudi-server-0",
+        "NetIO": "2.04MB / 2.07MB",
+        "PIDs": "111"
+      },
+      {
+        "BlockIO": "27.5MB / 33.6MB",
+        "CPUPerc": "0.00%",
+        "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+        "ID": "fce008d30ee4",
+        "MemPerc": "11.33%",
+        "MemUsage": "58.03MiB / 512MiB",
+        "Name": "inudi-local-postgres-1",
+        "NetIO": "2.43MB / 2.85MB",
+        "PIDs": "6"
+      }
+    ]
+  },
+  {
+    "FechaUtc": "2026-12-07T17:13:46.1247626Z",
+    "WindowsLibreMiB": 1051.91,
+    "WindowsTotalMiB": 8016.62,
+    "Contenedores": [
+      {
+        "BlockIO": "2.45MB / 188kB",
+        "CPUPerc": "0.58%",
+        "Container": "6671d241f0acbf7450589c8ae1c81542b9f9de3ed4a0fc73fb7905dec34b9caf",
+        "ID": "6671d241f0ac",
+        "MemPerc": "63.23%",
+        "MemUsage": "161.9MiB / 256MiB",
+        "Name": "inudi-monitoreo-grafana-1",
+        "NetIO": "7.66kB / 164kB",
+        "PIDs": "15"
+      },
+      {
+        "BlockIO": "2.73MB / 41kB",
+        "CPUPerc": "0.32%",
+        "Container": "1670d2f86a00f2a1fab16e550d64e441de16c62abea61b7b7782c261189edb11",
+        "ID": "1670d2f86a00",
+        "MemPerc": "23.54%",
+        "MemUsage": "45.2MiB / 192MiB",
+        "Name": "inudi-monitoreo-prometheus-1",
+        "NetIO": "211kB / 17.9kB",
+        "PIDs": "7"
+      },
+      {
+        "BlockIO": "594kB / 0B",
+        "CPUPerc": "0.01%",
+        "Container": "165486b10f0fbdd03b59568a79495b3fe22b4d974811fac02bba02e0d44ee1ce",
+        "ID": "165486b10f0f",
+        "MemPerc": "17.37%",
+        "MemUsage": "5.559MiB / 32MiB",
+        "Name": "inudi-monitoreo-blackbox-1",
+        "NetIO": "7.92kB / 13.9kB",
+        "PIDs": "6"
+      },
+      {
+        "BlockIO": "6.86MB / 32.8kB",
+        "CPUPerc": "0.00%",
+        "Container": "bd788367a51573954c92db2b7902cc64c703e2e5e5bb888ce6fb1ba22db2fc33",
+        "ID": "bd788367a515",
+        "MemPerc": "25.67%",
+        "MemUsage": "16.43MiB / 64MiB",
+        "Name": "k3d-inudi-serverlb",
+        "NetIO": "238kB / 235kB",
+        "PIDs": "23"
+      },
+      {
+        "BlockIO": "137MB / 284MB",
+        "CPUPerc": "6.78%",
+        "Container": "75b063e551cd2c48681652b22f0dc9cbab6f316edb8752dc9816d6ec9b1e363c",
+        "ID": "75b063e551cd",
+        "MemPerc": "24.04%",
+        "MemUsage": "615.4MiB / 2.5GiB",
+        "Name": "k3d-inudi-server-0",
+        "NetIO": "2.04MB / 2.07MB",
+        "PIDs": "111"
+      },
+      {
+        "BlockIO": "27.5MB / 33.6MB",
+        "CPUPerc": "0.00%",
+        "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+        "ID": "fce008d30ee4",
+        "MemPerc": "11.31%",
+        "MemUsage": "57.89MiB / 512MiB",
+        "Name": "inudi-local-postgres-1",
+        "NetIO": "2.43MB / 2.85MB",
+        "PIDs": "6"
+      }
+    ]
+  },
+  {
+    "FechaUtc": "2026-12-07T17:13:48.1637333Z",
+    "WindowsLibreMiB": 1041.62,
+    "WindowsTotalMiB": 8016.62,
+    "Contenedores": [
+      {
+        "BlockIO": "2.45MB / 188kB",
+        "CPUPerc": "0.81%",
+        "Container": "6671d241f0acbf7450589c8ae1c81542b9f9de3ed4a0fc73fb7905dec34b9caf",
+        "ID": "6671d241f0ac",
+        "MemPerc": "63.30%",
+        "MemUsage": "162MiB / 256MiB",
+        "Name": "inudi-monitoreo-grafana-1",
+        "NetIO": "7.66kB / 164kB",
+        "PIDs": "15"
+      },
+      {
+        "BlockIO": "2.73MB / 41kB",
+        "CPUPerc": "0.44%",
+        "Container": "1670d2f86a00f2a1fab16e550d64e441de16c62abea61b7b7782c261189edb11",
+        "ID": "1670d2f86a00",
+        "MemPerc": "23.67%",
+        "MemUsage": "45.45MiB / 192MiB",
+        "Name": "inudi-monitoreo-prometheus-1",
+        "NetIO": "212kB / 18.7kB",
+        "PIDs": "7"
+      },
+      {
+        "BlockIO": "594kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "165486b10f0fbdd03b59568a79495b3fe22b4d974811fac02bba02e0d44ee1ce",
+        "ID": "165486b10f0f",
+        "MemPerc": "21.28%",
+        "MemUsage": "6.809MiB / 32MiB",
+        "Name": "inudi-monitoreo-blackbox-1",
+        "NetIO": "9.06kB / 15.5kB",
+        "PIDs": "6"
+      },
+      {
+        "BlockIO": "6.86MB / 32.8kB",
+        "CPUPerc": "0.00%",
+        "Container": "bd788367a51573954c92db2b7902cc64c703e2e5e5bb888ce6fb1ba22db2fc33",
+        "ID": "bd788367a515",
+        "MemPerc": "25.67%",
+        "MemUsage": "16.43MiB / 64MiB",
+        "Name": "k3d-inudi-serverlb",
+        "NetIO": "238kB / 235kB",
+        "PIDs": "23"
+      },
+      {
+        "BlockIO": "137MB / 284MB",
+        "CPUPerc": "6.00%",
+        "Container": "75b063e551cd2c48681652b22f0dc9cbab6f316edb8752dc9816d6ec9b1e363c",
+        "ID": "75b063e551cd",
+        "MemPerc": "23.94%",
+        "MemUsage": "613MiB / 2.5GiB",
+        "Name": "k3d-inudi-server-0",
+        "NetIO": "2.05MB / 2.08MB",
+        "PIDs": "111"
+      },
+      {
+        "BlockIO": "27.5MB / 33.6MB",
+        "CPUPerc": "0.00%",
+        "Container": "fce008d30ee460851b0af0b970f0d6d0cd8d7364c27c8c0ec5ee1986e635d75b",
+        "ID": "fce008d30ee4",
+        "MemPerc": "11.26%",
+        "MemUsage": "57.64MiB / 512MiB",
+        "Name": "inudi-local-postgres-1",
+        "NetIO": "2.43MB / 2.85MB",
+        "PIDs": "6"
+      }
+    ]
+  }
+]

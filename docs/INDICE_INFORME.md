@@ -80,6 +80,8 @@
 
 4.13. Análisis de matrículas y actividad: procedencia de las entradas, escenario generado separado, referencia independiente, tareas distribuidas, caché en memoria y resultados consultables.
 
+4.14. Seguimiento de servicios: indicadores, alcance de CPU/RAM, retención, consumo observado, consultas y restauración del historial.
+
 ## 5. Conclusiones y recomendaciones técnicas
 
 5.1. Cumplimiento comprobado de objetivos/requisitos, adaptaciones y brechas de alcance.

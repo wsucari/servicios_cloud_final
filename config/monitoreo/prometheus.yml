@@ -1,0 +1,50 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  scrape_timeout: 5s
+scrape_configs:
+  - job_name: api
+    scheme: https
+    authorization:
+      credentials_file: /run/kubernetes/token
+    tls_config:
+      ca_file: /etc/prometheus/kubernetes-ca.crt
+      server_name: kubernetes.default.svc
+    kubernetes_sd_configs:
+      - role: pod
+        api_server: https://k3d-inudi-server-0:6443
+        namespaces: {names: [inudi]}
+        authorization:
+          credentials_file: /run/kubernetes/token
+        tls_config:
+          ca_file: /etc/prometheus/kubernetes-ca.crt
+          server_name: kubernetes.default.svc
+    relabel_configs:
+      - source_labels: [__meta_kubernetes_pod_label_app, __meta_kubernetes_pod_container_port_name, __meta_kubernetes_pod_phase]
+        regex: matriculas;metricas;Running
+        action: keep
+      - source_labels: [__meta_kubernetes_namespace, __meta_kubernetes_pod_name]
+        regex: (.*);(.*)
+        target_label: __metrics_path__
+        replacement: /api/v1/namespaces/$1/pods/$2:9000/proxy/metrics
+      - target_label: __address__
+        replacement: k3d-inudi-server-0:6443
+      - source_labels: [__meta_kubernetes_pod_name]
+        target_label: instance
+  - job_name: prometheus
+    static_configs: [{targets: [localhost:9090]}]
+  - job_name: grafana
+    static_configs: [{targets: [grafana:3000]}]
+  - job_name: blackbox
+    static_configs: [{targets: [blackbox:9115]}]
+  - job_name: disponibilidad
+    metrics_path: /probe
+    params: {module: [inudi_ready]}
+    static_configs: [{targets: ["http://k3d-inudi-server-0:30080/ready"]}]
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: __param_target
+      - target_label: instance
+        replacement: matriculas
+      - target_label: __address__
+        replacement: blackbox:9115

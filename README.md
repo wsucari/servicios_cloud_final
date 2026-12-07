@@ -24,8 +24,8 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 - Pantallas con búsqueda, registro, filtros, paginación, avisos de duplicados y fechas en Lima. Ver [uso y pruebas de la interfaz](docs/INTERFAZ_LOCAL.md).
 - **Paso 4 completado:** recursos medidos, aislamiento de red comprobado y recuperación local independiente verificada. Ver [recursos y recuperación](docs/RECURSOS_Y_RECUPERACION_LOCAL.md).
 - **Paso 5 completado:** Kubernetes local con dos réplicas, balanceo, políticas de red, sondas y sustitución automática de pod verificados. Ver [Kubernetes local](docs/KUBERNETES_LOCAL.md).
-- **Paso 6 completado:** Spark con Master/dos Workers, referencias contrastadas, DAG/caché y reportes consultables. Ver [analítica y pruebas](docs/ANALITICA_Y_REPORTES.md). **Siguiente: paso 7, monitoreo.** Monitoreo, escalado, pruebas completas de carga/fallo e informe siguen pendientes. La autenticación queda fuera del alcance mínimo actual.
-- Medición: 7.83 GiB RAM física y 3.74 GiB visibles en Docker; memoria libre de Windows ajustada. La pila completa todavía no está integrada ni dimensionada mediante pruebas. No se planifica un segundo equipo ni despliegue externo.
+- **Paso 6 completado:** Spark con Master/dos Workers, referencias contrastadas, DAG/caché y reportes consultables. Ver [analítica y pruebas](docs/ANALITICA_Y_REPORTES.md). **Paso 7 configurado y probado por API:** Prometheus/Grafana, seis objetivos, diez paneles e historial restaurado. [Abrir seguimiento](http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk). **Siguiente: paso 8, carga/escalado/fallo.** Inspección visual/capturas del panel y entregables pendientes. La autenticación queda fuera del alcance mínimo actual.
+- Medición: 7.83 GiB RAM física y 3.74 GiB visibles en Docker; memoria libre de Windows ajustada. Aplicación más monitoreo medidos en unos 902 MiB entre contenedores; Spark funciona por turnos, con aplicación y seguimiento pausados. No se probó la pila simultánea completa ni capacidad máxima. No se planifica un segundo equipo ni despliegue externo.
 
 ## Por dónde empezar
 
@@ -35,6 +35,7 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 | [API local](docs/API_LOCAL.md) | Cómo registrar alumnos y matrículas y cómo se evitan los duplicados. |
 | [Pantallas locales](docs/INTERFAZ_LOCAL.md) | Uso de cursos, alumnos y matrículas, capturas y pruebas. |
 | [Recursos y recuperación](docs/RECURSOS_Y_RECUPERACION_LOCAL.md) | Capacidad medida, red, cuotas y ensayo con volumen independiente. |
+| [Monitoreo](docs/MONITOREO_LOCAL.md) | Métricas, recursos medidos, paneles y recuperación. |
 | [Analítica y reportes](docs/ANALITICA_Y_REPORTES.md) | Datos, procesamiento distribuido, resultados, recursos y operación por turnos. |
 | [Presentación](docs/NORMAS_PRESENTACION.md) | Regla interna: textos de dominio en sistema y entregables, sin notas de preparación. |
 | [Kubernetes local](docs/KUBERNETES_LOCAL.md) | Operación del clúster, recursos, réplicas, pruebas y límites. |
@@ -78,7 +79,7 @@ Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGU
 
 ## Ruta de trabajo actual
 
-Pasos 0 a 6 terminados. Continúa monitoreo, luego pruebas completas de escala/fallo y entregables. Spark se ejecuta por turnos con la aplicación pausada. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
+Pasos 0 a 7 implementados y probados funcionalmente. Continúan carga/escalado/fallo y entregables; la inspección visual del panel sigue pendiente. Spark se ejecuta por turnos con la aplicación pausada. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
 
 ## Organización
 

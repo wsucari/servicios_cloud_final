@@ -1,0 +1,10 @@
+{
+  "fecha_utc": "2026-12-07T17:21:52.967154+00:00",
+  "directorio": "datos/respaldos/monitoreo/20261207T172149184365Z",
+  "resultado": {
+    "archivos": 6,
+    "bytes_comprimidos": 356342,
+    "sha256": "62b1a3de323b20156ce71fba53b0ed8feaf7b5b123c3cf0d8e313e7a16e5c5f9"
+  },
+  "consistente_servicios_detenidos": true
+}

@@ -43,7 +43,7 @@ Los logs se escriben por pod en `datos/logs/kubernetes/<pod>.jsonl`, mediante un
 - `scripts/verificar_kubernetes_local.py`: balanceo, red, registro, reemplazo y respaldo/restauración; añade y conserva un alumno/matrícula ficticios por ejecución completa.
 - `scripts/revisar_recursos.ps1`: detecta Compose o Kubernetes; guarda sus mediciones en carpetas distintas para no reemplazar la evidencia del paso 4.
 - `herramientas/k3d/v5.9.0/`: binario Windows de la publicación oficial, licencia y checksums; binario incluido en Git. SHA-256: `49d0b9c796f5b8ba6f58a1dd5469e8b7b34bf9b6ce9078633eedb2789680a034`.
-- Imagen K3s fijada: `rancher/k3s:v1.37.3-k3s1@sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956`. API/imagen de aplicación actual: `0.5.0`, construida con el Dockerfile/dependencias fijados e importada al nodo. El ensayo histórico del paso 5 utilizó 0.4.0. `imagePullPolicy: Never` evita buscar esa imagen local en un registro externo.
+- Imagen K3s fijada: `rancher/k3s:v1.37.3-k3s1@sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956`. API/imagen de aplicación actual: `0.6.0`, construida con el Dockerfile/dependencias fijados e importada al nodo. El ensayo histórico del paso 5 utilizó 0.4.0. `imagePullPolicy: Never` evita buscar esa imagen local en un registro externo.
 
 No hace falta un kubeconfig de administrador adicional: se ejecuta el cliente dentro del contenedor del nodo, usando la instalación existente de Docker. Las imágenes del runtime se reconstruyen/descargan desde sus referencias; Git conserva los archivos del proyecto, datos y binario auxiliar.
 
@@ -91,6 +91,6 @@ Incidencias resueltas: descarga Python con cadena TLS no reconocida, resuelta us
 
 ## Límites y trabajo restante
 
-Un solo nodo en una sola PC es un punto único de fallo físico. La sustitución de un pod demuestra reconciliación básica y continuidad en esa prueba; no completa el escalado, la carga ni las métricas del paso 8. R04 queda probado y R09 tiene evidencia parcial. El paso 6 comprobó [Spark/reportes](ANALITICA_Y_REPORTES.md) con Kubernetes pausado durante el cálculo y reanudado al terminar. Prometheus/Grafana y la pila simultánea siguen pendientes; continúa el paso 7.
+Un solo nodo en una sola PC es un punto único de fallo físico. La sustitución de un pod demuestra reconciliación básica y continuidad en esa prueba; no completa el escalado, la carga ni las métricas del paso 8. R04 queda probado y R09 tiene evidencia parcial. El paso 6 comprobó [Spark/reportes](ANALITICA_Y_REPORTES.md) con Kubernetes pausado durante el cálculo y reanudado al terminar. Prometheus/Grafana funcionan junto a la aplicación con recursos medidos; Spark los pausa durante el cálculo. La pila simultánea completa no está probada; continúa el paso 8. Ver [Monitoreo](MONITOREO_LOCAL.md).
 
 Fuentes técnicas: [k3d 5.9.0](https://github.com/k3d-io/k3d/releases/tag/v5.9.0), [creación de clúster](https://k3d.io/stable/usage/commands/k3d_cluster_create/), [requisitos K3s](https://docs.k3s.io/installation/requirements), [servicios de red K3s](https://docs.k3s.io/networking/networking-services) y [limitación de puertos sin proxy](https://github.com/k3d-io/k3d/issues/1201). La elección y las cuotas son decisiones del proyecto, no marcas impuestas por el docente.

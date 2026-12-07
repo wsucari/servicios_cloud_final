@@ -46,6 +46,11 @@ if ($kubernetesNode.Count -gt 0) {
     if ($LASTEXITCODE -ne 0) { throw 'No se sincronizo: falta exportar el estado de Kubernetes.' }
 }
 
+if (Test-Path -LiteralPath (Join-Path $repositoryRoot 'config/monitoreo/local.env')) {
+    & python -B (Join-Path $PSScriptRoot 'monitoreo_local.py') exportar
+    if ($LASTEXITCODE -ne 0) { throw 'No se sincronizo: falta respaldar el historial de metricas y Grafana.' }
+}
+
 Invoke-ProjectGit -GitArguments @('add', '-f', '-A', '--', '.')
 & (Join-Path $PSScriptRoot 'verificar-versionado.ps1')
 Invoke-ProjectGit -GitArguments @('status', '--short')

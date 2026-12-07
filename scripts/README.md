@@ -22,3 +22,11 @@
 Usar desde la raíz según [Sincronización](../docs/SINCRONIZACION.md). Los scripts conservan rutas relativas al repositorio para permitir recuperación local sin depender de una unidad o nombre de carpeta particular.
 
 `sincronizar.ps1` actualiza el respaldo antes de incluir los archivos cuando existe `datos/respaldos/ultimo.json`. Requiere Docker Desktop iniciado y Python 3.11 o posterior. Si PostgreSQL estaba detenido, se inicia solo para respaldar y se vuelve a detener; no se inicia la API en ese caso. Si el respaldo falla, no se continúa con la subida.
+
+## Operación de seguimiento
+
+- `monitoreo_local.py`: iniciar/detener/exportar/estado/restaurar; integra cuotas, descubrimiento y credencial en tmpfs. Archiva todo TSDB/WAL y SQLite con servicios detenidos; reanuda si correspondía.
+- `archivo_monitoreo.py`: auxiliar sin red para archivo completo comprimido y restauración en volúmenes nuevos, SHA por archivo.
+- `verificar_monitoreo.py`: 60 lecturas, seis objetivos, diez paneles, consulta Grafana y recuperación de historial/panel, exportando también la copia final. No crea alumnos/matrículas.
+
+El sincronizador incluye el respaldo de seguimiento y el cierre general lo detiene. [Detalle](../docs/MONITOREO_LOCAL.md).

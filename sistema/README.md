@@ -2,7 +2,7 @@
 
 El prototipo de [Especificaciones](../docs/ESPECIFICACIONES.md) se construye por etapas. La base actual es Python/FastAPI y PostgreSQL en Docker Compose; las pantallas son HTML/CSS/JavaScript locales. La guía no obliga a usar un framework web particular: ver [Tecnología y lineamientos](../docs/TECNOLOGIA_Y_LINEAMIENTOS.md).
 
-Decisión del 2026-12-07: todo en esta PC, sin hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. Pasos 0 a 6 comprobados; sigue monitoreo. Ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
+Decisión del 2026-12-07: todo en esta PC, sin hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. Pasos 0 a 7 probados funcionalmente; sigue carga/escalado/fallo. Ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
 
 ## Qué funciona ahora
 
@@ -38,6 +38,8 @@ El verificador conserva datos ficticios y prueba duplicados secuenciales/concurr
 
 ## Siguiente etapa
 
-Continúa el paso 7: monitoreo Prometheus/Grafana. [Spark y reportes](../docs/ANALITICA_Y_REPORTES.md) ya están probados con aplicación pausada durante el cálculo. La pila simultánea de Kubernetes, Spark y monitoreo todavía no está validada. Operación, comandos para volver a Compose y pruebas en [Kubernetes local](../docs/KUBERNETES_LOCAL.md).
+Continúa el paso 8: carga/escalado/fallo; seguimiento probado por API y revisión visual pendiente. [Spark y reportes](../docs/ANALITICA_Y_REPORTES.md) ya están probados con aplicación pausada durante el cálculo. La pila simultánea de Kubernetes, Spark y monitoreo todavía no está validada. Operación, comandos para volver a Compose y pruebas en [Kubernetes local](../docs/KUBERNETES_LOCAL.md).
 
 Para recalcular reportes: `python -B scripts/procesar_analitica.py`; después `python -B scripts/verificar_analitica.py`. Código de exportación/PySpark en `analitica/`; entradas/salidas/eventos en `datos/analitica/`. Las notas del desarrollo se conservan en documentación interna: [presentación](../docs/NORMAS_PRESENTACION.md).
+
+Paso 7: instrumentación Prometheus en puerto interno 9000 por API, sin añadir notas/metadatos a las pantallas. [Seguimiento](../docs/MONITOREO_LOCAL.md) de seis objetivos y diez paneles, consulta real y recuperación verificadas por API; inspección visual pendiente. Continúa paso 8. No hubo cambios de datos de negocio.

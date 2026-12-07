@@ -1,10 +1,10 @@
 # Arquitectura propuesta
 
-Documento interno. Pasos 0 a 6 implementados en esta única PC: API con dos réplicas Kubernetes, PostgreSQL principal y analítica Spark por turnos. La pila completa con monitoreo sigue pendiente de dimensionamiento integrado. Ver [Analítica](ANALITICA_Y_REPORTES.md), [Kubernetes](KUBERNETES_LOCAL.md) y [Plan](PLAN_DE_TRABAJO.md).
+Documento interno. Pasos 0 a 7 implementados en esta única PC: API con dos réplicas Kubernetes, PostgreSQL principal y analítica Spark por turnos. Aplicación más monitoreo medidos; Spark por turnos y pila simultánea completa no probada. Ver [Analítica](ANALITICA_Y_REPORTES.md), [Kubernetes](KUBERNETES_LOCAL.md) y [Plan](PLAN_DE_TRABAJO.md).
 
 ## Base local implementada
 
-El modo normal mantiene PostgreSQL en Compose y dos pods FastAPI/interfaz en K3s/k3d. La entrada loopback:8010 pasa por el proxy y Service NodePort. El Service/EndpointSlice `postgres` dirige a la base principal por red interna, sin publicar 5432. La API Compose queda detenida. En el modo analítico se pausa Kubernetes/API, se exporta el corte y se ejecutan Master, dos Workers y driver en Compose. Se valida y publica el resumen operativo en PostgreSQL, se respaldan/restauran las cinco tablas y cuatro secuencias, se detiene Spark y se reanuda el modo inicial. Persistencia, entradas, salidas, temporales y logs quedan en el repositorio. Dashboards y despliegue externo no están implementados.
+El modo normal mantiene PostgreSQL en Compose y dos pods FastAPI/interfaz en K3s/k3d. La entrada loopback:8010 pasa por el proxy y Service NodePort. El Service/EndpointSlice `postgres` dirige a la base principal por red interna, sin publicar 5432. La API Compose queda detenida. En el modo analítico se pausa Kubernetes/API, se exporta el corte y se ejecutan Master, dos Workers y driver en Compose. Se valida y publica el resumen operativo en PostgreSQL, se respaldan/restauran las cinco tablas y cuatro secuencias, se detiene Spark y se reanuda el modo inicial. Persistencia, entradas, salidas, temporales y logs quedan en el repositorio. Prometheus/Grafana/Blackbox implementados; despliegue externo fuera del alcance.
 
 Relaciones implementadas: `alumnos (1) -> (N) matriculas (N) <- (1) cursos`. El correo normalizado de alumno y el par alumno/curso tienen restricciones únicas. Se valida actividad de ambas referencias dentro de la transacción de matrícula. Una migración versionada añade estas entidades a los volúmenes existentes sin reinicializar el catálogo.
 
@@ -43,7 +43,7 @@ flowchart TD
     Prometheus --> Grafana[Dashboards Grafana]
 ```
 
-Las redes implementadas son internas y no equivalen a una VPC de proveedor. El diagrama muestra el flujo lógico: aplicación y Spark funcionan por turnos; Prometheus/Grafana siguen pendientes. El escenario generado de carga se procesa con Spark pero sus cifras no pasan al reporte operativo. No hay una máquina física por componente.
+Las redes implementadas son internas y no equivalen a una VPC de proveedor. El diagrama muestra el flujo lógico: aplicación y Spark funcionan por turnos; Prometheus/Grafana están implementados; Spark pausa también seguimiento. El escenario generado de carga se procesa con Spark pero sus cifras no pasan al reporte operativo. No hay una máquina física por componente.
 
 ## Integración local pendiente
 
@@ -70,3 +70,9 @@ La persistencia de un disco no demuestra por sí sola alta disponibilidad de la 
 Los archivos y el código viven en este repositorio. `scripts/base_datos.py` exporta PostgreSQL a `datos/respaldos/`, conserva versiones y registra el último SQL con SHA-256. El cierre de sesión de Git actualiza ese respaldo. El arranque en un entorno local sin volumen restaura la copia versionada antes de iniciar la API.
 
 Se verificó la restauración de cursos, alumnos, matrículas, registro de migraciones y secuencias en otra base local y después en un PostgreSQL con contenedores, redes y volumen nuevos. Durante el segundo ensayo el principal estuvo pausado: la copia no montó su volumen y atendió sus propios datos en localhost:8011. La copia quedó exportada y detenida, y el principal volvió saludable sin cambios. Es un modo de mantenimiento, no una segunda fuente activa de negocio ni disponibilidad física. Los logs principales están en `datos/logs/`; los de cada copia, junto con su SQL y snapshots, en `datos/recuperacion/<ejecucion>/`.
+
+## Seguimiento implementado
+
+Prometheus/Grafana/Blackbox en Compose con cuotas, junto a Kubernetes/PostgreSQL. Descubrimiento de pods por RBAC de lectura y recolección individual vía proxy Kubernetes/TLS del puerto 9000; no se usa una dirección balanceada como única réplica. API expone contadores/histogramas y cgroup sin alumnos/correos/IDs de URL. Blackbox comprueba NodePort `/ready` y conexión SQL; Grafana consulta Prometheus. Solo entradas loopback 9090/3010.
+
+TSDB/WAL y SQLite se archivan completos con servicios detenidos; copia nueva con historial y panel iguales, exportada y detenida. Inicio/cierre Kubernetes y sincronizador integran respaldo; Spark pausa seguimiento. Fallar el inicio del seguimiento no detiene una aplicación Kubernetes saludable. [Pruebas y límites](MONITOREO_LOCAL.md). No se instrumentó continuamente Windows/PostgreSQL/Spark ni se implementó alertado/escalado en este paso.

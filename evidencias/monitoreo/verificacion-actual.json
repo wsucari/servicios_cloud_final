@@ -1,0 +1,588 @@
+{
+  "fecha_utc": "2026-12-07T17:11:55.116394+00:00",
+  "aprobado": true,
+  "restauracion_archivos": {
+    "restaurado": true,
+    "archivos_sha256_iguales": 4
+  },
+  "historial_recuperado_igual": true,
+  "dashboard_recuperado_igual": true,
+  "respaldo": {
+    "fecha_utc": "2026-12-07T17:12:32.328485+00:00",
+    "directorio": "datos/respaldos/monitoreo/20261207T171229868148Z",
+    "resultado": {
+      "archivos": 4,
+      "bytes_comprimidos": 247022,
+      "sha256": "a6a56552088f747aef1bb2ffa7b65f3c78a0e3eff95b33fb6d1030ecf927b9b3"
+    },
+    "consistente_servicios_detenidos": true
+  },
+  "instante_historico": 1796663549.641969,
+  "muestra_historica": [
+    {
+      "metric": {
+        "__name__": "up",
+        "instance": "matriculas-5b7f4775b5-kxnrl",
+        "job": "api"
+      },
+      "value": [
+        1796663549.642,
+        "1"
+      ]
+    },
+    {
+      "metric": {
+        "__name__": "up",
+        "instance": "matriculas-5b7f4775b5-54xqb",
+        "job": "api"
+      },
+      "value": [
+        1796663549.642,
+        "1"
+      ]
+    }
+  ],
+  "consultas_lectura": [
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    },
+    {
+      "ruta": "/api/v1/cursos",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/matriculas?limite=5",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/reportes",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/v1/alumnos/999999999",
+      "estado": 404
+    }
+  ],
+  "valores_prometheus": {
+    "replicas": [
+      {
+        "metric": {},
+        "value": [
+          1796663549.21,
+          "2"
+        ]
+      }
+    ],
+    "disponibilidad": [
+      {
+        "metric": {
+          "__name__": "probe_success",
+          "instance": "matriculas",
+          "job": "disponibilidad"
+        },
+        "value": [
+          1796663549.216,
+          "1"
+        ]
+      }
+    ],
+    "cpu": [
+      {
+        "metric": {
+          "instance": "matriculas-5b7f4775b5-54xqb",
+          "job": "api"
+        },
+        "value": [
+          1796663549.219,
+          "0.0064604973664911"
+        ]
+      },
+      {
+        "metric": {
+          "instance": "matriculas-5b7f4775b5-kxnrl",
+          "job": "api"
+        },
+        "value": [
+          1796663549.219,
+          "0.007480789378440674"
+        ]
+      }
+    ],
+    "ram": [
+      {
+        "metric": {
+          "__name__": "inudi_contenedor_memoria_bytes",
+          "instance": "matriculas-5b7f4775b5-54xqb",
+          "job": "api"
+        },
+        "value": [
+          1796663549.221,
+          "50335744"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_contenedor_memoria_bytes",
+          "instance": "matriculas-5b7f4775b5-kxnrl",
+          "job": "api"
+        },
+        "value": [
+          1796663549.221,
+          "55418880"
+        ]
+      }
+    ],
+    "base": [
+      {
+        "metric": {
+          "__name__": "inudi_base_disponible",
+          "instance": "matriculas-5b7f4775b5-54xqb",
+          "job": "api"
+        },
+        "value": [
+          1796663549.244,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_base_disponible",
+          "instance": "matriculas-5b7f4775b5-kxnrl",
+          "job": "api"
+        },
+        "value": [
+          1796663549.244,
+          "1"
+        ]
+      }
+    ],
+    "solicitudes": [
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "200",
+          "instance": "matriculas-5b7f4775b5-kxnrl",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/cursos"
+        },
+        "value": [
+          1796663549.248,
+          "6"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "200",
+          "instance": "matriculas-5b7f4775b5-kxnrl",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/alumnos"
+        },
+        "value": [
+          1796663549.248,
+          "5"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "200",
+          "instance": "matriculas-5b7f4775b5-kxnrl",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/matriculas"
+        },
+        "value": [
+          1796663549.248,
+          "8"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "200",
+          "instance": "matriculas-5b7f4775b5-54xqb",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/reportes"
+        },
+        "value": [
+          1796663549.248,
+          "6"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "404",
+          "instance": "matriculas-5b7f4775b5-54xqb",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/alumnos/{alumno_id}"
+        },
+        "value": [
+          1796663549.248,
+          "5"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "200",
+          "instance": "matriculas-5b7f4775b5-54xqb",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/cursos"
+        },
+        "value": [
+          1796663549.248,
+          "6"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "200",
+          "instance": "matriculas-5b7f4775b5-54xqb",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/matriculas"
+        },
+        "value": [
+          1796663549.248,
+          "4"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "200",
+          "instance": "matriculas-5b7f4775b5-54xqb",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/alumnos"
+        },
+        "value": [
+          1796663549.248,
+          "7"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "200",
+          "instance": "matriculas-5b7f4775b5-kxnrl",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/reportes"
+        },
+        "value": [
+          1796663549.248,
+          "5"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "inudi_http_solicitudes_total",
+          "estado": "404",
+          "instance": "matriculas-5b7f4775b5-kxnrl",
+          "job": "api",
+          "metodo": "GET",
+          "ruta": "/api/v1/alumnos/{alumno_id}"
+        },
+        "value": [
+          1796663549.248,
+          "6"
+        ]
+      }
+    ],
+    "latencia_p95": [
+      {
+        "metric": {},
+        "value": [
+          1796663549.251,
+          "0.03548543413312394"
+        ]
+      }
+    ]
+  },
+  "objetivos": [
+    {
+      "etiquetas": {
+        "instance": "matriculas-5b7f4775b5-54xqb",
+        "job": "api"
+      },
+      "salud": "up",
+      "url": "https://k3d-inudi-server-0:6443/api/v1/namespaces/inudi/pods/matriculas-5b7f4775b5-54xqb:9000/proxy/metrics"
+    },
+    {
+      "etiquetas": {
+        "instance": "matriculas-5b7f4775b5-kxnrl",
+        "job": "api"
+      },
+      "salud": "up",
+      "url": "https://k3d-inudi-server-0:6443/api/v1/namespaces/inudi/pods/matriculas-5b7f4775b5-kxnrl:9000/proxy/metrics"
+    },
+    {
+      "etiquetas": {
+        "instance": "blackbox:9115",
+        "job": "blackbox"
+      },
+      "salud": "up",
+      "url": "http://blackbox:9115/metrics"
+    },
+    {
+      "etiquetas": {
+        "instance": "matriculas",
+        "job": "disponibilidad"
+      },
+      "salud": "up",
+      "url": "http://blackbox:9115/probe?module=inudi_ready&target=http%3A%2F%2Fk3d-inudi-server-0%3A30080%2Fready"
+    },
+    {
+      "etiquetas": {
+        "instance": "grafana:3000",
+        "job": "grafana"
+      },
+      "salud": "up",
+      "url": "http://grafana:3000/metrics"
+    },
+    {
+      "etiquetas": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "salud": "up",
+      "url": "http://localhost:9090/metrics"
+    }
+  ],
+  "paneles": 10,
+  "consulta_grafana_dos_series": true,
+  "prueba_sonda_negativa": true,
+  "datos_secuencias_negocio_sin_cambios": true,
+  "copia_exportada_detenida": true,
+  "directorio": "datos/recuperacion/monitoreo/20261207T171155116394Z"
+}

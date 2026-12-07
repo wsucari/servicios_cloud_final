@@ -1,0 +1,58 @@
+{
+  "creator": 35009,
+  "id": 1419682001,
+  "images": [
+    {
+      "architecture": "amd64",
+      "features": "",
+      "variant": null,
+      "digest": "sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060",
+      "os": "linux",
+      "os_features": "",
+      "os_version": null,
+      "size": 508409203,
+      "status": "active",
+      "last_pulled": "2026-12-07T16:35:00.979066362Z",
+      "last_pushed": "2026-11-24T16:02:12.379573588Z"
+    },
+    {
+      "architecture": "arm64",
+      "features": "",
+      "variant": null,
+      "digest": "sha256:9051c42f53a6feebed74716cf748dfbebc959753b74acca395845c313c9446ae",
+      "os": "linux",
+      "os_features": "",
+      "os_version": null,
+      "size": 467776242,
+      "status": "active",
+      "last_pulled": "2026-12-07T16:35:38.586047648Z",
+      "last_pushed": "2026-11-24T16:02:16.284215078Z"
+    },
+    {
+      "architecture": "arm",
+      "features": "",
+      "variant": "v7",
+      "digest": "sha256:3ea828e5c419a4a07e411d8fd49a0b4da6f22b11c1782ed27cc56f3570840e69",
+      "os": "linux",
+      "os_features": "",
+      "os_version": null,
+      "size": 468417472,
+      "status": "active",
+      "last_pulled": "2026-12-07T16:36:54.60982413Z",
+      "last_pushed": "2026-11-24T16:02:14.61019919Z"
+    }
+  ],
+  "last_updated": "2026-11-24T16:02:18.764805Z",
+  "last_updater": 35009,
+  "last_updater_username": "grafana",
+  "name": "13.3.2",
+  "repository": 135617,
+  "full_size": 508409203,
+  "v2": true,
+  "tag_status": "active",
+  "tag_last_pulled": "2026-12-07T16:36:54.60982413Z",
+  "tag_last_pushed": "2026-11-24T16:02:18.764805Z",
+  "media_type": "application/vnd.docker.distribution.manifest.list.v2+json",
+  "content_type": "image",
+  "digest": "sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101"
+}

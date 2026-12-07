@@ -1,0 +1,9 @@
+{"fecha_utc": "2026-12-07T17:13:51.325014+00:00", "directorio": "datos/respaldos/monitoreo/20261207T171348879580Z", "resultado": {"archivos": 5, "bytes_comprimidos": 264595, "sha256": "5c1daecacbf478d4dfb9b1f0d7527c2c9542a4c2f043f1bd1d6917add8b35710"}, "consistente_servicios_detenidos": true}
+{"formato": 1, "fecha_utc": "2026-12-07T17:13:52.145030+00:00", "archivo": "datos/respaldos/inudi-20261207T171352145030Z.sql", "sha256": "04c6664a2ee0d21e18acf0f2f05d5788e38ce5e702f933e1aa5854cb40ee3d0c", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Kubernetes detenido; PostgreSQL, SQL, logs y nodo conservados. Para Compose: scripts/iniciar-local.ps1
+{"formato": 1, "fecha_utc": "2026-12-07T17:14:07.624214+00:00", "archivo": "datos/respaldos/inudi-20261207T171407624214Z.sql", "sha256": "11d3689aee4b39ef22615a458e07201d97decff7720d0c1b631c8a363dddaf2d", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Construyendo API; se conservara PostgreSQL y se pausara la API Compose.
+{"formato": 1, "fecha_utc": "2026-12-07T17:14:12.485893+00:00", "archivo": "datos/respaldos/inudi-20261207T171412485893Z.sql", "sha256": "c677a25275549476def729bbc52a0011c9cb3c8f135e0201b3563bf2ded7d50f", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Importando la imagen local y aplicando dos replicas con cuotas y aislamiento.
+Kubernetes preparado en http://127.0.0.1:8010/
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk

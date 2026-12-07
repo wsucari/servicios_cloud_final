@@ -1,0 +1,43 @@
+{
+  "fecha_utc": "2026-12-07T17:22:44.762400+00:00",
+  "sintaxis_python_javascript": true,
+  "enlaces_locales_validos": 233,
+  "archivos_comprimidos_integros": [
+    "datos\\respaldos\\monitoreo\\20261207T171229868148Z\\monitoreo.tar.gz",
+    "datos\\respaldos\\monitoreo\\20261207T171348879580Z\\monitoreo.tar.gz",
+    "datos\\respaldos\\monitoreo\\20261207T172149184365Z\\monitoreo.tar.gz",
+    "datos\\recuperacion\\monitoreo\\20261207T171155116394Z\\copia-final\\monitoreo.tar.gz"
+  ],
+  "respaldo_postgresql_actual": {
+    "formato": 1,
+    "fecha_utc": "2026-12-07T17:21:46.473327+00:00",
+    "archivo": "datos/respaldos/inudi-20261207T172146473327Z.sql",
+    "sha256": "727ef564abb05b8d57aa2fbc7594ddb7c3c6130736b680c8c1a07c1fa5b6ea07",
+    "bytes": 15612,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "tablas_negocio_iguales_copia_validada": {
+    "cursos": 3,
+    "alumnos": 35,
+    "matriculas": 35,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "secuencias_iguales": 4,
+  "objetivos_saludables": 6,
+  "paneles_aprovisionados": 10,
+  "cierre_reinicio_integrado": true,
+  "rbac_lectura_sin_secretos_ni_escritura": true,
+  "sin_token_kubernetes_en_archivos_host": true,
+  "sin_gitignore": true,
+  "revision_visual_realizada": false,
+  "limite_visual": "Control del navegador no disponible/detenido; API y consultas Grafana probadas, capturas pendientes.",
+  "archivos_mayores_100_mib": [],
+  "aprobado_funcional_archivos": true,
+  "sintaxis_powershell": true,
+  "archivos_locales": 500,
+  "archivos_git": 500,
+  "archivos_binarios_sql_csv_archivos_comprimidos_identicos_indice": 124,
+  "formato_codigo_documentacion": true
+}

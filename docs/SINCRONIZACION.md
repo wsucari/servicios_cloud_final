@@ -126,3 +126,5 @@ Git no conserva carpetas vacías. Usar `.gitkeep` o un README para que aparezcan
 Si un archivo supera los límites del alojamiento, conservarlo y resolver su transporte con un mecanismo versionado como Git LFS. No añadirlo a una exclusión ni dejarlo únicamente en una máquina.
 
 La metadata interna `.git` no se sube como contenido del proyecto: el clon la reconstruye mediante el protocolo Git.
+
+Desde el paso 7 el sincronizador también exporta TSDB/WAL y Grafana/SQLite completos mediante `monitoreo_local.py exportar`, con servicios detenidos y reanudación posterior. Versiona archivos comprimidos y manifiestos, sin ignorar archivos grandes ni depender solo de volúmenes. El respaldo y su restauración independiente están [comprobados](MONITOREO_LOCAL.md).

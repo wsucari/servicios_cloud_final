@@ -3,6 +3,10 @@ param()
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $repositoryRoot = Split-Path -Parent $PSScriptRoot
+if (Test-Path -LiteralPath (Join-Path $repositoryRoot 'config/monitoreo/local.env')) {
+    & python -B (Join-Path $PSScriptRoot 'monitoreo_local.py') detener
+    if ($LASTEXITCODE -ne 0) { throw 'Falta respaldar/detener monitoreo.' }
+}
 $kubernetesNode = @(& docker ps --filter 'name=^/k3d-inudi-server-0$' --format '{{.ID}}')
 if ($kubernetesNode.Count -gt 0) {
     & python -B (Join-Path $PSScriptRoot 'kubernetes_local.py') detener

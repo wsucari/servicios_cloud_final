@@ -89,4 +89,6 @@ Fuentes técnicas consultadas: [Spark Standalone](https://spark.apache.org/docs/
 
 ## Pendiente
 
-Continúa el paso 7: Prometheus/Grafana con retención y recursos medidos. El escenario analítico no equivale a la prueba de carga de la API, escalado o fallo integrado del paso 8. Tampoco demuestra continuidad ante la pérdida de esta PC ni satisface el despliegue cloud original de la guía.
+Monitoreo del paso 7 implementado y probado por API. Continúa paso 8: carga/escalado/fallo. El escenario analítico no equivale a la prueba de carga de la API, escalado o fallo integrado del paso 8. Tampoco demuestra continuidad ante la pérdida de esta PC ni satisface el despliegue cloud original de la guía.
+
+Actualización del paso 7: Prometheus/Grafana ya están configurados y probados por API. El cierre/inicio Kubernetes pausa, exporta y reanuda también el seguimiento; Spark conserva su operación por turnos. [Monitoreo](MONITOREO_LOCAL.md). Inspección visual/capturas del panel pendientes.

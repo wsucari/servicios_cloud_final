@@ -1,0 +1,161 @@
+warning: in the working copy of 'config/kubernetes/conexion-generada.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+{"formato": 1, "fecha_utc": "2026-12-07T17:21:44.658142+00:00", "archivo": "datos/respaldos/inudi-20261207T172144658142Z.sql", "sha256": "2357b727bf22fc85a31b9df6bbb84b54491746f3da7280418926eda213dec5ba", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-07T17:21:46.473327+00:00", "archivo": "datos/respaldos/inudi-20261207T172146473327Z.sql", "sha256": "727ef564abb05b8d57aa2fbc7594ddb7c3c6130736b680c8c1a07c1fa5b6ea07", "bytes": 15612, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"fecha_utc": "2026-12-07T17:21:52.967154+00:00", "directorio": "datos/respaldos/monitoreo/20261207T172149184365Z", "resultado": {"archivos": 6, "bytes_comprimidos": 356342, "sha256": "62b1a3de323b20156ce71fba53b0ed8feaf7b5b123c3cf0d8e313e7a16e5c5f9"}, "consistente_servicios_detenidos": true}
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/monitoreo/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T170359423864Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T170547063418Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T170903853612Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T171155116394Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T171348458037Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T171348464069Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T171401321076Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T171521122480Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T172145490732Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T172148804523Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261207T170359423864Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261207T171401321076Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T170359423864Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T171348458037Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T171401321076Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T172145490732Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-07-cierre-reinicio.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-07-inicio-api.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-07-inicio-monitoreo-reintento.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-07-inicio-monitoreo.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-07-preparacion-git.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/local/etapa-07-verificacion.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/monitoreo/recursos.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/monitoreo/revision-visual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/monitoreo/verificacion-20261207T171155116394Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/monitoreo/verificacion-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/monitoreo/grafana-grafana-imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/monitoreo/grafana-primer-arranque.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/monitoreo/prom-blackbox-exporter-imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/monitoreo/prom-prometheus-imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/monitoreo/prometheus-client.json', CRLF will be replaced by LF the next time Git touches it
+Archivos locales del proyecto: 496
+Archivos incluidos en el indice Git: 496
+Tamano local total: 147.56 MiB
+Correcto: todos los archivos locales estan incluidos en Git. Falta commit/push si hay cambios pendientes.
+M  AGENTS.md
+M  README.md
+M  config/kubernetes/local.json
+A  config/monitoreo/blackbox.yml
+A  config/monitoreo/grafana/panel.json
+A  config/monitoreo/grafana/provisioning/dashboards/inudi.yaml
+A  config/monitoreo/grafana/provisioning/datasources/prometheus.yaml
+A  config/monitoreo/kubernetes-ca.crt
+A  config/monitoreo/local.env
+A  config/monitoreo/prometheus.yml
+M  datos/README.md
+A  datos/logs/kubernetes/matriculas-5b7f4775b5-54xqb.jsonl
+A  datos/logs/kubernetes/matriculas-5b7f4775b5-jnkv2.jsonl
+A  datos/logs/kubernetes/matriculas-5b7f4775b5-kxnrl.jsonl
+A  datos/logs/kubernetes/matriculas-5b7f4775b5-qn9kb.jsonl
+A  datos/logs/kubernetes/matriculas-67c9f497b5-jt5fp.jsonl
+A  datos/logs/kubernetes/matriculas-67c9f497b5-svbc5.jsonl
+A  datos/logs/kubernetes/matriculas-6ffdd7d7dc-82c8g.jsonl
+A  datos/recuperacion/monitoreo/20261207T171155116394Z/contenedores.log
+A  datos/recuperacion/monitoreo/20261207T171155116394Z/copia-final/archivos.json
+A  datos/recuperacion/monitoreo/20261207T171155116394Z/copia-final/monitoreo.tar.gz
+A  datos/recuperacion/monitoreo/20261207T171155116394Z/restauracion.env
+A  datos/recuperacion/monitoreo/20261207T171155116394Z/sonda-negativa.txt
+A  datos/respaldos/inudi-20261207T170404319375Z.sql
+A  datos/respaldos/inudi-20261207T170456777638Z.sql
+A  datos/respaldos/inudi-20261207T171352145030Z.sql
+A  datos/respaldos/inudi-20261207T171407624214Z.sql
+A  datos/respaldos/inudi-20261207T171412485893Z.sql
+A  datos/respaldos/inudi-20261207T172144658142Z.sql
+A  datos/respaldos/inudi-20261207T172146473327Z.sql
+A  datos/respaldos/monitoreo/20261207T171229868148Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T171229868148Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T171229868148Z/monitoreo.tar.gz
+A  datos/respaldos/monitoreo/20261207T171348879580Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T171348879580Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T171348879580Z/monitoreo.tar.gz
+A  datos/respaldos/monitoreo/20261207T172149184365Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T172149184365Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T172149184365Z/monitoreo.tar.gz
+A  datos/respaldos/monitoreo/ultimo.json
+M  datos/respaldos/ultimo.json
+M  docs/ANALITICA_Y_REPORTES.md
+M  docs/ARQUITECTURA.md
+M  docs/BITACORA.md
+M  docs/CONFIGURACION.md
+M  docs/DECISIONES.md
+M  docs/ESPECIFICACIONES.md
+M  docs/INDICE_INFORME.md
+M  docs/INTERFAZ_LOCAL.md
+M  docs/KUBERNETES_LOCAL.md
+A  docs/MONITOREO_LOCAL.md
+M  docs/PLAN_DE_TRABAJO.md
+M  docs/REQUISITOS_Y_RUBRICA.md
+M  docs/SINCRONIZACION.md
+M  docs/TECNOLOGIA_Y_LINEAMIENTOS.md
+M  evidencias/README.md
+A  evidencias/kubernetes/comandos-20261207T170359423864Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T170547063418Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T170903853612Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T171155116394Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T171348458037Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T171348464069Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T171401321076Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T171521122480Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T172145490732Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T172148804523Z.jsonl
+A  evidencias/kubernetes/datos-antes-inicio-20261207T170359423864Z.json
+A  evidencias/kubernetes/datos-antes-inicio-20261207T171401321076Z.json
+A  evidencias/kubernetes/estado-20261207T170359423864Z.json
+A  evidencias/kubernetes/estado-20261207T171348458037Z.json
+A  evidencias/kubernetes/estado-20261207T171401321076Z.json
+A  evidencias/kubernetes/estado-20261207T172145490732Z.json
+M  evidencias/kubernetes/estado-actual.json
+A  evidencias/kubernetes/eventos-20261207T170359423864Z.txt
+A  evidencias/kubernetes/eventos-20261207T171348458037Z.txt
+A  evidencias/kubernetes/eventos-20261207T171401321076Z.txt
+A  evidencias/kubernetes/eventos-20261207T172145490732Z.txt
+M  evidencias/kubernetes/inicio.json
+A  evidencias/local/etapa-07-cierre-reinicio.txt
+A  evidencias/local/etapa-07-inicio-api.txt
+A  evidencias/local/etapa-07-inicio-monitoreo-reintento.txt
+A  evidencias/local/etapa-07-inicio-monitoreo.txt
+AM evidencias/local/etapa-07-preparacion-git.txt
+A  evidencias/local/etapa-07-verificacion.txt
+A  evidencias/monitoreo/recursos.json
+A  evidencias/monitoreo/revision-visual.json
+A  evidencias/monitoreo/verificacion-20261207T171155116394Z.json
+A  evidencias/monitoreo/verificacion-actual.json
+M  infraestructura/README.md
+M  infraestructura/kubernetes/aplicacion.yaml
+M  infraestructura/local/compose.yaml
+A  infraestructura/monitoreo/acceso-kubernetes.yaml
+A  infraestructura/monitoreo/compose.yaml
+M  infraestructura/recuperacion/compose.yaml
+M  scripts/README.md
+A  scripts/archivo_monitoreo.py
+M  scripts/detener-local.ps1
+M  scripts/kubernetes_local.py
+A  scripts/monitoreo_local.py
+M  scripts/sincronizar.ps1
+A  scripts/verificar_monitoreo.py
+M  sistema/README.md
+M  sistema/api/app/main.py
+A  sistema/api/app/metricas.py
+M  sistema/api/requirements.lock.txt
+M  sistema/api/requirements.txt
+A  tmp/monitoreo/actualizar_documentacion.py
+A  tmp/monitoreo/grafana-grafana-imagen.json
+A  tmp/monitoreo/grafana-primer-arranque.log
+A  tmp/monitoreo/plugins-incluidos.txt
+A  tmp/monitoreo/prom-blackbox-exporter-imagen.json
+A  tmp/monitoreo/prom-prometheus-imagen.json
+A  tmp/monitoreo/prometheus-client.json
+Preparacion terminada. No se creo commit ni se subieron cambios.

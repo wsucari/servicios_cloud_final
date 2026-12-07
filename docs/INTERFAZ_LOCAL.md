@@ -44,7 +44,7 @@ Para preparar más de una página de datos: `python -B scripts/preparar_datos_in
 
 Incidencias corregidas: el adorno del banner se ocultó en anchos menores a 450 px para evitar solapamientos; el indicador de conexión se actualiza tras una consulta satisfactoria al reintentar. La captura inicial estrecha se conserva para trazabilidad.
 
-La pausa/reanudación manual del paso 3 verifica mensajes y reintento. Después, el paso 5 incorporó Kubernetes y comprobó sustitución de un pod. El paso 6 añadió [Spark y reportes comprobados](ANALITICA_Y_REPORTES.md). Monitoreo, escalado y las pruebas integradas del paso 8 siguen pendientes; ninguna de estas pruebas demuestra disponibilidad ante el fallo físico de la PC.
+La pausa/reanudación manual del paso 3 verifica mensajes y reintento. Después, el paso 5 incorporó Kubernetes y comprobó sustitución de un pod. El paso 6 añadió [Spark y reportes comprobados](ANALITICA_Y_REPORTES.md). Monitoreo implementado y probado por API; inspección visual del panel, escalado y pruebas integradas del paso 8 pendientes; ninguna de estas pruebas demuestra disponibilidad ante el fallo físico de la PC.
 
 ## Presentación y reportes comprobados en el paso 6
 

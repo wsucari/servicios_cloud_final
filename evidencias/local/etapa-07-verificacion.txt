@@ -1,0 +1,5 @@
+Generando consultas de lectura para verificar contadores y latencia.
+Metricas y paneles correctos; verificando copia completa en volumenes nuevos.
+{"fecha_utc": "2026-12-07T17:12:32.328485+00:00", "directorio": "datos/respaldos/monitoreo/20261207T171229868148Z", "resultado": {"archivos": 4, "bytes_comprimidos": 247022, "sha256": "a6a56552088f747aef1bb2ffa7b65f3c78a0e3eff95b33fb6d1030ecf927b9b3"}, "consistente_servicios_detenidos": true}
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk
+{"aprobado": true, "objetivos": 6, "paneles": 10, "historial_y_dashboard_restaurados": true}
