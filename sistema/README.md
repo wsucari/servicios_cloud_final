@@ -2,7 +2,7 @@
 
 El prototipo de [Especificaciones](../docs/ESPECIFICACIONES.md) se construye por etapas. La base actual es Python/FastAPI y PostgreSQL en Docker Compose; las pantallas son HTML/CSS/JavaScript locales. La guía no obliga a usar un framework web particular: ver [Tecnología y lineamientos](../docs/TECNOLOGIA_Y_LINEAMIENTOS.md).
 
-Decisión del 2026-12-07: todo en esta PC, sin hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. Pasos 0 a 8 probados en su alcance; siguen diseño/comparación y entregables. Ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
+Decisión del 2026-12-07: todo en esta PC, sin hosting ni proveedores cloud. Se mantiene GitHub para versionar todos los archivos. Pasos 0 a 8 probados en su alcance y diseño/comparación del paso 9 documentados; siguen evidencias visuales pendientes y entregables. Ver [Plan completo](../docs/PLAN_DE_TRABAJO.md).
 
 ## Qué funciona ahora
 

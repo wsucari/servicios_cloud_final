@@ -38,3 +38,11 @@ El sincronizador incluye el respaldo de seguimiento y el cierre general lo detie
 - `graficar_pruebas.py`: tres figuras PNG/SVG desde registros reales y un índice de capturas; no genera capturas ficticias de interfaces.
 
 El ensayo añade y conserva un alumno/matrícula por ejecución; no ejecutarlo simultáneamente con otro controlador. [Detalle](../docs/PRUEBAS_CARGA_Y_RECUPERACION.md).
+
+## Diseño y revisión antes de entregar
+
+- `calcular_diseno.py`: reproduce dimensionamiento, CAPEX/OPEX/TCO de 36 meses y sensibilidad desde parámetros y tarifas archivados; sin aprovisionamiento.
+- `graficar_diseno.py`: cuatro figuras de propuesta/costos, en PNG/SVG; no capturas de infraestructura instalada.
+- `revisar_preentrega.py`: comprueba servicio actual, identidad de recursos publicados, IDs/SVG, JavaScript, integridad/migraciones, fuentes/resultados Spark, registros de carga y consultas de los diez paneles. No añade datos válidos ni ejecuta carga/fallos/Spark. El resultado separa comprobaciones técnicas de preparación para entregar.
+
+Los verificadores de etapas conservan sus alcances y algunos añaden datos o interrumpen servicios: no ejecutarlos como una batería indiscriminada antes de una demo. La [revisión previa](../docs/REVISION_PREVIA_AL_INFORME.md) identifica qué se volvió a comprobar y qué queda pendiente.

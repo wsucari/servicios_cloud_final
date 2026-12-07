@@ -107,3 +107,7 @@
 ## Material disponible para la sección 3
 
 [Diseño del data center](DISENO_DATA_CENTER.md), [comparación técnica y económica](COMPARACION_TECNICA_Y_ECONOMICA.md), [fuentes](FUENTES_DISENO.md), [tablas generadas](../datos/diseno/TABLAS.md) y [figuras](../evidencias/diseno/figuras/). Incorporar carga/crecimiento, reservas normales/degradadas, rack/red, energía/UPS/frío, CAPEX/OPEX a 36 meses, sensibilidad y límites. Diferenciar la propuesta empresarial de lo medido en la PC y no presentar compras, SLA o infraestructura cloud como ejecutados. El informe final y las diapositivas todavía no están generados.
+
+## Control antes de completar los documentos
+
+Usar [Revisión previa](REVISION_PREVIA_AL_INFORME.md) para separar pruebas aprobadas de R03 parcial, inspección Grafana y DAG en Spark UI pendiente. Completar autores/fecha y ensayar la demostración. No insertar una captura de espera como medición, ni diagramas derivados como capturas de interfaces; identificar el corte de 35 matrículas frente a las 36 actuales.

@@ -1,0 +1,145 @@
+warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'config/monitoreo/grafana/panel.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ANALITICA_Y_REPORTES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ARQUITECTURA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/CONFIGURACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INDICE_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INTERFAZ_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PLAN_DE_TRABAJO.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PRUEBAS_CARGA_Y_RECUPERACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/verificacion-calculos.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'infraestructura/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'scripts/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'sistema/README.md', CRLF will be replaced by LF the next time Git touches it
+{"formato": 1, "fecha_utc": "2026-12-07T20:05:53.228907+00:00", "archivo": "datos/respaldos/inudi-20261207T200553228907Z.sql", "sha256": "167ea3809bd53c6a4b0322d9d4965d4dc5a58fda61b08ebaedbc7d88321480d8", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-07T20:05:54.444512+00:00", "archivo": "datos/respaldos/inudi-20261207T200554444512Z.sql", "sha256": "5883eaff9736e85f42f28ce3180ec1fb0129d707c42d375deaa6291077ad911d", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"fecha_utc": "2026-12-07T20:05:59.381977+00:00", "directorio": "datos/respaldos/monitoreo/20261207T200555824692Z", "resultado": {"archivos": 13, "bytes_comprimidos": 3795511, "sha256": "1d71f3a0e67f16f92f693db9fa39c8e12dd41e51b6502d9a87b32ed20b2d0b2f"}, "consistente_servicios_detenidos": true}
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk
+warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'config/monitoreo/grafana/panel.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/monitoreo/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ANALITICA_Y_REPORTES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ARQUITECTURA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/CONFIGURACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INDICE_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INTERFAZ_LOCAL.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PLAN_DE_TRABAJO.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PRUEBAS_CARGA_Y_RECUPERACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/diseno/verificacion-calculos.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'infraestructura/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'scripts/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'sistema/README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T195937386280Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T200053857355Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T200157583024Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T200220689212Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T200553926477Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261207T200555579835Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261207T195937386280Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T195937386280Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261207T200553926477Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/actualizacion-aplicacion.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/calculos-infraestructura.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/comprobaciones-intento-1.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/comprobaciones-intento-2.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/comprobaciones-intento-3.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/comprobaciones.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/consultas-diez-paneles.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/dashboard-servido.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/preparacion-sincronizacion.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/restricciones-postgresql.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/revision-intento-1.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/revision-intento-2.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/revision-intento-3.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/revision-previa/revision.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/revision-previa/guia-extraida.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/revision-previa/panel-antes.json', CRLF will be replaced by LF the next time Git touches it
+Archivos locales del proyecto: 684
+Archivos incluidos en el indice Git: 684
+Tamano local total: 172.03 MiB
+Correcto: todos los archivos locales estan incluidos en Git. Falta commit/push si hay cambios pendientes.
+M  README.md
+M  config/kubernetes/local.json
+M  config/monitoreo/grafana/panel.json
+M  datos/logs/kubernetes/matriculas-67c9f497b5-jt5fp.jsonl
+M  datos/logs/kubernetes/matriculas-67c9f497b5-svbc5.jsonl
+A  datos/logs/kubernetes/matriculas-78c874b57d-4xmnr.jsonl
+A  datos/logs/kubernetes/matriculas-85f95cd65b-2fb95.jsonl
+A  datos/logs/kubernetes/matriculas-85f95cd65b-px629.jsonl
+A  datos/respaldos/inudi-20261207T195942030785Z.sql
+A  datos/respaldos/inudi-20261207T195948543433Z.sql
+A  datos/respaldos/inudi-20261207T200553228907Z.sql
+A  datos/respaldos/inudi-20261207T200554444512Z.sql
+A  datos/respaldos/monitoreo/20261207T200555824692Z/archivos.json
+A  datos/respaldos/monitoreo/20261207T200555824692Z/contenedores.log
+A  datos/respaldos/monitoreo/20261207T200555824692Z/monitoreo.tar.gz
+M  datos/respaldos/monitoreo/ultimo.json
+M  datos/respaldos/ultimo.json
+M  docs/ANALITICA_Y_REPORTES.md
+M  docs/ARQUITECTURA.md
+M  docs/CONFIGURACION.md
+M  docs/DECISIONES.md
+M  docs/INDICE_INFORME.md
+M  docs/INTERFAZ_LOCAL.md
+M  docs/PLAN_DE_TRABAJO.md
+M  docs/PRUEBAS_CARGA_Y_RECUPERACION.md
+M  docs/REQUISITOS_Y_RUBRICA.md
+A  docs/REVISION_PREVIA_AL_INFORME.md
+M  evidencias/diseno/verificacion-calculos.json
+A  evidencias/kubernetes/comandos-20261207T195937386280Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T200053857355Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T200157583024Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T200220689212Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T200553926477Z.jsonl
+A  evidencias/kubernetes/comandos-20261207T200555579835Z.jsonl
+A  evidencias/kubernetes/datos-antes-inicio-20261207T195937386280Z.json
+A  evidencias/kubernetes/estado-20261207T195937386280Z.json
+A  evidencias/kubernetes/estado-20261207T200553926477Z.json
+M  evidencias/kubernetes/estado-actual.json
+A  evidencias/kubernetes/eventos-20261207T195937386280Z.txt
+A  evidencias/kubernetes/eventos-20261207T200553926477Z.txt
+M  evidencias/kubernetes/inicio.json
+A  evidencias/revision-previa/acceso-visual.json
+A  evidencias/revision-previa/actualizacion-aplicacion.txt
+A  evidencias/revision-previa/calculos-infraestructura.txt
+A  evidencias/revision-previa/comprobaciones-intento-1.txt
+A  evidencias/revision-previa/comprobaciones-intento-2.txt
+A  evidencias/revision-previa/comprobaciones-intento-3.txt
+A  evidencias/revision-previa/comprobaciones.txt
+A  evidencias/revision-previa/consultas-diez-paneles.json
+A  evidencias/revision-previa/dashboard-servido.json
+AM evidencias/revision-previa/preparacion-sincronizacion.txt
+A  evidencias/revision-previa/restricciones-postgresql.json
+A  evidencias/revision-previa/revision-intento-1.json
+A  evidencias/revision-previa/revision-intento-2.json
+A  evidencias/revision-previa/revision-intento-3.json
+A  evidencias/revision-previa/revision.json
+M  infraestructura/README.md
+M  infraestructura/kubernetes/aplicacion.yaml
+M  infraestructura/local/compose.yaml
+M  infraestructura/recuperacion/compose.yaml
+M  scripts/README.md
+A  scripts/revisar_preentrega.py
+M  scripts/verificar_local.py
+M  sistema/README.md
+M  sistema/api/app/main.py
+M  sistema/api/app/static/index.html
+A  tmp/revision-previa/actualizar_documentacion.py
+A  tmp/revision-previa/ajustar_paneles.py
+A  tmp/revision-previa/guia-1.png
+A  tmp/revision-previa/guia-2.png
+A  tmp/revision-previa/guia-3.png
+A  tmp/revision-previa/guia-4.png
+A  tmp/revision-previa/guia-extraida.txt
+A  tmp/revision-previa/panel-antes.json
+Preparacion terminada. No se creo commit ni se subieron cambios.

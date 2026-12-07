@@ -1,0 +1,241 @@
+PAGINA 1
+ 
+GUÍA Y ESPECIFICACIONES DEL PROYECTO FINAL (PROY) 
+Curso: Servicios Cloud   |  Unidad 3: Diseño de Soluciones Cloud  |  Peso: 40% del Promedio Final 
+ 
+Carreras Profesionales: Ingeniería de Sistemas e Informática / Ingeniería de Software 
+Docente del Curso: Ing. Carlos Rojas Ortiz 
+Evaluación y Fecha: Proyecto Final (PROY) — Semana 18 |  Modalidad: Grupal (3 a 4 integrantes) 
+1. INTRODUCCION 
+El presente Proyecto Final se estructura bajo los lineamientos del Sílabo oficial de l curso , integrando el 
+enfoque por competencias, el Aprendizaje Situado y los principios pedagógicos de aprendizaje autónomo, 
+colaborativo y basado en evidencias. 
+LOGROS DE APRENDIZAJE  
+• Logro General del Curso:  Al finalizar el curso, el estudiante diseña soluciones tecnológicas en la nube 
+para la gestión de la información de las empresas. 
+• Logro Específico de la Unidad 3: Al finalizar la unidad, el participante diseña soluciones en la nube de 
+acuerdo a los requerimientos solicitados. 
+• Logro del Proyecto Final (Semana 18): Al finalizar el curso, el estudiante diseña, implementa y sustenta 
+en equipo una arquitectura empresarial en la nube resiliente, escalable y monitoreada, integrando 
+contenedores, procesamiento distribuido, redes virtuales e infraestructura física/cloud, asegurando la 
+continuidad operativa frente a fallos. 
+ 
+2. CONTEXTO Y SITUACIÓN PROBLEMÁTICA (APRENDIZAJE SITUADO) 
+Una organización empresarial del sector financiero, comercial (retail) o de servicios críticos opera 
+actualmente sobre un centro de datos tradicional monolítico (on -premise) que presenta tres cuellos de 
+botella operativos: 
+1. Latencia e I/O Bottleneck: Procesamiento centralizado incapaz de escalar ante picos transaccionales y 
+conciliación masiva de datos históricos o registros de auditoría (logs). 
+2. Puntos Únicos de Falla (SPOF): Interrupción total del servicio ante caídas de nodos físicos, saturación de 
+ancho de banda o fallos energéticos/climatización en su infraestructura local. 
+3. Ausencia de Observabilidad y Elasticidad: Carencia de métricas en tiempo real (series temporales) y 
+aprovisionamiento manual rígido frente a variaciones de demanda. 
+Reto de Ingeniería: Cada equipo (3 a 4 integrantes) deberá diseñar y desplegar un prototipo funcional 
+híbrido/cloud que resuelva esta problemática, articulando los contenidos de las Unidades 1, 2 y 3 del sílabo. 
+
+PAGINA 2
+ 
+3. REQUERIMIENTOS TÉCNICOS DE IMPLEMENTACIÓN (MÓDULOS DEL PROYECTO) 
+La solución propuesta debe integrar de forma coherente los cinco módulos técnicos detallados a 
+continuación: 
+Módulo / Unidad Componente Técnico Especificaciones Mínimas de Implementación 
+1. Infraestructura y 
+Redes Virtuales 
+(Unidades 1 y 2) 
+Topología Cloud, Subredes 
+y Almacenamiento 
+• Diseño de red virtual segmentada (subredes públicas para 
+balanceo/exposición y subredes privadas para procesamiento y 
+datos). 
+• Selección justificada del modelo de despliegue (nube 
+pública/híbrida), modelos de servicio (IaaS/PaaS/CaaS) y 
+almacenamiento (objetos, bloques y bases de datos SQL/NoSQL). 
+2. Contenedores y 
+Orquestación 
+(Unidad 2) 
+Microservicios y Clúster 
+Orquestado 
+• Empaquetado de los servicios de aplicación mediante 
+contenedores (Docker) con cuotas explícitas de CPU, memoria 
+RAM, almacenamiento y red. 
+• Orquestación multi-contenedor (Kubernetes o plataforma 
+equivalente) con Deployments, réplicas y balanceo de carga. 
+3. Procesamiento 
+Distribuido 
+(Unidad 2) 
+Pipeline Analítico In-
+Memory (Big Data) 
+• Despliegue de un clúster distribuido (ej. Apache Spark: Master 
++ 2 Workers o flujo Hadoop/HDFS) para procesar un lote de 
+datos empresariales (transacciones o logs). 
+• Evidencia de ejecución mediante spark-submit y auditoría del 
+plan físico (DAG) en la interfaz de telemetría. 
+4. Resiliencia, 
+Elasticidad y Monitoreo 
+(Unidades 2 y 3) 
+Observabilidad y 
+Tolerancia a Fallos 
+• Implementación de monitoreo con base de datos de series 
+temporales y dashboards visuales de métricas (CPU, RAM, 
+latencia, disponibilidad). 
+• Políticas de escalabilidad horizontal/vertical y ejecución de 
+prueba controlada de fallo (apagado de un nodo Worker o 
+réplica para evidenciar recuperación automática). 
+5. Diseño de Data Center 
+Empresarial 
+(Unidad 3) 
+Solución Física vs. Solución 
+Nube 
+• Dimensionamiento técnico del centro de datos empresarial: 
+requerimientos de red, energía (UPS/respaldo), climatización 
+(aire acondicionado), procesamiento y almacenamiento. 
+• Cuadro comparativo técnico-económico entre infraestructura 
+física y despliegue en la nube. 
+4. ENTREGABLES Y ESTRUCTURA DEL INFORME TÉCNICO (SEMANA 18) 
+Todos los equipos deberán cargar sus entregables en la plataforma educativa institucional antes del inicio 
+de la Sesión 35 (Semana 18): 
+4.1. Informe Técnico del Proyecto (Formato PDF / DOCX) 
+1. Carátula y Resumen Ejecutivo: Datos de los integrantes, caso empresarial elegido y alcance de la solución. 
+2. Arquitectura de la Solución Cloud: Diagramas de topología de red virtual, flujo de datos, arquitectura de 
+contenedores/clúster y patrones cloud aplicados. 
+3. Diseño de Data Center Empresarial: Cálculo y especificación de red, energía, climatización, cómputo y 
+almacenamiento, acompañado de la matriz comparativa Solución Física vs. Solución Nube. 
+
+PAGINA 3
+ 
+4. Bitácora de Implementación y Pruebas de Resiliencia: Evidencias técnicas (comandos ejecutados, capturas 
+de paneles de monitoreo, auditoría DAG en Spark UI y registro de la prueba de recuperación ante caída de 
+nodos). 
+5. Conclusiones y Recomendaciones Técnicas: Análisis crítico de rendimiento, latencia, tolerancia a fallos y 
+optimización de costos. 
+4.2. Repositorio de Código e Infraestructura como Código 
+Enlace al repositorio Git (o archivo comprimido) que contenga los archivos Dockerfile, manifiestos de 
+orquestación (YAML), scripts de procesamiento distribuido (PySpark/MapReduce), archivos de configuración 
+de monitoreo y dataset de prueba. 
+4.3. Sustentación Oral y Demostración en Vivo  
+Presentación ejecutiva (máximo 10 diapositivas con tipografía de alto contraste) , seguida de  demostración 
+técnica en tiempo real (incluyendo simulación de caída de nodo/servicio) y ronda de preguntas individuales. 
+6. RÚBRICA DE EVALUACIÓN DEL PROYECTO FINAL (20 PUNTOS — PESO 40%) 
+Nota mínima aprobatoria del curso: 12 (doce). En este curso no aplica examen rezagado según el sílabo 
+vigente. 
+Criterio de Evaluación Estándar Esperado 
+(Logrado) 
+En Proceso Inicial Puntaje 
+Máx. 
+1. Arquitectura Cloud y 
+Redes Virtuales 
+(Unidades 1 y 2) 
+Diseña e implementa una 
+topología cloud coherente con 
+segmentación de subredes 
+públicas/privadas, 
+almacenamiento adecuado y 
+patrones cloud justificados. (4 
+pts) 
+Diseña la arquitectura y 
+redes virtuales, pero 
+presenta debilidades en 
+la segmentación o 
+justificación de servicios. 
+(2.5 pts) 
+Presenta un diagrama 
+incompleto o sin 
+segmentación 
+funcional de red ni 
+almacenamiento. (1 pt) 
+4 pts 
+2. Contenedores y 
+Procesamiento 
+Distribuido 
+(Unidad 2) 
+Despliega contenedores 
+orquestados con límites de 
+recursos y ejecuta exitosamente 
+un pipeline distribuido 
+(Spark/Hadoop) evidenciando el 
+DAG y cómputo in-memory. (5 
+pts) 
+Despliega contenedores 
+o el clúster distribuido 
+de forma parcial, o con 
+errores menores en la 
+ejecución del job. (3 pts) 
+Los contenedores o el 
+entorno distribuido no 
+logran comunicarse ni 
+procesar datos. (1 pt) 
+5 pts 
+3. Resiliencia, 
+Escalabilidad y 
+Monitoreo 
+(Unidades 2 y 3) 
+Demuestra en vivo métricas en 
+tiempo real (series 
+temporales/dashboards), 
+escalabilidad y recuperación 
+automática ante una caída 
+simulada de nodo/servicio. (4 
+pts) 
+Implementa monitoreo 
+básico, pero la prueba de 
+tolerancia a fallos o 
+escalabilidad requiere 
+intervención manual. 
+(2.5 pts) 
+Carece de sistema de 
+monitoreo funcional o 
+el sistema colapsa sin 
+recuperarse ante un 
+fallo. (1 pt) 
+4 pts 
+4. Diseño de Data Center 
+Empresarial 
+(Unidad 3) 
+Sustenta técnicamente los 
+parámetros de red, energía, 
+climatización, cómputo y 
+almacenamiento, presentando 
+Define parcialmente los 
+parámetros físicos del 
+centro de datos o la 
+comparativa con nube 
+Omite parámetros 
+críticos de 
+infraestructura física o 
+no realiza la 
+3 pts 
+
+PAGINA 4
+ 
+una comparativa rigurosa entre 
+solución física y nube. (3 pts) 
+carece de sustento 
+técnico. (1.5 pts) 
+comparativa solicitada. 
+(0.5 pts) 
+5. Informe Técnico y 
+Sustentación Oral 
+(Transversal) 
+Entrega el informe completo y 
+bien estructurado; expone con 
+claridad, dominio técnico y 
+responde con fundamento a 
+todas las preguntas del docente. 
+(4 pts) 
+Entrega el informe con 
+omisiones menores o 
+responde parcialmente a 
+las preguntas técnicas 
+durante la sustentación. 
+(2.5 pts) 
+Informe desorganizado 
+o inconsistente con la 
+demostración; no logra 
+sustentar decisiones 
+técnicas. (1 pt) 
+4 pts 
+7. REFERENCIAS BIBLIOGRÁFICAS OFICIALES 
+• Guijarro Olivares, J., Caparrós Ramírez, J. & Cubero Luque, L. (2019). DevOps y seguridad cloud. Editorial 
+UOC. (Bibliografía Base Sílabo UTP). 
+• Universidad Tecnológica del Perú (2026). Sílabo del Curso Servicios Cloud (Código 100000SI97 — Ciclo 2026-
+2 Agosto). 

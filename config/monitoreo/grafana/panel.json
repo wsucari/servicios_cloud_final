@@ -2,7 +2,7 @@
   "uid": "inudi-servicios",
   "title": "INUDI Perú · Seguimiento de servicios",
   "schemaVersion": 41,
-  "version": 1,
+  "version": 2,
   "editable": false,
   "timezone": "America/Lima",
   "time": {
@@ -45,21 +45,24 @@
         "defaults": {
           "unit": "percentunit",
           "color": {
-            "mode": "palette-classic"
+            "mode": "thresholds"
           },
           "thresholds": {
             "mode": "absolute",
             "steps": [
               {
-                "color": "green",
+                "color": "red",
                 "value": null
               },
               {
-                "color": "red",
-                "value": 80
+                "color": "green",
+                "value": 1
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras",
+          "min": 0,
+          "max": 1
         },
         "overrides": []
       },
@@ -81,7 +84,8 @@
         "textMode": "value_and_name",
         "colorMode": "value",
         "graphMode": "area"
-      }
+      },
+      "description": "Última comprobación: 1 significa servicio disponible; 0, comprobación fallida. No representa un SLA mensual."
     },
     {
       "id": 2,
@@ -108,21 +112,26 @@
         "defaults": {
           "unit": "short",
           "color": {
-            "mode": "palette-classic"
+            "mode": "thresholds"
           },
           "thresholds": {
             "mode": "absolute",
             "steps": [
               {
-                "color": "green",
+                "color": "red",
                 "value": null
               },
               {
-                "color": "red",
-                "value": 80
+                "color": "yellow",
+                "value": 1
+              },
+              {
+                "color": "green",
+                "value": 2
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras"
         },
         "overrides": []
       },
@@ -144,7 +153,8 @@
         "textMode": "value_and_name",
         "colorMode": "value",
         "graphMode": "area"
-      }
+      },
+      "description": "Objetivo normal: dos réplicas con recolección disponible. Tres pueden aparecer durante el ensayo de escalado."
     },
     {
       "id": 3,
@@ -185,7 +195,8 @@
                 "value": 80
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras"
         },
         "overrides": []
       },
@@ -234,7 +245,7 @@
         "defaults": {
           "unit": "s",
           "color": {
-            "mode": "palette-classic"
+            "mode": "thresholds"
           },
           "thresholds": {
             "mode": "absolute",
@@ -244,11 +255,16 @@
                 "value": null
               },
               {
+                "color": "yellow",
+                "value": 0.8
+              },
+              {
                 "color": "red",
-                "value": 80
+                "value": 1
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras"
         },
         "overrides": []
       },
@@ -270,7 +286,8 @@
         "textMode": "value_and_name",
         "colorMode": "value",
         "graphMode": "area"
-      }
+      },
+      "description": "p95 estimado por histograma en los últimos dos minutos. Referencia de 1 s; sin tráfico puede no haber una estimación."
     },
     {
       "id": 5,
@@ -311,7 +328,8 @@
                 "value": 80
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras"
         },
         "overrides": []
       },
@@ -333,7 +351,8 @@
         "textMode": "value_and_name",
         "colorMode": "value",
         "graphMode": "area"
-      }
+      },
+      "description": "Porcentaje de un núcleo de CPU. El límite por réplica es 0.4 CPU, equivalente al 40 % de un núcleo."
     },
     {
       "id": 6,
@@ -374,7 +393,8 @@
                 "value": 80
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras"
         },
         "overrides": []
       },
@@ -437,7 +457,8 @@
                 "value": 80
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras"
         },
         "overrides": []
       },
@@ -500,7 +521,8 @@
                 "value": 80
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras"
         },
         "overrides": []
       },
@@ -563,7 +585,8 @@
                 "value": 80
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras"
         },
         "overrides": []
       },
@@ -626,7 +649,8 @@
                 "value": 80
               }
             ]
-          }
+          },
+          "noValue": "Sin muestras"
         },
         "overrides": []
       },

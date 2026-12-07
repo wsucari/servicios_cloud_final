@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import sys
+import urllib.error
 import urllib.request
 
 sys.dont_write_bytecode = True
@@ -23,6 +24,13 @@ def main():
     assert len(courses) == 3, "El catalogo inicial debe contener tres cursos ficticios."
     assert {course["codigo"] for course in courses} == {"INV-001", "GPR-001", "ADT-001"}
     assert "Investigación científica" in {course["nombre"] for course in courses}
+    for route in ("/docs", "/redoc", "/openapi.json"):
+        try:
+            urllib.request.urlopen(base_url + route, timeout=10)
+        except urllib.error.HTTPError as error:
+            assert error.code == 404, route
+        else:
+            raise AssertionError("Se publican metadatos internos: " + route)
 
     backup = base_datos.backup()
     destination = "inudi_verificacion_" + datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S%f")
@@ -45,7 +53,7 @@ def main():
             "ready_con_postgresql": True,
             "catalogo_tres_cursos_ficticios": True,
             "texto_utf8": True,
-            "openapi_disponible": True,
+            "metadatos_publicos_deshabilitados": True,
             "respaldo_sql_sha256": backup["sha256"],
             "restauracion_otra_base": True,
             "datos_originales_y_restaurados_iguales": True,

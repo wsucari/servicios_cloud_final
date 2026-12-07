@@ -45,11 +45,11 @@ flowchart TD
 
 Las redes implementadas son internas y no equivalen a una VPC de proveedor. El diagrama muestra el flujo lógico: aplicación y Spark funcionan por turnos; Prometheus/Grafana están implementados; Spark pausa también seguimiento. El escenario generado de carga se procesa con Spark pero sus cifras no pasan al reporte operativo. No hay una máquina física por componente.
 
-## Integración local pendiente
+## Integración local y límites comprobados
 
-API, interfaz, PostgreSQL, Kubernetes, Spark, Prometheus y Grafana se ejecutarán en esta única PC. GitHub conserva archivos e historial. El aprovisionamiento de proveedores y la contratación de hosting quedan fuera del alcance.
+API, interfaz, PostgreSQL, Kubernetes, Spark, Prometheus y Grafana se ejecutan en esta única PC con los modos secuenciales documentados. GitHub conserva archivos e historial. El aprovisionamiento de proveedores y la contratación de hosting quedan fuera del alcance.
 
-La medición del paso 4 confirmó 7.83 GiB RAM física y 3.74 GiB visibles en Docker, con aproximadamente 536–551 MiB libres en Windows durante las muestras. Se usarán ensayos secuenciales y se medirá antes de elegir distribución/nodos; no se ha verificado capacidad suficiente para toda la pila simultánea. La topología tendrá un solo host físico y una única fuente de datos de negocio. Ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
+La medición del paso 4 confirmó 7.83 GiB RAM física y 3.74 GiB visibles en Docker, con aproximadamente 536–551 MiB libres en Windows durante las muestras. Los ensayos se ejecutan secuencialmente y Kubernetes tiene un nodo configurado; no se ha verificado capacidad suficiente para toda la pila simultánea. La topología tiene un solo host físico y una única fuente de datos de negocio. Ver [Recursos y recuperación](RECURSOS_Y_RECUPERACION_LOCAL.md).
 
 Los Workers de Spark son dos contenedores con un ejecutor cada uno sobre esta PC. El procesamiento distribuido entre ellos no demuestra continuidad ante la pérdida física del host. El cálculo pausa la atención de matrículas y debe programarse como mantenimiento; no existe actualización analítica continua ni recuperación automática del trabajo por el script.
 
@@ -86,3 +86,5 @@ Controlador local iniciado por comando consulta Prometheus y ajusta el Deploymen
 [Infraestructura física](DISENO_DATA_CENTER.md): tres hosts con una VM Kubernetes 8 vCPU/32 GiB por host, tres API/PostgreSQL/control, dos Workers, almacenamiento en espejo, redes A/B y respaldo externo. Se pausa Spark al perder un host; la base requeriría replicación y elección de primario con exclusión del anterior. [Alternativa Azure](COMPARACION_TECNICA_Y_ECONOMICA.md): tres VM del mismo presupuesto lógico en tres zonas, discos independientes y Blob GRS. La separación geográfica es mayor que la de una sala: no se afirma equivalencia de dominios de fallo.
 
 Las cuatro figuras están en [evidencias/diseno/figuras](../evidencias/diseno/figuras/). El único despliegue real sigue siendo esta PC, con PostgreSQL único y modos secuenciales; no se cambiaron sus réplicas, cuotas, red ni servicios por este diseño.
+
+La [revisión previa](REVISION_PREVIA_AL_INFORME.md) no añade componentes: corrige la asociación del botón Actualizar y la interpretación de indicadores del panel. Dos API actualizadas y datos intactos; se conservan los límites de recursos, el PostgreSQL único y el procesamiento por turnos. Capturas Grafana y auditoría visual del DAG Spark UI siguen pendientes.

@@ -75,6 +75,8 @@ Chrome permitió inicialmente leer la ventana, pero el control volvió a detener
 
 ## Qué queda pendiente
 
-Paso 8 comprobado dentro de este alcance: política acotada, carga equivalente, fallo de pod, recuperación y persistencia. No incluye pérdida física de PC, recuperación del motor PostgreSQL ante caída, fallo de Worker Spark, disponibilidad cloud, alertas o un controlador siempre activo. Continúan diseño/comparación de infraestructura del paso 9 y entregables del paso 10, además de la revisión visual Grafana pendiente.
+Paso 8 comprobado dentro de este alcance: política acotada, carga equivalente, fallo de pod, recuperación y persistencia. No incluye pérdida física de PC, recuperación del motor PostgreSQL ante caída, fallo de Worker Spark, disponibilidad cloud, alertas o un controlador siempre activo. El diseño/comparación de infraestructura del paso 9 está documentado; continúan entregables del paso 10, además de la revisión visual Grafana pendiente.
 
 Referencias: [escalado Kubernetes](https://kubernetes.io/docs/tasks/run-application/scale-deployment/), [eliminación forzada y límites](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_delete/), [rate en Prometheus](https://prometheus.io/docs/prometheus/latest/querying/functions/) y [estadísticas Docker](https://docs.docker.com/reference/cli/docker/container/stats/).
+
+La revisión previa corrigió el ID de Actualizar y referencias de color de Grafana, conservando los registros del ensayo original. La nueva API 0.6.1 fue verificada mediante lecturas/validación y datos intactos; no se atribuye a esa construcción un nuevo ensayo de 2700 lecturas. Lógica transaccional, métricas y cuotas no cambiaron. [Revisión](REVISION_PREVIA_AL_INFORME.md).

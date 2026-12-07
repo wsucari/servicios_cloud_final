@@ -44,8 +44,12 @@ Para preparar más de una página de datos: `python -B scripts/preparar_datos_in
 
 Incidencias corregidas: el adorno del banner se ocultó en anchos menores a 450 px para evitar solapamientos; el indicador de conexión se actualiza tras una consulta satisfactoria al reintentar. La captura inicial estrecha se conserva para trazabilidad.
 
-La pausa/reanudación manual del paso 3 verifica mensajes y reintento. Después, el paso 5 incorporó Kubernetes y comprobó sustitución de un pod. El paso 6 añadió [Spark y reportes comprobados](ANALITICA_Y_REPORTES.md). Monitoreo implementado y probado por API; inspección visual del panel, escalado y pruebas integradas del paso 8 pendientes; ninguna de estas pruebas demuestra disponibilidad ante el fallo físico de la PC.
+La pausa/reanudación manual del paso 3 verifica mensajes y reintento. Después, el paso 5 incorporó Kubernetes y comprobó sustitución de un pod. El paso 6 añadió [Spark y reportes comprobados](ANALITICA_Y_REPORTES.md). Monitoreo implementado y probado por API; inspección visual del panel pendiente; escalado y pruebas integradas del paso 8 comprobados; ninguna de estas pruebas demuestra disponibilidad ante el fallo físico de la PC.
 
 ## Presentación y reportes comprobados en el paso 6
 
 [Revisión de navegador](../evidencias/presentacion/revision-navegador.json): cuatro vistas, formularios sin guardar registros y actualización del reporte, sin notas internas ni desborde en el ancho observado de 1868 px; sin errores de consola observados. No se repitió la prueba estrecha histórica. Nuevas capturas de [cursos](../evidencias/presentacion/cursos-completo.jpg), [alumnos](../evidencias/presentacion/alumnos.jpg), [matrículas](../evidencias/presentacion/matriculas.jpg) y [reportes](../evidencias/presentacion/reportes.jpg). Las capturas del paso 3 se conservan como histórico interno, no para insertarlas como pantallas actuales en entregables.
+
+## Corrección y revisión previa
+
+Se separó el identificador del símbolo `icon-refresh` del botón `refresh`: el manejador JavaScript seleccionaba el símbolo porque compartían ID. El HTML servido tiene IDs únicos, referencias SVG existentes y el destino de Actualizar es un botón. Código/recursos publicados iguales al repositorio y sintaxis JavaScript comprobados. La herramienta de control visual volvió a fallar; esta revisión no afirma un clic nuevo ni una captura del navegador. [Resultados y límites](REVISION_PREVIA_AL_INFORME.md).

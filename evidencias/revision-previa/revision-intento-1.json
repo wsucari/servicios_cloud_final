@@ -1,0 +1,16 @@
+{
+  "fecha_utc": "2026-12-07T19:58:22.705714+00:00",
+  "comprobaciones_ok": false,
+  "tipo": "Lecturas, validación y auditoría de evidencias; no repite carga/fallo/Spark",
+  "datos_y_secuencias_iguales_al_cierre_anterior": true,
+  "conteos": {
+    "cursos": 3,
+    "alumnos": 36,
+    "matriculas": 36,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "migraciones_aplicadas_sin_editar": 3,
+  "restricciones_y_datos_sin_duplicados": true,
+  "error": "AssertionError()"
+}

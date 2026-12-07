@@ -1,0 +1,46 @@
+[
+  {
+    "conname": "alumnos_apellidos_check",
+    "definicion": "CHECK ((length(btrim((apellidos)::text)) > 0))"
+  },
+  {
+    "conname": "alumnos_email_formato",
+    "definicion": "CHECK (((email)::text ~ '^[^[:space:]@]+@[^[:space:]@]+[.][^[:space:]@]+$'::text))"
+  },
+  {
+    "conname": "alumnos_email_normalizado",
+    "definicion": "CHECK (((email)::text = lower(btrim((email)::text))))"
+  },
+  {
+    "conname": "alumnos_email_unico",
+    "definicion": "UNIQUE (email)"
+  },
+  {
+    "conname": "alumnos_nombres_check",
+    "definicion": "CHECK ((length(btrim((nombres)::text)) > 0))"
+  },
+  {
+    "conname": "alumnos_pkey",
+    "definicion": "PRIMARY KEY (id)"
+  },
+  {
+    "conname": "matriculas_alumno_curso_unico",
+    "definicion": "UNIQUE (alumno_id, curso_id)"
+  },
+  {
+    "conname": "matriculas_alumno_id_fkey",
+    "definicion": "FOREIGN KEY (alumno_id) REFERENCES alumnos(id) ON DELETE RESTRICT"
+  },
+  {
+    "conname": "matriculas_curso_id_fkey",
+    "definicion": "FOREIGN KEY (curso_id) REFERENCES cursos(id) ON DELETE RESTRICT"
+  },
+  {
+    "conname": "matriculas_estado_check",
+    "definicion": "CHECK (((estado)::text = 'ACTIVA'::text))"
+  },
+  {
+    "conname": "matriculas_pkey",
+    "definicion": "PRIMARY KEY (id)"
+  }
+]

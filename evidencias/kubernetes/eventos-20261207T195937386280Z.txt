@@ -1,0 +1,38 @@
+LAST SEEN   TYPE      REASON              OBJECT                             MESSAGE
+43s         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-78c874b57d from 0 to 1
+43s         Normal    SuccessfulCreate    replicaset/matriculas-78c874b57d   Created pod: matriculas-78c874b57d-4xmnr
+42s         Normal    Scheduled           pod/matriculas-78c874b57d-4xmnr    Successfully assigned inudi/matriculas-78c874b57d-4xmnr to k3d-inudi-server-0
+41s         Normal    Killing             pod/matriculas-78c874b57d-4xmnr    Stopping container api
+41s         Normal    SuccessfulDelete    replicaset/matriculas-78c874b57d   Deleted pod: matriculas-78c874b57d-4xmnr
+41s         Normal    Pulled              pod/matriculas-78c874b57d-4xmnr    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+41s         Normal    Created             pod/matriculas-78c874b57d-4xmnr    Container created
+41s         Normal    Started             pod/matriculas-78c874b57d-4xmnr    Container started
+41s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-jxpgt" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+41s         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-85f95cd65b from 0 to 1
+41s         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-78c874b57d from 1 to 0
+41s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-d9snn" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+41s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-cn8pk" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+41s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-rgjz9" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+41s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-dwnrs" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+41s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-4p25r" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+41s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-ff6zx" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+41s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-8bq2x" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+40s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   Error creating: pods "matriculas-85f95cd65b-wg4pl" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+12s         Warning   FailedCreate        replicaset/matriculas-85f95cd65b   (combined from similar events): Error creating: pods "matriculas-85f95cd65b-qc4t4" is forbidden: exceeded quota: presupuesto-local, requested: limits.cpu=400m, used: limits.cpu=1200m, limited: limits.cpu=1500m
+20s         Normal    Scheduled           pod/matriculas-85f95cd65b-px629    Successfully assigned inudi/matriculas-85f95cd65b-px629 to k3d-inudi-server-0
+21s         Normal    SuccessfulCreate    replicaset/matriculas-85f95cd65b   Created pod: matriculas-85f95cd65b-px629
+20s         Normal    Created             pod/matriculas-85f95cd65b-px629    Container created
+20s         Normal    Pulled              pod/matriculas-85f95cd65b-px629    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+20s         Normal    Started             pod/matriculas-85f95cd65b-px629    Container started
+17s         Normal    SuccessfulDelete    replicaset/matriculas-67c9f497b5   Deleted pod: matriculas-67c9f497b5-jt5fp
+17s         Normal    ScalingReplicaSet   deployment/matriculas              Scaled up replica set matriculas-85f95cd65b from 1 to 2
+17s         Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-67c9f497b5 from 2 to 1
+17s         Normal    Killing             pod/matriculas-67c9f497b5-jt5fp    Stopping container api
+6s          Normal    Scheduled           pod/matriculas-85f95cd65b-2fb95    Successfully assigned inudi/matriculas-85f95cd65b-2fb95 to k3d-inudi-server-0
+7s          Normal    SuccessfulCreate    replicaset/matriculas-85f95cd65b   Created pod: matriculas-85f95cd65b-2fb95
+6s          Normal    Started             pod/matriculas-85f95cd65b-2fb95    Container started
+6s          Normal    Pulled              pod/matriculas-85f95cd65b-2fb95    Container image "inudi-matriculas-api:0.6.1" already present on machine and can be accessed by the pod
+6s          Normal    Created             pod/matriculas-85f95cd65b-2fb95    Container created
+3s          Normal    SuccessfulDelete    replicaset/matriculas-67c9f497b5   Deleted pod: matriculas-67c9f497b5-svbc5
+3s          Normal    Killing             pod/matriculas-67c9f497b5-svbc5    Stopping container api
+3s          Normal    ScalingReplicaSet   deployment/matriculas              Scaled down replica set matriculas-67c9f497b5 from 1 to 0

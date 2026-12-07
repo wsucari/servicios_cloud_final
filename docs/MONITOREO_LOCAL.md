@@ -94,3 +94,9 @@ Referencias: [configuración de Prometheus](https://prometheus.io/docs/prometheu
 La [parada/reanudación integrada](../evidencias/local/etapa-07-cierre-reinicio.txt) terminó correctamente. La [revisión visual](../evidencias/monitoreo/revision-visual.json) quedó pendiente: navegador integrado no disponible y control nativo detenido al no poder determinar con certeza la URL de Chrome. No se realizaron acciones UI posteriores ni se afirma contar con capturas del panel.
 
 En el ensayo del paso 8 se pausó únicamente Grafana para disponer de memoria; Prometheus/Blackbox continuaron y Grafana se reanudó después. Su scrape inactivo durante la pausa es intencional. Hay capturas reales Docker y gráficos de mediciones; inspección visual/capturas Grafana siguen pendientes por la limitación de control del navegador.
+
+## Revisión previa al informe
+
+Se corrigieron las referencias de color de disponibilidad (0 rojo/1 verde), réplicas (0 rojo/1 amarillo/2 verde) y p95 (0.8/1 s), y se etiquetó la ausencia de muestras. CPU identifica porcentaje de un núcleo; esto no añade alertas ni cambia la política de escalado. El archivo aprovisionado coincide con la API y las diez consultas respondieron sin error; la geometría declarada no se solapa. Renderizado y capturas reales siguen pendientes. [Resultados](../evidencias/revision-previa/revision.json) y [revisión completa](REVISION_PREVIA_AL_INFORME.md).
+
+El archivo íntegro de cierre se verificó por SHA y contiene el panel actualizado en el almacenamiento unificado `resource.spec` de SQLite. La tabla heredada `dashboard` está vacía en esta instalación; no se interpreta ese hecho como pérdida de paneles. La copia de SQLite revisada procede del archivo consistente con servicios detenidos, sin copiar archivos vivos. [Cierre y respaldos](../evidencias/revision-previa/cierre.json).

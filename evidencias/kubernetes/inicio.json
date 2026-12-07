@@ -1,5 +1,5 @@
 {
-  "fecha_utc": "2026-12-07T17:15:20.850743+00:00",
+  "fecha_utc": "2026-12-07T20:00:53.578115+00:00",
   "aprobado": true,
   "node": {
     "Id": "75b063e551cd2c48681652b22f0dc9cbab6f316edb8752dc9816d6ec9b1e363c",
@@ -355,7 +355,7 @@
             "node.kubernetes.io/instance-type": "k3s"
           },
           "name": "k3d-inudi-server-0",
-          "resourceVersion": "4157",
+          "resourceVersion": "9162",
           "uid": "04053c42-f3fe-40eb-977c-c84b72fbe114"
         },
         "spec": {
@@ -394,7 +394,7 @@
           },
           "conditions": [
             {
-              "lastHeartbeatTime": "2026-12-07T17:14:25Z",
+              "lastHeartbeatTime": "2026-12-07T20:00:33Z",
               "lastTransitionTime": "2026-12-07T15:48:24Z",
               "message": "kubelet has sufficient memory available",
               "reason": "KubeletHasSufficientMemory",
@@ -402,7 +402,7 @@
               "type": "MemoryPressure"
             },
             {
-              "lastHeartbeatTime": "2026-12-07T17:14:25Z",
+              "lastHeartbeatTime": "2026-12-07T20:00:33Z",
               "lastTransitionTime": "2026-12-07T15:48:24Z",
               "message": "kubelet has no disk pressure",
               "reason": "KubeletHasNoDiskPressure",
@@ -410,7 +410,7 @@
               "type": "DiskPressure"
             },
             {
-              "lastHeartbeatTime": "2026-12-07T17:14:25Z",
+              "lastHeartbeatTime": "2026-12-07T20:00:33Z",
               "lastTransitionTime": "2026-12-07T15:48:24Z",
               "message": "kubelet has sufficient PID available",
               "reason": "KubeletHasSufficientPID",
@@ -418,7 +418,7 @@
               "type": "PIDPressure"
             },
             {
-              "lastHeartbeatTime": "2026-12-07T17:14:25Z",
+              "lastHeartbeatTime": "2026-12-07T20:00:33Z",
               "lastTransitionTime": "2026-12-07T15:48:24Z",
               "message": "kubelet is posting ready status",
               "reason": "KubeletReady",
@@ -441,6 +441,12 @@
             "supplementalGroupsPolicy": true
           },
           "images": [
+            {
+              "names": [
+                "docker.io/library/inudi-matriculas-api:0.6.1"
+              ],
+              "sizeBytes": 58994200
+            },
             {
               "names": [
                 "docker.io/library/inudi-matriculas-api:0.6.0"
@@ -519,5 +525,5 @@
     }
   },
   "datos_principales_sin_cambios": true,
-  "imagen_api_id": "sha256:745864861d87cbeda1effeee050c7a70416cdbefc665823f181a0f1f280242dc"
+  "imagen_api_id": "sha256:8376bfe30d152a355aabbcf0a94d8d9e5a2147d2a910b09a0cb841116a82dd69"
 }

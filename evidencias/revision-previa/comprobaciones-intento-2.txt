@@ -1,0 +1,8 @@
+{"fecha_utc": "2026-12-07T20:01:29.020919+00:00", "comprobaciones_ok": false, "tipo": "Lecturas, validación y auditoría de evidencias; no repite carga/fallo/Spark", "datos_y_secuencias_iguales_al_cierre_anterior": true, "conteos": {"cursos": 3, "alumnos": 36, "matriculas": 36, "esquema_migraciones": 3, "analisis_ejecuciones": 1}, "migraciones_aplicadas_sin_editar": 3, "restricciones_y_datos_sin_duplicados": true, "recursos_publicados_iguales_al_codigo_y_js_valido": true, "presentacion_html_sin_notas_internas": true, "balanceo_observado": {"matriculas-85f95cd65b-2fb95": 25, "matriculas-85f95cd65b-px629": 16}, "error": "AssertionError()"}
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\revisar_preentrega.py", line 186, in <module>
+    main()
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\revisar_preentrega.py", line 126, in main
+    assert published == json.loads((directory/"salidas/operacion/resumen.json").read_text())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

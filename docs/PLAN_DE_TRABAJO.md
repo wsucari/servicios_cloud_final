@@ -10,7 +10,7 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 
 ## En qué paso vamos
 
-**Pasos 0 a 8 probados en su alcance y paso 9 documental preparado; siguiente: paso 10, informe y presentación.** [Diseño físico](DISENO_DATA_CENTER.md) y [comparación](COMPARACION_TECNICA_Y_ECONOMICA.md) con cálculos a 36 meses, fuentes y cuatro figuras. El diseño empresarial no se ha implementado. [Ensayo de carga y recuperación](PRUEBAS_CARGA_Y_RECUPERACION.md): 2700 lecturas, 2→3→2 automático, pod recuperado en 16.668 s y SQL restaurado. Capturas Docker y figuras guardadas; inspección visual Grafana pendiente. [Seguimiento](MONITOREO_LOCAL.md): seis objetivos, diez paneles y restauración comprobados. Inspección visual/capturas pendientes por interrupción del acceso al navegador. El paso 6 comprobó [dos Workers con tareas, referencias independientes, caché, DAG, reporte y restauración](ANALITICA_Y_REPORTES.md). Spark opera con aplicación pausada por los recursos de esta PC. El paso 5 comprobó [dos réplicas, balanceo, aislamiento y sustitución de pod](../evidencias/kubernetes/verificacion-actual.json), restauración y 34 casos de API a través de Kubernetes. Se conserva la evidencia anterior. La sustitución básica del paso 5 fue ampliada por el ensayo del paso 8; no demuestra viabilidad de toda la pila simultánea ni pérdida del host.
+**Pasos 0 a 8 probados en su alcance y paso 9 documental preparado; siguiente: paso 10, informe y presentación.** [Diseño físico](DISENO_DATA_CENTER.md) y [comparación](COMPARACION_TECNICA_Y_ECONOMICA.md) con cálculos a 36 meses, fuentes y cuatro figuras. El diseño empresarial no se ha implementado. [Ensayo de carga y recuperación](PRUEBAS_CARGA_Y_RECUPERACION.md): 2700 lecturas, 2→3→2 automático, pod recuperado en 16.668 s y SQL restaurado. Capturas Docker y figuras guardadas; inspección visual Grafana y auditoría/captura del DAG Spark UI pendientes. [Revisión previa](REVISION_PREVIA_AL_INFORME.md): aplicación corregida y comprobaciones aprobadas, sin entrega final todavía. [Seguimiento](MONITOREO_LOCAL.md): seis objetivos, diez paneles y restauración comprobados. Inspección visual/capturas pendientes por interrupción del acceso al navegador. El paso 6 comprobó [dos Workers con tareas, referencias independientes, caché, DAG, reporte y restauración](ANALITICA_Y_REPORTES.md). Spark opera con aplicación pausada por los recursos de esta PC. El paso 5 comprobó [dos réplicas, balanceo, aislamiento y sustitución de pod](../evidencias/kubernetes/verificacion-actual.json), restauración y 34 casos de API a través de Kubernetes. Se conserva la evidencia anterior. La sustitución básica del paso 5 fue ampliada por el ensayo del paso 8; no demuestra viabilidad de toda la pila simultánea ni pérdida del host.
 
 | Paso | Trabajo | Estado | Resultado de salida |
 | --- | --- | --- | --- |
@@ -20,13 +20,13 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 | 3 | Interfaz web | Hecho | Cursos, alumnos y matrículas desde pantallas; flujo y duplicados comprobados. |
 | 4 | Recursos, red y recuperación local | Hecho | Capacidad medida, aislamiento probado y restauración con volumen nuevo, sin alterar el principal. |
 | 5 | Kubernetes local | Hecho | K3s/k3d, dos réplicas, balanceo 18/12, aislamiento, datos conservados y pod repuesto automáticamente. |
-| 6 | Dataset, Spark y reportes | Hecho | Dos ejecutores con 240/159 tareas, 32 particiones en caché, referencias iguales, reporte, respaldo y restauración. |
+| 6 | Dataset, Spark y reportes | Cálculo probado; evidencia Spark UI pendiente | Dos ejecutores con 240/159 tareas, 32 particiones en caché, referencias iguales, reporte, respaldo y restauración. |
 | 7 | Prometheus y Grafana locales | Implementado y probado por API | CPU/RAM, latencia, sonda e historial recuperado. Revisión visual/capturas pendientes. |
 | 8 | Escalabilidad y recuperación | Probado con alcance local acotado | 12 solicitudes/s, 2700 lecturas, controlador Prometheus 2→3→2, fallo de pod y recuperación; SQL y capturas conservados. |
 | 9 | Diseño del data center y comparación | Documentado y cálculos verificados | Carga, capacidad N+1, rack/red, energía/UPS/frío, TCO 36 meses y fuentes; sin compra ni despliegue. |
 | 10 | Informe, presentación y sustentación | Pendiente | Entregables y demostración integrados. |
 
-Los pasos 0 a 8 probados no cubren toda la rúbrica: faltan inspección visual Grafana y entregables finales; diseño/comparación empresarial documentados con supuestos y cotizaciones pendientes, además de la brecha cloud declarada. No se asigna un porcentaje de avance sin un criterio acordado.
+Los pasos 0 a 8 probados no cubren toda la rúbrica: faltan inspección visual Grafana, auditoría/captura del DAG Spark UI, cuotas de almacenamiento/red y entregables finales; diseño/comparación empresarial documentados con supuestos y cotizaciones pendientes, además de la brecha cloud declarada. No se asigna un porcentaje de avance sin un criterio acordado.
 
 ## Paso 0. Preparación y documentación - hecho
 
@@ -140,6 +140,15 @@ La primera prueba propuesta es sobre una réplica de aplicación; la caída de u
 - [x] Registrar fuentes y fechas de precios cuando se elabore el cálculo; distinguir gasto real del laboratorio de estimaciones.
 
 [Diseño](DISENO_DATA_CENTER.md), [comparación](COMPARACION_TECNICA_Y_ECONOMICA.md), [fuentes](FUENTES_DISENO.md) y [verificación](../evidencias/diseno/revision-final.json). TCO estimado 36 meses: físico USD 76 767.31; Azure USD 55 708.91. Quedan cotizaciones, autonomía UPS y pruebas empresariales para una eventual implementación; no son tareas de despliegue autorizadas. Este paso produce documentos y cálculos: no compra hardware, no crea cuentas cloud ni despliega servidores externos.
+
+## Antes del cierre del paso 10
+
+- [ ] Resolver las cuotas parciales de almacenamiento/red (R03), o declarar la brecha sin marcarla cumplida.
+- [ ] Completar inspección/capturas reales de Grafana.
+- [ ] Auditar y capturar el DAG en Spark UI o un historial válido de la ejecución (R06).
+- [ ] Conservar explícita la adaptación sin nube y su aceptación académica no confirmada.
+
+El código puede alimentar el borrador; no presentar estos pendientes como resueltos. [Revisión previa](REVISION_PREVIA_AL_INFORME.md).
 
 ## Paso 10. Informe y sustentación
 

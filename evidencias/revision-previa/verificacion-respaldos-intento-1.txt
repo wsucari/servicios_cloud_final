@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\tmp\revision-previa\verificar_cierre.py", line 45, in <module>
+    assert value
+           ^^^^^
+AssertionError

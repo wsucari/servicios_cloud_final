@@ -89,6 +89,10 @@ Fuentes técnicas consultadas: [Spark Standalone](https://spark.apache.org/docs/
 
 ## Pendiente
 
-Monitoreo del paso 7 implementado y probado por API. Continúa paso 8: carga/escalado/fallo. El escenario analítico no equivale a la prueba de carga de la API, escalado o fallo integrado del paso 8. Tampoco demuestra continuidad ante la pérdida de esta PC ni satisface el despliegue cloud original de la guía.
+Monitoreo del paso 7 implementado y probado por API. El paso 8 de carga/escalado/fallo ya fue probado y el paso 9 documental está preparado; continúan los entregables y evidencias visuales pendientes. El escenario analítico no equivale a la prueba de carga de la API, escalado o fallo integrado del paso 8. Tampoco demuestra continuidad ante la pérdida de esta PC ni satisface el despliegue cloud original de la guía.
 
 Actualización del paso 7: Prometheus/Grafana ya están configurados y probados por API. El cierre/inicio Kubernetes pausa, exporta y reanuda también el seguimiento; Spark conserva su operación por turnos. [Monitoreo](MONITOREO_LOCAL.md). Inspección visual/capturas del panel pendientes.
+
+## Evidencia visual del DAG pendiente
+
+La revisión de la guía confirma que pide auditoría del DAG en la interfaz de telemetría/Spark UI. JSON, eventos y Mermaid conservados demuestran datos del DAG, tareas y caché, pero no sustituyen la captura de esa interfaz. R06 se precisa como evidencia visual parcial; falta abrir una ejecución o historial válido, revisar su DAG y capturarlo. No se reinició Spark durante esta revisión por tratarse de una auditoría de artefactos sobre una PC con memoria ajustada. [Detalle](REVISION_PREVIA_AL_INFORME.md).

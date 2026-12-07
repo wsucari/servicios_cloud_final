@@ -1,0 +1,12 @@
+{
+  "fecha_utc": "2026-12-07T20:11:33.911037+00:00",
+  "archivos_fisicos": 694,
+  "archivos_en_indice": 694,
+  "mib_fisicos": 173.58952045440674,
+  "enlaces_locales_validos": 373,
+  "binarios_y_sql_identicos_al_indice": 138,
+  "sin_gitignore": true,
+  "sin_archivos_mayores_100_mib": true,
+  "sintaxis_python": true,
+  "aprobado": true
+}

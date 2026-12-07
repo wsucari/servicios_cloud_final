@@ -1104,3 +1104,4 @@
 {"timestamp": "2026-12-07T18:39:48.155922+00:00", "servicio": "matriculas-api", "instancia": "matriculas-67c9f497b5-jt5fp", "metodo": "POST", "ruta": "/api/v1/matriculas", "estado_http": 409, "latencia_ms": 79.369}
 {"timestamp": "2026-12-07T18:39:48.162458+00:00", "servicio": "matriculas-api", "instancia": "matriculas-67c9f497b5-jt5fp", "metodo": "POST", "ruta": "/api/v1/matriculas", "estado_http": 409, "latencia_ms": 87.094}
 {"timestamp": "2026-12-07T18:39:48.166912+00:00", "servicio": "matriculas-api", "instancia": "matriculas-67c9f497b5-jt5fp", "metodo": "POST", "ruta": "/api/v1/matriculas", "estado_http": 409, "latencia_ms": 94.284}
+{"timestamp": "2026-12-07T19:58:28.855626+00:00", "servicio": "matriculas-api", "instancia": "matriculas-67c9f497b5-jt5fp", "metodo": "GET", "ruta": "/assets/favicon.svg", "estado_http": 200, "latencia_ms": 577.736}

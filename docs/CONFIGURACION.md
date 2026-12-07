@@ -1,6 +1,6 @@
 # Registro de configuración
 
-Documento interno de mantenimiento. API 0.6.0 con cuatro pantallas, Kubernetes y procesamiento Spark por turnos. Todo se ejecuta en esta PC, sin aprovisionamiento cloud. Ver [analítica](ANALITICA_Y_REPORTES.md), [Kubernetes](KUBERNETES_LOCAL.md) y [presentación](NORMAS_PRESENTACION.md).
+Documento interno de mantenimiento. API 0.6.1 con cuatro pantallas, Kubernetes y procesamiento Spark por turnos. Todo se ejecuta en esta PC, sin aprovisionamiento cloud. Ver [analítica](ANALITICA_Y_REPORTES.md), [Kubernetes](KUBERNETES_LOCAL.md) y [presentación](NORMAS_PRESENTACION.md).
 
 ## Configuración conocida
 
@@ -23,16 +23,16 @@ Documento interno de mantenimiento. API 0.6.0 con cuatro pantallas, Kubernetes y
 | Capa | Tecnología | Estado o pendiente |
 | --- | --- | --- |
 | Interfaz | HTML/CSS/JavaScript en `sistema/api/app/static/` | Cursos, alumnos, matrículas y reportes; sin dependencias externas. Identidad INUDI Perú sin notas internas. |
-| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | API 0.6.0: añade consulta de reportes; encabezado/registro de instancia conservados. No publica Swagger/OpenAPI ni versiones. |
+| API | FastAPI 0.165.1, Uvicorn 0.55.0, Python 3.11.18 en contenedor | API 0.6.1: añade consulta de reportes; encabezado/registro de instancia conservados. No publica Swagger/OpenAPI ni versiones. |
 | Base de datos | PostgreSQL 16.16, cliente psycopg 3.3.9 | Cursos, alumnos y matrículas; respaldo/restauración y secuencias verificados. |
 | Validación de correo | email-validator 2.4.0 y dnspython 2.9.2 | Utilizados por EmailStr; no hay envío de correos ni integración con cuentas reales. |
-| Contenedores | Docker Engine 29.8.0 y Compose 5.5.1 en esta PC | API y PostgreSQL locales; posteriores servicios todavía pendientes. |
+| Contenedores | Docker Engine 29.8.0 y Compose 5.5.1 en esta PC | PostgreSQL/seguimiento en Compose y API en Kubernetes; Spark por turnos. |
 | Orquestación | K3s 1.37.3+k3s1 / k3d 5.9.0 | Un nodo 2 CPU/2.5 GiB, dos API de 192 MiB, proxy 64 MiB; balanceo, aislamiento, sustitución y reinicio comprobados. |
 | Procesamiento | Apache Spark/PySpark 3.5.10, Java 17, Python 3 | Master + 2 Workers y driver; ocho particiones, caché MEMORY_ONLY y entradas/salidas compartidas. Perfil por turnos, detalles abajo. |
 | Métricas | Prometheus 3.16.0, Blackbox 0.30.0 y prometheus-client 0.26.0 | Scrape 15 s/timeout 5 s; seis objetivos, TSDB y restauración probados. |
 | Dashboards | Grafana OSS 13.3.2 | Diez paneles; consulta de dos series por API probada, revisión visual pendiente. |
 | Despliegue externo | Fuera del alcance vigente | No crear cuentas/créditos, hosting ni recursos cloud. |
-| Aprovisionamiento | Compose y futuros YAML de Kubernetes local | Archivos declarativos versionados; no aprovisionamiento en un proveedor. |
+| Aprovisionamiento | Compose y YAML de Kubernetes local implementados | Archivos declarativos versionados; no aprovisionamiento en un proveedor. |
 
 ## Entorno local ejecutable
 
@@ -43,9 +43,9 @@ Documento interno de mantenimiento. API 0.6.0 con cuatro pantallas, Kubernetes y
 - Base: `inudi_matriculas`; usuario local de prueba: `inudi_local`. La contraseña ficticia está en `config/local.env`.
 - PostgreSQL escucha solo en la red interna Docker, sin publicar 5432 al host.
 - Redes Compose: `entrada` y `datos`; `datos` tiene `internal: true`. Es aislamiento local, no una VPC de proveedor. La diferencia con la guía se registra en la matriz de requisitos.
-- Cuotas locales: API 0.5 CPU y 256 MiB; PostgreSQL 1 CPU y 512 MiB. Cuotas de almacenamiento/red siguen pendientes; la política de escalado acotada está definida en el paso 8.
+- Cuotas en modo Compose alternativo: API 0.5 CPU/256 MiB; en el modo Kubernetes activo, cada API 0.4 CPU/192 MiB (request 100m/96 MiB), dos réplicas. PostgreSQL conserva 1 CPU/512 MiB. Cuotas de almacenamiento/red siguen pendientes; la política de escalado acotada está definida en el paso 8.
 - Volumen: `inudi-local-postgres`; inicialización nueva: `infraestructura/local/postgres/001_catalogo.sql`. Actualización sin reiniciar datos: `infraestructura/local/postgres/migraciones/002_alumnos_matriculas.sql`.
-- Imagen API: `inudi-matriculas-api:0.6.0`. Bases Python/PostgreSQL fijadas por digest; K3s y herramienta en `config/kubernetes/local.json`. Referencias históricas conservadas y estado actual en `evidencias/kubernetes/`.
+- Imagen API: `inudi-matriculas-api:0.6.1`. Bases Python/PostgreSQL fijadas por digest; K3s y herramienta en `config/kubernetes/local.json`. Referencias históricas conservadas y estado actual en `evidencias/kubernetes/`.
 - Interfaz: 20 filas por página; consulta 21 para detectar página siguiente. Timeout HTTP de 15 segundos; sin reintento automático de escrituras. Fechas mostradas en America/Lima y filtros diarios UTC, etiquetados expresamente.
 - Dependencias directas: `sistema/api/requirements.txt`; dependencias resueltas: `requirements.lock.txt`, aplicado como restricciones durante la construcción.
 - Python en el host de esta PC: 3.11.9, utilizado solo para los scripts. Los scripts requieren Python 3.11 o posterior.
@@ -167,3 +167,11 @@ python -B scripts/graficar_diseno.py
 El primer comando solo lee archivos y genera JSON/tablas Markdown en `datos/diseno/`; no consulta cuentas ni aprovisiona recursos. Consume las respuestas públicas archivadas en `tmp/diseno/`. El segundo usa la misma dependencia Matplotlib fijada en `config/pruebas/requirements-graficos.txt` y genera cuatro PNG/SVG en `evidencias/diseno/figuras/`. No se instala software adicional ni se requieren credenciales cloud. [Fuentes](FUENTES_DISENO.md), [resultados](../datos/diseno/TABLAS.md).
 
 Las capacidades, direcciones, puertos y equipos empresariales son propuestas; **no aplicarlos sobre Docker/Kubernetes local**. La configuración realmente ejecutada permanece en sus directorios anteriores. Para ampliar el horizonte de 36 meses se deben revisar crecimiento y reposiciones; el cálculo rechaza un periodo distinto sin esa revisión.
+
+## Revisión previa a los entregables
+
+API/imagen interna 0.6.1: `icon-refresh` identifica el símbolo SVG y `refresh` el botón; el evento ya no selecciona un identificador duplicado. Imagen reconstruida/importada y dos réplicas actualizadas, sin cambiar cuotas ni migraciones. El texto público no muestra esta referencia técnica. Compose de recuperación usa la misma imagen actual.
+
+Grafana aprovisiona cada 30 s: disponibilidad rojo 0/verde 1, réplicas rojo 0/amarillo 1/verde >=2, p95 verde <0.8 s/amarillo 0.8–<1 s/rojo >=1 s. Sin muestras se etiqueta expresamente; CPU es porcentaje de un núcleo. No hay notificación ni reglas de alerta por este ajuste. Diez consultas, archivo servido y geometría declarada comprobados por API; renderizado/capturas siguen pendientes.
+
+`python -B scripts/revisar_preentrega.py` comprueba datos, código servido, rutas, entradas inválidas, archivos Spark/carga y diez consultas de Grafana sin crear datos de negocio. Conserva resultados en `evidencias/revision-previa/`. No sustituye la prueba de carga, fallo o inspección visual. [Revisión y pendientes](REVISION_PREVIA_AL_INFORME.md).
