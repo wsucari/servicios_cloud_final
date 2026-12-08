@@ -9,7 +9,7 @@ $repositoryRoot = [IO.Path]::GetFullPath((Split-Path -Parent $PSScriptRoot)).Tri
 
 function Invoke-ProjectGit {
     param([string[]]$GitArguments)
-    & git -C $repositoryRoot @GitArguments
+    & git -c pack.threads=1 -c pack.window=0 -c pack.depth=0 -c gc.auto=0 -C $repositoryRoot @GitArguments
     if ($LASTEXITCODE -ne 0) {
         throw ('Fallo Git al ejecutar: ' + ($GitArguments -join ' '))
     }
@@ -54,6 +54,11 @@ if ((Test-Path -LiteralPath (Join-Path $repositoryRoot 'config/monitoreo/local.e
 if (Test-Path -LiteralPath (Join-Path $repositoryRoot 'config/cuotas/local.json')) {
     & python -B (Join-Path $PSScriptRoot 'cuotas_local.py') respaldar
     if ($LASTEXITCODE -ne 0) { throw 'No se sincronizo: falta archivar los discos con cuotas de forma consistente.' }
+}
+
+if (Test-Path -LiteralPath (Join-Path $repositoryRoot 'scripts/imagenes_docker.py')) {
+    & python -B (Join-Path $PSScriptRoot 'imagenes_docker.py') verificar
+    if ($LASTEXITCODE -ne 0) { throw 'No se sincronizo: faltan referencias Docker o contextos de construccion.' }
 }
 
 Invoke-ProjectGit -GitArguments @('add', '-f', '-A', '--', '.')

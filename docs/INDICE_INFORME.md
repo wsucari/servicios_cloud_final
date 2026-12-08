@@ -106,7 +106,7 @@
 
 ## Material disponible para la sección 3
 
-[Diseño del data center](DISENO_DATA_CENTER.md), [comparación técnica y económica](COMPARACION_TECNICA_Y_ECONOMICA.md), [fuentes](FUENTES_DISENO.md), [tablas generadas](../datos/diseno/TABLAS.md) y [figuras](../evidencias/diseno/figuras/). Incorporar carga/crecimiento, reservas normales/degradadas, rack/red, energía/UPS/frío, CAPEX/OPEX a 36 meses, sensibilidad y límites. Diferenciar la propuesta empresarial de lo medido en la PC y no presentar compras, SLA o infraestructura cloud como ejecutados. Redacción por chat entregada y diapositivas preparadas; maquetación del informe pendiente.
+[Diseño del data center](DISENO_DATA_CENTER.md), [comparación técnica y económica](COMPARACION_TECNICA_Y_ECONOMICA.md), [fuentes](FUENTES_DISENO.md), [tablas generadas](../datos/diseno/TABLAS.md) y [figuras](../evidencias/diseno/figuras/). Incorporar carga/crecimiento, reservas normales/degradadas, rack/red, energía/UPS/frío, CAPEX/OPEX a 36 meses, sensibilidad y límites. Diferenciar la propuesta empresarial de lo medido en la PC y no presentar compras, SLA o infraestructura cloud como ejecutados. Redacción por chat entregada y diapositivas preparadas; PDF de 48 páginas incorporado y revisado.
 
 ## Control antes de completar los documentos
 
@@ -118,4 +118,4 @@ Usar las [cuotas verificadas](CUOTAS_DISCO_Y_RED.md), las [capturas reales revis
 
 ## Presentación preparada
 
-La [presentación en Canva](PRESENTACION_CANVA.md) está creada y revisada: diez diapositivas, ocho imágenes originales y copia PDF. Esta actualización reemplaza la mención anterior a diapositivas pendientes. La redacción del informe se entregó por chat; su maquetación PDF/DOCX sigue pendiente.
+La [presentación en Canva](PRESENTACION_CANVA.md) está creada y revisada: diez diapositivas, ocho imágenes originales y copia PDF. Esta actualización reemplaza la mención anterior a diapositivas pendientes. La redacción del informe se entregó por chat; su PDF de 48 páginas fue incorporado; ver [revisión de los entregables](REVISION_ENTREGABLES.md).

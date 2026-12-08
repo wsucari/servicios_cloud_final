@@ -1,4 +1,4 @@
-param()
+param([switch]$SinReconstruir)
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
@@ -29,7 +29,11 @@ if ($volumeState -eq 'vacio' -and (Test-Path -LiteralPath (Join-Path $repository
 & python -B (Join-Path $PSScriptRoot 'migrar_base_datos.py')
 if ($LASTEXITCODE -ne 0) { throw 'No se pudo actualizar el esquema. No se actualizo la API.' }
 
-& docker @composeArguments up -d --build --wait api
+if ($SinReconstruir) {
+    & docker @composeArguments up -d --no-build --wait api
+} else {
+    & docker @composeArguments up -d --build --wait api
+}
 if ($LASTEXITCODE -ne 0) { throw 'La API no pudo iniciar. Revisar los logs de Compose.' }
 & python (Join-Path $PSScriptRoot 'base_datos.py') respaldar
 if ($LASTEXITCODE -ne 0) { throw 'La API inicio pero falta completar su respaldo.' }

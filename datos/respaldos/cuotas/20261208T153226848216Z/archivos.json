@@ -1,0 +1,44 @@
+{
+  "postgres": {
+    "archivo": "postgres.ext4.gz",
+    "bytes_originales": 536870912,
+    "sha256_original": "8ef7c2ae64992caae00582fbff2f0edd4f369c79a3e867e86ca5c7a5846b7fd2",
+    "bytes_gz": 33933979,
+    "sha256_gz": "44e4ecdccd2d0a107fdc9d908a058420d7d98709bf25e86e350e4be75692e2e7"
+  },
+  "prometheus": {
+    "archivo": "prometheus.ext4.gz",
+    "bytes_originales": 536870912,
+    "sha256_original": "9fb52c9e88e32aa74b52e68d6b6df72997d92d2b49ca7b25921c3f2701e9388a",
+    "bytes_gz": 7200253,
+    "sha256_gz": "e9cdd7bed32c1c63148a6810bf83c48ae19fc0d6299686dc632211fab1e9408e"
+  },
+  "grafana": {
+    "archivo": "grafana.ext4.gz",
+    "bytes_originales": 134217728,
+    "sha256_original": "9a0081328d2283a78e5efbfdde6d064f6afd96775bde48fa04d0ab1d20987014",
+    "bytes_gz": 1034126,
+    "sha256_gz": "2b1d58d1362e45b7cb8331ff160079f23615e1237f0e54dbd92611ce123fc664"
+  },
+  "api": {
+    "archivo": "api.ext4.gz",
+    "bytes_originales": 67108864,
+    "sha256_original": "c20cb00a597c752bff4a9025cb904a5883d784fd40477d61f9393758c675a6f3",
+    "bytes_gz": 379639,
+    "sha256_gz": "d51623dcb99588e864a0c437d89eeec8608045bf948bbbabb968caef4f72f0b4"
+  },
+  "spark": {
+    "archivo": "spark.ext4.gz",
+    "bytes_originales": 1073741824,
+    "sha256_original": "d16fc0995ab48e60125845dec2c6ab30d1be1d9c3cb7e095de82ab712ca9d064",
+    "bytes_gz": 19603858,
+    "sha256_gz": "15efb68bf1cd389044df92ec2a5841a2f18033ae501eeee92bd05f51c31692c7"
+  },
+  "prueba": {
+    "archivo": "prueba.ext4.gz",
+    "bytes_originales": 8388608,
+    "sha256_original": "16176b51dda7115aae7caf8b793b343abe3c781d3276a8de37d4c3b4ce70c378",
+    "bytes_gz": 59342,
+    "sha256_gz": "6a6e5e991e8934d59cb96afcacafaf595cdcabd3df190de823b373323236e717"
+  }
+}

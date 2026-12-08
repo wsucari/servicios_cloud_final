@@ -1,0 +1,39 @@
+time=2026-12-08T15:27:10.438Z level=INFO source=main.go:1793 msg="updated GOGC" old=100 new=75
+time=2026-12-08T15:27:10.443Z level=INFO source=main.go:830 msg="Honoring GOMAXPROCS=\"2\" as set in environment" component=automaxprocs
+time=2026-12-08T15:27:10.446Z level=INFO source=memlimit.go:126 msg="GOMEMLIMIT is already set, skipping" component=automemlimit package=github.com/KimMachineGun/automemlimit/memlimit GOMEMLIMIT=144MiB
+time=2026-12-08T15:27:10.518Z level=INFO source=main.go:939 msg="Starting Prometheus Server" mode=server version="(version=3.16.0, branch=HEAD, revision=e2e28adeee2c5883d000fc82aca6008cfbf7e96d)"
+time=2026-12-08T15:27:10.518Z level=INFO source=main.go:944 msg="operational information" build_context="(go=go1.27.3, platform=linux/amd64, user=root@880187fc0808, date=20261105-15:13:16, tags=netgo,builtinassets)" host_details="(Linux 6.18.40.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Fri Jul 31 22:12:15 UTC 2026 x86_64 34d22e4d6d61 localdomain)" fd_limits="(soft=1048576, hard=1048576)" vm_limits="(soft=unlimited, hard=unlimited)"
+time=2026-12-08T15:27:11.129Z level=INFO source=web.go:731 msg="Start listening for connections" component=web address=0.0.0.0:9090
+time=2026-12-08T15:27:11.132Z level=INFO source=main.go:1521 msg="Starting TSDB ..."
+time=2026-12-08T15:27:11.132Z level=INFO source=repair.go:54 msg="Found healthy block" component=tsdb mint=1796663182356 maxt=1796666400000 ulid=01M991TN55DA1EBN1X4PXDR790
+time=2026-12-08T15:27:11.133Z level=INFO source=repair.go:54 msg="Found healthy block" component=tsdb mint=1796666401978 maxt=1796673600000 ulid=01M994X12X09HG62B5RR0S810M
+time=2026-12-08T15:27:11.137Z level=INFO source=tls_config.go:395 msg="Listening on" component=web address=[::]:9090
+time=2026-12-08T15:27:11.139Z level=INFO source=tls_config.go:398 msg="TLS is disabled." component=web http2=false address=[::]:9090
+time=2026-12-08T15:27:11.226Z level=INFO source=head.go:762 msg="Replaying on-disk memory mappable chunks if any" component=tsdb
+time=2026-12-08T15:27:11.234Z level=INFO source=head.go:847 msg="On-disk memory mappable chunks replay completed" component=tsdb duration=8.389388ms
+time=2026-12-08T15:27:11.234Z level=INFO source=head.go:855 msg="Replaying WAL, this may take a while" component=tsdb
+time=2026-12-08T15:27:11.523Z level=INFO source=head.go:914 msg="WAL checkpoint loaded" component=tsdb
+time=2026-12-08T15:27:11.524Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=7 maxSegment=16 duration=838.239µs
+time=2026-12-08T15:27:11.925Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=8 maxSegment=16 duration=400.642023ms
+time=2026-12-08T15:27:11.928Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=9 maxSegment=16 duration=3.832777ms
+time=2026-12-08T15:27:11.931Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=10 maxSegment=16 duration=2.82063ms
+time=2026-12-08T15:27:11.936Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=11 maxSegment=16 duration=4.12549ms
+time=2026-12-08T15:27:12.022Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=12 maxSegment=16 duration=86.75131ms
+time=2026-12-08T15:27:12.025Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=13 maxSegment=16 duration=2.250804ms
+time=2026-12-08T15:27:12.128Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=14 maxSegment=16 duration=103.048864ms
+time=2026-12-08T15:27:12.131Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=15 maxSegment=16 duration=3.413057ms
+time=2026-12-08T15:27:12.131Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=16 maxSegment=16 duration=84.404µs
+time=2026-12-08T15:27:12.131Z level=INFO source=head.go:987 msg="WAL replay completed" component=tsdb checkpoint_replay_duration=288.949959ms wal_replay_duration=608.310124ms wbl_replay_duration=200ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=8.389388ms total_replay_duration=905.747175ms
+time=2026-12-08T15:27:12.220Z level=INFO source=main.go:1542 msg="filesystem information" fs_type=EXT4_SUPER_MAGIC
+time=2026-12-08T15:27:12.220Z level=INFO source=main.go:1545 msg="TSDB started"
+time=2026-12-08T15:27:12.220Z level=INFO source=main.go:1744 msg="Loading configuration file" filename=/etc/prometheus/prometheus.yml
+time=2026-12-08T15:27:12.227Z level=INFO source=main.go:1148 msg="TSDB retention updated" duration=1d size=128MiB percentage=0
+time=2026-12-08T15:27:12.340Z level=INFO source=main.go:1786 msg="Completed loading of configuration file" db_storage=58.903µs remote_storage=2.197102ms web_handler=600ns query_engine=52.603µs scrape=1.990692ms scrape_sd=109.212349ms notify=2.2µs notify_sd=800ns rules=36.901µs tracing=21.201µs filename=/etc/prometheus/prometheus.yml totalDuration=120.389366ms
+time=2026-12-08T15:27:12.340Z level=INFO source=main.go:1506 msg="Server is ready to receive web requests."
+time=2026-12-08T15:27:12.340Z level=INFO source=manager.go:235 msg="Starting rule manager..." component="rule manager"
+time=2026-12-08T15:27:18.430Z level=INFO source=compact.go:689 msg="write block started" component=tsdb mint=1796673600000 maxt=1796680800000 ulid=01M9B48BCYDWDSTWYSGXF39P8E
+time=2026-12-08T15:27:18.733Z level=INFO source=compact.go:729 msg="write block completed" component=tsdb mint=1796673600000 maxt=1796680800000 ulid=01M9B48BCYDWDSTWYSGXF39P8E duration=303.941552ms ooo=false
+time=2026-12-08T15:27:18.734Z level=INFO source=head.go:1802 msg="Head GC started" component=tsdb caller=truncateMemory
+time=2026-12-08T15:27:18.741Z level=INFO source=head.go:1806 msg="Head GC completed" component=tsdb caller=truncateMemory duration=6.764212ms
+time=2026-12-08T15:27:18.743Z level=INFO source=checkpoint.go:167 msg="Creating checkpoint" component=tsdb from_segment=7 to_segment=12 mint=1796680800000
+time=2026-12-08T15:27:18.847Z level=INFO source=head.go:1760 msg="WAL checkpoint complete" component=tsdb first=7 last=12 duration=104.448629ms

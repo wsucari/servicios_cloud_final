@@ -1,0 +1,25 @@
+{
+  "archivo": "entregables/presentacion/Diapositivas - Proyecto Final.pdf",
+  "paginas": 10,
+  "bytes": 1323431,
+  "sha256": "1f51b7018ef82d7b1a30f8ba33e90e9e7c208ad567fa60f67aba49f2079f2f8a",
+  "paginas_sin_texto": [],
+  "hallazgos": [
+    {
+      "pagina": 6,
+      "patron": "16[.,]668",
+      "texto": "uaron durante el fallo de un pod 2 700 lecturas 0 errores inesperados 16,668 s recuperación del pod 12 solicitudes/s; escalado 2 → 3 → 2. Prueba anterior a las cuotas finales; "
+    },
+    {
+      "pagina": 9,
+      "patron": "76\\s?767",
+      "texto": "INUDI Perú Cloud tiene menor costo estimado a 36 meses USD 76 767,31 Infraestructura física USD 55 708,91 Cloud de referencia USD 21 058,40 Diferencia estimada Refer"
+    },
+    {
+      "pagina": 9,
+      "patron": "55\\s?708",
+      "texto": "or costo estimado a 36 meses USD 76 767,31 Infraestructura física USD 55 708,91 Cloud de referencia USD 21 058,40 Diferencia estimada Referencia: tres VM Azure en zonas distint"
+    }
+  ],
+  "texto_inicial": "INUDI Perú\nGestión de\nmatrículas y\nanálisis de\nactividad\nArquitectura de servicios y\ncontinuidad operativa\n"
+}

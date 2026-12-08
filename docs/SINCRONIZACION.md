@@ -1,4 +1,6 @@
-# Versionado completo y recuperación en esta PC
+# Versionado completo y recuperación
+
+La referencia vigente de arranque es [Levantar desde un clon](LEVANTAR_DESDE_CLON.md). La exigencia del 2026-12-08 incluye recuperar una copia independiente en la PC de quien clone, conservando datos e imágenes. La operación actual permanece en esta PC.
 
 ## Principio
 
@@ -23,12 +25,13 @@ Instalar Git, Docker Desktop con motor Linux y Python 3.11 o posterior para los 
 Después de clonar e iniciar Docker Desktop:
 
 ```powershell
-.\scripts\iniciar-local.ps1
+python -B scripts/preparar_clon.py verificar
+python -B scripts/preparar_clon.py iniciar
 ```
 
 Primero se preparan los discos acotados y se restauran sus imágenes desde `datos/respaldos/cuotas/ultimo.json` si faltan. Si el disco PostgreSQL aún está vacío, el arranque restaura el SQL versionado; si contiene datos, los conserva. Luego se aplican migraciones pendientes antes de actualizar la API, sin reinicializar datos. Las pantallas quedan en `http://127.0.0.1:8010/`; el contrato técnico se conserva en [API](API_LOCAL.md), sin Swagger/OpenAPI público.
 
-Las imágenes y programas son parte del entorno instalado y se reconstruyen/descargan desde referencias y dependencias fijadas. Los datos del proyecto se conservan mediante SQL consistentes y logs versionados; no se depende de copiar a ciegas archivos activos del volumen Docker. Otra carpeta de trabajo en esta PC puede compartir el mismo volumen Compose: clonar por sí solo no crea un entorno aislado. Las pruebas de recreación deberán preparar un entorno independiente y conservar intacto el volumen actual.
+Por aclaración expresa del usuario, las capas de imágenes Docker no se suben a Git: ocho imágenes públicas se descargan por digest y API/cuotas se construyen desde el código. `datos/imagenes-docker/manifest.json` documenta las diez referencias y contextos. El arranque requiere Internet para registros y dependencias; el sincronizador valida ese manifiesto sin exportar imágenes. Los datos se conservan mediante SQL, discos consistentes y archivos completos de monitoreo. Git no instala Docker Desktop, Python ni WSL2. Otro checkout en el mismo motor comparte nombres: el controlador rechaza bind mounts de otra carpeta; las pruebas deben crear destinos independientes sin borrar los actuales.
 
 ## Antes de comenzar una sesión
 
@@ -46,13 +49,13 @@ Desde el paso 5, si Kubernetes está activo, `sincronizar.ps1` exporta también 
 1. Actualizar bitácora, decisiones y documentos afectados.
 2. Mantener Docker Desktop iniciado; el script de sincronización generará el respaldo consistente de PostgreSQL en `datos/respaldos/`.
 3. Conservar también temporales y archivos locales necesarios dentro de la raíz.
-4. Ejecutar el script desde la raíz:
+4. Si se modificó una imagen de la aplicación, reconstruirla; ejecutar el script desde la raíz:
 
 ```powershell
 .\scripts\sincronizar.ps1 -Mensaje 'Documenta el avance realizado'
 ```
 
-Cuando existe `datos/respaldos/ultimo.json`, el script actualiza primero el respaldo. Si PostgreSQL estaba detenido, lo inicia temporalmente y luego lo vuelve a detener. Después incluye todo con `git add -f -A -- .`, comprueba cobertura, crea commit si hay cambios, sube la rama actual a `origin` y compara hashes. Si el respaldo falla, no sube. No borra archivos ni resuelve conflictos automáticamente.
+Cuando existe `datos/respaldos/ultimo.json`, el script actualiza primero el respaldo. Si PostgreSQL estaba detenido, lo inicia temporalmente y luego lo vuelve a detener. Exporta también discos/monitoreo e imágenes Docker: verifica archivos existentes o conserva una exportación nueva por ID. Después incluye todo con `git add -f -A -- .`, comprueba cobertura, crea commit si hay cambios, sube la rama actual a `origin` y compara hashes. Si falla una copia, no sube. No borra archivos ni resuelve conflictos automáticamente.
 
 Para preparar y revisar sin crear commit ni subir:
 
@@ -75,8 +78,10 @@ powershell -ExecutionPolicy Bypass -File .\scripts\sincronizar.ps1 -Mensaje 'Doc
 
 ## Alternativa con comandos Git
 
+Preparar primero todos los respaldos y las imágenes; el volcado SQL por sí solo no incorpora volúmenes ni capas Docker:
+
 ```powershell
-python -B scripts/base_datos.py respaldar
+.\scripts\sincronizar.ps1 -SoloPreparar
 git add -f -A -- .
 .\scripts\verificar-versionado.ps1
 git diff --cached --stat

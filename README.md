@@ -14,6 +14,9 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 
 ## Estado actual
 
+- **Clonar y levantar con los datos:** [guía completa](docs/LEVANTAR_DESDE_CLON.md). Con Python y Docker Desktop Linux preparados: `python -B scripts/preparar_clon.py iniciar`. Descarga ocho imágenes públicas y construye API/cuotas desde el código. SQL, discos y monitoreo se incluyen completos; necesita Internet en el primer inicio.
+- **PDF entregados:** [Informe - Proyecto Final](<entregables/informe/Informe - Proyecto Final.pdf>) (48 páginas) y [Diapositivas - Proyecto Final](<entregables/presentacion/Diapositivas - Proyecto Final.pdf>) (10 páginas). Se conservan los archivos proporcionados por el usuario.
+
 - Material del curso revisado: 24 PDF en `material-avanzado-durante-el-curso/`.
 - Guía principal: [Proyecto_Final_Indicaciones.pdf](Proyecto_Final_Indicaciones.pdf).
 - Git y remoto existentes conservados: <https://github.com/wsucari/servicios_cloud_final>.
@@ -28,7 +31,7 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 - **Paso 7 probado y revisado visualmente:** Prometheus/Grafana, seis objetivos, diez paneles e historial restaurado. [Abrir seguimiento](http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk).
 - **Paso 8 probado:** 2700 lecturas sin errores, escalado 2→3→2 y recuperación de pod en 16.668 s. [Pruebas, capturas y figuras](docs/PRUEBAS_CARGA_Y_RECUPERACION.md).
 - **Paso 9 documentado:** [diseño físico](docs/DISENO_DATA_CENTER.md) y [comparación con nube](docs/COMPARACION_TECNICA_Y_ECONOMICA.md), con cálculos, precios y figuras.
-- **Paso 10:** redacción del informe entregada por chat y [presentación Canva de diez diapositivas preparada](docs/PRESENTACION_CANVA.md), con ocho imágenes originales y copia PDF. Sigue pendiente la maquetación PDF/DOCX del informe. [Cuotas](docs/CUOTAS_DISCO_Y_RED.md) y [capturas Grafana/Spark UI](evidencias/capturas/README.md) verificadas. La autenticación queda fuera del alcance mínimo actual.
+- **Paso 10:** redacción del informe entregada por chat y [presentación Canva de diez diapositivas preparada](docs/PRESENTACION_CANVA.md), con ocho imágenes originales y copia PDF. El usuario incorporó el informe PDF de 48 páginas; ver su revisión interna. [Cuotas](docs/CUOTAS_DISCO_Y_RED.md) y [capturas Grafana/Spark UI](evidencias/capturas/README.md) verificadas. La autenticación queda fuera del alcance mínimo actual.
 - Medición: 7.83 GiB RAM física y 3.74 GiB visibles en Docker; memoria libre de Windows ajustada. Aplicación más monitoreo medidos en unos 902 MiB entre contenedores; Spark funciona por turnos, con aplicación y seguimiento pausados. No se probó la pila simultánea completa ni capacidad máxima. No se planifica un segundo equipo ni despliegue externo.
 
 ## Por dónde empezar
@@ -86,7 +89,7 @@ Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGU
 
 ## Ruta de trabajo actual
 
-Pasos 0 a 8 probados en su alcance; diseño/comparación documentados y panel revisado visualmente. Presentación preparada e informe redactado por chat; la maquetación del informe queda pendiente. Spark se ejecuta por turnos con la aplicación pausada. Detalle en el [plan completo](docs/PLAN_DE_TRABAJO.md).
+Pasos 0 a 8 probados en su alcance; diseño/comparación documentados y panel revisado visualmente. Presentación preparada e informe PDF incorporado y revisado. Spark se ejecuta por turnos con la aplicación pausada. Detalle en el [plan completo](docs/PLAN_DE_TRABAJO.md).
 
 ## Organización
 

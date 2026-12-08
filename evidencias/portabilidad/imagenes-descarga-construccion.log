@@ -1,0 +1,19 @@
+postgres: descargando postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+postgres: referencia e ID comprobados
+k3s: descargando rancher/k3s:v1.37.3-k3s1@sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956
+k3s: referencia e ID comprobados
+k3d-tools: descargando ghcr.io/k3d-io/k3d-tools@sha256:c57abce697e66feeb826922718738fe186b47779312d49d4e51e6fb9b8a6f34d
+k3d-tools: referencia e ID comprobados
+k3d-proxy: descargando ghcr.io/k3d-io/k3d-proxy@sha256:7be40abfeb6ac9a81d0d4157a7cbf3aacc68a64a1780ca2efb160f1aea915177
+k3d-proxy: referencia e ID comprobados
+prometheus: descargando prom/prometheus:v3.16.0@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06
+prometheus: referencia e ID comprobados
+grafana: descargando grafana/grafana:13.3.2@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101
+grafana: referencia e ID comprobados
+blackbox: descargando prom/blackbox-exporter:v0.30.0@sha256:a4b19cef2800d1ab47dd77f7feb9cd9295d45419b0354339f45c912358b5286e
+blackbox: referencia e ID comprobados
+spark: descargando apache/spark:3.5.10-java17-python3@sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c
+spark: referencia e ID comprobados
+api: construyendo desde las fuentes del clon
+cuotas: construyendo desde las fuentes del clon
+{"aprobado": true, "fecha_utc": "2026-12-08T16:14:17.533546+00:00", "imagenes": {"postgres": {"metodo": "descargar", "referencia": "postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d", "id": "sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d"}, "k3s": {"metodo": "descargar", "referencia": "rancher/k3s:v1.37.3-k3s1@sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956", "id": "sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956"}, "k3d-tools": {"metodo": "descargar", "referencia": "ghcr.io/k3d-io/k3d-tools@sha256:c57abce697e66feeb826922718738fe186b47779312d49d4e51e6fb9b8a6f34d", "id": "sha256:c57abce697e66feeb826922718738fe186b47779312d49d4e51e6fb9b8a6f34d"}, "k3d-proxy": {"metodo": "descargar", "referencia": "ghcr.io/k3d-io/k3d-proxy@sha256:7be40abfeb6ac9a81d0d4157a7cbf3aacc68a64a1780ca2efb160f1aea915177", "id": "sha256:7be40abfeb6ac9a81d0d4157a7cbf3aacc68a64a1780ca2efb160f1aea915177"}, "prometheus": {"metodo": "descargar", "referencia": "prom/prometheus:v3.16.0@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06", "id": "sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06"}, "grafana": {"metodo": "descargar", "referencia": "grafana/grafana:13.3.2@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101", "id": "sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101"}, "blackbox": {"metodo": "descargar", "referencia": "prom/blackbox-exporter:v0.30.0@sha256:a4b19cef2800d1ab47dd77f7feb9cd9295d45419b0354339f45c912358b5286e", "id": "sha256:a4b19cef2800d1ab47dd77f7feb9cd9295d45419b0354339f45c912358b5286e"}, "spark": {"metodo": "descargar", "referencia": "apache/spark:3.5.10-java17-python3@sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c", "id": "sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c"}, "api": {"metodo": "construir", "contexto": "sistema/api", "id": "sha256:d78ceeeda75ea09731e74cab1fc041d13c3cc274d03d599c6bfba69c4692a5b5"}, "cuotas": {"metodo": "construir", "contexto": "infraestructura/cuotas", "id": "sha256:3f627874232ce15bbdaa395effcc8326daf175aa3bb1fc20cc694d4a07b3016e"}}}

@@ -1,0 +1,84 @@
+{
+  "aprobado": true,
+  "commit_clonado": "e5474888ce3478ac5efdf8d5b43f9f80c717c213",
+  "carpeta_independiente": "D:\\wsucari\\servicios-cloud\\verificacion-clon-20261208T154010973682Z",
+  "sin_hardlinks": true,
+  "solo_esta_pc": true,
+  "preflight_desde_clon": true,
+  "sql_api_monitoreo": "evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/resultado.json",
+  "datos_y_secuencias_iguales": true,
+  "filas": {
+    "cursos": 3,
+    "alumnos": 36,
+    "matriculas": 36,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "rutas_http_comprobadas": 8,
+  "monitoreo_sha_iguales": 21,
+  "discos_restaurados": 6,
+  "otro_checkout_rechazado": true,
+  "archivos_prueba_copiados_al_repositorio": [
+    {
+      "origen_clon": "evidencias/cuotas/restauracion-discos.json",
+      "archivo": "evidencias/portabilidad/discos-desde-clon.json",
+      "sha256": "963d0ccedfea554165630f9e1951368bf1d2e3bf72beebdbc7777a1bed718aac"
+    },
+    {
+      "origen_clon": "datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/cuotas.yaml",
+      "archivo": "datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/cuotas.yaml",
+      "sha256": "a8b8064b1b3f7dc216a2766083f3877c99b9811baaad1fb0ce87b5afab274478"
+    },
+    {
+      "origen_clon": "datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/logs/api.jsonl",
+      "archivo": "datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/logs/api.jsonl",
+      "sha256": "b3830d9ff20eb43241095e90e8b79724fb0ee690bd2f9a680c636aeeffc4b8df"
+    },
+    {
+      "origen_clon": "datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/recuperacion.env",
+      "archivo": "datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/recuperacion.env",
+      "sha256": "92e4b7b5df99b33b9aa5043cfaae107fb11af1d2e6b150e86632ce57eee6dfa4"
+    },
+    {
+      "origen_clon": "datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/recuperada.sql",
+      "archivo": "datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/recuperada.sql",
+      "sha256": "ea631c5a195480b480af2a53b872443f919a80012558337664b5036bf834d06e"
+    },
+    {
+      "origen_clon": "evidencias/cuotas/comandos-20261208T154347435171Z.jsonl",
+      "archivo": "evidencias/cuotas/comandos-20261208T154347435171Z.jsonl",
+      "sha256": "6a51845e0b9f12294e3e5d87ce21e03e38e3176bd19b53a429fe51f85f5b69a4"
+    },
+    {
+      "origen_clon": "evidencias/cuotas/comandos-20261208T154639841046Z.jsonl",
+      "archivo": "evidencias/cuotas/comandos-20261208T154639841046Z.jsonl",
+      "sha256": "fccdacc6cf09809ad3bde66c0a2ee0969d5696c7cd3585a0e01dfaaf11313cb4"
+    },
+    {
+      "origen_clon": "evidencias/kubernetes/comandos-20261208T154307972333Z.jsonl",
+      "archivo": "evidencias/kubernetes/comandos-20261208T154307972333Z.jsonl",
+      "sha256": "dd0ab7763e50e1262dee1d5b6ec37cc9b342a786146d42c112bcab082df2ed3d"
+    },
+    {
+      "origen_clon": "evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/comandos.jsonl",
+      "archivo": "evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/comandos.jsonl",
+      "sha256": "840bb24a467b7d19d6a950c9307b1f9754398c38b53883c96b2bbfc874aa4589"
+    },
+    {
+      "origen_clon": "evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/estado-restaurado.json",
+      "archivo": "evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/estado-restaurado.json",
+      "sha256": "a53d869adb0db04f61aa896da1d2f6fe1daa4b2cb62f3f0bf7dacf1bfe4c1a25"
+    },
+    {
+      "origen_clon": "evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/resultado.json",
+      "archivo": "evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/resultado.json",
+      "sha256": "2be6a37eea995fd0916ccd97740da7f44c689c095205c3bbfea690dd4c32c194"
+    },
+    {
+      "origen_clon": "evidencias/portabilidad/preflight-20261208T154053639925Z.json",
+      "archivo": "evidencias/portabilidad/preflight-20261208T154053639925Z.json",
+      "sha256": "bdbc762e35a3c9798856a4bef1f5e22a366e7ed8051220e64f81e86112b3e81a"
+    }
+  ],
+  "limite": "Clon en otra carpeta de esta PC y mismo motor Docker; no reinstalación de Windows/Docker ni prueba de otra arquitectura."
+}

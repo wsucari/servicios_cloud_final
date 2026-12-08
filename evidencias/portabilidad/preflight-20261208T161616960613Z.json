@@ -1,0 +1,19 @@
+{
+  "aprobado": true,
+  "fecha_utc": "2026-12-08T16:16:16.960613+00:00",
+  "archivos_sha256_comprobados": [
+    "datos/respaldos/inudi-20261208T155036414062Z.sql",
+    "datos/respaldos/cuotas/20261208T155034985266Z/postgres.ext4.gz",
+    "datos/respaldos/cuotas/20261208T155034985266Z/prometheus.ext4.gz",
+    "datos/respaldos/cuotas/20261208T155034985266Z/grafana.ext4.gz",
+    "datos/respaldos/cuotas/20261208T155034985266Z/api.ext4.gz",
+    "datos/respaldos/cuotas/20261208T155034985266Z/spark.ext4.gz",
+    "datos/respaldos/cuotas/20261208T155034985266Z/prueba.ext4.gz",
+    "datos/respaldos/monitoreo/20261208T155049681972Z/monitoreo.tar.gz",
+    "herramientas/k3d/v5.9.0/k3d.exe"
+  ],
+  "imagenes_docker": 10,
+  "discos": 6,
+  "sql": "datos/respaldos/inudi-20261208T155036414062Z.sql",
+  "monitoreo": "datos/respaldos/monitoreo/20261208T155049681972Z"
+}

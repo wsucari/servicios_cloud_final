@@ -19,7 +19,7 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'entregables/presentacion'
 OUT.mkdir(parents=True, exist_ok=True)
-PDF = OUT / 'INUDI-Peru-presentacion.pdf'
+PDF = OUT / 'Diapositivas - Proyecto Final.pdf'
 W, H = 960, 540
 INK, GREEN, MINT = '#19303B', '#216E60', '#D6EAE0'
 MUTED, LINE = '#48616B', '#DCE6E3'

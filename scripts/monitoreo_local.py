@@ -34,8 +34,8 @@ def request(url, data=None):
         return json.loads(raw) if raw.startswith((b"{", b"[")) else raw.decode()
 
 
-def wait_ready(port, path):
-    deadline = monotonic() + 150
+def wait_ready(port, path, timeout=300):
+    deadline = monotonic() + timeout
     while True:
         try:
             return request(f"http://127.0.0.1:{port}" + path)

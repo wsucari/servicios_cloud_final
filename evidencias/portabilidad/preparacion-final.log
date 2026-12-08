@@ -1,0 +1,111 @@
+warning: in the working copy of 'docs/BITACORA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/SINCRONIZACION.md', CRLF will be replaced by LF the next time Git touches it
+{"formato": 1, "fecha_utc": "2026-12-08T15:50:30.326404+00:00", "archivo": "datos/respaldos/inudi-20261208T155030326404Z.sql", "sha256": "a0cb418dfe3fd0f80d6285823786c7c123efdc5a46104018b8e30b2678e5154c", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-08T15:50:31.788509+00:00", "archivo": "datos/respaldos/inudi-20261208T155031788509Z.sql", "sha256": "9ae69399c1822bda7bf17786967b132a71cb9b91cf8f9861c566eebbbc4832ca", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-08T15:50:36.414062+00:00", "archivo": "datos/respaldos/inudi-20261208T155036414062Z.sql", "sha256": "dffdbd0272b00c1d878f3d532e6d55449ec4509868ba2be5da9b6792fc050c9c", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"fecha_utc": "2026-12-08T15:50:54.447585+00:00", "directorio": "datos/respaldos/monitoreo/20261208T155049681972Z", "resultado": {"archivos": 20, "bytes_comprimidos": 2737716, "sha256": "5dd22b40ab2fb9ee490bf6e2f0a11ec4dbf99b381b992ee097048e9c584902fa"}, "consistente_servicios_detenidos": true}
+{"fecha_utc": "2026-12-08T15:51:31.471684+00:00", "directorio": "datos/respaldos/cuotas/20261208T155034985266Z", "archivos": {"postgres": {"archivo": "postgres.ext4.gz", "bytes_originales": 536870912, "sha256_original": "e4044ef9486796c963d01eba8c813b64048a1ea4c45dcb8de8f559f2bfc1b3a6", "bytes_gz": 33976398, "sha256_gz": "1e24de44ff3bb24c96b9b7cbbd2892265bc240b9f9d304929c2e6ce3dee52e94"}, "prometheus": {"archivo": "prometheus.ext4.gz", "bytes_originales": 536870912, "sha256_original": "0a79a3edc998df0f655b2112a6333b3e9e8aaf964baf68cd26fa82a1d86208aa", "bytes_gz": 7506707, "sha256_gz": "115a105fc6fe15e875065b4c962aa5ce818071e8358ab646d6ba1aecf8bcd2c3"}, "grafana": {"archivo": "grafana.ext4.gz", "bytes_originales": 134217728, "sha256_original": "425d17df4df695d31f77dae3edd5038acfbc867178973e16bc8de897ddbd17b4", "bytes_gz": 1126683, "sha256_gz": "e3478be184053541ad0c0a0e44ec9921af0b78e4790634ce7344c4dab6de7799"}, "api": {"archivo": "api.ext4.gz", "bytes_originales": 67108864, "sha256_original": "25825d07976734aac334652e04ce65d874e71b90f934da0cf5c896b35514a86a", "bytes_gz": 382928, "sha256_gz": "0add20a1763b41dddac63d4fa56ff6d3b07de663076bd41c3c1729f58aa35a4d"}, "spark": {"archivo": "spark.ext4.gz", "bytes_originales": 1073741824, "sha256_original": "672eaf76f06b63616a3df65e927402020c66e78d2c135168e4b7af4296ec3777", "bytes_gz": 19604006, "sha256_gz": "e52dbb4f8b22202532adaae93611c43afc3de28824e28edcf692c08bd0e62e51"}, "prueba": {"archivo": "prueba.ext4.gz", "bytes_originales": 8388608, "sha256_original": "e5258957a3a25fc624a4d9ffe7e6a732b4d5e9a766fcfd90958fbe939c3a47c0", "bytes_gz": 59502, "sha256_gz": "628e64610444cd09e0651601254e312b2a1c815d8c1a34db70b52131d5527f70"}}, "consistente_servicios_detenidos_y_discos_desmontados": true}
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk
+api: archivo existente comprobado
+cuotas: archivo existente comprobado
+postgres: archivo existente comprobado
+k3s: archivo existente comprobado
+k3d-tools: archivo existente comprobado
+k3d-proxy: archivo existente comprobado
+prometheus: archivo existente comprobado
+grafana: archivo existente comprobado
+blackbox: archivo existente comprobado
+spark: archivo existente comprobado
+{"imagenes": 10, "fragmentos": 30, "bytes_comprimidos": 1681268175}
+warning: in the working copy of 'datos/imagenes-docker/manifest.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/cuotas/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/monitoreo/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/BITACORA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/SINCRONIZACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/red-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/cuotas.yaml', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/recuperacion.env', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T154347435171Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T154639841046Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T155032048556Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T155034985266Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T155155412217Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T154307972333Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T155031020011Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T155035047106Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261208T155031020011Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/clon-local.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/controlador-otro-checkout.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/discos-desde-clon.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/comandos.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/estado-restaurado.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/resultado.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/preflight-20261208T154053639925Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/preparacion-final.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/prueba-discos-clon.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/prueba-recuperacion-clon.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/verificacion-clon.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/verificacion-clon.log', CRLF will be replaced by LF the next time Git touches it
+Archivos locales del proyecto: 1713
+Archivos incluidos en el indice Git: 1713
+Tamano local total: 2,125.06 MiB
+Correcto: todos los archivos locales estan incluidos en Git. Falta commit/push si hay cambios pendientes.
+A  datos/logs/kubernetes/matriculas-b464789d7-lgpwf.jsonl
+A  datos/logs/kubernetes/matriculas-b464789d7-mv5vr.jsonl
+A  datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/cuotas.yaml
+A  datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/logs/api.jsonl
+A  datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/recuperacion.env
+A  datos/recuperacion/inudi-validacion-clon-20261208t154307981870z/recuperada.sql
+A  datos/respaldos/cuotas/20261208T155034985266Z/api.ext4.gz
+A  datos/respaldos/cuotas/20261208T155034985266Z/archivos.json
+A  datos/respaldos/cuotas/20261208T155034985266Z/grafana.ext4.gz
+A  datos/respaldos/cuotas/20261208T155034985266Z/postgres.ext4.gz
+A  datos/respaldos/cuotas/20261208T155034985266Z/prometheus.ext4.gz
+A  datos/respaldos/cuotas/20261208T155034985266Z/prueba.ext4.gz
+A  datos/respaldos/cuotas/20261208T155034985266Z/spark.ext4.gz
+M  datos/respaldos/cuotas/ultimo.json
+A  datos/respaldos/inudi-20261208T155030326404Z.sql
+A  datos/respaldos/inudi-20261208T155031788509Z.sql
+A  datos/respaldos/inudi-20261208T155036414062Z.sql
+A  datos/respaldos/monitoreo/20261208T155049681972Z/archivos.json
+A  datos/respaldos/monitoreo/20261208T155049681972Z/contenedores.log
+A  datos/respaldos/monitoreo/20261208T155049681972Z/monitoreo.tar.gz
+M  datos/respaldos/monitoreo/ultimo.json
+M  datos/respaldos/ultimo.json
+M  docs/BITACORA.md
+M  docs/DECISIONES.md
+M  docs/LEVANTAR_DESDE_CLON.md
+M  docs/REQUISITOS_Y_RUBRICA.md
+M  docs/SINCRONIZACION.md
+A  evidencias/cuotas/comandos-20261208T154347435171Z.jsonl
+A  evidencias/cuotas/comandos-20261208T154639841046Z.jsonl
+A  evidencias/cuotas/comandos-20261208T155032048556Z.jsonl
+A  evidencias/cuotas/comandos-20261208T155034985266Z.jsonl
+A  evidencias/cuotas/comandos-20261208T155155412217Z.jsonl
+M  evidencias/cuotas/red-actual.json
+A  evidencias/kubernetes/comandos-20261208T154307972333Z.jsonl
+A  evidencias/kubernetes/comandos-20261208T155031020011Z.jsonl
+A  evidencias/kubernetes/comandos-20261208T155035047106Z.jsonl
+A  evidencias/kubernetes/estado-20261208T155031020011Z.json
+M  evidencias/kubernetes/estado-actual.json
+A  evidencias/kubernetes/eventos-20261208T155031020011Z.txt
+A  evidencias/portabilidad/clon-local.json
+A  evidencias/portabilidad/clonado.log
+A  evidencias/portabilidad/controlador-otro-checkout.log
+A  evidencias/portabilidad/discos-desde-clon.json
+A  evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/comandos.jsonl
+A  evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/estado-restaurado.json
+A  evidencias/portabilidad/inudi-validacion-clon-20261208t154307981870z/resultado.json
+A  evidencias/portabilidad/preflight-20261208T154053639925Z.json
+AM evidencias/portabilidad/preparacion-final.log
+A  evidencias/portabilidad/prueba-discos-clon.log
+A  evidencias/portabilidad/prueba-recuperacion-clon.log
+A  evidencias/portabilidad/verificacion-clon.json
+A  evidencias/portabilidad/verificacion-clon.log
+Preparacion terminada. No se creo commit ni se subieron cambios.

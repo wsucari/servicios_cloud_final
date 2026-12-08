@@ -1,5 +1,5 @@
 {
-  "fecha_utc": "2026-12-07T21:26:42.383152+00:00",
+  "fecha_utc": "2026-12-08T16:18:38.944146+00:00",
   "aprobado": true,
   "node": {
     "Id": "75b063e551cd2c48681652b22f0dc9cbab6f316edb8752dc9816d6ec9b1e363c",
@@ -21,11 +21,11 @@
       "Restarting": false,
       "OOMKilled": false,
       "Dead": false,
-      "Pid": 8584,
+      "Pid": 3086,
       "ExitCode": 0,
       "Error": "",
-      "StartedAt": "2026-12-07T21:25:36.093853864Z",
-      "FinishedAt": "2026-12-07T21:23:14.799963714Z"
+      "StartedAt": "2026-12-08T15:20:21.770914958Z",
+      "FinishedAt": "2026-12-08T15:05:42.8819555Z"
     },
     "Image": "sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956",
     "ResolvConfPath": "/var/lib/docker/containers/75b063e551cd2c48681652b22f0dc9cbab6f316edb8752dc9816d6ec9b1e363c/resolv.conf",
@@ -67,9 +67,9 @@
       "CapAdd": null,
       "CapDrop": null,
       "CgroupnsMode": "private",
-      "Dns": null,
-      "DnsOptions": null,
-      "DnsSearch": null,
+      "Dns": [],
+      "DnsOptions": [],
+      "DnsSearch": [],
       "ExtraHosts": null,
       "GroupAdd": null,
       "IpcMode": "private",
@@ -263,8 +263,8 @@
       }
     },
     "NetworkSettings": {
-      "SandboxID": "aaf95edb839bd2991ccc8f4ff262f3196598361dcb87c362be1f298e5dd3971d",
-      "SandboxKey": "/var/run/docker/netns/aaf95edb839b",
+      "SandboxID": "db948b6f94526103131fc09773f153b758df7abde0b24d9294c062420ac897fe",
+      "SandboxKey": "/var/run/docker/netns/db948b6f9452",
       "Ports": {},
       "Networks": {
         "inudi-local_datos": {
@@ -274,10 +274,10 @@
           "DriverOpts": {},
           "GwPriority": 0,
           "NetworkID": "61a80438e28483cf230dfb8cbbdea2da1f9b597d760ab2d5e1fb0e0f936f96e3",
-          "EndpointID": "d1889bfff9689b3c8aff3d3b60ed2ae6e4ca7a5c7354ce0d88ba63e9c84a8b10",
+          "EndpointID": "bbbe15d03d9e068f2d5ab09c761fdd0ae6da0844421517bbeaf1caab2e73a017",
           "Gateway": "",
           "IPAddress": "172.18.0.3",
-          "MacAddress": "be:ce:69:21:65:ee",
+          "MacAddress": "7a:d5:73:9e:42:c1",
           "IPPrefixLen": 16,
           "IPv6Gateway": "",
           "GlobalIPv6Address": "",
@@ -294,10 +294,10 @@
           "DriverOpts": null,
           "GwPriority": 0,
           "NetworkID": "99733f5dc1945cbe5369f02444b6120343b1f2cf36bad57a2774e6084903fe01",
-          "EndpointID": "381effccb632c48602943236d79060eaa0ea2dd3bb1098cd7985f83aa503aabc",
+          "EndpointID": "5189feff2aa63c9a049d9fdf763d6f26edd28e2dc17de207bf30af8fe550ff6c",
           "Gateway": "172.22.0.1",
           "IPAddress": "172.22.0.2",
-          "MacAddress": "7a:a5:9a:8e:8e:fa",
+          "MacAddress": "be:d1:dd:7e:27:6e",
           "IPPrefixLen": 16,
           "IPv6Gateway": "",
           "GlobalIPv6Address": "",
@@ -355,7 +355,7 @@
             "node.kubernetes.io/instance-type": "k3s"
           },
           "name": "k3d-inudi-server-0",
-          "resourceVersion": "11707",
+          "resourceVersion": "14937",
           "uid": "04053c42-f3fe-40eb-977c-c84b72fbe114"
         },
         "spec": {
@@ -394,32 +394,32 @@
           },
           "conditions": [
             {
-              "lastHeartbeatTime": "2026-12-07T21:25:44Z",
-              "lastTransitionTime": "2026-12-07T15:48:24Z",
+              "lastHeartbeatTime": "2026-12-08T16:17:54Z",
+              "lastTransitionTime": "2026-12-08T15:47:50Z",
               "message": "kubelet has sufficient memory available",
               "reason": "KubeletHasSufficientMemory",
               "status": "False",
               "type": "MemoryPressure"
             },
             {
-              "lastHeartbeatTime": "2026-12-07T21:25:44Z",
-              "lastTransitionTime": "2026-12-07T15:48:24Z",
+              "lastHeartbeatTime": "2026-12-08T16:17:54Z",
+              "lastTransitionTime": "2026-12-08T15:47:50Z",
               "message": "kubelet has no disk pressure",
               "reason": "KubeletHasNoDiskPressure",
               "status": "False",
               "type": "DiskPressure"
             },
             {
-              "lastHeartbeatTime": "2026-12-07T21:25:44Z",
-              "lastTransitionTime": "2026-12-07T15:48:24Z",
+              "lastHeartbeatTime": "2026-12-08T16:17:54Z",
+              "lastTransitionTime": "2026-12-08T15:47:50Z",
               "message": "kubelet has sufficient PID available",
               "reason": "KubeletHasSufficientPID",
               "status": "False",
               "type": "PIDPressure"
             },
             {
-              "lastHeartbeatTime": "2026-12-07T21:25:44Z",
-              "lastTransitionTime": "2026-12-07T15:48:24Z",
+              "lastHeartbeatTime": "2026-12-08T16:17:54Z",
+              "lastTransitionTime": "2026-12-08T15:47:50Z",
               "message": "kubelet is posting ready status",
               "reason": "KubeletReady",
               "status": "True",
@@ -445,12 +445,14 @@
               "names": [
                 "docker.io/library/inudi-cuotas:0.1.0"
               ],
+              "sizeBytes": 76528461
+            },
+            {
+              "names": null,
               "sizeBytes": 76525614
             },
             {
-              "names": [
-                "docker.io/library/inudi-matriculas-api:0.6.1"
-              ],
+              "names": null,
               "sizeBytes": 58994200
             },
             {
@@ -458,6 +460,12 @@
                 "docker.io/library/inudi-matriculas-api:0.6.0"
               ],
               "sizeBytes": 58994190
+            },
+            {
+              "names": [
+                "docker.io/library/inudi-matriculas-api:0.6.1"
+              ],
+              "sizeBytes": 58994082
             },
             {
               "names": [
@@ -488,7 +496,7 @@
           ],
           "nodeInfo": {
             "architecture": "amd64",
-            "bootID": "3c5cc2ca-edd2-4cd7-88c6-07ef6e672f77",
+            "bootID": "a7051745-edd4-400b-a083-fbfef7646c16",
             "containerRuntimeVersion": "containerd://2.3.7-k3s1",
             "kernelVersion": "6.18.40.1-microsoft-standard-WSL2",
             "kubeProxyVersion": "",
@@ -531,5 +539,5 @@
     }
   },
   "datos_principales_sin_cambios": true,
-  "imagen_api_id": "sha256:f1fe9954c8655817596f5b735239012554073b7dfe8fe24bc4962c03f32e1331"
+  "imagen_api_id": "sha256:700a8bf0dd663ffa81c8957b818ecd3f15d9057e29e11f3bcca27b761382740d"
 }

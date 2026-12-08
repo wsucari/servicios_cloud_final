@@ -1,0 +1,304 @@
+warning: in the working copy of 'AGENTS.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'config/kubernetes/conexion-generada.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/monitoreo/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ARQUITECTURA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/BITACORA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/CONFIGURACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INDICE_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PLAN_DE_TRABAJO.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PRESENTACION_CANVA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/SINCRONIZACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/presentacion-canva/composicion.json', CRLF will be replaced by LF the next time Git touches it
+{"formato": 1, "fecha_utc": "2026-12-08T15:32:23.335979+00:00", "archivo": "datos/respaldos/inudi-20261208T153223335979Z.sql", "sha256": "cc5c58406765e02a341974506ab64c51ebf81162dafe3b30fff14e53d5776947", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-08T15:32:24.484082+00:00", "archivo": "datos/respaldos/inudi-20261208T153224484082Z.sql", "sha256": "8b39ab27fa579fbdf0a86623506a7be86084bb42d9738679d980595ff1c6f53a", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"formato": 1, "fecha_utc": "2026-12-08T15:32:28.176872+00:00", "archivo": "datos/respaldos/inudi-20261208T153228176872Z.sql", "sha256": "7da91284ae3aa58ae81eafe89bbbb20071c4381c6b2b316c3e1f602fb8d52b02", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+{"fecha_utc": "2026-12-08T15:32:59.187618+00:00", "directorio": "datos/respaldos/monitoreo/20261208T153249210785Z", "resultado": {"archivos": 21, "bytes_comprimidos": 2827413, "sha256": "198d8e6c5772dab465442055de709782def2b95b1d6db8cc4003681768c30a30"}, "consistente_servicios_detenidos": true}
+{"fecha_utc": "2026-12-08T15:33:55.924656+00:00", "directorio": "datos/respaldos/cuotas/20261208T153226848216Z", "archivos": {"postgres": {"archivo": "postgres.ext4.gz", "bytes_originales": 536870912, "sha256_original": "8ef7c2ae64992caae00582fbff2f0edd4f369c79a3e867e86ca5c7a5846b7fd2", "bytes_gz": 33933979, "sha256_gz": "44e4ecdccd2d0a107fdc9d908a058420d7d98709bf25e86e350e4be75692e2e7"}, "prometheus": {"archivo": "prometheus.ext4.gz", "bytes_originales": 536870912, "sha256_original": "9fb52c9e88e32aa74b52e68d6b6df72997d92d2b49ca7b25921c3f2701e9388a", "bytes_gz": 7200253, "sha256_gz": "e9cdd7bed32c1c63148a6810bf83c48ae19fc0d6299686dc632211fab1e9408e"}, "grafana": {"archivo": "grafana.ext4.gz", "bytes_originales": 134217728, "sha256_original": "9a0081328d2283a78e5efbfdde6d064f6afd96775bde48fa04d0ab1d20987014", "bytes_gz": 1034126, "sha256_gz": "2b1d58d1362e45b7cb8331ff160079f23615e1237f0e54dbd92611ce123fc664"}, "api": {"archivo": "api.ext4.gz", "bytes_originales": 67108864, "sha256_original": "c20cb00a597c752bff4a9025cb904a5883d784fd40477d61f9393758c675a6f3", "bytes_gz": 379639, "sha256_gz": "d51623dcb99588e864a0c437d89eeec8608045bf948bbbabb968caef4f72f0b4"}, "spark": {"archivo": "spark.ext4.gz", "bytes_originales": 1073741824, "sha256_original": "d16fc0995ab48e60125845dec2c6ab30d1be1d9c3cb7e095de82ab712ca9d064", "bytes_gz": 19603858, "sha256_gz": "15efb68bf1cd389044df92ec2a5841a2f18033ae501eeee92bd05f51c31692c7"}, "prueba": {"archivo": "prueba.ext4.gz", "bytes_originales": 8388608, "sha256_original": "16176b51dda7115aae7caf8b793b343abe3c781d3276a8de37d4c3b4ce70c378", "bytes_gz": 59342, "sha256_gz": "6a6e5e991e8934d59cb96afcacafaf595cdcabd3df190de823b373323236e717"}}, "consistente_servicios_detenidos_y_discos_desmontados": true}
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk
+api: archivo existente comprobado
+cuotas: archivo existente comprobado
+postgres: archivo existente comprobado
+k3s: archivo existente comprobado
+k3d-tools: archivo existente comprobado
+k3d-proxy: archivo existente comprobado
+prometheus: archivo existente comprobado
+grafana: archivo existente comprobado
+blackbox: archivo existente comprobado
+spark: archivo existente comprobado
+{"imagenes": 10, "fragmentos": 30, "bytes_comprimidos": 1681268175}
+warning: in the working copy of 'AGENTS.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/cuotas/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/monitoreo/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/respaldos/ultimo.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ARQUITECTURA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/BITACORA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/CONFIGURACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/DECISIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/ESPECIFICACIONES.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/INDICE_INFORME.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PLAN_DE_TRABAJO.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/PRESENTACION_CANVA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/REQUISITOS_Y_RUBRICA.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'docs/SINCRONIZACION.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/red-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-actual.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/inicio.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/presentacion-canva/composicion.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/api/f1fe9954c8655817-20261208T151014816465Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/blackbox/a4b19cef2800d1ab-20261208T151104514181Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/cuotas/d63d73f55e7725ad-20261208T151018984044Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/k3d-proxy/7be40abfeb6ac9a8-20261208T151034174223Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/k3d-tools/c57abce697e66fee-20261208T151033199696Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/k3s/80bfd663457d6bab-20261208T151028759879Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/manifest.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/postgres/f2f98726820d0342-20261208T151022761023Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/prometheus/e04987641b57704f-20261208T151036550157Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T151613175474Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T151958893558Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T152653573652Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T152931176407Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T153224763511Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T153226848216Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/cuotas/comandos-20261208T153439393026Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T151909115767Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T151958880305Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T152617182318Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T152653570734Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T152931169442Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T153223878503Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/comandos-20261208T153226898341Z.jsonl', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261208T151958880305Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/datos-antes-inicio-20261208T152931169442Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261208T151958880305Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261208T152931169442Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/kubernetes/estado-20261208T153223878503Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/arranque-repositorio.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/arranque-verificado.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/monitoreo-ajuste/diagnostico.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/monitoreo-ajuste/flags-antes.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/monitoreo-ajuste/verificacion-despues.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/negocio-origen.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/preflight-20261208T151942542212Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/preflight-20261208T152913890050Z.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/preparacion-antes-clon.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'evidencias/portabilidad/revision-entregables.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/revision-entregables/Diapositivas - Proyecto Final.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/revision-entregables/Diapositivas - Proyecto Final.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/revision-entregables/Informe - Proyecto Final.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'tmp/revision-entregables/Informe - Proyecto Final.txt', CRLF will be replaced by LF the next time Git touches it
+Archivos locales del proyecto: 1669
+Archivos incluidos en el indice Git: 1669
+Tamano local total: 2,060.15 MiB
+Correcto: todos los archivos locales estan incluidos en Git. Falta commit/push si hay cambios pendientes.
+M  .gitattributes
+M  AGENTS.md
+M  README.md
+A  datos/imagenes-docker/api/f1fe9954c8655817-20261208T151014816465Z/docker-save.stderr.txt
+A  datos/imagenes-docker/api/f1fe9954c8655817-20261208T151014816465Z/imagen.json
+A  datos/imagenes-docker/api/f1fe9954c8655817-20261208T151014816465Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/blackbox/a4b19cef2800d1ab-20261208T151104514181Z/docker-save.stderr.txt
+A  datos/imagenes-docker/blackbox/a4b19cef2800d1ab-20261208T151104514181Z/imagen.json
+A  datos/imagenes-docker/blackbox/a4b19cef2800d1ab-20261208T151104514181Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/cuotas/d63d73f55e7725ad-20261208T151018984044Z/docker-save.stderr.txt
+A  datos/imagenes-docker/cuotas/d63d73f55e7725ad-20261208T151018984044Z/imagen.json
+A  datos/imagenes-docker/cuotas/d63d73f55e7725ad-20261208T151018984044Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/cuotas/d63d73f55e7725ad-20261208T151018984044Z/imagen.tar.gz.0002
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/docker-save.stderr.txt
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.json
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0002
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0003
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0004
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0005
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0006
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0007
+A  datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0008
+A  datos/imagenes-docker/k3d-proxy/7be40abfeb6ac9a8-20261208T151034174223Z/docker-save.stderr.txt
+A  datos/imagenes-docker/k3d-proxy/7be40abfeb6ac9a8-20261208T151034174223Z/imagen.json
+A  datos/imagenes-docker/k3d-proxy/7be40abfeb6ac9a8-20261208T151034174223Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/k3d-tools/c57abce697e66fee-20261208T151033199696Z/docker-save.stderr.txt
+A  datos/imagenes-docker/k3d-tools/c57abce697e66fee-20261208T151033199696Z/imagen.json
+A  datos/imagenes-docker/k3d-tools/c57abce697e66fee-20261208T151033199696Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/k3s/80bfd663457d6bab-20261208T151028759879Z/docker-save.stderr.txt
+A  datos/imagenes-docker/k3s/80bfd663457d6bab-20261208T151028759879Z/imagen.json
+A  datos/imagenes-docker/k3s/80bfd663457d6bab-20261208T151028759879Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/k3s/80bfd663457d6bab-20261208T151028759879Z/imagen.tar.gz.0002
+A  datos/imagenes-docker/manifest.json
+A  datos/imagenes-docker/postgres/f2f98726820d0342-20261208T151022761023Z/docker-save.stderr.txt
+A  datos/imagenes-docker/postgres/f2f98726820d0342-20261208T151022761023Z/imagen.json
+A  datos/imagenes-docker/postgres/f2f98726820d0342-20261208T151022761023Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/postgres/f2f98726820d0342-20261208T151022761023Z/imagen.tar.gz.0002
+A  datos/imagenes-docker/prometheus/e04987641b57704f-20261208T151036550157Z/docker-save.stderr.txt
+A  datos/imagenes-docker/prometheus/e04987641b57704f-20261208T151036550157Z/imagen.json
+A  datos/imagenes-docker/prometheus/e04987641b57704f-20261208T151036550157Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/prometheus/e04987641b57704f-20261208T151036550157Z/imagen.tar.gz.0002
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/docker-save.stderr.txt
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.json
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0001
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0002
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0003
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0004
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0005
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0006
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0007
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0008
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0009
+A  datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0010
+M  datos/logs/kubernetes/matriculas-5d89477976-wpfbn.jsonl
+A  datos/logs/kubernetes/matriculas-b464789d7-f9g2g.jsonl
+A  datos/logs/kubernetes/matriculas-b464789d7-nxsh4.jsonl
+A  datos/respaldos/cuotas/20261208T153226848216Z/api.ext4.gz
+A  datos/respaldos/cuotas/20261208T153226848216Z/archivos.json
+A  datos/respaldos/cuotas/20261208T153226848216Z/grafana.ext4.gz
+A  datos/respaldos/cuotas/20261208T153226848216Z/postgres.ext4.gz
+A  datos/respaldos/cuotas/20261208T153226848216Z/prometheus.ext4.gz
+A  datos/respaldos/cuotas/20261208T153226848216Z/prueba.ext4.gz
+A  datos/respaldos/cuotas/20261208T153226848216Z/spark.ext4.gz
+M  datos/respaldos/cuotas/ultimo.json
+A  datos/respaldos/inudi-20261208T151636778116Z.sql
+A  datos/respaldos/inudi-20261208T151920267466Z.sql
+A  datos/respaldos/inudi-20261208T152014657425Z.sql
+A  datos/respaldos/inudi-20261208T152016941931Z.sql
+A  datos/respaldos/inudi-20261208T152949575054Z.sql
+A  datos/respaldos/inudi-20261208T152952445295Z.sql
+A  datos/respaldos/inudi-20261208T153223335979Z.sql
+A  datos/respaldos/inudi-20261208T153224484082Z.sql
+A  datos/respaldos/inudi-20261208T153228176872Z.sql
+A  datos/respaldos/monitoreo/20261208T152617763111Z/archivos.json
+A  datos/respaldos/monitoreo/20261208T152617763111Z/contenedores.log
+A  datos/respaldos/monitoreo/20261208T152617763111Z/monitoreo.tar.gz
+A  datos/respaldos/monitoreo/20261208T153249210785Z/archivos.json
+A  datos/respaldos/monitoreo/20261208T153249210785Z/contenedores.log
+A  datos/respaldos/monitoreo/20261208T153249210785Z/monitoreo.tar.gz
+M  datos/respaldos/monitoreo/ultimo.json
+M  datos/respaldos/ultimo.json
+M  docs/ARQUITECTURA.md
+M  docs/BITACORA.md
+M  docs/CONFIGURACION.md
+M  docs/DECISIONES.md
+M  docs/ESPECIFICACIONES.md
+M  docs/INDICE_INFORME.md
+A  docs/LEVANTAR_DESDE_CLON.md
+M  docs/PLAN_DE_TRABAJO.md
+M  docs/PRESENTACION_CANVA.md
+M  docs/REQUISITOS_Y_RUBRICA.md
+A  docs/REVISION_ENTREGABLES.md
+M  docs/SINCRONIZACION.md
+A  "entregables/informe/Informe - Proyecto Final.pdf"
+R  entregables/presentacion/INUDI-Peru-presentacion.pdf -> "entregables/presentacion/Diapositivas - Proyecto Final.pdf"
+A  evidencias/cuotas/comandos-20261208T151613175474Z.jsonl
+A  evidencias/cuotas/comandos-20261208T151958893558Z.jsonl
+A  evidencias/cuotas/comandos-20261208T152653573652Z.jsonl
+A  evidencias/cuotas/comandos-20261208T152931176407Z.jsonl
+A  evidencias/cuotas/comandos-20261208T153224763511Z.jsonl
+A  evidencias/cuotas/comandos-20261208T153226848216Z.jsonl
+A  evidencias/cuotas/comandos-20261208T153439393026Z.jsonl
+M  evidencias/cuotas/red-actual.json
+A  evidencias/kubernetes/comandos-20261208T151909115767Z.jsonl
+A  evidencias/kubernetes/comandos-20261208T151958880305Z.jsonl
+A  evidencias/kubernetes/comandos-20261208T152617182318Z.jsonl
+A  evidencias/kubernetes/comandos-20261208T152653570734Z.jsonl
+A  evidencias/kubernetes/comandos-20261208T152931169442Z.jsonl
+A  evidencias/kubernetes/comandos-20261208T153223878503Z.jsonl
+A  evidencias/kubernetes/comandos-20261208T153226898341Z.jsonl
+A  evidencias/kubernetes/datos-antes-inicio-20261208T151958880305Z.json
+A  evidencias/kubernetes/datos-antes-inicio-20261208T152931169442Z.json
+A  evidencias/kubernetes/estado-20261208T151958880305Z.json
+A  evidencias/kubernetes/estado-20261208T152931169442Z.json
+A  evidencias/kubernetes/estado-20261208T153223878503Z.json
+M  evidencias/kubernetes/estado-actual.json
+A  evidencias/kubernetes/eventos-20261208T151958880305Z.txt
+A  evidencias/kubernetes/eventos-20261208T152931169442Z.txt
+A  evidencias/kubernetes/eventos-20261208T153223878503Z.txt
+M  evidencias/kubernetes/inicio.json
+A  evidencias/portabilidad/arranque-repositorio.log
+A  evidencias/portabilidad/arranque-verificado.json
+A  evidencias/portabilidad/monitoreo-ajuste/chunks.go.txt
+A  evidencias/portabilidad/monitoreo-ajuste/diagnostico.json
+A  evidencias/portabilidad/monitoreo-ajuste/flags-antes.json
+A  evidencias/portabilidad/monitoreo-ajuste/grafana-antes.log
+A  evidencias/portabilidad/monitoreo-ajuste/prometheus-antes.log
+A  evidencias/portabilidad/monitoreo-ajuste/prometheus-despues.log
+A  evidencias/portabilidad/monitoreo-ajuste/verificacion-despues.json
+A  evidencias/portabilidad/negocio-origen.json
+A  evidencias/portabilidad/preflight-20261208T151942542212Z.json
+A  evidencias/portabilidad/preflight-20261208T152913890050Z.json
+AM evidencias/portabilidad/preparacion-antes-clon.log
+A  evidencias/portabilidad/revision-entregables.json
+M  evidencias/presentacion-canva/composicion.json
+M  infraestructura/monitoreo/compose.yaml
+M  scripts/cuotas_local.py
+A  scripts/imagenes_docker.py
+M  scripts/iniciar-local.ps1
+M  scripts/kubernetes_local.py
+M  scripts/monitoreo_local.py
+A  scripts/preparar_clon.py
+M  scripts/presentacion_inudi.py
+M  scripts/sincronizar.ps1
+A  scripts/verificar_paquete_clon.py
+A  "tmp/revision-entregables/Diapositivas - Proyecto Final.json"
+A  "tmp/revision-entregables/Diapositivas - Proyecto Final.txt"
+A  "tmp/revision-entregables/Informe - Proyecto Final.json"
+A  "tmp/revision-entregables/Informe - Proyecto Final.txt"
+A  tmp/revision-entregables/informe-render/pagina-01.png
+A  tmp/revision-entregables/informe-render/pagina-02.png
+A  tmp/revision-entregables/informe-render/pagina-03.png
+A  tmp/revision-entregables/informe-render/pagina-04.png
+A  tmp/revision-entregables/informe-render/pagina-05.png
+A  tmp/revision-entregables/informe-render/pagina-06.png
+A  tmp/revision-entregables/informe-render/pagina-07.png
+A  tmp/revision-entregables/informe-render/pagina-08.png
+A  tmp/revision-entregables/informe-render/pagina-09.png
+A  tmp/revision-entregables/informe-render/pagina-10.png
+A  tmp/revision-entregables/informe-render/pagina-11.png
+A  tmp/revision-entregables/informe-render/pagina-12.png
+A  tmp/revision-entregables/informe-render/pagina-13.png
+A  tmp/revision-entregables/informe-render/pagina-14.png
+A  tmp/revision-entregables/informe-render/pagina-15.png
+A  tmp/revision-entregables/informe-render/pagina-16.png
+A  tmp/revision-entregables/informe-render/pagina-17.png
+A  tmp/revision-entregables/informe-render/pagina-18.png
+A  tmp/revision-entregables/informe-render/pagina-19.png
+A  tmp/revision-entregables/informe-render/pagina-20.png
+A  tmp/revision-entregables/informe-render/pagina-21.png
+A  tmp/revision-entregables/informe-render/pagina-22.png
+A  tmp/revision-entregables/informe-render/pagina-23.png
+A  tmp/revision-entregables/informe-render/pagina-24.png
+A  tmp/revision-entregables/informe-render/pagina-25.png
+A  tmp/revision-entregables/informe-render/pagina-26.png
+A  tmp/revision-entregables/informe-render/pagina-27.png
+A  tmp/revision-entregables/informe-render/pagina-28.png
+A  tmp/revision-entregables/informe-render/pagina-29.png
+A  tmp/revision-entregables/informe-render/pagina-30.png
+A  tmp/revision-entregables/informe-render/pagina-31.png
+A  tmp/revision-entregables/informe-render/pagina-32.png
+A  tmp/revision-entregables/informe-render/pagina-33.png
+A  tmp/revision-entregables/informe-render/pagina-34.png
+A  tmp/revision-entregables/informe-render/pagina-35.png
+A  tmp/revision-entregables/informe-render/pagina-36.png
+A  tmp/revision-entregables/informe-render/pagina-37.png
+A  tmp/revision-entregables/informe-render/pagina-38.png
+A  tmp/revision-entregables/informe-render/pagina-39.png
+A  tmp/revision-entregables/informe-render/pagina-40.png
+A  tmp/revision-entregables/informe-render/pagina-41.png
+A  tmp/revision-entregables/informe-render/pagina-42.png
+A  tmp/revision-entregables/informe-render/pagina-43.png
+A  tmp/revision-entregables/informe-render/pagina-44.png
+A  tmp/revision-entregables/informe-render/pagina-45.png
+A  tmp/revision-entregables/informe-render/pagina-46.png
+A  tmp/revision-entregables/informe-render/pagina-47.png
+A  tmp/revision-entregables/informe-render/pagina-48.png
+A  tmp/revision-entregables/vista-general-1.png
+A  tmp/revision-entregables/vista-general-2.png
+A  tmp/revision-entregables/vista-general-3.png
+A  tmp/revision-entregables/vista-general-4.png
+Preparacion terminada. No se creo commit ni se subieron cambios.

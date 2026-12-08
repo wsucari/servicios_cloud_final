@@ -1,0 +1,90 @@
+{
+  "documentos": [
+    {
+      "archivo": "entregables/informe/Informe - Proyecto Final.pdf",
+      "paginas": 48,
+      "imagenes": 19,
+      "sha256": "236152b5c50e552fa84de4bb4018c09069f1f55ab1c607f14e607cb88fe86053",
+      "original_conservado": true
+    },
+    {
+      "archivo": "entregables/presentacion/Diapositivas - Proyecto Final.pdf",
+      "paginas": 10,
+      "imagenes": 8,
+      "sha256": "1f51b7018ef82d7b1a30f8ba33e90e9e7c208ad567fa60f67aba49f2079f2f8a",
+      "original_conservado": true
+    }
+  ],
+  "revision_visual_informe_paginas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "observaciones": [
+    {
+      "pagina": 1,
+      "detalle": "Portada del usuario incluye nombre del curso y datos de presentación; diferencia editorial conservada sin modificar el original."
+    },
+    {
+      "paginas": [
+        39,
+        40
+      ],
+      "detalle": "Cabecera de tabla de cuotas separada de sus filas."
+    },
+    {
+      "paginas": [
+        40,
+        41
+      ],
+      "detalle": "Tabla de transferencia partida sin repetir cabecera."
+    }
+  ],
+  "versionable": true,
+  "sin_certificar_cumplimiento_cloud": true
+}

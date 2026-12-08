@@ -1,0 +1,19 @@
+{
+  "aprobado": true,
+  "enlaces_locales": 455,
+  "sin_gitignore": true,
+  "sintaxis_scripts_python": true,
+  "negocio_sin_cambios": true,
+  "sql_actual": {
+    "formato": 1,
+    "fecha_utc": "2026-12-08T15:32:28.176872+00:00",
+    "archivo": "datos/respaldos/inudi-20261208T153228176872Z.sql",
+    "sha256": "7da91284ae3aa58ae81eafe89bbbb20071c4381c6b2b316c3e1f602fb8d52b02",
+    "bytes": 15753,
+    "base_origen": "inudi_matriculas",
+    "motor": "psql (PostgreSQL) 16.16"
+  },
+  "imagenes_archivadas": 10,
+  "fragmentos": 30,
+  "bytes_comprimidos": 1681268175
+}

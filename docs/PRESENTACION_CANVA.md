@@ -31,7 +31,7 @@ El usuario autorizó crear una presentación de máximo diez diapositivas basada
 Presentación creada, guardada y revisada: **10 diapositivas 16:9**, con ocho imágenes originales y texto nativo editable. Las capturas conservan sus imágenes; no se afirma edición individual de los elementos dentro de ellas.
 
 - [Presentación final en Canva](https://www.canva.com/d/U5vBy69cEh8RmYE), diseño `DAHdJoNdcYc`.
-- [Copia PDF de la composición](../entregables/presentacion/INUDI-Peru-presentacion.pdf).
+- [Copia PDF de la composición](<../entregables/presentacion/Diapositivas - Proyecto Final.pdf>).
 - [Revisión](../evidencias/presentacion-canva/revision.json), [lectura del diseño guardado](../evidencias/presentacion-canva/diseno.json) y [previsualizaciones de Canva](../evidencias/presentacion-canva/canva/).
 - [Composición y encuadres](../evidencias/presentacion-canva/composicion.json) y [script reproducible](../scripts/presentacion_inudi.py). Los originales se conservan intactos; los encuadres mantienen componentes, ejes y leyendas pertinentes.
 

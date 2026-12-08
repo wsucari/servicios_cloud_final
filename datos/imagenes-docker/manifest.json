@@ -1,0 +1,65 @@
+{
+  "formato": 2,
+  "plataforma": "linux/amd64",
+  "politica": "Descargar imágenes públicas y construir las propias; no versionar sus capas.",
+  "imagenes": {
+    "api": {
+      "origen": "inudi-matriculas-api:0.6.1",
+      "metodo": "construir",
+      "contexto": "sistema/api"
+    },
+    "cuotas": {
+      "origen": "inudi-cuotas:0.1.0",
+      "metodo": "construir",
+      "contexto": "infraestructura/cuotas"
+    },
+    "postgres": {
+      "origen": "postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+      "metodo": "descargar",
+      "descarga": "postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+      "id_comprobado": "sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d"
+    },
+    "k3s": {
+      "origen": "rancher/k3s:v1.37.3-k3s1@sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956",
+      "metodo": "descargar",
+      "descarga": "rancher/k3s:v1.37.3-k3s1@sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956",
+      "id_comprobado": "sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956"
+    },
+    "k3d-tools": {
+      "origen": "ghcr.io/k3d-io/k3d-tools:5.9.0",
+      "metodo": "descargar",
+      "descarga": "ghcr.io/k3d-io/k3d-tools@sha256:c57abce697e66feeb826922718738fe186b47779312d49d4e51e6fb9b8a6f34d",
+      "id_comprobado": "sha256:c57abce697e66feeb826922718738fe186b47779312d49d4e51e6fb9b8a6f34d"
+    },
+    "k3d-proxy": {
+      "origen": "ghcr.io/k3d-io/k3d-proxy:5.9.0",
+      "metodo": "descargar",
+      "descarga": "ghcr.io/k3d-io/k3d-proxy@sha256:7be40abfeb6ac9a81d0d4157a7cbf3aacc68a64a1780ca2efb160f1aea915177",
+      "id_comprobado": "sha256:7be40abfeb6ac9a81d0d4157a7cbf3aacc68a64a1780ca2efb160f1aea915177"
+    },
+    "prometheus": {
+      "origen": "prom/prometheus:v3.16.0@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06",
+      "metodo": "descargar",
+      "descarga": "prom/prometheus:v3.16.0@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06",
+      "id_comprobado": "sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06"
+    },
+    "grafana": {
+      "origen": "grafana/grafana:13.3.2@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101",
+      "metodo": "descargar",
+      "descarga": "grafana/grafana:13.3.2@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101",
+      "id_comprobado": "sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101"
+    },
+    "blackbox": {
+      "origen": "prom/blackbox-exporter:v0.30.0@sha256:a4b19cef2800d1ab47dd77f7feb9cd9295d45419b0354339f45c912358b5286e",
+      "metodo": "descargar",
+      "descarga": "prom/blackbox-exporter:v0.30.0@sha256:a4b19cef2800d1ab47dd77f7feb9cd9295d45419b0354339f45c912358b5286e",
+      "id_comprobado": "sha256:a4b19cef2800d1ab47dd77f7feb9cd9295d45419b0354339f45c912358b5286e"
+    },
+    "spark": {
+      "origen": "apache/spark:3.5.10-java17-python3@sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c",
+      "metodo": "descargar",
+      "descarga": "apache/spark:3.5.10-java17-python3@sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c",
+      "id_comprobado": "sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c"
+    }
+  }
+}

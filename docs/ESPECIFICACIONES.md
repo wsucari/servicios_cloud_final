@@ -96,3 +96,7 @@ El paso 9 prepara un escenario distinto del volumen real de la PC: media inicial
 ## Cuotas y evidencia visual comprobadas
 
 Capacidad de datos y tasas de red explícitas en [cuotas de disco/red](CUOTAS_DISCO_Y_RED.md). [Grafana y DAG de Spark](../evidencias/capturas/README.md) capturados y revisados. No cambian las funciones de negocio ni el alcance de una sola PC.
+
+## Copia funcional desde Git
+
+La exigencia del 2026-12-08 incorpora el [arranque desde un clon completo](LEVANTAR_DESDE_CLON.md): referencias descargables Docker, código de construcción de API/cuotas, SQL, seis discos y monitoreo con huellas comprobables. La aclaración posterior del usuario excluye únicamente las capas completas de contenedores por su peso; todos los datos y respaldos permanecen versionados. Cada copia funciona en su propia PC compatible, sin combinar equipos ni integrar INUDI real. Se conservan datos simulados y resultados; las identidades de ejecución y métricas nuevas se regeneran. Los requisitos del motor/OS y el acceso inicial a registros se declaran expresamente; no se promete funcionamiento idéntico en cualquier hardware ni un arranque totalmente sin Internet.

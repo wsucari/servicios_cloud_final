@@ -1,0 +1,25 @@
+{
+  "archivo": "entregables/informe/Informe - Proyecto Final.pdf",
+  "paginas": 48,
+  "bytes": 5022861,
+  "sha256": "236152b5c50e552fa84de4bb4018c09069f1f55ab1c607f14e607cb88fe86053",
+  "paginas_sin_texto": [],
+  "hallazgos": [
+    {
+      "pagina": 7,
+      "patron": "16[.,]668",
+      "texto": "eración   del   número   de   réplicas   listas   se   observó   en   16,668   segundos.   También   se   verificaron   límites   efectivos   de   almacenamiento   y   red.   U"
+    },
+    {
+      "pagina": 37,
+      "patron": "16[.,]668",
+      "texto": "  La   recuperación   de   tres   pods   listos   se   observó   en   16,668   segundos .   Entre   el   inicio   de   la   eliminación   y   la   observación   del   estado   "
+    },
+    {
+      "pagina": 44,
+      "patron": "16[.,]668",
+      "texto": "   recuperación   de   tres   réplicas   listas   se   observó   en   16,668   segundos   y   las   lecturas   iniciadas   durante   esa   ventana   recibieron   respuestas   s"
+    }
+  ],
+  "texto_inicial": " \nFACULTAD\n \nDE\n \nINGENIERÍAS\n \nCARRERA\n \nDE\n \nINGENIERÍA\n \nDE\n \nSISTEMAS\n \nE\n \nINFORMÁTICA\n \n \n \n \nCurso:\n \nServicios\n \nCloud\n \n \nActividad:\n \nProyecto\n \nFinal\n \n \nPresentado\n \npor:\n \nSUCARI\n \nTURPO,\n \nWILSON\n \nGREGORIO\n \n \n \n \n \n \nPuno,\n \nPerú\n \n2026\n \n \n"
+}

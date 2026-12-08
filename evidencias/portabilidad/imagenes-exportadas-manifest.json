@@ -1,0 +1,308 @@
+{
+  "formato": 1,
+  "plataforma": "linux/amd64",
+  "fragmento_max_bytes": 67108864,
+  "imagenes": {
+    "api": {
+      "origen": "inudi-matriculas-api:0.6.1",
+      "id": "sha256:f1fe9954c8655817596f5b735239012554073b7dfe8fe24bc4962c03f32e1331",
+      "alias_archivo": "inudi-archivo/api:f1fe9954c8655817",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 59013120,
+      "sha256_tar": "6a5abcad8b302f47533b34ae124fbbb446f5e1a81bf1c1d386e9f3fa929dc1e4",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/api/f1fe9954c8655817-20261208T151014816465Z/imagen.tar.gz.0001",
+          "bytes": 58556602,
+          "sha256": "31d26a4baddb3c35b0b5956576c8f7112cf3583e6755bee21486fe840b8dce49"
+        }
+      ],
+      "fuentes": {
+        "sistema/api/Dockerfile": "7682e028e423edd2437b7935bf401036150be571dfc36d3c0a50dbf388e6e7fe",
+        "sistema/api/requirements.txt": "f21c190b66757104dbe0c184007a59d5bfdc4c96b3025e39342136a8d07de390",
+        "sistema/api/requirements.lock.txt": "1df9ab35094e96a527bb9651128fae11c943f05693800cc961afbf5a7c052356",
+        "sistema/api/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sistema/api/app/alumnos.py": "eb013744e2a1b45343801e758ecb54fe154090d91cad21ebb9f241f84c1adabc",
+        "sistema/api/app/database.py": "495a27c550292abd7272d20a0c2d3aeb2960d106e7fa372437332e18cdedf9e0",
+        "sistema/api/app/main.py": "8d800ab2b938bbf7cdad08a512ae2b9a174b188860cea79c112c1fc38ad09300",
+        "sistema/api/app/matriculas.py": "df82740e3663d6bee636e093a4bacb4080944a625fe07616064bf68adecc05b9",
+        "sistema/api/app/metricas.py": "4989c285a4b497d22250ae0b05bc105cb60219298a9a117036b5a90783c3f9b3",
+        "sistema/api/app/reportes.py": "9e47ab8d6c099b9f1a520c31060d912f321c1c05b02dee412b805450c45c43bf",
+        "sistema/api/app/schemas.py": "3b2c53d14080adaa5444019cf9c3e032a1abc49b2e5300603e68e5c9a19be8ac",
+        "sistema/api/app/static/app.js": "b82df66202f80dffb027f8b4e61a8a1c28e5ea96ccd85a18d74510f97097ab9a",
+        "sistema/api/app/static/favicon.svg": "3d8aada99df468fbf6051fb38a5e6cc8676f722eedf150cdee5ed03cbd026b37",
+        "sistema/api/app/static/index.html": "6bfe8b3234e8335be2c2267015ab625314747f7b8435ff0713d216ba5a70dc26",
+        "sistema/api/app/static/styles.css": "da424223ed1f0a9af7dca50acdeac3c35d3541c1cf822450a8d578167e6d5498"
+      }
+    },
+    "cuotas": {
+      "origen": "inudi-cuotas:0.1.0",
+      "id": "sha256:d63d73f55e7725ad69c89ba9a746e3a86a2e9babcd3b972f96cbe110191fbb1e",
+      "alias_archivo": "inudi-archivo/cuotas:d63d73f55e7725ad",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 76546560,
+      "sha256_tar": "670d920a9b3cf39d0b7eba14137ec968e20b6562bc4c5160ecd79f50b19cf873",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/cuotas/d63d73f55e7725ad-20261208T151018984044Z/imagen.tar.gz.0001",
+          "bytes": 67108864,
+          "sha256": "085a7c1b921fbe4eabedf92938f712acf15fdff60fa0e955644d44c434b201dd"
+        },
+        {
+          "archivo": "datos/imagenes-docker/cuotas/d63d73f55e7725ad-20261208T151018984044Z/imagen.tar.gz.0002",
+          "bytes": 8977938,
+          "sha256": "d7407debad27be3514712723d9a24a0fae73b740940e7b4953cbb062c8e78961"
+        }
+      ],
+      "fuentes": {
+        "infraestructura/cuotas/Dockerfile": "275070bda25c38cfade10c4e8c31260d66da69482e850ecce2ac7239d7719e99",
+        "infraestructura/cuotas/agente.py": "ddbda8395cdcd89f2125aa83903ae42395b74ff63dfdb91a83168ddefac83aa6"
+      }
+    },
+    "postgres": {
+      "origen": "postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+      "id": "sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+      "alias_archivo": "inudi-archivo/postgres:f2f98726820d0342",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 116918272,
+      "sha256_tar": "519042d71bfa8c486ff046c8cb2bcf45bf60fb3cf1f4239b7057b8e8421fc4c6",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/postgres/f2f98726820d0342-20261208T151022761023Z/imagen.tar.gz.0001",
+          "bytes": 67108864,
+          "sha256": "8093ef4f64b97d128b49b7ba77d4ef7c5416a1731dfa8893bf3baa856d0c2bb1"
+        },
+        {
+          "archivo": "datos/imagenes-docker/postgres/f2f98726820d0342-20261208T151022761023Z/imagen.tar.gz.0002",
+          "bytes": 48408858,
+          "sha256": "0d52221c61dca8123d4f27064545f6111865ae643aef187551aeda1c40388e9f"
+        }
+      ],
+      "fuentes": {}
+    },
+    "k3s": {
+      "origen": "rancher/k3s:v1.37.3-k3s1@sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956",
+      "id": "sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956",
+      "alias_archivo": "inudi-archivo/k3s:80bfd663457d6bab",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 93210624,
+      "sha256_tar": "216f00c10884319987ad4aeed5d222acdea6f7447e71091f6b76b67cf7eddc2f",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/k3s/80bfd663457d6bab-20261208T151028759879Z/imagen.tar.gz.0001",
+          "bytes": 67108864,
+          "sha256": "68d42f706cdf65028560b81664716134e9ea82075a0d7b04cc99442ec1b4881f"
+        },
+        {
+          "archivo": "datos/imagenes-docker/k3s/80bfd663457d6bab-20261208T151028759879Z/imagen.tar.gz.0002",
+          "bytes": 25557651,
+          "sha256": "4de53dc35f69c3f577c121edf7a5e0683aadcc02c93d7b92c9d92066262f2f0a"
+        }
+      ],
+      "fuentes": {}
+    },
+    "k3d-tools": {
+      "origen": "ghcr.io/k3d-io/k3d-tools:5.9.0",
+      "id": "sha256:c57abce697e66feeb826922718738fe186b47779312d49d4e51e6fb9b8a6f34d",
+      "alias_archivo": "inudi-archivo/k3d-tools:c57abce697e66fee",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 11205632,
+      "sha256_tar": "526a9628dc3aaaefea471171da6b1b38fb3b6dd5062c2a8ae110b9211c7ec2e5",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/k3d-tools/c57abce697e66fee-20261208T151033199696Z/imagen.tar.gz.0001",
+          "bytes": 11157280,
+          "sha256": "dcffec23c8f7a10ebe29f6c43dcf4f1a9f8d95101a7428ee77cc03a6d1cd6987"
+        }
+      ],
+      "fuentes": {}
+    },
+    "k3d-proxy": {
+      "origen": "ghcr.io/k3d-io/k3d-proxy:5.9.0",
+      "id": "sha256:7be40abfeb6ac9a81d0d4157a7cbf3aacc68a64a1780ca2efb160f1aea915177",
+      "alias_archivo": "inudi-archivo/k3d-proxy:7be40abfeb6ac9a8",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 28917760,
+      "sha256_tar": "473204732125b96ccbc4beec98710eb04a83e651474e99ad7c9eb9c3a569abdf",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/k3d-proxy/7be40abfeb6ac9a8-20261208T151034174223Z/imagen.tar.gz.0001",
+          "bytes": 28766840,
+          "sha256": "d9e58a662e0a9fe421add8841831144a888f2183b3f862a925f4d75ba8f8f95d"
+        }
+      ],
+      "fuentes": {}
+    },
+    "prometheus": {
+      "origen": "prom/prometheus:v3.16.0@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06",
+      "id": "sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06",
+      "alias_archivo": "inudi-archivo/prometheus:e04987641b57704f",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 116110336,
+      "sha256_tar": "16f5c4fe6109fca996992987c202eaabdb2e0c9add46bf8fa58f222e1984c27c",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/prometheus/e04987641b57704f-20261208T151036550157Z/imagen.tar.gz.0001",
+          "bytes": 67108864,
+          "sha256": "b403e65de466c001dd9562be52f006a1c61fffdc21a1a0b9495e704627cadc14"
+        },
+        {
+          "archivo": "datos/imagenes-docker/prometheus/e04987641b57704f-20261208T151036550157Z/imagen.tar.gz.0002",
+          "bytes": 48610130,
+          "sha256": "fa4b718a565d421d13c1c110746cc560a1d87155f19c47440b9d088574cddb25"
+        }
+      ],
+      "fuentes": {}
+    },
+    "grafana": {
+      "origen": "grafana/grafana:13.3.2@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101",
+      "id": "sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101",
+      "alias_archivo": "inudi-archivo/grafana:81556409ba48b2b9",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 508437504,
+      "sha256_tar": "f68731c14ee8048b7647b637aa282542bac1d435b3e1d1b4f15a713b34d67ad1",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0001",
+          "bytes": 67108864,
+          "sha256": "eb12a3530e56da1969a4a43a75b4ad0f59a1ae9b7723840cba8d9def01b804be"
+        },
+        {
+          "archivo": "datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0002",
+          "bytes": 67108864,
+          "sha256": "6054fe9c8e82135e5d459b2e0f68a7549158d5be6864d8d4b0fc3bc761bc4a19"
+        },
+        {
+          "archivo": "datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0003",
+          "bytes": 67108864,
+          "sha256": "ad827cc9ef7655c7f2c8942334181bdb90121bd46efe2d6bc41d878a6ee420ab"
+        },
+        {
+          "archivo": "datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0004",
+          "bytes": 67108864,
+          "sha256": "f7769e77b5a688e696d343ae5705c30d6c4fb570ab8316f2f5c786def75f6670"
+        },
+        {
+          "archivo": "datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0005",
+          "bytes": 67108864,
+          "sha256": "2c853efc123fe1425cedab35a30db9a61360cdc94a0f771aed183189018b5271"
+        },
+        {
+          "archivo": "datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0006",
+          "bytes": 67108864,
+          "sha256": "68fbd3fc5bdacc222761d79d3a1be4d37d2bc99bc46a3ba7965320a98e5788e8"
+        },
+        {
+          "archivo": "datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0007",
+          "bytes": 67108864,
+          "sha256": "2f51fa7bfd3f673c402a151c041768f7efa911c733db1915861af098bb98a92a"
+        },
+        {
+          "archivo": "datos/imagenes-docker/grafana/81556409ba48b2b9-20261208T151042274450Z/imagen.tar.gz.0008",
+          "bytes": 36498204,
+          "sha256": "c23cf3a1538c2dc00f72d4c21a91fbad94720b36eec5d948b76311bcbccac897"
+        }
+      ],
+      "fuentes": {}
+    },
+    "blackbox": {
+      "origen": "prom/blackbox-exporter:v0.30.0@sha256:a4b19cef2800d1ab47dd77f7feb9cd9295d45419b0354339f45c912358b5286e",
+      "id": "sha256:a4b19cef2800d1ab47dd77f7feb9cd9295d45419b0354339f45c912358b5286e",
+      "alias_archivo": "inudi-archivo/blackbox:a4b19cef2800d1ab",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 19833344,
+      "sha256_tar": "db206c6c75a4735989377abe36acc5b4fc3f94016ca00f6cbfb869984d762a6b",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/blackbox/a4b19cef2800d1ab-20261208T151104514181Z/imagen.tar.gz.0001",
+          "bytes": 19776310,
+          "sha256": "36c58cadc94d7a93c3c7704948e2f87225afac14c21930a6d7de9c9cdca04eaf"
+        }
+      ],
+      "fuentes": {}
+    },
+    "spark": {
+      "origen": "apache/spark:3.5.10-java17-python3@sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c",
+      "id": "sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c",
+      "alias_archivo": "inudi-archivo/spark:f1110dcf657da69b",
+      "os": "linux",
+      "arquitectura": "amd64",
+      "bytes_tar": 659227136,
+      "sha256_tar": "c6b7641e2014f35e984c548eaa9486cc2a54cbf7e10a8a0c21ed97b7dc557b75",
+      "partes": [
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0001",
+          "bytes": 67108864,
+          "sha256": "ec141d2ca7c5af6c793aa4a000e36950433834f8b9393c1853095198f2179ed1"
+        },
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0002",
+          "bytes": 67108864,
+          "sha256": "0ee32ac9bc9baee33ef5d2dc512b3df15d5fe9d81f5c418854e1e57bdfa97b6e"
+        },
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0003",
+          "bytes": 67108864,
+          "sha256": "207be12c761d0c7c453bfc0caf0031b493eef050f04f53734e61a92be1fef755"
+        },
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0004",
+          "bytes": 67108864,
+          "sha256": "5531244748fed267ba8621f014e07e17eb69a0978ae7a0a045b5d5d44f386305"
+        },
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0005",
+          "bytes": 67108864,
+          "sha256": "9de650b9d6e0da2817b08bc442574fb9becb9e8ca74eae8db030b5fd283809f9"
+        },
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0006",
+          "bytes": 67108864,
+          "sha256": "22321d612fd2bbc3f2ed057f8813c3f4c186692fbcf9885589b9e6645b7b4bbf"
+        },
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0007",
+          "bytes": 67108864,
+          "sha256": "9bd24ac9db7e96ae6ca0301d190b34be4445dbcc1e8eab0f2b78d16ac4b4589f"
+        },
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0008",
+          "bytes": 67108864,
+          "sha256": "5e12e4d4b962aa2266cd1cb0fa6071fd423636216c1e375581943186ec4ab6f8"
+        },
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0009",
+          "bytes": 67108864,
+          "sha256": "aefafa59d901bd1e88bbaf5e94b3944dd2ccc3448c0c093136bfa18906c9456d"
+        },
+        {
+          "archivo": "datos/imagenes-docker/spark/f1110dcf657da69b-20261208T151105801234Z/imagen.tar.gz.0010",
+          "bytes": 52781082,
+          "sha256": "93ddf87e901df19b38f44fbbb0f905d19f6001590296330c7ffca5d10b5a617d"
+        }
+      ],
+      "fuentes": {}
+    }
+  },
+  "fuentes": {
+    "api": "inudi-matriculas-api:0.6.1",
+    "cuotas": "inudi-cuotas:0.1.0",
+    "postgres": "postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+    "k3s": "rancher/k3s:v1.37.3-k3s1@sha256:80bfd663457d6bab8f12c97a6023bd681ceca2a3e9de8279e995665a33a2b956",
+    "k3d-tools": "ghcr.io/k3d-io/k3d-tools:5.9.0",
+    "k3d-proxy": "ghcr.io/k3d-io/k3d-proxy:5.9.0",
+    "prometheus": "prom/prometheus:v3.16.0@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06",
+    "grafana": "grafana/grafana:13.3.2@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101",
+    "blackbox": "prom/blackbox-exporter:v0.30.0@sha256:a4b19cef2800d1ab47dd77f7feb9cd9295d45419b0354339f45c912358b5286e",
+    "spark": "apache/spark:3.5.10-java17-python3@sha256:f1110dcf657da69b714af4c5aa91655f966570f0bd4c3c78e5ea31163b47bb3c"
+  }
+}

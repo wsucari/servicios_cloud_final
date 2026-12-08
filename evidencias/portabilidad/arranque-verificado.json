@@ -1,0 +1,37 @@
+{
+  "aprobado": true,
+  "negocio_y_secuencias_sin_cambios": true,
+  "objetivos": [
+    {
+      "trabajo": "api",
+      "salud": "up"
+    },
+    {
+      "trabajo": "api",
+      "salud": "up"
+    },
+    {
+      "trabajo": "blackbox",
+      "salud": "up"
+    },
+    {
+      "trabajo": "disponibilidad",
+      "salud": "up"
+    },
+    {
+      "trabajo": "grafana",
+      "salud": "up"
+    },
+    {
+      "trabajo": "prometheus",
+      "salud": "up"
+    }
+  ],
+  "api": {
+    "status": "ready",
+    "database": "connected"
+  },
+  "grafana": {
+    "database": "ok"
+  }
+}

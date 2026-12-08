@@ -1,0 +1,45 @@
+{
+  "aprobado": true,
+  "arranque_descarga_construccion": true,
+  "negocio_y_secuencias_sin_cambios": true,
+  "filas": {
+    "cursos": 3,
+    "alumnos": 36,
+    "matriculas": 36,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "ready": {
+    "status": "ready",
+    "database": "connected"
+  },
+  "grafana": {
+    "database": "ok"
+  },
+  "objetivos": [
+    {
+      "trabajo": "api",
+      "estado": "up"
+    },
+    {
+      "trabajo": "api",
+      "estado": "up"
+    },
+    {
+      "trabajo": "blackbox",
+      "estado": "up"
+    },
+    {
+      "trabajo": "disponibilidad",
+      "estado": "up"
+    },
+    {
+      "trabajo": "grafana",
+      "estado": "up"
+    },
+    {
+      "trabajo": "prometheus",
+      "estado": "up"
+    }
+  ]
+}

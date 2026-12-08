@@ -1,0 +1,11 @@
+{
+  "fuente": "https://raw.githubusercontent.com/prometheus/prometheus/v3.16.0/tsdb/chunks/chunks.go",
+  "segmento_predeterminado_bytes": 536870912,
+  "disco_prometheus_mib_nominales": 512,
+  "disco_prometheus_mib_utiles_observados": 487.2,
+  "segmento_nuevo_mib": 16,
+  "cuota_y_datos_conservados": true,
+  "arranque_inicial_grafana_supero_150s": true,
+  "presupuesto_nuevo_inicio_s": 300,
+  "recuperacion_pod_no_modificada": true
+}

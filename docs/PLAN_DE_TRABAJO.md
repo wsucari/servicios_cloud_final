@@ -10,7 +10,7 @@ Esto adapta el despliegue solicitado en la guía, que pide un prototipo híbrido
 
 ## En qué paso vamos
 
-**Pasos 0 a 8 probados en su alcance y paso 9 documental preparado; siguiente: paso 10, informe y presentación.** Se completaron las [cuotas de disco/red](CUOTAS_DISCO_Y_RED.md) y las [capturas reales de Grafana y Spark UI/DAG](../evidencias/capturas/README.md). Se conservan las pruebas históricas de carga, escalado y recuperación, diferenciadas de las nuevas verificaciones. Spark y el sistema normal funcionan por turnos por los recursos de esta PC. El diseño empresarial sigue siendo documental y la brecha respecto del despliegue cloud original permanece declarada.
+**Pasos 0 a 8 probados, paso 9 documental y paso 10 con informe y presentación incorporados.** Se completaron las [cuotas de disco/red](CUOTAS_DISCO_Y_RED.md) y las [capturas reales de Grafana y Spark UI/DAG](../evidencias/capturas/README.md). Se conservan las pruebas históricas de carga, escalado y recuperación, diferenciadas de las nuevas verificaciones. Spark y el sistema normal funcionan por turnos por los recursos de esta PC. El diseño empresarial sigue siendo documental y la brecha respecto del despliegue cloud original permanece declarada.
 
 | Paso | Trabajo | Estado | Resultado de salida |
 | --- | --- | --- | --- |
@@ -152,15 +152,15 @@ Las cuotas y evidencias visuales ya pueden alimentar el informe; conservar los l
 
 ## Paso 10. Informe y sustentación
 
-Redacción entregada por chat con desarrollo extenso y marcadores de [18 imágenes seleccionadas](IMAGENES_INFORME.md). [Presentación Canva preparada y revisada](PRESENTACION_CANVA.md): diez diapositivas y ocho imágenes originales. La maquetación PDF/DOCX del informe sigue pendiente; el PDF de diapositivas es un archivo distinto.
+Redacción entregada por chat y [PDF de 48 páginas aportado por el usuario](<../entregables/informe/Informe - Proyecto Final.pdf>). [Presentación Canva preparada](PRESENTACION_CANVA.md) y [PDF de diez diapositivas](<../entregables/presentacion/Diapositivas - Proyecto Final.pdf>). [Revisión y observaciones de los documentos](REVISION_ENTREGABLES.md); no se alteran los originales recibidos.
 
-- [ ] Completar el [índice del informe](INDICE_INFORME.md) con decisiones y evidencias de cada paso.
-- [ ] Explicar la ejecución exclusivamente local y su diferencia con el despliegue híbrido/cloud pedido por la guía.
-- [ ] Auditar la [matriz de requisitos](REQUISITOS_Y_RUBRICA.md), separando lo probado, lo adaptado y lo pendiente.
+- [x] Completar el [índice del informe](INDICE_INFORME.md) con decisiones y evidencias de cada paso.
+- [x] Explicar la ejecución exclusivamente local y su diferencia con el despliegue híbrido/cloud pedido por la guía.
+- [x] Auditar la [matriz de requisitos](REQUISITOS_Y_RUBRICA.md), separando lo probado, lo adaptado y lo pendiente.
 - [ ] Aplicar [Normas de presentación](NORMAS_PRESENTACION.md): sin etiquetas internas, nombre de nuestra asignatura, versiones editoriales ni referencias a IA/asistentes en sistema, informe, diapositivas y capturas.
-- [ ] Generar el informe PDF o DOCX final.
+- [x] Incorporar y revisar el informe PDF entregado por el usuario; conservar observaciones de portada/maquetación.
 - [x] Preparar máximo 10 diapositivas de alto contraste, con imágenes y sin textos internos.
-- [ ] Revisar integridad del repositorio y respaldos junto con los documentos finales.
+- [x] Revisar integridad del repositorio y respaldos junto con los documentos finales; clon y restauraciones comprobados en esta PC.
 
 ## Forma de trabajo en todos los pasos
 
@@ -179,3 +179,5 @@ Las conclusiones del informe deben basarse en pruebas reales y distinguir los re
 ## Fuera del alcance mínimo actual
 
 Despliegue o contratación cloud, integración con INUDI real, pagos, alojamiento de videos, certificados, cohortes/reingresos y un LMS completo. Autenticación y otras ampliaciones solo se incorporarán si se solicita ampliar el alcance del prototipo.
+
+La entrega incluye la [guía para levantar desde un clon](LEVANTAR_DESDE_CLON.md), los datos y respaldos completos. Por aclaración posterior del usuario, las imágenes públicas se descargan y API/cuotas se construyen desde el código; sus capas completas no se suben a Git. Esta excepción no alcanza las seis imágenes de discos de datos.

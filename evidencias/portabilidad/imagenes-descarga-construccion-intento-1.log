@@ -1,0 +1,13 @@
+postgres: descargando inudi-archivo/postgres@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+Traceback (most recent call last):
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\imagenes_docker.py", line 132, in <module>
+    main()
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\imagenes_docker.py", line 127, in main
+    result = prepare(rebuild=args.reconstruir, repull=args.descargar) if args.accion == 'preparar' else verify_manifest()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\imagenes_docker.py", line 90, in prepare
+    command('pull', '--platform', 'linux/amd64', item['descarga'])
+  File "D:\wsucari\servicios-cloud\proyecto-final\scripts\imagenes_docker.py", line 20, in command
+    raise RuntimeError(result.stderr.decode('utf-8', errors='replace')[-2000:])
+RuntimeError: Error response from daemon: pull access denied for inudi-archivo/postgres, repository does not exist or may require 'docker login'
+

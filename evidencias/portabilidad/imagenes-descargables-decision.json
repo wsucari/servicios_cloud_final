@@ -1,0 +1,9 @@
+{
+  "decision_usuario": "No subir las imágenes completas: descargarlas porque pesan demasiado.",
+  "subida_anterior_cancelada": true,
+  "rama_remota_sin_cambios": "c4cbe36cb3c7b35e45aaed14fe9e132c7094fbdd",
+  "rama_local_conservada": "codex/archivo-local-imagenes-20261208",
+  "directorio_local_conservado": "D:\\wsucari\\servicios-cloud\\imagenes-docker-conservadas-20261208",
+  "bytes_comprimidos": 1681268175,
+  "fragmentos": 30
+}

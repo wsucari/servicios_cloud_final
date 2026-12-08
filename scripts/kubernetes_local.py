@@ -84,7 +84,7 @@ def node_running():
     return result.returncode == 0 and json.loads(result.stdout)[0]["State"]["Running"]
 
 
-def start():
+def start(rebuild=True):
     import cuotas_local as q
     q.preparar()
     assert hashlib.sha256(K3D.read_bytes()).hexdigest() == CONFIG["k3d_sha256"], "SHA-256 de k3d incorrecto."
@@ -97,8 +97,12 @@ def start():
         base_datos.restore(config["POSTGRES_DB"], replace=True)
     base_datos.backup()
     run([sys.executable, "-B", str(ROOT / "scripts/migrar_base_datos.py")])
-    print("Construyendo API; se conservara PostgreSQL y se pausara la API Compose.", flush=True)
-    run([*base_datos.COMPOSE, "build", "api"])
+    if rebuild:
+        print("Construyendo API; se conservara PostgreSQL y se pausara la API Compose.", flush=True)
+        run([*base_datos.COMPOSE, "build", "api"])
+    else:
+        run(["docker", "image", "inspect", CONFIG["api_image"]])
+        print("Usando la imagen API ya preparada.", flush=True)
     run([*base_datos.COMPOSE, "stop", "api"])
     try:
         base_datos.backup()
@@ -191,9 +195,15 @@ def stop():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("accion", choices=("iniciar", "detener", "estado", "exportar", "kubectl"))
+    parser.add_argument("--sin-reconstruir", action="store_true", help="Usar la imagen ya preparada; no ejecuta build")
     parser.add_argument("argumentos", nargs=argparse.REMAINDER)
     args = parser.parse_args()
-    if args.accion == "iniciar": start()
+    if args.accion == "iniciar" and args.argumentos:
+        if args.argumentos == ["--sin-reconstruir"]:
+            args.sin_reconstruir = True
+        else:
+            parser.error("Argumentos de inicio desconocidos")
+    if args.accion == "iniciar": start(rebuild=not args.sin_reconstruir)
     elif args.accion == "detener": stop()
     elif args.accion == "estado":
         print(run([K3D, "cluster", "list"]).stdout.decode())

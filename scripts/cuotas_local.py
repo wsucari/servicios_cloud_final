@@ -46,6 +46,20 @@ def preparar():
         run(["docker", "build", "-t", CONFIG["imagen"], "infraestructura/cuotas"], timeout=300)
     run(["docker", "volume", "create", CONFIG["imagenes_volumen"]])
     control = run(["docker", "inspect", CONFIG["control"]], check=False)
+    if control.returncode == 0:
+        # Un clon en otra carpeta del mismo motor no debe reutilizar a ciegas
+        # un controlador que conserva bind mounts de la carpeta anterior.
+        existing = json.loads(control.stdout)[0]
+        def normalized_bind(source):
+            source = source.replace("\\", "/").lower()
+            prefix = "/run/desktop/mnt/host/"
+            if source.startswith(prefix) and len(source) > len(prefix)+1:
+                source = source[len(prefix)]+":"+source[len(prefix)+1:]
+            return source.rstrip("/")
+        for target, relative in (("/config", "config/cuotas"), ("/respaldos", "datos/respaldos/cuotas"), ("/opt/cuotas", "infraestructura/cuotas")):
+            source = next((m["Source"] for m in existing["Mounts"] if m["Destination"] == target), "")
+            if normalized_bind(source) != normalized_bind(str((ROOT/relative).resolve())):
+                raise RuntimeError("El controlador de cuotas pertenece a otra carpeta. Conservar sus datos y usar un motor limpio o el checkout original: "+target)
     if control.returncode:
         run(["docker", "run", "-d", "--name", CONFIG["control"], "--user", "0:0", "--network", "none", "--pid", "host",
              "--privileged", "--cpus", "0.10", "--memory", "64m", "--pids-limit", "50", "--restart", "unless-stopped",

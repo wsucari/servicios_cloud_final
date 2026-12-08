@@ -182,6 +182,22 @@ Las menciones anteriores a capturas pendientes describen el estado histórico. A
 
 ## Composición de la presentación
 
-`python -B scripts/presentacion_inudi.py` genera diez páginas 16:9 en `entregables/presentacion/INUDI-Peru-presentacion.pdf`, usando las ocho imágenes originales y texto nativo. Dependencias verificadas en [requirements de presentación](../config/presentacion/requirements.txt): ReportLab, Pillow y pypdf. Usa Arial de Windows y recurre a Vera de ReportLab si no está disponible; no depende de una ruta de proyecto particular.
+Los PDF finales proporcionados por el usuario están en `entregables/informe/Informe - Proyecto Final.pdf` y `entregables/presentacion/Diapositivas - Proyecto Final.pdf`. El informe tiene 48 páginas; las diapositivas, diez. Conservar sus bytes originales; la revisión no autoriza a sobrescribirlos con una regeneración.
+
+`python -B scripts/presentacion_inudi.py` genera diez páginas 16:9 en `entregables/presentacion/Diapositivas - Proyecto Final.pdf`, usando las ocho imágenes originales y texto nativo. Dependencias verificadas en [requirements de presentación](../config/presentacion/requirements.txt): ReportLab, Pillow y pypdf. Usa Arial de Windows y recurre a Vera de ReportLab si no está disponible; no depende de una ruta de proyecto particular.
 
 El PDF se importó mediante la conexión de Canva como presentación. [Enlace, revisión, fuentes y límites](PRESENTACION_CANVA.md). No inicia Docker ni modifica la aplicación o la base de datos. El PDF de diapositivas no sustituye la maquetación del informe.
+
+## Arranque con imágenes y datos del clon
+
+[Procedimiento completo](LEVANTAR_DESDE_CLON.md). `scripts/imagenes_docker.py preparar|verificar` usa el manifiesto ligero: descarga ocho imágenes públicas por digest y construye API/cuotas desde las fuentes. No se exportan capas completas ni se suben a Git, por excepción explícita posterior del usuario. `preparar --reconstruir --descargar` consulta nuevamente los registros y construye sin caché; no borra imágenes ni datos existentes.
+
+`python -B scripts/preparar_clon.py verificar` revisa el paquete sin iniciar servicios. `python -B scripts/preparar_clon.py iniciar` descarga/construye las imágenes y después usa `kubernetes_local.start(rebuild=False)`. Alternativa Compose: `--modo compose`. También existen `kubernetes_local.py iniciar --sin-reconstruir` e `iniciar-local.ps1 -SinReconstruir`; los inicios normales conservan la reconstrucción anterior.
+
+El controlador de cuotas comprueba que sus bind mounts correspondan a este checkout. No se cambia WSL, Minikube, kubeconfig ni configuraciones globales de Git. El sincronizador valida referencias/contextos antes de forzar el índice; conserva todos los datos, discos, respaldos y archivos de trabajo.
+
+En la verificación del clon se identificó que el segmento de bloques predeterminado de Prometheus 3.16 es de 512 MiB, mayor que los aproximadamente 487 MiB útiles del disco nominal de 512 MiB. Se fija `--storage.tsdb.max-block-chunk-segment-size=16MB`, conservando cuota, retención y archivos anteriores. Una compactación posterior pasó sin errores; [diagnóstico y evidencia](../evidencias/portabilidad/monitoreo-ajuste/diagnostico.json), [verificación](../evidencias/portabilidad/monitoreo-ajuste/verificacion-despues.json). La fuente de ese valor se conserva en el registro y enlaza el código oficial.
+
+El primer arranque frío de Grafana excedió la espera anterior de 150 s aunque luego respondió correctamente. El presupuesto acotado de inicio pasa a 300 s; no altera el criterio de recuperación de pod de las pruebas de carga ni sus mediciones. El fallo inicial y los logs se conservan.
+
+El sincronizador usa `pack.threads=1`, `pack.window=0`, `pack.depth=0` y `gc.auto=0` solo en sus procesos Git para limitar memoria al subir archivos comprimidos grandes. No modifica configuración global ni excluye archivos. Los archivos de datos y respaldos comprimidos conservan su tratamiento binario. No se crean reglas de exclusión.

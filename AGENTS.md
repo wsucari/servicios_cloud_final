@@ -47,6 +47,16 @@
 - Mantener rutas relativas a la raíz y variables de entorno; evitar dependencias de `D:\` o de una ruta particular de un equipo.
 - Las credenciales reales de nube deben obtenerse del gestor de credenciales o del entorno autorizado del equipo, sin introducirlas como datos de prueba ni publicarlas en el repositorio.
 
+## Recuperación desde un clon completo
+
+- Exigencia confirmada el 2026-12-08: otra persona debe poder clonar y levantar su copia con los datos conservados. La ejecución y verificaciones actuales siguen en esta única PC; esto no autoriza un clúster repartido ni despliegue cloud.
+- Excepción explícita posterior del usuario, 2026-12-08: no subir las imágenes Docker completas por su peso; descargarlas. Esta excepción solo afecta las capas de contenedores, no el SQL, datos, respaldos, seis discos ext4, TSDB/WAL/SQLite, PDF ni otros archivos. No crear `.gitignore` ni omitir datos. No volver a añadir los tar/gzip de imágenes de contenedor al repositorio sin nueva petición.
+- Leer `docs/LEVANTAR_DESDE_CLON.md`. Desde la raíz: `python -B scripts/preparar_clon.py verificar` y, con Docker Desktop Linux iniciado e Internet, `python -B scripts/preparar_clon.py iniciar`. Descarga ocho imágenes públicas fijadas por digest, construye API/cuotas desde sus Dockerfile y fuentes, restaura discos faltantes e inicia Kubernetes/monitoreo. Perfil comprobado: Windows x64, Python 3.11+, Docker Linux/amd64 y al menos 3.5 GiB visibles en Docker.
+- La rama `codex/archivo-local-imagenes-20261208` conserva solo en esta PC los dos commits no publicados del intento pesado. No subir esa rama ni usar `push --all`: contiene las capas exceptuadas. La publicación del paquete descargable debe avanzar desde el commit remoto vigente, sin force push ni pérdida del historial remoto.
+- Conservar el manifiesto ligero `datos/imagenes-docker/manifest.json`, las fuentes y dependencias fijadas. `python -B scripts/imagenes_docker.py preparar` prepara las imágenes; `verificar` valida sus referencias y contextos sin requerir Docker. El sincronizador comprueba el manifiesto y no exporta capas Docker.
+- No prometer un inicio sin Internet ni imágenes propias idénticas byte por byte: las recetas construyen el mismo código, pero sus identificadores pueden cambiar. Se preservan los registros de negocio; CPU/RAM/latencia, pods, IP, tokens y marcas horarias nuevas dependen de la ejecución. No afirmar otra arquitectura/OS como probada.
+- Otro checkout en el mismo motor comparte nombres de contenedores/volúmenes. No reutilizar un controlador con bind mounts de otra carpeta ni eliminar volúmenes para forzarlo. Las pruebas desde un clon deben usar destinos independientes, conservar sus resultados y diferenciar una copia en esta PC de otra PC física.
+
 ## Registrar las futuras anotaciones
 
 - Actualizar `docs/BITACORA.md` en cada sesión que modifique archivos, configuraciones, infraestructura, datos o resultados del proyecto.

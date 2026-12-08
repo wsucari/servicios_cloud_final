@@ -1,0 +1,17 @@
+{"aprobado": true, "fecha_utc": "2026-12-08T16:16:16.960613+00:00", "archivos_sha256_comprobados": ["datos/respaldos/inudi-20261208T155036414062Z.sql", "datos/respaldos/cuotas/20261208T155034985266Z/postgres.ext4.gz", "datos/respaldos/cuotas/20261208T155034985266Z/prometheus.ext4.gz", "datos/respaldos/cuotas/20261208T155034985266Z/grafana.ext4.gz", "datos/respaldos/cuotas/20261208T155034985266Z/api.ext4.gz", "datos/respaldos/cuotas/20261208T155034985266Z/spark.ext4.gz", "datos/respaldos/cuotas/20261208T155034985266Z/prueba.ext4.gz", "datos/respaldos/monitoreo/20261208T155049681972Z/monitoreo.tar.gz", "herramientas/k3d/v5.9.0/k3d.exe"], "imagenes_docker": 10, "discos": 6, "sql": "datos/respaldos/inudi-20261208T155036414062Z.sql", "monitoreo": "datos/respaldos/monitoreo/20261208T155049681972Z"}
+postgres: referencia e ID comprobados
+k3s: referencia e ID comprobados
+k3d-tools: referencia e ID comprobados
+k3d-proxy: referencia e ID comprobados
+prometheus: referencia e ID comprobados
+grafana: referencia e ID comprobados
+blackbox: referencia e ID comprobados
+spark: referencia e ID comprobados
+api: construyendo desde las fuentes del clon
+cuotas: construyendo desde las fuentes del clon
+{"formato": 1, "fecha_utc": "2026-12-08T16:16:48.387966+00:00", "archivo": "datos/respaldos/inudi-20261208T161648387966Z.sql", "sha256": "65278dff5f857a52a9696c5909de975301078ad8908732c50e0fe802ef055cb4", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Usando la imagen API recuperada del repositorio.
+{"formato": 1, "fecha_utc": "2026-12-08T16:16:51.575154+00:00", "archivo": "datos/respaldos/inudi-20261208T161651575154Z.sql", "sha256": "e4fa356ffca76a24c730b09d32a84d409c11f49c3ce2691b43ef35318565422a", "bytes": 15753, "base_origen": "inudi_matriculas", "motor": "psql (PostgreSQL) 16.16"}
+Importando la imagen local y aplicando dos replicas con cuotas y aislamiento.
+Kubernetes preparado en http://127.0.0.1:8010/
+Seguimiento disponible en http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk

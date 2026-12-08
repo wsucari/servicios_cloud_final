@@ -8,6 +8,7 @@ services:
         exec /bin/prometheus --config.file=/etc/prometheus/prometheus.yml
         --storage.tsdb.path=/prometheus --storage.tsdb.retention.time=24h
         --storage.tsdb.retention.size=128MB --storage.tsdb.wal-segment-size=16MB
+        --storage.tsdb.max-block-chunk-segment-size=16MB
         --query.max-concurrency=2 --query.max-samples=100000 --query.timeout=15s
     environment: {GOMAXPROCS: "2", GOMEMLIMIT: 144MiB}
     cpus: 0.30
