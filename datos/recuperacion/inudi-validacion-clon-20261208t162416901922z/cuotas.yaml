@@ -1,0 +1,7 @@
+services:
+  postgres:
+    mem_limit: 192m
+    cpus: 0.5
+  api:
+    mem_limit: 192m
+    cpus: 0.25

@@ -1,0 +1,129 @@
+{
+  "aprobado": true,
+  "origen": "D:\\wsucari\\servicios-cloud\\proyecto-final",
+  "clon": "D:\\wsucari\\servicios-cloud\\verificacion-clon-descargable-20261208T162309448996Z",
+  "solo_rama_main": true,
+  "transporte_git_sin_hardlinks": true,
+  "misma_pc_y_motor_docker": true,
+  "comandos": [
+    {
+      "argumentos": [
+        "git",
+        "-c",
+        "pack.threads=1",
+        "-c",
+        "pack.window=0",
+        "-c",
+        "pack.depth=0",
+        "clone",
+        "--no-local",
+        "--single-branch",
+        "--branch",
+        "main",
+        "D:\\wsucari\\servicios-cloud\\proyecto-final",
+        "D:\\wsucari\\servicios-cloud\\verificacion-clon-descargable-20261208T162309448996Z"
+      ],
+      "codigo": 0,
+      "log": "evidencias/portabilidad/clonado-descargable.log"
+    },
+    {
+      "argumentos": [
+        "C:\\Users\\USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/preparar_clon.py",
+        "verificar"
+      ],
+      "codigo": 0,
+      "log": "evidencias/portabilidad/preflight-clon-descargable.log"
+    },
+    {
+      "argumentos": [
+        "C:\\Users\\USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/imagenes_docker.py",
+        "preparar"
+      ],
+      "codigo": 0,
+      "log": "evidencias/portabilidad/imagenes-clon-descargable.log"
+    },
+    {
+      "argumentos": [
+        "C:\\Users\\USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/verificar_paquete_clon.py",
+        "--referencia",
+        "evidencias/portabilidad/negocio-referencia-descargable.json"
+      ],
+      "codigo": 0,
+      "log": "evidencias/portabilidad/restauracion-clon-descargable.log"
+    }
+  ],
+  "commit_clonado": "2e62c631b5975fee08d3641821df6d4d8057d9ba",
+  "resultado_recuperacion": "evidencias/portabilidad/inudi-validacion-clon-20261208t162416901922z/resultado.json",
+  "filas": {
+    "cursos": 3,
+    "alumnos": 36,
+    "matriculas": 36,
+    "esquema_migraciones": 3,
+    "analisis_ejecuciones": 1
+  },
+  "tablas_y_secuencias_iguales": true,
+  "rutas_http": 8,
+  "monitoreo_restaurado": {
+    "restaurado": true,
+    "archivos_sha256_iguales": 20
+  },
+  "sin_capas_docker_en_clon": true,
+  "archivos_nuevos_conservados": [
+    {
+      "archivo": "datos/recuperacion/inudi-validacion-clon-20261208t162416901922z/cuotas.yaml",
+      "sha256": "a8b8064b1b3f7dc216a2766083f3877c99b9811baaad1fb0ce87b5afab274478"
+    },
+    {
+      "archivo": "datos/recuperacion/inudi-validacion-clon-20261208t162416901922z/recuperacion.env",
+      "sha256": "102fb00fba56c281736d4e45d27894607d1590da9457c5e2bbfdd3bca614a683"
+    },
+    {
+      "archivo": "datos/recuperacion/inudi-validacion-clon-20261208t162416901922z/recuperada.sql",
+      "sha256": "80a6ecda55cadea5b64d240740f8d235695fc19cab8c4badc60197d667cae06c"
+    },
+    {
+      "archivo": "datos/recuperacion/inudi-validacion-clon-20261208t162416901922z/logs/api.jsonl",
+      "sha256": "1f6cdd0df3d98b2ccfbb80f67de498854d55ae821209583eb07d3747644c2b41"
+    },
+    {
+      "archivo": "evidencias/kubernetes/comandos-20261208T162416886831Z.jsonl",
+      "sha256": "4c20888dbdc0fc908b6ddf626c8268e66300d5e11d8e09dc0880c28d57648a0c"
+    },
+    {
+      "archivo": "evidencias/portabilidad/imagenes-preparadas-20261208T162411376373Z.json",
+      "sha256": "9718d47e52292c6f9c08f559addd9151681440964d3b6ecb5b620080a388f29c"
+    },
+    {
+      "archivo": "evidencias/portabilidad/negocio-referencia-descargable.json",
+      "sha256": "3b4fee3effc667af26975cdf0e0a6cac7d15d4ef2ee81aef2908ef6417f7ebec"
+    },
+    {
+      "archivo": "evidencias/portabilidad/preflight-20261208T162411209901Z.json",
+      "sha256": "2acaa5a21ed71dba0b9c6902ca991c1304f26a0b02b8f59dbc0edd6f38cc2805"
+    },
+    {
+      "archivo": "evidencias/portabilidad/inudi-validacion-clon-20261208t162416901922z/comandos.jsonl",
+      "sha256": "37870967f0cbe71c91534e71072ddebf40934f57115171f742d5144567024e07"
+    },
+    {
+      "archivo": "evidencias/portabilidad/inudi-validacion-clon-20261208t162416901922z/estado-restaurado.json",
+      "sha256": "a53d869adb0db04f61aa896da1d2f6fe1daa4b2cb62f3f0bf7dacf1bfe4c1a25"
+    },
+    {
+      "archivo": "evidencias/portabilidad/inudi-validacion-clon-20261208t162416901922z/resultado.json",
+      "sha256": "99ea12b590bf174b5518c927667166033100a314151b18d08a2b6acc4bfcc9bc"
+    }
+  ]
+}

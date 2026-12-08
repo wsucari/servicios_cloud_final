@@ -120,6 +120,10 @@ La política solo se aplica al proceso invocado; no modifica la configuración g
 
 ## Verificación conservada
 
+La [prueba del paquete vigente](../evidencias/portabilidad/clon-descargable.json) clonó solo `main` mediante transporte Git, sin hardlinks ni ramas con capas archivadas. Desde ese clon se verificaron los respaldos, se prepararon las imágenes y se recuperó el último SQL en contenedores/volúmenes independientes: 3 cursos, 36 alumnos, 36 matrículas, 3 migraciones y 1 reporte, con cuatro secuencias idénticas, ocho rutas HTTP correctas y 20 archivos de monitoreo restaurados con SHA coincidentes. Las copias de prueba se detuvieron y sus archivos nuevos se conservaron en este repositorio.
+
+El flujo vigente de descarga/construcción pasó: ocho referencias públicas consultadas, API/cuotas construidas sin caché y [arranque completo verificado](../evidencias/portabilidad/arranque-descargable-verificado.json), con datos y cuatro secuencias intactos, Grafana sano y seis objetivos activos. Las capas públicas que ya existían no se borraron; se verificó su manifiesto en el registro.
+
 Antes de la aclaración sobre el peso se probó una carga de imágenes archivadas; esa ruta fue reemplazada por descarga/construcción y no forma parte del paquete publicado. El comando principal arrancó API/Kubernetes y monitoreo, con seis objetivos saludables y datos/secuencias intactos. [Verificación del arranque](../evidencias/portabilidad/arranque-verificado.json).
 
 Se creó un clon local del commit `e5474888ce3478ac5efdf8d5b43f9f80c717c213` en otra carpeta, sin hardlinks, antes de la aclaración sobre imágenes descargables. Los datos y procedimientos de recuperación no cambian con esa aclaración. Desde él se verificaron los archivos y se restauraron cinco tablas/cuatro secuencias, una API en 8012 con ocho rutas correctas, 21 archivos de monitoreo y seis discos en destinos independientes. Los 3 cursos, 36 alumnos, 36 matrículas, 3 migraciones y 1 reporte coinciden. Las pruebas se detuvieron y sus SQL/logs/evidencias se incorporaron al repositorio; los volúmenes de prueba se conservan. También se comprobó el rechazo de un controlador ligado a otro checkout.

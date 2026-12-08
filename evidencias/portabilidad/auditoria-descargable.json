@@ -1,0 +1,34 @@
+{
+  "aprobado": true,
+  "paquete": {
+    "aprobado": true,
+    "fecha_utc": "2026-12-08T16:26:02.312951+00:00",
+    "archivos_sha256_comprobados": [
+      "datos/respaldos/inudi-20261208T161923993925Z.sql",
+      "datos/respaldos/cuotas/20261208T161922452868Z/postgres.ext4.gz",
+      "datos/respaldos/cuotas/20261208T161922452868Z/prometheus.ext4.gz",
+      "datos/respaldos/cuotas/20261208T161922452868Z/grafana.ext4.gz",
+      "datos/respaldos/cuotas/20261208T161922452868Z/api.ext4.gz",
+      "datos/respaldos/cuotas/20261208T161922452868Z/spark.ext4.gz",
+      "datos/respaldos/cuotas/20261208T161922452868Z/prueba.ext4.gz",
+      "datos/respaldos/monitoreo/20261208T161932604938Z/monitoreo.tar.gz",
+      "herramientas/k3d/v5.9.0/k3d.exe"
+    ],
+    "imagenes_docker": 10,
+    "discos": 6,
+    "sql": "datos/respaldos/inudi-20261208T161923993925Z.sql",
+    "monitoreo": "datos/respaldos/monitoreo/20261208T161932604938Z"
+  },
+  "negocio_y_secuencias_sin_cambios": true,
+  "pdf_originales": {
+    "entregables/informe/Informe - Proyecto Final.pdf": "236152b5c50e552fa84de4bb4018c09069f1f55ab1c607f14e607cb88fe86053",
+    "entregables/presentacion/Diapositivas - Proyecto Final.pdf": "1f51b7018ef82d7b1a30f8ba33e90e9e7c208ad567fa60f67aba49f2079f2f8a"
+  },
+  "enlaces_locales_validos": 477,
+  "sintaxis_python": true,
+  "binarios_csv_sql_iguales_al_indice": 346,
+  "sin_gitignore": true,
+  "sin_capas_docker_en_historial_publicable": true,
+  "avance_desde_remoto_sin_force_push": true,
+  "clon_descargable": true
+}
