@@ -436,6 +436,16 @@ La API queda disponible en `http://127.0.0.1:8010/docs`. Próximo paso funcional
 - El texto se entrega por chat por petición expresa. No se generó un PDF/DOCX ni se afirmó una paginación final verificada; la composición deberá conservar legibilidad de las imágenes. Informe escrito y formato final son estados distintos.
 - Esta sesión solo modificó documentación/figuras; no operó ni cambió datos de negocio. Se validó el SHA del respaldo `datos/respaldos/inudi-20261207T213402657510Z.sql`, `5cfefd1ecbabdb87b99189e5e237fa10331845de0d2b012721326d55a6575f84`, coincidente con la restauración independiente ya aprobada. Se conservan los respaldos completos y evidencias anteriores; no se creó un volcado distinto para una tarea documental sin escrituras.
 
+## 2026-12-08 - Presentación de INUDI Perú en Canva
+
+- Solicitud: comprobar de nuevo la conexión y crear máximo diez diapositivas a partir del informe, con imágenes y sin textos internos. Acceso confirmado al importar ocho imágenes originales del repositorio; solicitud de diseño enviada sin publicar servicios, contratar infraestructura ni modificar datos de negocio.
+- Se conservan el [contenido y alcance](PRESENTACION_CANVA.md), [recursos importados](../evidencias/presentacion-canva/recursos.json) y [solicitud técnica interna](../tmp/presentacion-canva/solicitud.txt). No se guardan tokens de sesión ni URLs temporales firmadas.
+- Resultado: [presentación final en Canva](https://www.canva.com/d/U5vBy69cEh8RmYE) (`DAHdJoNdcYc`), diez diapositivas 16:9, ocho imágenes originales, texto nativo editable y notas vacías. [PDF fuente](../entregables/presentacion/INUDI-Peru-presentacion.pdf), script y vistas conservados. [Revisión](../evidencias/presentacion-canva/revision.json): sin textos internos, sin nuevas mediciones.
+- La generación inicial alteró etiquetas y copió una instrucción; referencia conservada como intento no utilizado en `tmp/presentacion-canva/`. Las consultas de edición con campos no expuestos se rechazaron sin cambios y se canceló su transacción. Se compuso, inspeccionó e importó el PDF con las imágenes originales. Una etiqueta «lecturas» omitida por el importador fue repuesta, inspeccionada y guardada. Relectura posterior y las diez previsualizaciones de Canva comprobadas.
+- Exportación de monitoreo solicitada: el endpoint Docker Linux no estaba disponible y no se creó archivo nuevo. Se conserva la traza `evidencias/kubernetes/comandos-20261208T144143142410Z.jsonl` y se verifica el archivo anterior; no se iniciaron servicios. Esta sesión no generó datos de negocio. Se incluyen PDF, fuentes, capturas, intentos y temporales al sincronizar, sin `.gitignore`.
+- Respaldo SQL existente verificado por SHA-256, coincidente con la restauración independiente anterior. Esta sesión no escribe en la base ni modifica secuencias, infraestructura o configuración del sistema.
+- [Auditoría documental](../evidencias/presentacion-canva/auditoria.json) aprobada: diez páginas en PDF y Canva, ocho imágenes fuente con SHA iguales, 227 enlaces locales válidos, sintaxis Python y respaldos SQL/monitoreo comprobados. Se prepara inclusión forzada de todos los archivos y comprobación de la subida contra `origin/main`, conservando temporales e intentos sin exclusiones.
+
 ## Plantilla para nuevas sesiones
 
 ```text

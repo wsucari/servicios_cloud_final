@@ -1,0 +1,29 @@
+{
+  "fecha_utc": "2026-12-08T14:43:51.401Z",
+  "design_id": "DAHdJoNdcYc",
+  "urls": {
+    "edit_url": "https://www.canva.com/d/U5vBy69cEh8RmYE",
+    "view_url": "https://www.canva.com/d/CxTIDiQtAdgf4ZO"
+  },
+  "paginas": 10,
+  "formato": "16:9",
+  "imagenes_fuente": 8,
+  "notas_presentador_vacias": true,
+  "textos_internos_ausentes": true,
+  "revision_visual_paginas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "resultado": "Presentación guardada y revisada",
+  "procedencia": "Composición PDF con texto nativo e imágenes originales importada a Canva",
+  "correccion_canva": "Etiqueta lecturas repuesta en página 6; guardado comprobado",
+  "limites": "No hay nuevas mediciones; alternativas empresariales no desplegadas."
+}

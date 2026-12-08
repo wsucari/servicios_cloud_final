@@ -1,0 +1,88 @@
+{
+  "archivo": "entregables/presentacion/INUDI-Peru-presentacion.pdf",
+  "paginas": 10,
+  "imagenes": [
+    {
+      "pagina": 1,
+      "imagen": "evidencias/presentacion/cursos-completo.jpg",
+      "recorte_px": [
+        0,
+        0,
+        1853,
+        1043
+      ]
+    },
+    {
+      "pagina": 2,
+      "imagen": "evidencias/informe/figuras/modelo-informacion.png",
+      "recorte_px": [
+        35,
+        270,
+        1880,
+        1070
+      ]
+    },
+    {
+      "pagina": 3,
+      "imagen": "evidencias/informe/figuras/arquitectura-servicios.png",
+      "recorte_px": [
+        35,
+        235,
+        1835,
+        1010
+      ]
+    },
+    {
+      "pagina": 4,
+      "imagen": "evidencias/capturas/spark/03-dag.png",
+      "recorte_px": [
+        0,
+        0,
+        900,
+        748
+      ]
+    },
+    {
+      "pagina": 5,
+      "imagen": "evidencias/capturas/grafana/01-panel-superior.png",
+      "recorte_px": [
+        0,
+        55,
+        1600,
+        665
+      ]
+    },
+    {
+      "pagina": 6,
+      "imagen": "evidencias/carga/20261207T183318730499Z/figuras/comportamiento-servicios.png",
+      "recorte_px": [
+        0,
+        65,
+        2360,
+        755
+      ]
+    },
+    {
+      "pagina": 8,
+      "imagen": "evidencias/diseno/figuras/topologia-fisica.png",
+      "recorte_px": [
+        120,
+        210,
+        1790,
+        1070
+      ]
+    },
+    {
+      "pagina": 9,
+      "imagen": "evidencias/diseno/figuras/comparacion-costos.png",
+      "recorte_px": [
+        0,
+        125,
+        1960,
+        1020
+      ]
+    }
+  ],
+  "textos_prohibidos_ausentes": true,
+  "datos_simulados": true
+}

@@ -1,0 +1,4 @@
+Archivos locales del proyecto: 1496
+Archivos incluidos en el indice Git: 1496
+Tamano local total: 371.55 MiB
+Correcto: todos los archivos locales estan incluidos en Git. Falta commit/push si hay cambios pendientes.

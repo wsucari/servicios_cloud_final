@@ -24,7 +24,11 @@ Se trabajarán redes/almacenamiento, contenedores/orquestación, procesamiento d
 - Pantallas con búsqueda, registro, filtros, paginación, avisos de duplicados y fechas en Lima. Ver [uso y pruebas de la interfaz](docs/INTERFAZ_LOCAL.md).
 - **Paso 4 completado:** recursos medidos, aislamiento de red comprobado y recuperación local independiente verificada. Ver [recursos y recuperación](docs/RECURSOS_Y_RECUPERACION_LOCAL.md).
 - **Paso 5 completado:** Kubernetes local con dos réplicas, balanceo, políticas de red, sondas y sustitución automática de pod verificados. Ver [Kubernetes local](docs/KUBERNETES_LOCAL.md).
-- **Paso 6 completado:** Spark con Master/dos Workers, referencias contrastadas, DAG/caché y reportes consultables. Ver [analítica y pruebas](docs/ANALITICA_Y_REPORTES.md). **Paso 7 probado por API y revisado visualmente:** Prometheus/Grafana, seis objetivos, diez paneles e historial restaurado. [Abrir seguimiento](http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk). **Paso 8 probado:** 2700 lecturas sin errores, escalado automático 2→3→2 y recuperación del pod en 16.668 s. [Pruebas, capturas y figuras](docs/PRUEBAS_CARGA_Y_RECUPERACION.md). **Paso 9 documentado:** [diseño físico](docs/DISENO_DATA_CENTER.md) y [comparación con nube a 36 meses](docs/COMPARACION_TECNICA_Y_ECONOMICA.md), con cálculos, precios y cuatro diagramas/figuras. **Siguiente: paso 10, informe y presentación.** [Cuotas de almacenamiento/red verificadas](docs/CUOTAS_DISCO_Y_RED.md) y [capturas reales Grafana/Spark UI](evidencias/capturas/README.md) completadas; informe y diapositivas pendientes. [Revisión previa y correcciones](docs/REVISION_PREVIA_AL_INFORME.md). La autenticación queda fuera del alcance mínimo actual.
+- **Paso 6 completado:** Spark con Master/dos Workers, referencias contrastadas, DAG/caché y reportes consultables. Ver [analítica y pruebas](docs/ANALITICA_Y_REPORTES.md).
+- **Paso 7 probado y revisado visualmente:** Prometheus/Grafana, seis objetivos, diez paneles e historial restaurado. [Abrir seguimiento](http://127.0.0.1:3010/d/inudi-servicios/inudi?kiosk).
+- **Paso 8 probado:** 2700 lecturas sin errores, escalado 2→3→2 y recuperación de pod en 16.668 s. [Pruebas, capturas y figuras](docs/PRUEBAS_CARGA_Y_RECUPERACION.md).
+- **Paso 9 documentado:** [diseño físico](docs/DISENO_DATA_CENTER.md) y [comparación con nube](docs/COMPARACION_TECNICA_Y_ECONOMICA.md), con cálculos, precios y figuras.
+- **Paso 10:** redacción del informe entregada por chat y [presentación Canva de diez diapositivas preparada](docs/PRESENTACION_CANVA.md), con ocho imágenes originales y copia PDF. Sigue pendiente la maquetación PDF/DOCX del informe. [Cuotas](docs/CUOTAS_DISCO_Y_RED.md) y [capturas Grafana/Spark UI](evidencias/capturas/README.md) verificadas. La autenticación queda fuera del alcance mínimo actual.
 - Medición: 7.83 GiB RAM física y 3.74 GiB visibles en Docker; memoria libre de Windows ajustada. Aplicación más monitoreo medidos en unos 902 MiB entre contenedores; Spark funciona por turnos, con aplicación y seguimiento pausados. No se probó la pila simultánea completa ni capacidad máxima. No se planifica un segundo equipo ni despliegue externo.
 
 ## Por dónde empezar
@@ -82,7 +86,7 @@ Más detalles en [el sistema](sistema/README.md) y [Configuración](docs/CONFIGU
 
 ## Ruta de trabajo actual
 
-Pasos 0 a 8 implementados y probados en el alcance documentado. Continúan diseño/comparación y entregables; la inspección visual del panel sigue pendiente. Spark se ejecuta por turnos con la aplicación pausada. El detalle y los criterios de cierre están en el [plan completo](docs/PLAN_DE_TRABAJO.md).
+Pasos 0 a 8 probados en su alcance; diseño/comparación documentados y panel revisado visualmente. Presentación preparada e informe redactado por chat; la maquetación del informe queda pendiente. Spark se ejecuta por turnos con la aplicación pausada. Detalle en el [plan completo](docs/PLAN_DE_TRABAJO.md).
 
 ## Organización
 

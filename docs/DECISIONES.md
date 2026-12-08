@@ -60,6 +60,8 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 
 | D053 | 2026-12-08 | Redactar el informe por chat siguiendo los cinco capítulos de la guía, con desarrollo extenso y marcadores numerados; mostrar las imágenes al final. | Solicitud expresa del usuario; sustituye la brevedad habitual para este entregable, sin introducir anotaciones internas. | Confirmada; 18 imágenes seleccionadas y tres diagramas preparados; paginación final depende de maquetación |
 
+| D054 | 2026-12-08 | Crear en Canva una presentación de máximo diez diapositivas del informe con sus imágenes y sin textos internos. | Solicitud expresa del usuario después de conectar Canva. Datos simulados y evidencias conservadas; no cambia la ejecución del sistema en esta PC. | Completada y revisada: DAHdJoNdcYc, diez diapositivas, ocho imágenes originales, PDF y fuentes conservados |
+
 ## Plantilla de nueva entrada
 
 ```text

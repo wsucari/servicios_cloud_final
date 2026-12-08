@@ -4,7 +4,7 @@ Fuente principal: [Guía y especificaciones del proyecto final](../Proyecto_Fina
 
 ## Matriz de cumplimiento
 
-Estado: pasos 0 a 8 probados en su alcance: pantallas, integridad, recuperación, Kubernetes, Spark/reportes, seguimiento por API y carga/escalado/fallo. Capturas Docker/figuras disponibles; capturas reales Grafana/Spark UI y cuotas verificadas; informe y diapositivas pendientes. Paso 9 documental preparado con dimensionamiento, comparación y fuentes; infraestructura empresarial sin implementar. La matriz distingue evidencias ejecutadas y pendientes; la aceptación académica de la adaptación local sigue sin comprobarse.
+Estado: pasos 0 a 8 probados en su alcance; cuotas y capturas reales verificadas. Paso 9 documental preparado, sin infraestructura empresarial instalada. Informe redactado por chat, con maquetación PDF/DOCX pendiente; [presentación Canva de diez diapositivas preparada y revisada](PRESENTACION_CANVA.md). La aceptación académica de la adaptación local sigue sin comprobarse.
 
 ## Adaptación acordada el 2026-12-07
 
@@ -41,9 +41,9 @@ La matriz siguiente mantiene los requisitos originales y diferencia las brechas 
 | R09 | Fallo controlado de Worker o réplica con recuperación automática | [Pod eliminado y recuperado en 16.668 s](../evidencias/carga/resultado-actual.json), con 200 lecturas HTTP 200 durante la recuperación; snapshot intacto, SQL restaurado y métricas conservadas. | Probado para pod en un host; no pérdida física ni Worker Spark |
 | R10 | Dimensionar data center: red, energía/UPS, climatización, cómputo y almacenamiento | [Diseño físico](DISENO_DATA_CENTER.md), [cálculos reproducibles](../datos/diseno/dimensionamiento.json), capacidad normal/N+1, rack/red y energía/UPS/frío; [revisión](../evidencias/diseno/revision-final.json). | Diseño documental preparado; cotizaciones y validación física pendientes |
 | R11 | Comparación técnica y económica de solución física y nube | [Matriz técnica y económica](COMPARACION_TECNICA_Y_ECONOMICA.md), [36 flujos y sensibilidad](../datos/diseno/comparacion.json), [fuentes/precios](FUENTES_DISENO.md); sin despliegue externo. | Comparación documental preparada; diferencias de dominio de fallo y estimaciones declaradas |
-| R12 | Informe técnico completo | PDF o DOCX con la estructura indicada en [Índice del informe](INDICE_INFORME.md). | Pendiente |
+| R12 | Informe técnico completo | Redacción por chat con el [índice de cinco capítulos](INDICE_INFORME.md) y 18 imágenes seleccionadas. | Redacción entregada; maquetación PDF/DOCX pendiente |
 | R13 | Repositorio o comprimido con código, infraestructura, monitoreo y dataset | API/interfaz de cursos, alumnos, matrículas y reportes; migraciones, configuración, datasets Spark, eventos, DAG, temporales, pruebas y SQL. Monitoreo, paneles y archivos completos del historial incorporados; diseño/comparación y fuentes versionados. Capturas Grafana/Spark UI y discos comprimidos incorporados; entregables finales pendientes. | Parcial |
-| R14 | Presentación ejecutiva y sustentación | Máximo 10 diapositivas de alto contraste, demo en vivo con fallo y preguntas individuales. | Pendiente |
+| R14 | Presentación ejecutiva y sustentación | [Presentación Canva](PRESENTACION_CANVA.md): diez diapositivas y ocho imágenes, [PDF](../entregables/presentacion/INUDI-Peru-presentacion.pdf) y [revisión](../evidencias/presentacion-canva/revision.json). La guía original incluye exposición y preguntas; no se acredita su realización desde una tarea de creación de diapositivas. | Presentación preparada y revisada; alcance original conservado |
 
 ## Puntajes
 

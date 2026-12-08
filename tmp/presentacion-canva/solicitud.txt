@@ -1,0 +1,105 @@
+Crea una presentación EDITABLE en español, panorámica 16:9 (1920×1080), de EXACTAMENTE 10 diapositivas TOTALES, incluida la portada. Título del diseño: “INUDI Perú | Gestión de matrículas y análisis de actividad”. Se presenta el sistema de matrículas y el análisis técnico y económico del informe. Usa las ocho imágenes de referencia reales, NO las sustituyas por imágenes decorativas o pantallas inventadas. Deben quedar embebidas en el diseño, no como enlaces.
+
+IDENTIDAD Y COMPOSICIÓN:
+Estética sobria de gestión académica. Inspírate en la captura de cursos: azul oscuro #19303B, verde #216E60, menta #D6EAE0 y blanco. No inventes un logotipo oficial. Identificación tipográfica “INUDI Perú”. Una sola familia sans legible, encabezados amplios (32 pt o más), cuerpo de 20–24 pt y fuentes técnicas breves al pie. Una conclusión clara por diapositiva. Máximo 3 puntos breves por slide; prioriza imágenes grandes, contenido editable y márgenes generosos. No repitas títulos rasterizados en otro título contiguo. Conserva proporción y leyendas de las figuras; se puede recortar únicamente margen blanco vacío o encuadrar la interfaz sin ocultar evidencia. No añadir ilustraciones de oficina ni fotografías genéricas. Si una figura tiene texto pequeño, amplíala y reduce el texto que la acompaña.
+
+LENGUAJE DE ENTREGA:
+No incluir en texto visible NI en notas del presentador: “laboratorio local”, “prototipo académico”, “Servicios Cloud”, nombres del curso, etapas/pasos del trabajo, versiones de preparación, instrucciones entre nosotros, referencias a IA/asistentes, autores/integrantes, fecha de entrega, ensayo de demostración, pendientes administrativos ni marcadores [[imagen]]. Estas son instrucciones para ti, NUNCA contenido de la presentación. El nombre Spark, PostgreSQL, Kubernetes, Grafana y versiones de productos si necesarias son términos técnicos; no hace falta mostrar versiones. No insertar “texto pendiente”, “reemplazar”, “nota interna” ni instrucciones de edición. Deja las notas vacías.
+Mantén las limitaciones técnicas verdaderas con lenguaje profesional: datos simulados; ejecución en una PC independiente de la plataforma real de INUDI; centro de datos y nube son propuestas comparadas sin implementación. No afirmar uso de datos reales, producción, alta disponibilidad física lograda, despliegue en nube, HPA residente ni SLA demostrado.
+
+MAPA DE IMÁGENES:
+1. MAHdJoyfHNU: captura real de oferta de cursos.
+2. MAHdJgRrflk: diagrama de la arquitectura efectivamente ejecutada en una PC.
+3. MAHdJvdMOyU: modelo de información.
+4. MAHdJmh_hNc: DAG real de Spark UI, con margen blanco vacío a la derecha que se puede recortar.
+5. MAHdJl_P994: captura real de Grafana, indicador 100% es estado de la sonda en ese corte, NO un SLA mensual.
+6. MAHdJv0_aUM: gráfico de mediciones de carga, réplicas y recuperación, NO captura de Grafana.
+7. MAHdJutAxSU: topología física empresarial propuesta.
+8. MAHdJo4JaqA: gráfico del costo acumulado estimado a 36 meses.
+
+CONTENIDO DE LAS 10 DIAPOSITIVAS EN ESTE ORDEN:
+1) PORTADA
+“INUDI Perú”
+“Gestión de matrículas y análisis de actividad”
+Subtítulo breve: “Arquitectura de servicios y continuidad operativa”.
+Usa la imagen 1 como visual protagonista, bien encuadrada, con el texto en espacio separado para mantener legibilidad. Sin fecha, autor ni nombre del curso.
+
+2) INTEGRIDAD DE LAS MATRÍCULAS
+Título: “Una matrícula válida se registra una sola vez”
+Imagen 3 grande, con textos editables breves:
+• Cursos, alumnos, matrículas y reportes en un mismo flujo.
+• Correo normalizado y único; matrícula única por alumno y curso en PostgreSQL.
+Dato destacado: “8 intentos concurrentes → 1 registro y 7 conflictos controlados”.
+Pie: “Datos simulados; entorno independiente de la plataforma real de INUDI Perú.”
+No confundir conflictos 409 previstos con fallos del servicio.
+
+3) ARQUITECTURA EJECUTADA
+Título: “Dos réplicas comparten una base PostgreSQL”
+Usa la imagen 2 casi a ancho completo, con mínimo texto adicional.
+Dos etiquetas: “API y web: K3s/k3d” y “Persistencia: PostgreSQL en Compose”.
+Pie: “Una PC física. Matrículas y Spark operan por turnos; la base de datos no tiene conmutación automática.”
+No llamar microservicios independientes a los módulos de una misma API.
+
+4) PROCESAMIENTO DE ACTIVIDAD
+Título: “Spark distribuyó el análisis entre dos ejecutores”
+Imagen 4 con DAG real grande; recorta solo la zona blanca vacía de la derecha.
+Tres llamadas editables: “100 000 matrículas generadas”, “200 000 solicitudes generadas” y “32/32 particiones en caché”.
+Una frase breve: “Resultados contrastados con una referencia independiente.”
+Pie: “Conjunto sintético de análisis, separado del corte operativo. Los ejecutores comparten una PC.”
+No presentar esos volúmenes generados como matrículas reales.
+
+5) MONITOREO DEL SERVICIO
+Título: “Grafana permite observar el estado del servicio”
+Imagen 5 grande (prioridad legibilidad).
+Texto breve: “Prometheus cada 15 s · 6 objetivos monitorizados · 10 paneles”.
+Pie: “Captura anterior a las cuotas finales. La disponibilidad mostrada corresponde al estado de la sonda HTTP.”
+No afirmar 100% de disponibilidad histórica ni agregar cifras actuales a la captura histórica.
+
+6) CARGA, ESCALADO Y RECUPERACIÓN
+Título: “Las lecturas continuaron durante el fallo de un pod”
+Imagen 6 grande, sin ocultar ejes ni leyendas.
+Llamadas editables: “2 700 lecturas”, “0 errores inesperados”, “16,668 s de recuperación”.
+Frase corta: “Escalado observado: 2 → 3 → 2 réplicas”.
+Pie: “Prueba de lectura a 12 solicitudes/s, previa a las cuotas finales de disco y red. Fallo de un pod, no de la PC.”
+No afirmar alta disponibilidad frente a la pérdida del host, carga de escritura ensayada ni controlador residente.
+
+7) ALMACENAMIENTO Y RECUPERACIÓN
+Título: “Discos acotados y respaldos recuperables”
+Tabla nativa editable, simple, unidades MiB:
+PostgreSQL | 512
+Prometheus | 512
+Grafana | 128
+Logs de API | 64
+Spark | 1 024
+A la derecha o debajo: “6 imágenes de disco restauradas y verificadas” y “SQL, métricas y paneles conservados”.
+Pequeño dato: “API: límite 5 Mbit/s; transferencia medida ≈ 4,79 Mbit/s”.
+Pie: “Restauración en entornos independientes de esta PC; imágenes archivadas con servicios detenidos y discos desmontados.”
+La capacidad nominal no equivale a espacio útil ni reserva de RAM. No añadir afirmaciones de IOPS o tráfico mensual.
+
+8) CENTRO DE DATOS PROPUESTO
+Título: “Tres hosts sostienen la propuesta empresarial”
+Imagen 7 grande. Solo dos llamadas adicionales:
+“Por host: 8 núcleos físicos y 64 GiB”
+“Ante un fallo: se priorizan matrículas y se pausa Spark”.
+Pie: “Diseño no instalado. Capacidad virtual total: 24 vCPU y 96 GiB; demanda normal estimada: 17,5 vCPU y 75 GiB.”
+No afirmar failover físico ya probado ni equivalencia de la PC con tres hosts. Si la imagen contiene UPS, no añadir autonomía comprobada; la autonomía requiere validación.
+
+9) COMPARACIÓN TÉCNICA Y ECONÓMICA
+Título: “La alternativa cloud tiene menor costo estimado a 36 meses”
+Imagen 8 amplia, manteniendo sus dos curvas y ejes.
+Cifras nativas exactas: “Física: USD 76 767,31”, “Cloud: USD 55 708,91”, “Diferencia: USD 21 058,40”.
+Breve frase: “Referencia cloud: tres VM Azure en zonas distintas y respaldo de objetos.”
+Pie: “Estimación en USD constantes al 7 dic. 2026, antes de impuestos y transporte. Supuestos sujetos a cotización; ninguna alternativa se desplegó.”
+El cálculo no certifica disponibilidad ni precio contractual. No añadir uso de recursos cloud gratuitos ni cuentas creadas.
+
+10) CONCLUSIONES
+Título: “Integridad y recuperación comprobadas”
+Tres conclusiones editables con espacio generoso:
+• “La base de datos impide matrículas duplicadas.”
+• “El servicio sostuvo las lecturas durante el reemplazo de un pod.”
+• “Los respaldos permiten recuperar datos y observabilidad.”
+Una franja final: “Siguiente evolución técnica: autenticación, conmutación de PostgreSQL y pruebas con varios hosts.”
+Pie: “Resultados con datos simulados en una PC. La infraestructura empresarial y cloud se mantiene como diseño comparativo.”
+No agregar agradecimientos genéricos, instrucciones, ensayo, datos personales ni una diapositiva 11.
+
+Entrega final de exactamente 10 diapositivas, con las ocho imágenes embebidas donde se indica, títulos y cifras editables, sin notas internas.

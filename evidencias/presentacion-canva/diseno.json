@@ -1,0 +1,196 @@
+{
+  "id": "DAHdJoNdcYc",
+  "title": "INUDI Perú | Gestión de matrículas y análisis de actividad",
+  "urls": {
+    "edit_url": "https://www.canva.com/d/U5vBy69cEh8RmYE",
+    "view_url": "https://www.canva.com/d/CxTIDiQtAdgf4ZO"
+  },
+  "page_count": 10,
+  "pages": [
+    {
+      "id": "PBvyWlR3Pp7GYYRd",
+      "index": 1,
+      "page_number": 1,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    },
+    {
+      "id": "PBrDNDncv0W1qhTw",
+      "index": 2,
+      "page_number": 2,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    },
+    {
+      "id": "PBtPSHN4vVrjb72D",
+      "index": 3,
+      "page_number": 3,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    },
+    {
+      "id": "PBbGyTgRk5tt8Zvd",
+      "index": 4,
+      "page_number": 4,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    },
+    {
+      "id": "PBHJkDNY6BJZtxx8",
+      "index": 5,
+      "page_number": 5,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    },
+    {
+      "id": "PBgBtb7SrXCFBMjB",
+      "index": 6,
+      "page_number": 6,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    },
+    {
+      "id": "PBH0nvGCQdy0sJ1n",
+      "index": 7,
+      "page_number": 7,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    },
+    {
+      "id": "PB95BmyFhjw0k00D",
+      "index": 8,
+      "page_number": 8,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    },
+    {
+      "id": "PBqShrgYX0CX13W2",
+      "index": 9,
+      "page_number": 9,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    },
+    {
+      "id": "PBc5p6R0yWVLNk8q",
+      "index": 10,
+      "page_number": 10,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "design_type": "unknown"
+    }
+  ],
+  "design_content": "INUDI PerúGestión de matrículas y análisis de actividad\nArquitectura de servicios y continuidad operativa\nINUDI Perú\nUna matrícula válida se registra una sola vez\n8 intentos concurrentes: 1 registro y 7 conflictos controlados\nDatos simulados. Correo normalizado y matrícula única por alumno/curso en PostgreSQL.\n2\nINUDI Perú\nDos réplicas comparten una base PostgreSQL\nUna PC física. Matrículas y Spark operan por turnos. PostgreSQL sin conmutación automática.\n3\nINUDI Perú\nSpark distribuyó el análisis entre dos ejecutores\n32/32 particionesen caché\n100 000\n200 000\nmatrículasgeneradas\nsolicitudesgeneradas\nDatos sintéticos separados del corte operativo, contrastados con una referencia. Una PC física.\n4\nINUDI Perú\nGrafana permite observar el estado del servicio\nPrometheus cada 15 s | 6 objetivos monitorizados | 10 paneles\nCaptura anterior a las cuotas finales. La disponibilidad es el estado de la sonda HTTP, no un SLA.\n5\nINUDI Perú\nLas lecturas continuaron durante el fallo de un pod\n2 700\n0errores inesperados\n16,668 s recuperación delpod\n12 solicitudes/s; escalado 2 → 3 → 2. Prueba anterior a las cuotas finales; fallo de un pod, no de la PC.\n6\nlecturas\nINUDI Perú\nDiscos acotados y respaldos recuperables\nServicio\nMiB\nPostgreSQL\nPrometheus\nGrafana\nLogs de API\nSpark\n512\n512\n128\n64\n1 024\n6 imágenes de disco restauradas y verificadas\nSQL, métricas y paneles conservados\nAPI: 5 Mbit/s de límite ≈ 4,79 Mbit/s medidos\nCopias independientes en esta PC; discos archivados detenidos y desmontados. Capacidad nominal.\n7\nINUDI Perú\nTres hosts sostienen la propuesta empresarial\nPor host: 8 núcleos físicos y 64 GiB. Ante un fallo se pausa Spark.\nPico IT: 900W | UPS A/B | Climatización: 2 × 9 000 BTU/h\nDiseño no instalado. Capacidad virtual: 24 vCPU/96 GiB. Demanda normal estimada: 17,5 vCPU/75 GiB.\n8\nINUDI Perú\nCloud tiene menor costo estimado a 36 meses\nUSD 76 767,31\nUSD 55 708,91\nUSD 21 058,40\nCloud de referencia\nDiferencia estimada\nInfraestructura física\nReferencia: tres VM Azure en zonas distintas y respaldo de objetos.\nUSD al 7 dic. 2026, antes de impuestos/transporte; sujetos a cotización. Alternativas no desplegadas.\n9\nINUDI Perú\nIntegridad y recuperación comprobadas\n01La base de datos impide matrículas duplicadas.\n02Las lecturas continuaron durante el reemplazo de un pod.\n03Los respaldos recuperan datos y observabilidad.\nEvolución técnicaAutenticación, conmutación de PostgreSQL y pruebas con varios hosts.\nResultados con datos simulados en una PC. Infraestructura empresarial y cloud como diseño comparativo.\n10",
+  "presenter_notes": [
+    {
+      "page_id": "PBvyWlR3Pp7GYYRd",
+      "page_number": 1
+    },
+    {
+      "page_id": "PBrDNDncv0W1qhTw",
+      "page_number": 2
+    },
+    {
+      "page_id": "PBtPSHN4vVrjb72D",
+      "page_number": 3
+    },
+    {
+      "page_id": "PBbGyTgRk5tt8Zvd",
+      "page_number": 4
+    },
+    {
+      "page_id": "PBHJkDNY6BJZtxx8",
+      "page_number": 5
+    },
+    {
+      "page_id": "PBgBtb7SrXCFBMjB",
+      "page_number": 6
+    },
+    {
+      "page_id": "PBH0nvGCQdy0sJ1n",
+      "page_number": 7
+    },
+    {
+      "page_id": "PB95BmyFhjw0k00D",
+      "page_number": 8
+    },
+    {
+      "page_id": "PBqShrgYX0CX13W2",
+      "page_number": 9
+    },
+    {
+      "page_id": "PBc5p6R0yWVLNk8q",
+      "page_number": 10
+    }
+  ],
+  "previews": [
+    {
+      "page": 1,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-01.png"
+    },
+    {
+      "page": 2,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-02.png"
+    },
+    {
+      "page": 3,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-03.png"
+    },
+    {
+      "page": 4,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-04.png"
+    },
+    {
+      "page": 5,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-05.png"
+    },
+    {
+      "page": 6,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-06.png"
+    },
+    {
+      "page": 7,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-07.png"
+    },
+    {
+      "page": 8,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-08.png"
+    },
+    {
+      "page": 9,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-09.png"
+    },
+    {
+      "page": 10,
+      "path": "evidencias/presentacion-canva/canva/diapositiva-10.png"
+    }
+  ]
+}

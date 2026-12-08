@@ -1,0 +1,60 @@
+{
+  "creado_utc": "2026-12-08T14:30:13.141Z",
+  "recursos": [
+    {
+      "key": "portada",
+      "path": "evidencias/presentacion/cursos-completo.jpg",
+      "id": "MAHdJoyfHNU",
+      "sha256": "808ab08eba64450df3e2c24ad2962f39cec75db91a332b92b4f13b1f8d79e93d"
+    },
+    {
+      "key": "arquitectura",
+      "path": "evidencias/informe/figuras/arquitectura-servicios.png",
+      "name": "INUDI - Arquitectura de servicios",
+      "id": "MAHdJgRrflk",
+      "sha256": "fc18896fcce6c168ac1badfc6fde46971c4f3a88754c3766dc82dc53729bc5c2"
+    },
+    {
+      "key": "modelo",
+      "path": "evidencias/informe/figuras/modelo-informacion.png",
+      "name": "INUDI - Modelo de información",
+      "id": "MAHdJvdMOyU",
+      "sha256": "08a56844f50736b5c73aed21967a6a0c7271741b12b5700cc6f7f87eb09fc760"
+    },
+    {
+      "key": "dag",
+      "path": "evidencias/capturas/spark/03-dag.png",
+      "name": "INUDI - DAG de Spark",
+      "id": "MAHdJmh_hNc",
+      "sha256": "c69b9be304e8287c3e0bc3e4076588ad897a8b8a34ddfc530e89590d34e73f34"
+    },
+    {
+      "key": "grafana",
+      "path": "evidencias/capturas/grafana/01-panel-superior.png",
+      "name": "INUDI - Monitoreo del servicio",
+      "id": "MAHdJl_P994",
+      "sha256": "1fa09ac8a7cbad9254af499ed9ace811c632a45b0601b01de63f87eae717a8fe"
+    },
+    {
+      "key": "carga",
+      "path": "evidencias/carga/20261207T183318730499Z/figuras/comportamiento-servicios.png",
+      "name": "INUDI - Carga, escalado y recuperación",
+      "id": "MAHdJv0_aUM",
+      "sha256": "e1b219e435ea652408c009ab8412c26cad171d8e9b4ff0345cbb4dbb412e950f"
+    },
+    {
+      "key": "fisica",
+      "path": "evidencias/diseno/figuras/topologia-fisica.png",
+      "name": "INUDI - Diseño del centro de datos",
+      "id": "MAHdJutAxSU",
+      "sha256": "1ac5a9197244ce5926cd45c6aa1b022c9492a276ebbb4189ea0f7439ad7f530c"
+    },
+    {
+      "key": "costos",
+      "path": "evidencias/diseno/figuras/comparacion-costos.png",
+      "name": "INUDI - Comparación de costos a 36 meses",
+      "id": "MAHdJo4JaqA",
+      "sha256": "c304983a966257b1d38705ccace35829c2cfffb66c60921b68c31e165fdd3f3e"
+    }
+  ]
+}

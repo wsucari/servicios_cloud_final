@@ -1,0 +1,19 @@
+{
+  "fecha_utc": "2026-12-08T14:45:37.126175+00:00",
+  "aprobado": true,
+  "paginas_pdf": 10,
+  "paginas_canva": 10,
+  "imagenes_pdf": 8,
+  "imagenes_originales_sha_verificado": 8,
+  "enlaces_locales_verificados": 227,
+  "sintaxis_python": true,
+  "textos_internos_ausentes": true,
+  "notas_vacias": true,
+  "respaldos_sha_verificados": {
+    "datos/respaldos/inudi-20261207T213402657510Z.sql": "5cfefd1ecbabdb87b99189e5e237fa10331845de0d2b012721326d55a6575f84",
+    "datos/respaldos/monitoreo/20261207T213411050926Z/monitoreo.tar.gz": "65571b353880ae54f14aa105d0de9fb51c95cddea1d9c7980e686948a98a4ddf"
+  },
+  "nuevas_escrituras_negocio": false,
+  "docker_disponible": false,
+  "exportacion_monitoreo_nueva": false
+}

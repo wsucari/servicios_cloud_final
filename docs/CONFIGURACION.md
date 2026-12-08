@@ -179,3 +179,9 @@ Grafana aprovisiona cada 30 s: disponibilidad rojo 0/verde 1, réplicas rojo 0/a
 ## Actualización de cuotas y capturas
 
 Las menciones anteriores a capturas pendientes describen el estado histórico. Ahora están [capturadas y revisadas](../evidencias/capturas/README.md). Se usan [discos de capacidad fija y cuotas de red](CUOTAS_DISCO_Y_RED.md), con exportación de logs/artefactos y respaldo de imágenes consistente integrado en el sincronizador. Mantener operación por turnos; no ejecutar directamente Compose sin preparar los dispositivos.
+
+## Composición de la presentación
+
+`python -B scripts/presentacion_inudi.py` genera diez páginas 16:9 en `entregables/presentacion/INUDI-Peru-presentacion.pdf`, usando las ocho imágenes originales y texto nativo. Dependencias verificadas en [requirements de presentación](../config/presentacion/requirements.txt): ReportLab, Pillow y pypdf. Usa Arial de Windows y recurre a Vera de ReportLab si no está disponible; no depende de una ruta de proyecto particular.
+
+El PDF se importó mediante la conexión de Canva como presentación. [Enlace, revisión, fuentes y límites](PRESENTACION_CANVA.md). No inicia Docker ni modifica la aplicación o la base de datos. El PDF de diapositivas no sustituye la maquetación del informe.

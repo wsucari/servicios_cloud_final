@@ -1,0 +1,107 @@
+INUDI Perú
+Gestión de
+matrículas y
+análisis de
+actividad
+Arquitectura de servicios y
+continuidad operativa
+
+INUDI Perú
+Una matrícula válida se registra una sola vez
+8 intentos concurrentes: 1 registro y 7 conflictos controlados
+Datos simulados. Correo normalizado y matrícula única por alumno/curso en PostgreSQL.
+2
+
+INUDI Perú
+Dos réplicas comparten una base PostgreSQL
+Una PC física. Matrículas y Spark operan por turnos. PostgreSQL sin conmutación automática.
+3
+
+INUDI Perú
+Spark distribuyó el análisis entre dos ejecutores
+100 000
+matrículas generadas
+200 000
+solicitudes generadas
+32/32
+particiones en caché
+Datos sintéticos separados del corte operativo, contrastados con una referencia. Una PC física.
+4
+
+INUDI Perú
+Grafana permite observar el estado del servicio
+Prometheus cada 15 s | 6 objetivos monitorizados | 10 paneles
+Captura anterior a las cuotas finales. La disponibilidad es el estado de la sonda HTTP, no un SLA.
+5
+
+INUDI Perú
+Las lecturas continuaron durante el fallo de un pod
+2 700
+lecturas
+0
+errores inesperados
+16,668 s
+recuperación del pod
+12 solicitudes/s; escalado 2 → 3 → 2. Prueba anterior a las cuotas finales; fallo de un pod, no de la PC.
+6
+
+INUDI Perú
+Discos acotados y respaldos recuperables
+Servicio
+MiB
+PostgreSQL
+512
+Prometheus
+512
+Grafana
+128
+Logs de API
+64
+Spark
+1 024
+6 imágenes de disco
+restauradas y verificadas
+SQL, métricas y paneles
+conservados
+API: 5 Mbit/s de límite
+≈ 4,79 Mbit/s medidos
+Copias independientes en esta PC; discos archivados detenidos y desmontados. Capacidad nominal.
+7
+
+INUDI Perú
+Tres hosts sostienen la propuesta empresarial
+Por host: 8 núcleos físicos y 64 GiB. Ante un fallo se pausa Spark.
+Pico IT: 900 W | UPS A/B | Climatización: 2 × 9 000 BTU/h
+Diseño no instalado. Capacidad virtual: 24 vCPU/96 GiB. Demanda normal estimada: 17,5 vCPU/75 GiB.
+8
+
+INUDI Perú
+Cloud tiene menor costo estimado a 36 meses
+USD 76 767,31
+Infraestructura física
+USD 55 708,91
+Cloud de referencia
+USD 21 058,40
+Diferencia estimada
+Referencia: tres VM Azure en zonas distintas y respaldo de objetos.
+USD al 7 dic. 2026, antes de impuestos/transporte; sujetos a cotización. Alternativas no desplegadas.
+9
+
+INUDI Perú
+Integridad y recuperación comprobadas
+01
+La base de datos
+impide matrículas
+duplicadas.
+02
+Las lecturas
+continuaron durante el
+reemplazo de un pod.
+03
+Los respaldos
+recuperan datos y
+observabilidad.
+Evolución técnica
+Autenticación, conmutación de PostgreSQL y pruebas con varios hosts.
+Resultados con datos simulados en una PC. Infraestructura empresarial y cloud como diseño comparativo.
+10
