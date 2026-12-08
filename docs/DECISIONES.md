@@ -58,6 +58,8 @@ Usar los estados `confirmada`, `propuesta`, `pendiente` o `reemplazada`. Conserv
 | D051 | 2026-12-07 | Usar Playwright sin interfaz solo en 127.0.0.1:3010 y 127.0.0.1:18080 para capturas reales. | Control nativo detenido al no verificar URL; usuario autorizó expresamente este mecanismo y esas direcciones. | Dos capturas Grafana y cuatro Spark; DAG expandido inspeccionado, perfiles/evidencias conservados |
 | D052 | 2026-12-07 | Conservar imágenes de los discos en gzip con huellas completas, SQL y archivo de monitoreo; restaurar en copia independiente sin sobrescribir el principal. | No dejar datos únicos en volúmenes; respaldar únicamente con consumidores detenidos y discos desmontados, integrar cierre/sincronización. | Implementado y probado: seis discos restaurados con SHA/ext4, SQL y monitoreo independientes; ver evidencias/cuotas/restauracion-discos.json |
 
+| D053 | 2026-12-08 | Redactar el informe por chat siguiendo los cinco capítulos de la guía, con desarrollo extenso y marcadores numerados; mostrar las imágenes al final. | Solicitud expresa del usuario; sustituye la brevedad habitual para este entregable, sin introducir anotaciones internas. | Confirmada; 18 imágenes seleccionadas y tres diagramas preparados; paginación final depende de maquetación |
+
 ## Plantilla de nueva entrada
 
 ```text

@@ -1,0 +1,132 @@
+{
+  "fecha_utc": "2026-12-08T13:24:09.288234+00:00",
+  "destino": "Informe redactado en el chat; marcadores [[imagen N]]",
+  "figuras": [
+    {
+      "numero": 1,
+      "titulo": "Oferta de cursos",
+      "archivo": "evidencias/presentacion/cursos-completo.jpg",
+      "tipo": "captura",
+      "sha256": "808ab08eba64450df3e2c24ad2962f39cec75db91a332b92b4f13b1f8d79e93d"
+    },
+    {
+      "numero": 2,
+      "titulo": "Arquitectura ejecutada",
+      "archivo": "evidencias/informe/figuras/arquitectura-servicios.png",
+      "tipo": "diagrama",
+      "sha256": "fc18896fcce6c168ac1badfc6fde46971c4f3a88754c3766dc82dc53729bc5c2"
+    },
+    {
+      "numero": 3,
+      "titulo": "Modelo de información",
+      "archivo": "evidencias/informe/figuras/modelo-informacion.png",
+      "tipo": "diagrama",
+      "sha256": "08a56844f50736b5c73aed21967a6a0c7271741b12b5700cc6f7f87eb09fc760"
+    },
+    {
+      "numero": 4,
+      "titulo": "Flujo de análisis",
+      "archivo": "evidencias/informe/figuras/flujo-analitico.png",
+      "tipo": "diagrama",
+      "sha256": "5054907b5a95c9970807ea9c4b129f9e8c6a555d1029bf98b92620bb349aefef"
+    },
+    {
+      "numero": 5,
+      "titulo": "Infraestructura física propuesta",
+      "archivo": "evidencias/diseno/figuras/topologia-fisica.png",
+      "tipo": "diagrama",
+      "sha256": "1ac5a9197244ce5926cd45c6aa1b022c9492a276ebbb4189ea0f7439ad7f530c"
+    },
+    {
+      "numero": 6,
+      "titulo": "Rack y continuidad propuestos",
+      "archivo": "evidencias/diseno/figuras/rack-y-energia.png",
+      "tipo": "diagrama",
+      "sha256": "249c02da5585c6208bc04f56b977990714003566d7cd457b5932b25149a1f9b7"
+    },
+    {
+      "numero": 7,
+      "titulo": "Alternativa cloud de referencia",
+      "archivo": "evidencias/diseno/figuras/topologia-cloud.png",
+      "tipo": "diagrama",
+      "sha256": "a6916ee4e987ac7c6010bba928bf305562222be5108c3f9eb151a6d95e20a5ea"
+    },
+    {
+      "numero": 8,
+      "titulo": "Costo acumulado a 36 meses",
+      "archivo": "evidencias/diseno/figuras/comparacion-costos.png",
+      "tipo": "gráfico de cálculo",
+      "sha256": "c304983a966257b1d38705ccace35829c2cfffb66c60921b68c31e165fdd3f3e"
+    },
+    {
+      "numero": 9,
+      "titulo": "Directorio de alumnos",
+      "archivo": "evidencias/presentacion/alumnos.jpg",
+      "tipo": "captura",
+      "sha256": "afafe3fe40798fdc256d8577c46453509b4c78866a575fc1a13b87ae5bf77085"
+    },
+    {
+      "numero": 10,
+      "titulo": "Registro de matrícula",
+      "archivo": "evidencias/presentacion/formulario-matricula.jpg",
+      "tipo": "captura",
+      "sha256": "d81dc30d1cecd54dc1113c799bb8db48a688f3b088387c494ba289eb63869aa1"
+    },
+    {
+      "numero": 11,
+      "titulo": "Consulta de matrículas",
+      "archivo": "evidencias/presentacion/matriculas.jpg",
+      "tipo": "captura",
+      "sha256": "6ef97419a0905d92e3b3d4fa4d79394e92f45f9b44bf4c29d32fa77c3fc13813"
+    },
+    {
+      "numero": 12,
+      "titulo": "Reporte del corte operativo",
+      "archivo": "evidencias/presentacion/reportes-actualizado.jpg",
+      "tipo": "captura",
+      "sha256": "376b854e2042685a9da5cf316829f1fd7f4a3909f5657a0e75cbabaab8fa67cc"
+    },
+    {
+      "numero": 13,
+      "titulo": "DAG de la ejecución conservada",
+      "archivo": "evidencias/capturas/spark/03-dag.png",
+      "tipo": "captura de elemento UI",
+      "sha256": "c69b9be304e8287c3e0bc3e4076588ad897a8b8a34ddfc530e89590d34e73f34"
+    },
+    {
+      "numero": 14,
+      "titulo": "Grafana: indicadores y recursos",
+      "archivo": "evidencias/capturas/grafana/01-panel-superior.png",
+      "tipo": "captura",
+      "sha256": "1fa09ac8a7cbad9254af499ed9ace811c632a45b0601b01de63f87eae717a8fe"
+    },
+    {
+      "numero": 15,
+      "titulo": "Grafana: respuestas y seguimiento",
+      "archivo": "evidencias/capturas/grafana/02-panel-inferior.png",
+      "tipo": "captura",
+      "sha256": "ea5c616b9c8e632fc0b7dfded616dc98e7b7b5d74c3548d313812b507d233433"
+    },
+    {
+      "numero": 16,
+      "titulo": "Réplicas y servicio durante la prueba",
+      "archivo": "evidencias/carga/20261207T183318730499Z/figuras/comportamiento-servicios.png",
+      "tipo": "gráfico de medición",
+      "sha256": "e1b219e435ea652408c009ab8412c26cad171d8e9b4ff0345cbb4dbb412e950f"
+    },
+    {
+      "numero": 17,
+      "titulo": "Latencia y errores observados",
+      "archivo": "evidencias/carga/20261207T183318730499Z/figuras/respuestas-y-latencia.png",
+      "tipo": "gráfico de medición",
+      "sha256": "96d76a4cfb3a12cae17c8b283b11dc7049986a7817bef85bf967447fea0dff6d"
+    },
+    {
+      "numero": 18,
+      "titulo": "CPU del nodo durante el tráfico",
+      "archivo": "evidencias/carga/20261207T183318730499Z/figuras/cpu-del-nodo.png",
+      "tipo": "gráfico de medición",
+      "sha256": "59af5585f9a0d34090c8b225b12575ee610f2962a12185a774302b3726dd1c35"
+    }
+  ]
+}

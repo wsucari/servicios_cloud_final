@@ -111,3 +111,7 @@
 ## Control antes de completar los documentos
 
 Usar las [cuotas verificadas](CUOTAS_DISCO_Y_RED.md), las [capturas reales revisadas](../evidencias/capturas/README.md) y la [revisión previa actualizada](REVISION_PREVIA_AL_INFORME.md). No insertar una captura de espera como medición, ni diagramas derivados como capturas de interfaces; identificar el corte de 35 matrículas frente a las 36 actuales.
+
+## Imágenes seleccionadas
+
+[Inventario de 18 figuras y capturas](IMAGENES_INFORME.md), con marcadores numerados para el texto solicitado en el chat. Las nuevas figuras explican arquitectura, modelo de datos y flujo analítico sin añadir servicios ni alterar evidencias históricas. El contenido solicitado por chat y el archivo final PDF/DOCX son entregables distintos; no se verificó una paginación maquetada.

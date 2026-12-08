@@ -152,6 +152,8 @@ Las cuotas y evidencias visuales ya pueden alimentar el informe; conservar los l
 
 ## Paso 10. Informe y sustentación
 
+Redacción solicitada por chat con desarrollo extenso y marcadores de [18 imágenes seleccionadas](IMAGENES_INFORME.md). La maquetación PDF/DOCX y las diapositivas siguen pendientes.
+
 - [ ] Completar el [índice del informe](INDICE_INFORME.md) con decisiones y evidencias de cada paso.
 - [ ] Explicar la ejecución exclusivamente local y su diferencia con el despliegue híbrido/cloud pedido por la guía.
 - [ ] Auditar la [matriz de requisitos](REQUISITOS_Y_RUBRICA.md), separando lo probado, lo adaptado y lo pendiente.
